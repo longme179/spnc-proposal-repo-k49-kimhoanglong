@@ -1,0 +1,5 @@
+tools/Research-Paper-Writing-Skills/.git
+__pycache__/
+*.pyc
+.venv/
+.DS_Store

@@ -1,0 +1,755 @@
+                                                                                                           TYPE Curriculum, Instruction, and Pedagogy
+                                                                                                           PUBLISHED 04 December 2025
+                                                                                                           DOI 10.3389/fpsyg.2025.1671239
+
+
+
+
+                                                  Reﬂective journal writing and
+OPEN ACCESS                                       interpreting anxiety: insights
+                                                  from a longitudinal study
+EDITED BY
+Daniel H. Robinson,
+The University of Texas at Arlington College of
+Education, United States
+
+REVIEWED BY
+                                                  Zhenzhen Wang*
+Samra Maqbool,
+Beijing Normal University, China                  School of Foreign Languages, Shanghai Dianji University, Shanghai, China
+Haﬁz Muhammad Ihsan Zafeer,
+Henan University, China
+
+*CORRESPONDENCE                                   This mixed study explores the impact from reﬂective journal writing upon
+Zhenzhen Wang
+  tina1116@163.com                                students’ interpreting anxiety. It draws on data sources from students’ reﬂective
+                                                  journals written during the semester as well as two questionnaires of Anxiety
+RECEIVED 22 July 2025
+REVISED 07 November 2025                          Scale for Chinese Interpreting Learners. The study focuses on three dimensions
+ACCEPTED 07 November 2025                         of interpreting anxiety, namely task anxiety, error anxiety and conﬁdence anxiety.
+PUBLISHED 04 December 2025
+                                                  Task anxiety has been signiﬁcantly alleviated over the course, while the other two
+CITATION                                          have not. The cognitive–affective–behavioral intervention mechanism identiﬁed
+Wang Z (2025) Reﬂective journal writing and
+interpreting anxiety: insights from a             in students’ reﬂective journals, functions effectively in mitigating interpreting
+longitudinal study.                               anxiety. The study also reveals how instructed reﬂective journals enable students
+Front. Psychol. 16:1671239.                       to perceive themselves as self-motivated and sustainable learners. This study
+doi: 10.3389/fpsyg.2025.1671239
+                                                  holds important pedagogical implications for educators in language teaching
+COPYRIGHT
+                                                  and other educational context.
+© 2025 Wang. This is an open-access article
+distributed under the terms of the Creative
+Commons Attribution License (CC BY). The          KEYWORDS
+use, distribution or reproduction in other
+                                                  reﬂective journal writing, interpreting anxiety, task anxiety, error anxiety, conﬁdence
+forums is permitted, provided the original
+author(s) and the copyright owner(s) are          anxiety
+credited and that the original publication in
+this journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted
+                                                  Introduction
+which does not comply with these terms.
+                                                       In the development of higher education, researches have long noticed learning anxiety
+                                                  as a crucial factor aﬀecting students’ language performance (Scovel, 1978; Horwitz et al.,
+                                                  1986; MacIntyre and Gardner, 1991a,b; Horwitz, 2001; Woodrow, 2006). Interpreting
+                                                  learning is of no exception. It is a highly complex language performance involving not only
+                                                  language, but also culture, encyclopedia knowledge etc. Researches have shown that stress
+                                                  and anxiety aﬀected students’ interpreting performances and interpreting competence
+                                                  development (Cooper et al., 1982; Cai and Dong, 2015). Reﬂective Journals, employed as
+                                                  an educational aid in some disciplines, have demonstrated the ability to alleviate students’
+                                                  learning anxiety and enhance their academic performance and self-eﬃcacy.
+                                                       Reﬂective journals encourage students to record and reﬂect on their learning process,
+                                                  enabling students to better understand and apply what they have learned. In the meantime,
+                                                  it provides an outlet for emotional release. Previous researches found that reﬂective
+                                                  journals could signiﬁcantly reduce the anxiety levels of nursing students during clinical
+                                                  internship. This not only beneﬁted students’ learning but also enhanced patient safety
+                                                  (Goodman and Henry, 2019). In the ﬁeld of language learning, reﬂective journals
+                                                  alleviated learning stress to some extent by enhancing students’ self-awareness and internal
+                                                  leadership (Pavlovich, 2007). The eﬀective use of reﬂective journals could help students
+                                                  conduct more critical reﬂections and improve their language learning outcomes (Power,
+                                                  2012). Through recording in reﬂective journals, students could rapidly improve their
+                                                  critical thinking skills and gradually reduce their anxiety during the reﬂection process
+                                                  (Threlfall, 2014). Korean adult EFL learners could reduce their ambiguity anxiety in
+                                                  English learning and improve their course grades to a certain extent through online
+
+
+
+
+Frontiers in Psychology                                                 01                                                            frontiersin.org
+Wang                                                                                                                    10.3389/fpsyg.2025.1671239
+
+
+
+
+                                                                               safe to say that cognitive intervention from reﬂective journals
+                                                                               helped develop a growth mindset—seeing challenges as well as
+                                                                               opportunities to improve rather than obstacles that induce anxiety.
+                                                                                   However, this was not just a process of self-reﬂection; it
+                                                                               was a process of self-reinforcement. Through journals, students
+                                                                               internalized positive feedback about their progress and, as Bandura
+                                                                               (1977) explained, mastery experiences (previous successes)
+                                                                               contributed to higher self-eﬃcacy. As their belief in their own
+                                                                               competence grew, so did their ability to handle the pressures of
+                                                                               interpreting, leading to decreased anxiety levels.
+
+
+                                                                               Sociocultural interaction: reﬂective journal as an
+                                                                               affective intervention process
+   FIGURE 1
+                                                                                   While self-eﬃcacy was critical, it did not occur in isolation.
+   Theoretical framework of “cognitive–affective–behavioral
+   intervention mechanism”.                                                    Sociocultural theory, as articulated by Vygotsky (1978), emphasized
+                                                                               the social context in which learning took place. Vygotsky’s concept
+                                                                               of the zone of proximal development (ZPD) suggested that learners
+                                                                               achieve greater cognitive development through interaction with
+reﬂective journals (Pyo, 2023). Some scholars also studied semi-               more knowledgeable others—teachers, peers, and mentors—who
+structured reﬂective journals and found that they had a signiﬁcant             scaﬀolded their learning. We found this concept to be particularly
+eﬀect on cultivating students’ cognitive regulation (Alt and Raichel,          useful in reﬂective journals, which served as an aﬀective medium
+2020).                                                                         for gaining socially interactive learning.
+    Although reﬂective journals does alleviate students’ learning                  Reﬂective journals did not occur in a vacuum. When integrated
+anxiety and enhancing learning outcomes as shown in existing                   with peer feedback or teacher commentary, students could engage
+research ﬁelds, there is a lack of research in the speciﬁc area                in a deeper processing of their emotions and learning experiences.
+of interpreting learning. Given the high-diﬃculty and high-stress              Vygotsky’s theory implied that reﬂection was not just an individual
+nature, it is of great practical signiﬁcance to explore the application        endeavor but was enhanced by social interaction and feedback.
+of reﬂective journals in interpreting learning and to evaluate its             Under our study of interpreting context, students would experience
+impact on alleviating interpreting anxiety. This study aims to ﬁll             anxiety most frequently because of the perceived isolation between
+this research gap by discussing the implications of how instructed             their tasks and the uncertainty about their abilities. Once they
+reﬂective journals inﬂuence students’ interpreting anxiety through             received feedback, either from peers or from teachers, upon
+empirical research.                                                            their reﬂections, they were able to re-frame their experiences
+                                                                               and confront their anxieties with a greater sense of support and
+Literature review                                                              understanding. Thus, reﬂective journals allowed for the integration
+                                                                               of scaﬀolding and aﬀective support, helping students gradually
+Theoretical framework                                                          reduce anxiety through both introspection and social validation.
+
+    Regarding the theoretical foundation from reﬂective journals,
+this study tries to construct a theoretical framework that                     Reﬂective learning: from experiential reﬂection to
+integrates multiple perspectives, providing a comprehensive lens               behavioral intervention
+through which the “cognitive–aﬀective–behavioral intervention                      John Dewey’s reﬂective learning theory (1933) provided an
+mechanism” of reﬂective journaling can be understood (Figure 1).               additional layer of insight into how reﬂective journals could
+                                                                               alleviate anxiety and improve self-eﬃcacy. Dewey’s theory focused
+                                                                               on the importance of reﬂection in learning, emphasizing that
+Self-efficacy theory: cognitive intervention from                              reﬂection was not simply about looking back at experiences but
+reﬂective journals                                                             actively engaging with them to derive meaning and inform future
+    Self-eﬃcacy theory, introduced by Bandura (1977), proposed                 action. Reﬂection led to more purposeful learning because it
+that an individual’s belief in their capabilities to perform tasks             encouraged learners to question, analyze, and critically evaluate
+signiﬁcantly inﬂuenced their emotional responses, including                    their experiences in behavioral implementation. These qualities ﬁt
+anxiety. Self-eﬃcacy was directly linked to students’ ability to face          in just well in our study context.
+challenges with conﬁdence rather than avoidance or fear. Bandura’s                 In the context of interpreting, students often faced anxiety
+theory provided an essential foundation for us to understand                   because they felt uncertain about how to perform under pressure
+how reﬂective journals enabled students to recognize their own                 or handle unexpected challenges. Dewey’s framework suggested
+progress and successes in interpreting. As they reﬂected upon                  that through reﬂection, students not only analyzed their emotional
+their performances, they acknowledged small wins and developed                 responses but also formulated concrete strategies for improvement.
+a clearer sense of their own abilities, through diminishing the                During our study, the act of writing reﬂective journals allowed
+cognitive distortion that often fuels anxiety. Therefore, it was               students to process their feelings of inadequacy or nervousness,
+
+
+
+Frontiers in Psychology                                                   02                                                         frontiersin.org
+Wang                                                                                                                     10.3389/fpsyg.2025.1671239
+
+
+
+
+understand the root causes of these emotions, and adjust their                 oral communication, listening and business English learning
+future approaches to interpreting tasks. Thus, the process of                  classes. Villamizar and Mejía (2019) indicated that the use of
+reﬂective thinking became a form of cognitive and emotional                    digital video reﬂective journals could signiﬁcantly improve college
+regulation, helping students re-frame their anxiety and shift                  students’ language expression ability and reduce their anxiety in
+toward more constructive, self-assured behaviors in subsequent                 oral communication. Similarly, Cinkara (2016) used the video-
+interpreting tasks.                                                            stimulated recall technique to prompt language learners to reﬂect
+    By integrating these perspectives, we can develop a uniﬁed                 on oral production tasks and found that stimulated-recall reﬂection
+framework (see Figure 1) to explain how reﬂective journals exert               helped students notice and reﬂect on the symptoms and causes of
+a positive impact upon students.                                               classroom anxiety.
+                                                                                   These studies also provided formative evaluation on the
+                                                                               perception of learners’ abilities. Through data from reﬂective
+Alleviating students’ anxiety: a historical overview                           journals and interviews, some researchers discovered the
+     Dewey stressed that reﬂection was an active and continuous                advantages of video-based self-evaluation. Empirical research
+careful consideration of the sources of beliefs and knowledge                  on language learning also demonstrated that reﬂective journals
+and regarded reﬂective thinking as a vital element in education                contributed to enhancing students’ abilities in listening reﬂection
+(Dewey, 1910). During the process of writing reﬂective journals,               and positive emotional traits in critical thinking (Ren, 2018). They
+students deepened their understanding of learning content and                  were helpful for cultivating the critical thinking awareness of
+self-awareness, ultimately improving their learning eﬀectiveness               students in business English study (Zhu, 2021). The eﬀectiveness
+(Power, 2012).                                                                 of reﬂective journals in alleviating language learning anxiety paved
+                                                                               solid foundation for this study.
+
+
+Reﬂective journals
+                                                                               Alleviating anxiety in interpreting learning
+    Reﬂective journals were ﬁrst applied in the research on teacher
+development in the educational ﬁeld, emphasizing that teachers                     In the ﬁeld of translation/interpreting, entries in students’
+independently explore methods suitable for their professional                  reﬂective journals had been eﬀective in the evaluation of translation
+growth (Vujnovic and Medic, 2022). Reﬂective journals have been                competence development (Wu, 2014) and the interaction between
+widely used in various educational contexts. Some researchers                  teacher and students in interpreting teaching (Yao, 2014). Wu’s
+emphasized the varying emotional regulation eﬀects of reﬂective                study focused more on the composition of students’ translation
+journals at the individual level (Goodman and Henry, 2019).                    competence and the subsequent impact upon pedagogical practice.
+Some empirical studies showed that reﬂective journals contributed              Yet Yao sorted out the diﬃculties proposed in students’ reﬂective
+to the development of meta-cognition (Alt and Raichel, 2020),                  journals, most of which involved a certain dimension of
+and writing reﬂective journals could be an important strategy for              interpreting anxiety. He stressed the importance of action research
+enhancing college students’ meta-cognitive abilities (Bu, 2022).               in collecting and analyzing reﬂective journals during interpreting
+                                                                               course. However, relevant research is still scarce, and the speciﬁc
+                                                                               application research of reﬂective journals in interpreting learning
+                                                                               remains limited. Based on the previous studies, this study ﬁnds
+Alleviating anxiety in students’ learning                                      it necessary to further the study in reﬂective journals and its
+                                                                               mechanism in alleviating interpreting anxiety.
+     The application of reﬂective journals could signiﬁcantly
+                                                                                   Therefore, this study intends to address the following
+alleviate students’ learning anxiety and promote mental health.
+                                                                               two questions:
+Threlfall (2014) and Pavlovich (2007) both emphasized the positive
+impact of reﬂective journals on students’ self-awareness and
+                                                                                 (a) In what dimensions do reﬂective journals inﬂuence students’
+emotional regulation. Lothes et al.’s (2021) research explored the
+                                                                                    interpreting anxiety?
+alleviation of college students’ test anxiety and the improvement
+                                                                                 (b) How do reﬂective journals help alleviate students’
+of learning eﬃciency through mindfulness-based reﬂective diaries.
+                                                                                    interpreting anxiety?
+Brown et al. (2022), through a systematic review, found that
+reﬂective journals are eﬀective in promoting the reﬂection and the
+                                                                                   By answering these questions, it is expected to enrich
+development of clinical judgment and emotional abilities of nursing
+                                                                               the empirical research on reﬂective journals in the ﬁeld of
+students. However, they also pointed out that further research is still
+                                                                               interpreting learning and to provide eﬀective references for
+needed to develop eﬀective assessment tools to better measure the
+                                                                               interpreting teaching.
+speciﬁc eﬀects of reﬂective journals.
+
+                                                                               Method
+Alleviating anxiety in language learning
+                                                                                   This study adopted a mixed-research method that combines
+    In language learning, the use of video-based reﬂective                     qualitative and quantitative research to achieve the research
+resources provided insights into alleviating students’ anxiety in              objectives. The qualitative research mainly focused on students’
+
+
+
+Frontiers in Psychology                                                   03                                                          frontiersin.org
+Wang                                                                                                                           10.3389/fpsyg.2025.1671239
+
+
+
+
+                                     Step 1                            Step 2                                   Step 3
+
+                                                          Open-code and categorize the data
+                          Review students’ reflective                                                Explore the changing trends
+                          journals during the course                                                 of the major dimensions in
+                                                          Identify anxiety-related expressios        the reflective data
+                                                          in students’ entries to determine
+                                                          the major dimensions
+                          Classify students’ reflective                                               Make correlations with
+                          journals into three stages      Analyze the correlation with                task anxiety, error anxiety
+                          chronologically                 students’ willingness and readiness         and confidence anxiety
+                                                          to handle intrepreting anxiety.
+
+   FIGURE 2
+   Qualitative data analysis procedure.
+
+
+
+
+reﬂective journals within the semester (from Sep. 2024 to Jan. 2025).           Considering students’ language abilities and the eﬀectiveness of
+Entries of students’ journals were reviewed and classiﬁed into three            reﬂection, it was recommended that students write the journals in
+stages chronologically. Data from these three stages were carefully             their mother tongue, here in Chinese.
+coded through open coding and in vivo coding on MAXQDA 2020                         The teacher also explained the writing format of the
+to mark the anxiety-related expressions (see Figure 2 for the data              reﬂective journals, based on the six stages of “Description–
+analysis procedure).                                                            Feeling–Evaluation–Analysis–Conclusion–Action”, as is suggested
+    For the quantitative research, this study adopted the Anxiety               in Gibbs’ structured reﬂection model (Gibbs, 1988).
+Scale for Chinese Interpreting Learners by Dong et al. (2013).                      Gibbs’ model was initially used in the nursing ﬁeld to
+The scale was developed to include 20 items to assess interpreting              observe students’ clinical performance (Taylor-Haslip, 2010) and
+anxiety for interpreting trainees in China, such as the enormity of             the development of their critical thinking (Barnes, 2010). Scholars
+the task, the service nature of the task, general conﬁdence, etc. The           have also applied this model to literary analysis (Adeani et al., 2020)
+scale was issued to students at the initial stage and also at ﬁnal stage        and EFL teacher reﬂective writing (Hashim et al., 2023). Gibbs’
+of the semester to record the growing trend of their interpreting               reﬂection cycle emphasized understanding and improving behavior
+anxiety. The quantitative results also provided certain veriﬁcation             through reﬂection (Gibbs, 1988). Its cyclic nature coincides with
+for the qualitative data.                                                       the characteristic of interpreting teaching that emphasizes repeated
+                                                                                practice. Moreover, the stage goals and guiding questions in the
+                                                                                reﬂection cycle are helpful for students to analyze systematically
+Qualitative research methodology                                                and to reﬂect eﬀectively on the interpreting learning process.
+                                                                                    This study adapted the six-stage model and integrated it into
+Setting and participants                                                        the instructed theme prompts of interpreting reﬂective journals (see
+    The participants for this study were 47 students (14 male                   Table 1). Since the “conclusion” and “action” stages indicated both
+and 33 female) English majors at a local university in Shanghai.                the retrospective quality and the required action regarding it, these
+These 47 students were in their third year in college. All of them              two stages were combined together to represent the last theme in
+had already passed College English Test Band 6 before taking the                the format prompts.
+interpreting course, hence their language competences were at the                   Before the initial writing experience, the teacher explained
+approximate level.                                                              speciﬁcally ﬁve theme-related prompts in the reﬂective journal
+    During this “English-Chinese Interpreting” course, students                 format, namely, the writing subjects, ways of reﬂection and how to
+were asked to complete the reﬂective journals independently after               record authentic personal actions and emotions during writing etc.
+class at the end of each week. Altogether participants handed                       During the reﬂective journal writing process, students began
+in 9-weeks’ reﬂective journals during the semester, 363 journal                 with “describing the theme of this week’s interpreting learning and
+entries in total. This research was approved by the college                     the biggest challenge in learning”. Then, they “recalled the feelings
+ethics committee and participants were assured that no speciﬁc                  in this week’s interpreting learning” and “considered whether
+identifying information about the course would be processed.                    these feelings have aﬀected their in-class/after-class practice
+                                                                                eﬀects”. Moreover, they “evaluated their learning performance
+                                                                                this week, and analyzed the moments when they were most
+Format of reﬂective journals                                                    satisﬁed/least satisﬁed/most anxious/most accomplished with
+    To collect data on students’ interpreting learning process in               speciﬁc cases”. They were also encouraged to “analyze the
+a targeted manner, the teacher explained the signiﬁcance and                    inﬂuencing factors of success/failure in their in-class/after-class
+purpose of writing interpreting reﬂective journals in the ﬁrst week             interpreting practice” and “think about how to improve a speciﬁc
+of the semester. Students were clearly informed that the reﬂective              interpreting performance”. Based on the previous steps, students
+journals of this semester were mainly used for the analysis and                 were able to “derive interpreting skills/language training/cultural
+diagnosis of this particular course, and that reﬂective journals were           communication strategies that could help improve the eﬀect of the
+written on a voluntary basis with no word-count requirements.                   most recent interpreting practice”. Finally, they could “formulate
+
+
+
+Frontiers in Psychology                                                    04                                                               frontiersin.org
+Wang                                                                                                                       10.3389/fpsyg.2025.1671239
+
+
+
+
+TABLE 1 Format of reﬂective journal and its correlation with Gibbs’ reﬂection model.
+
+
+
+
+the next learning strategy” and “plan the training goals for the
+next stage”.
+
+
+
+Data collection
+
+    It is noted that before writing the reﬂective journals, students
+were well aware that they would process with such perspectives
+as description, feeling, evaluation, analysis, conclusion, and action.
+They could choose to describe in detail or in general based on their
+speciﬁc learning status quo of each particular week. A series of
+actions such as summarizing, questioning, planning and rethinking
+were involved before they ﬁnally recorded the above-mentioned
+activities in the form of reﬂective journals–somewhat similar to
+the action of “think-aloud” (Gerloﬀ, 1986). Their reﬂective journals
+were sent to the teacher’s email within 3 days after the class.
+    At the same time, the teacher completed the feedback before the
+start of a new week’s session. The teacher sorted out their reﬂection
+journals, marking the homogeneous problems raised by students
+for further explanations in the next class session, selected some
+useful methods, new thoughts, or implementable plans from the
+reﬂective journals and asked some journal writers to share with the              FIGURE 3
+                                                                                 Closed loop for interpreting course adopting students’ reﬂective
+whole class the next week, of course with their consent.
+                                                                                 journals.
+    In this way, teacher and the students together formulated a
+favorable mini-educational ecology of closed loop in interpreting
+course, as is shown in Figure 3. It starts from in-class teaching to
+post-class training, students’ reﬂection, teacher feedback and ﬁnally
+pre-class preparation for new interpreting tasks for the next week.           speciﬁc semester. The interpreting anxiety scales were administered
+                                                                              to the participants, both in the initial stage (Week 3) and in the
+                                                                              ﬁnal stage (Week 15) of the semester. Before obtaining students’
+Quantitative research methodology                                             consent, it was speciﬁed that the questionnaires were anonymous
+                                                                              and that no pressure would be applied should their choose to leave
+    Quantitative data were collected to see the overall development           the questionnaire unﬁlled or half-ﬁlled. The research was approved
+of the interpreting anxiety of the same group of students during this         by the college ethics committee.
+
+Frontiers in Psychology                                                  05                                                               frontiersin.org
+Wang                                                                                                                            10.3389/fpsyg.2025.1671239
+
+
+
+
+   FIGURE 4
+   The longitudinal changes from task anxiety, error anxiety and conﬁdence anxiety in S36s reﬂective journals. Blue, task anxiety; Orange, error anxiety;
+   Green, conﬁdence anxiety.
+
+
+
+
+     The questionnaire used was a scale developed by Dong et al.                      stop copying others.......I think I am doing pretty all right as
+(2013) based on the learning scales for Chinese interpreting                          long as it does not involve some culture-loaded words and
+students. It consists of 20 questions, using a 5-point Likert scale.                  terminologies.[EA]......I’m not sure about how to deal with some
+This scale has been tested to have good internal consistency                          speech styles, especially public speeches.......[CA]” (S36s entry in
+reliability, construct validity, predictive validity, and test-retest                 week 10)
+reliability. It has been proved to be suitable for investigating the                       “I’ve just ﬁnished interpreting the speech about Chinese
+changes in interpreting anxiety of interpreting trainees.                             sports and Wushu. It was really a disaster.[CA] The passage
+                                                                                      is so so so long with a lot of cultural words and also the four-
+                                                                                      character phrases, It requires so much as of visualization and
+Findings                                                                              logical organization and of course your handle of traditional
+                                                                                      Chinese culture.[EA] My brain just drained out.[CA]......I need
+Qualitative results                                                                   to practice more in the similar topic since I myself am not that
+    In this study, students’ reﬂective journals collected were divided                interested in sports. Maybe a mini-corpus may be of help.” (S36s
+into three stages chronologically: the initial stage (including week                  entry in week 12)
+3, 5), the mid-semester stage (including week 6, 7, 9, 10), and the
+ﬁnal stage (including week 11, 12, 15). Students’ reﬂective journals                   For this speciﬁc example which was randomly drawn, task
+were classiﬁed and coded based on the three phases of the semester.               anxiety, error anxiety and conﬁdence anxiety were spotted in each
+Data was carefully analyzed to observe the trajectory changes over                entry in the three stages of the semester. The discussion of any
+the course. It allowed researchers to identify the inﬂuences upon                 dimension could not be escaped from the other two. Also, with a
+students’ anxiety dimensions and levels and to explore how these                  detailed reading of S36s reﬂective journals during a longitudinal
+inﬂuences actually took eﬀect resulting from instructed reﬂective                 period, it was clear that task anxiety was alleviated greatly through
+journal writing.                                                                  reﬂective journals. Yet, error anxiety and conﬁdence anxiety were
+    A detailed analysis showed that under the main theme of                       relieved mildly and still kept at a relatively high level.
+“anxiety”, three major dimensions, namely task anxiety (TA), error                     Figure 4 showed that in the long run, task anxiety experienced
+anxiety (EA), and conﬁdence anxiety (CA), were identiﬁed almost                   a stable decrease and kept at a relatively low level for a long period
+in every weekly reﬂective journal entry.                                          in all the six stages in Gibbs’ model. It went at the lowest level
+    For example, one student (S36 was chosen randomly) recorded:                  at the stage of “evaluation” in both the initial stage and the ﬁnal
+                                                                                  stage of the semester. Error anxiety was comparatively at a higher
+         “My hand couldn’t follow my mind and I ﬁnd it hard                       level than task anxiety with several ﬂuctuations. It reached its peak
+    keeping down the key words. [TA] I fell into complete chaos and               at the stage of “analysis”, “conclusion” and “action”. Conﬁdence
+    disaster.[CA]......Often I regret about having not remembered                 anxiety was, most of the time, at the highest level among the three
+    some key words and sometimes basic knowledge, even common                     with a growing trend and rose to its peak level in the ﬁnal stage of
+    sense would fail me. That was really frustrating! The more I                  the semester.
+    got stuck, the more I was afraid of making mistakes and not                        Furthermore, word-count usually represents the participant’s
+    translating the meaning accurately[EA]. I kept saying ‘emmm’                  willingness to discuss a certain topic he/she encounters, which in
+    and ‘and’.......” (S36s entry in week 3)                                     return inﬂuences his/her readiness to make individual eﬀorts to
+         “More skills are added in now, like the logic analysis and               lessen interpreting anxiety. When words in S36s journals were
+    long discourses. I have to deal with materials with intensive                 counted based on the instructed reﬂective themes (see Figure 5 for
+    information chunks.[TA] Seems like I have to improve my                       word-count for reﬂective themes), it was noted that he spent the
+    logic recording system and make note-taking my own style and                  most eﬀorts each week reviewing theme relating to “Interpreting
+
+
+
+Frontiers in Psychology                                                      06                                                                frontiersin.org
+Wang                                                                                                                   10.3389/fpsyg.2025.1671239
+
+
+
+
+    FIGURE 5
+    Word-count from the reﬂective themes in S36s reﬂective journals.
+
+
+
+
+TABLE 2 Longitudinal overview of three anxiety dimensions for pre-survey and post-survey.
+
+
+  Dimensions                   Corresponding               Mean score          Mean score          t-value        p-value        Signiﬁcance
+                                questions (Q)                (pre)               (post)
+                                                                                                                                        ∗
+  Task anxiety                  Q2, 12, 13, 15, 16, 17          3.47                3.20              2.07           0.043
+
+  Error anxiety                    Q9, 10, 11, 14               3.67                3.51              1.07           0.292             ns
+
+  Conﬁdence anxiety                 Q18, 19, 20                 2.95                2.81              0.84           0.403             ns
+∗ means signiﬁcant.
+
+
+
+
+topics and skills” after class, especially in mid-semester stage (week        was applied to the collected data (“A = 1, B = 2, C = 3, D =
+6, 10, 11). It indicated his deeper understanding of individual               4, E = 5”). Yet for Question 2, which adopted converted textual
+interpreting practice with the passing of time. Discussion on the             responses to numerical scores, a reversed ranking system was
+theme of “Learning strategies” became more frequent especially                applied correspondingly (“A = 5, B = 4, C = 3, D = 2, E = 1”).
+after week 10 regarding topics like improving information                          Data from pre-survey and post-survey was run by SPSS 16.0
+organizing skills, dealing with intercultural problems linguistically         to probe longitudinal changes in students’ anxiety levels from the
+etc. This indicated a gradual rising consciousness of self-eﬃcacy.            three dimensions and to explore the Pearson correlation coeﬃcient
+Reﬂective theme like “Aﬀective feedback” was stable all over the              among the three. Statistics showed that the p-value for task anxiety
+time, recording his real-time feelings. In the ﬁnal stage (week               is 0.043 (≤0.05), much less than the signiﬁcance level, so the
+9 and 12), reﬂective theme like “Reason analysis” was most                    impact upon task anxiety was considered statistically signiﬁcant.
+conspicuous, exploring details about interpreting diﬃculties, mis-            The p-value for error anxiety and conﬁdence anxiety was 0.292 and
+interpretations and blindness in encyclopedia knowledge. The most             0.403 respectively (both >0.05), so the result was considered not
+word-count came in the ﬁnal stage (week 15) (1,090 words in total),           signiﬁcant (see Table 2).
+when the whole class was devoted to group project of simulated                     Table 3 showed the Pearson Correlation Coeﬃcient between
+conference interpreting.                                                      task anxiety and error anxiety and that of task anxiety and
+                                                                              conﬁdence anxiety were both strong (from 0.71 to 0.76). The
+                                                                              correlation between error anxiety and conﬁdence anxiety was
+Quantitative results                                                          relatively strong, very close to 0.50. The quantitative data
+    The questionnaire issued both in the initial and ﬁnal stages of           corresponded to the qualitative data of reﬂective journals and
+the semester respectively was the one developed by Dong et al.                explained the reasonability of categorization of these dimensions.
+(2013) with 20 questions altogether. It was noticed that most of              As the processing of entries from student S36s reﬂective journals
+the questions align with dimensions of task anxiety, error anxiety            illustrated, the three dimensions of interpreting anxiety were
+and conﬁdence anxiety. To make the evaluation easier, Likert Scale            identiﬁed from the initial stage to mid-semester, and all the way
+
+
+
+Frontiers in Psychology                                                  07                                                         frontiersin.org
+Wang                                                                                                                       10.3389/fpsyg.2025.1671239
+
+
+
+
+TABLE 3 Pearson Correlation Coefficient for pre-survey and post-survey.
+                                                                               the course of the semester. Secondly, the cognitive-aﬀective-
+                                                                               behavioral mechanism works actively in students reﬂective journal
+ (Pre-survey)              Task          Error         Conﬁdence
+                          anxiety       anxiety         anxiety                writing. It mitigates students’ interpreting anxiety, especially
+                                                                               in class activities. Thirdly, instructed semi-structured reﬂective
+ Task anxiety              1.000          0.714            0.710
+                                                                               journals function eﬀectively. It enhances students’ performance
+ Error anxiety             0.714          1.000            0.498               achievement, elevating their self-eﬃcacy.
+ Conﬁdence anxiety         0.710          0.498            1.000                    Both the qualitative and the quantitative data suggest that
+ (Post-survey)             Task          Error         Conﬁdence               reﬂective journals written during the interpreting course have
+                          anxiety       anxiety         anxiety                exerted positive inﬂuence upon task anxiety, error anxiety
+ Task anxiety              1.000          0.712            0.763               and conﬁdence anxiety in interpreting. These dimensions of
+                                                                               interpreting anxiety are not selected randomly, but rather based
+ Error anxiety             0.712          1.000            0.461
+                                                                               on the strong correlation among them. These data are in line
+ Conﬁdence anxiety         0.763          0.461            1.000
+                                                                               with previous study of interpreting anxiety, since interpreting
+                                                                               activity in essence is a public performance of one’s linguistic ability,
+                                                                               intercultural techniques, knowledge profoundness and feasibility
+to the ﬁnal stage of the course. Moreover, interpreting entailed,              in communication emergencies. This study, suggests that unlike
+in essence, elements for public speaking. The more anxious one                 translation in the written form, a negative response in interpreting
+felt during a public performance, the more mistakes one tended                 tasks is likely to be spotted immediately and to induce worries over
+to make, which might in return cause more nervous feelings and                 mistakes and intimidate one’s self-conﬁdence.
+aﬀect his/her conﬁdence. This also prioritized the signiﬁcance of                   A longitudinal trend in task anxiety suggests a signiﬁcant
+alleviating task anxiety in the process of interpreting teaching               decrease from the initial stage to the ﬁnal stage of the semester.
+and learning.                                                                  This study conﬁrms that unprepared interpreting activities account
+     Table 2 illustrated the perceived changes in the three                    for the major source of task anxiety in interpreting. We also ﬁnd
+dimensions from a longitudinal overview. The mean score                        through data analyzing that with the passing of time, students’
+for task anxiety decreased signiﬁcantly, though it was still                   accumulated preparation in interpreting skills, topic information
+spotted in the post-survey. The mean score for error anxiety                   and public performance training has been functioning eﬀectively as
+and conﬁdence anxiety also dropped, but not so much as to be                   an outlet for task anxiety.
+statistically signiﬁcant. Scores also indicated that for task anxiety,              Students’ reﬂection in their journals follow the “cognitive-
+the major distribution came from “unpreparedness”(Q15) and                     aﬀective-behavioral intervention mechanism”. This can be
+“public performance”(Q12), leading to 77% and 68% of the anxiety               explained through the semi-structured format when Gibbs’
+respectively. For error anxiety, it mainly came from the fear of               reﬂection model is applied in initiating the theme-related prompts
+forgetting old information (Q14) with a high percentage of 75%,                for instructing students’ reﬂective journal writing. Prompts in
+as many were worried that mistakes in memorizing might lead                    “description” and “analysis” stages exhibit “cognitive intervention”
+to major errors in interpreting. Conﬁdence anxiety was caused                  from reﬂective journals, while prompts in “evaluation” and
+most of the time by inappropriate comparison when one felt                     “feeling” stages show “aﬀective intervention”, and prompts
+extremely timid after observing an excellent classmate interpreting            in “conclusion” and “action” stages demonstrate “behavioral
+(Q19). 61% of the students were aﬀected by peer pressure. The                  intervention” respectively. The present study, therefore, provides
+statistical data here corresponded to the previous qualitative data            evidence for how reﬂective journals help cultivate students’
+analysis. The longitudinal trend for task anxiety identiﬁed within             self-awareness in interpreting learning.
+journal entries also experienced a similar decrease and kept at                     One way to account for the cognitive intervention is to refer
+a relatively low level for a long period over the semester (see                to the reﬂective journals in such themes as “interpreting topics
+Figure 4). It was also worth noticing that word-count for such                 and skills” and “reason analysis” (the “description” stage). Students
+reﬂective themes as interpreting topics, skills and strategies was             are actually keeping tangible cognitive recordings of their hands-
+recorded the most (see Figure 5), indicating students’ willingness             on experience in preparation work, language transformation and
+and readiness to tackle corresponding dilemma. Students’ eﬀorts                skills practice, which altogether ﬁnd ways in enhancing their
+made through diligent preparation and deliberate practices worked              impression of self-performance accomplishment. It corresponds
+collaboratively and precisely in tackling such dilemma as had                  to what Bandura (1977) identiﬁed as one of the four sources
+been caused by the high percentage of “unpreparedness”(Q15) and                of self-eﬃcacy, namely performance accomplishments, vicarious
+“public performance”(Q12).                                                     experience, verbal persuation and emotional arousal.
+                                                                                    Similarly, evidence for aﬀective intervention is recorded,
+                                                                               when students try to evaluate “interpreting performances” (the
+Discussion                                                                     “evaluation” stage), not just of their own, but also of other students.
+                                                                               They beneﬁt from observing and recording peer performances
+    Upon the previously presented questions, this study has                    as of vicarious experiences. Aﬀective feedback keeps a stable
+three ﬁndings. Firstly, task anxiety, error anxiety and conﬁdence              growth based on the word-count in students’ reﬂective journals,
+anxiety are closely correlated during students’ interpreting learning          demonstrating real-time emotional recordings and development,
+process. Task anxiety has been signiﬁcantly alleviated over                    in correspondence to what Bandura (1977) called emotional
+
+
+
+
+Frontiers in Psychology                                                   08                                                             frontiersin.org
+Wang                                                                                                                   10.3389/fpsyg.2025.1671239
+
+
+
+
+arousal. This study proves that positive peer interaction and model        intense learning pressure and psychological fragility, the extra
+illustrations in class can inspire positive aﬀective power and help        writing practice may intensify their anxiety. This oﬀers warning
+boost self-eﬃcacy. Teacher’s weekly feedback works collaboratively.        for teachers to handle the reﬂective journals with great caution,
+Reﬂective journals can work as the interactive media between               taking into consideration individual factors as well as the overall
+teacher and students, helping them cross the “zone of proximal             pedagogical assignments.
+development” (Vygotsky, 1978).
+     Additionally, regarding behavioral intervention, students’
+reﬂection on “learning strategies” (the “conclusion” and “action”
+                                                                           Conclusion
+stages) is recorded to be more frequent particularly after week 10.
+                                                                                This study provides empirical supports for positive impacts
+This is because from the mid-semester stage, more interpreting
+                                                                           from reﬂective journals upon students’ interpreting anxiety.
+skills and themes are introduced into class. Tasks become more
+                                                                           Among the three anxiety dimensions, the longitudinal impact
+and more complicated. Topics range from balancing skills of
+                                                                           upon task anxiety is signiﬁcant, while the impacts on error and
+listening, note-keeping and memorizing, to speciﬁc ways of dealing
+                                                                           conﬁdence anxiety prove to be mild. In the long run reﬂective
+with cultural conﬂicts. The analysis of the data in the present
+                                                                           journals function favorably in relieving students’ interpreting
+study indicates that prior successful achievements and valuable
+                                                                           anxiety through the “cognitive-aﬀective-behavioral intervention
+feedback help formulate future expectations and consolidate
+                                                                           mechanism” and semi-structured reﬂective journals with theme-
+students’ persistence on the positive side. The goals and schedules
+                                                                           related prompts have been proved to be eﬀective.
+students have planned are now put into live practice. This study
+                                                                                These ﬁndings provide strong support for instructors to
+echoes previous studies in that the cognitive-aﬀective-behavioral
+                                                                           encourage reﬂective activities in interpreting course while stressing
+intervention from reﬂective journals enhances students’ self-
+                                                                           the importance of peer interaction and positive teacher feedback.
+motivation in language learning.
+                                                                           Findings of this study also suggest that in interpreting ﬁeld as
+     Last but not least is the semi-structured reﬂective journal
+                                                                           well as in other educational contexts, in-time recording of learning
+format adopted for instructing students’ journals in interpreting
+                                                                           activities, retrospection over individual performance, analysis of
+learning. This study proves that precisely because of the
+                                                                           current learning diﬃculties and working strategies should be
+instructed format, students are able to reﬂect more thoroughly
+                                                                           modeled and encouraged. Those pedagogical activities facilitate
+and more eﬀectively. They can relate individual experiences
+                                                                           a favorable mini-ecology of a closed loop such as the “teacher–
+under the guiding prompts, avoiding reﬂections that merely stay
+                                                                           reﬂective journals–students” system in interpreting course.
+at the description level or fragmented individual comments.
+                                                                                This study used a semi-structured reﬂective journal format to
+It is conductive in expanding both dimensions and depth of
+                                                                           help students focus on their own viewpoints and the understanding
+reﬂections (Waggoner-Denton, 2018). Based on the prompts,
+                                                                           of interpreting learning activities, aiming to build a scaﬀold for
+students are able to explore their learning scenarios from multiple
+                                                                           assisting students’ meta-cognition (Tripto et al., 2016). Although
+dimensions. For example, prompts relating to interpreting skills
+                                                                           the semi-structured reﬂective format provides targeted guidance
+help students in detailing their progress and deﬁciencies in
+                                                                           for students to carry out eﬀective reﬂection activities, it also
+skills such as logical listening and note-taking practices. Prompts
+                                                                           has certain limitations. For example, students may be restricted
+concerning aﬀections facilitate students in exploring the impact
+                                                                           by the existing format and unable to discuss other themes not
+of nervous emotions during interpreting. Prompts about learning
+                                                                           included on the format. In addition, when some review interpreting
+strategies instruct students in summarizing useful techniques
+                                                                           activities, the sense of frustration and pressure generated by
+like terminology memorizing and ﬁgure interpreting. Prompts
+                                                                           unhappy retrospection increases the degree of anxiety, and writing
+on cross-cultural communication guide students in investigating
+                                                                           reﬂective journals itself also brings certain task pressure to some
+cultural emergencies and coping strategies. After fulﬁlling all the
+                                                                           students. Still, we can not neglect the fact that while task anxiety
+theme-related prompts, it is convenient for them to ponder over
+                                                                           is signiﬁcantly alleviated during the course, error anxiety and
+areas for further improvement.
+                                                                           conﬁdence anxiety are not. More work needs to be done to include
+     It’s worth noting that reﬂective journals may also increase
+                                                                           psychological study and interactive approaches.
+the learning anxiety of some students and trigger negative
+                                                                                At the same time, it should be noted that it is diﬃcult to alleviate
+emotions. A small number of students may experience negative
+                                                                           interpreting learning anxiety within a short period of time. The
+emotions such as frustration and self-blaming. When they look
+                                                                           diachronic research period of reﬂective journals can be extended
+back on earlier mistakes and deﬁciencies, unsuccessful memories
+                                                                           to 1 year or even longer, or horizontal comparisons of reﬂective
+in the interpreting process might be triggered. Those negative
+                                                                           journals in diﬀerent grades and classes can be carried out. It is
+emotions can intensify some students’ anxiety, especially for
+                                                                           hoped that more data can be collected to provide more implications
+those who are already weak in self-conﬁdence and sensitive to
+                                                                           for interpreting pedagogy.
+errors during interpreting activities. If these negative emotions
+are not handled properly in a timely manner, students may fall
+into a vortex of self-denial. At the same time, writing reﬂective          Data availability statement
+journals itself may also increase some students’ learning pressure.
+They may worry that their reﬂections are not good enough                       The original contributions presented in the study are included
+to be conﬁrmed by the teacher or think that reﬂection itself               in the article/supplementary material, further inquiries can be
+is an additional learning burden. Especially for students with             directed to the corresponding author(s).
+
+
+
+
+Frontiers in Psychology                                               09                                                              frontiersin.org
+Wang                                                                                                                                              10.3389/fpsyg.2025.1671239
+
+
+
+
+Ethics statement                                                                              Conﬂict of interest
+    The studies involving humans were approved by Ethics                                          The author declares that the research was conducted in the
+Committee of Shanghai Dianji University. The studies were                                     absence of any commercial or ﬁnancial relationships that could be
+conducted in accordance with the local legislation and institutional                          construed as a potential conﬂict of interest.
+requirements. The participants provided their written informed
+consent to participate in this study. Written informed consent
+was obtained from the individual(s) for the publication                                       Generative AI statement
+of any potentially identiﬁable images or data included in
+this article.                                                                                     The author(s) declare that no Gen AI was used in the creation
+                                                                                              of this manuscript.
+                                                                                                  Any alternative text (alt text) provided alongside ﬁgures in
+Author contributions                                                                          this article has been generated by Frontiers with the support of
+                                                                                              artiﬁcial intelligence and reasonable eﬀorts have been made to
+    ZW: Writing – original draft, Writing – review & editing.                                 ensure accuracy, including review by the authors wherever possible.
+                                                                                              If you identify any issues, please contact us.
+
+Funding
+                                                                                              Publisher’s note
+    The author(s) declare that ﬁnancial support was received for
+the research and/or publication of this article. The work described                               All claims expressed in this article are solely those of the
+in this paper was supported by a Teaching Development Grant                                   authors and do not necessarily represent those of their aﬃliated
+from Shanghai Municipal Education Commission (Project Number                                  organizations, or those of the publisher, the editors and the
+A1-0224-25-002-02-034). The work described in this paper was                                  reviewers. Any product that may be evaluated in this article, or
+supported by a Teaching Development Grant from Shanghai Dianji                                claim that may be made by its manufacturer, is not guaranteed or
+University (Project Number A1-6101-25-009-02-010).                                            endorsed by the publisher.
+
+
+
+
+References
+   Adeani, I. S., Febriani, R. B., and Syafryadin. (2020). Using Gibbs’ reﬂective               Gibbs, G. (1988). Learning By Doing: A Guide to Teaching and Learning Methods.
+cycle in making reﬂections of literary analysis. Indones. EFL J. 6, 139–148.                  Oxford, UK: Oxford Further Education Unit.
+doi: 10.25134/ieﬂj.v6i2.3382
+                                                                                                 Goodman, J. T., and Henry, M. (2019). Reﬂective journaling to decrease anxiety
+   Alt, D., and Raichel, N. (2020). Reﬂective journaling and meta-cognitive awareness:        among undergraduate nursing students in the clinical setting. J. Nurs. Educ. Pract. 9,
+insights from a longitudinal study in higher education. Reﬂect. Pract. 21, 202–215.           75–86. doi: 10.5430/jnep.v9n5p75
+doi: 10.1080/14623943.2020.1716708                                                               Hashim, S. N. A., Yaacob, A., Suryani, I., Mohd Asraf, R., Bahador, Z., and
+   Bandura, A. (1977). Self-eﬃcacy: toward a unifying theory of behavioral change.            Supian, N. (2023). Exploring the use of Gibbs’ reﬂective model in enhancing
+Psychol. Rev. 84, 191–215. doi: 10.1037/0033-295X.84.2.191                                    in-service ESL teachers’ reﬂective writing. Arab World Engl. J. 14, 236–253.
+                                                                                              doi: 10.24093/awej/vol14no2.17
+   Barnes, C. A. (2010). Reﬂective Journaling: Writing Down Their Feelings, Students
+Feel More Comfortable Providing Patient Care. New Jersey: Advance Healthcare                     Horwitz, E. K. (2001). Language anxiety and achievement. Annu. Rev. Appl.
+Network for Nurses.                                                                           Linguist. 21, 112–126. doi: 10.1017/S0267190501000071
+   Brown, L., Briscoe, G., and Grabowsky, A. (2022). The inﬂuence of                             Horwitz, E. K., Horwitz, M. B., and Cope, J. (1986). Foreign language classroom
+journaling on nursing students: a systematic review. J. Nurs. Educ. 61, 29–35.                anxiety. Mod. Lang. J. 70, 125–132. doi: 10.1111/j.1540-4781.1986.tb05256.x
+doi: 10.3928/01484834-20211203-01
+                                                                                                 Lothes, J., Mochrie, K., Wilson, M., and Hakan, R. (2021). The eﬀect of DBT-
+   Bu, C. (2022). Reﬂection for deep learning: a empirical study on how reﬂective             informed mindfulness skills (what and how skills) and mindfulness-based stress
+journal facilitates meta-cognition development for college students. Mod. Educ.               reduction practices on test anxiety in college students: a mixed design study. Curr.
+Technol. 32, 73–81.                                                                           Psychol. 40, 2764–2777. doi: 10.1007/s12144-019-00207-y
+   Cai, R., and Dong, Y. (2015). Interpreter training and students of                            MacIntyre, P. D., and Gardner, R. C. (1991a). Methods and results in the study
+interpreting in China. J. Transl. Stud. 16, 167–191. doi: 10.15749/jts.2015.                  of anxiety and language learning: a review of the literature. Lang. Learn. 41, 85–117.
+16.4.013                                                                                      doi: 10.1111/j.1467-1770.1991.tb00677.x
+   Cinkara, E. (2016). Reﬂective practice and foreign language classroom                         MacIntyre, P. D., and Gardner, R. C. (1991b). Language anxiety: its relationship
+anxiety: video-stimulated recall at work. Reﬂect. Pract. 17, 694–707.                         to other anxieties and to processing in native and second languages. Lang. Learn. 41,
+doi: 10.1080/14623943.2016.1206880                                                            513–534. doi: 10.1111/j.1467-1770.1991.tb00691.x
+   Cooper, C. L., Davis, R., and Tung, R. L. (1982). Interpreting stress:                        Pavlovich, K. (2007). The development of reﬂective practice through student
+sources of job stress among conference interpreters. Multilingua 1, 97–108.                   journals. High. Educ. Res. Dev. 26, 281–295. doi: 10.1080/07294360701494302
+doi: 10.1515/mult.1982.1.2.97
+                                                                                                 Power, J. B. (2012). Towards a greater understanding of the eﬀectiveness of
+   Dewey, J. (1910). How We Think. Boston: D.C. Heath and Company.                            reﬂective journals in a university language program. Reﬂect. Pract. 13, 637–649.
+   Dong, Y., Chen, H., and Yu, Z. (2013). Developing an interpreting anxiety scale.           doi: 10.1080/14623943.2012.697889
+For. Lang. World 6, 57–64.                                                                       Pyo, S. (2023). The impact of reﬂective e-journaling on Korean adult EFL learners’
+    Gerloﬀ, P. (1986). “Second language learners’ reports on the interpretive process:        English anxiety and course achievement. J. Learn. Cent. Curric. Instr. 23, 159–178.
+                                                                                              doi: 10.22251/jlcci.2023.23.21.307
+talk aloud protocols of translation,” in Interlingual and Intercultural Communication:
+Discourse and Cognition in Translation and Second Language Acquisition Studies, Eds.             Ren, H. (2018). An empirical study on cultivating college students’ listening
+J. House and S. Blum-Kulka (Tübingen: Gunter Narr Verlag), 243–262.                           reﬂective ability based on reﬂective journals. China Metall. Educ. 6, 7–12.
+
+
+
+
+Frontiers in Psychology                                                                  10                                                                        frontiersin.org
+Wang                                                                                                                                                     10.3389/fpsyg.2025.1671239
+
+
+
+
+   Scovel, T. (1978). The eﬀect of aﬀect on foreign language learning: a review of                    Vujnovic, M. L., and Medic, B. (2022). The use of reﬂective journals in professional
+the anxiety research. Lang. Learn. 28, 129–142. doi: 10.1111/j.1467-1770.1978.tb0                  development. Linguistics Cult. Rev. 6, 264–273. doi: 10.21744/lingcure.v6nS5.2162
+0309.x
+                                                                                                      Vygotsky, L. S. (1978). Mind in Society: The Development of Higher Psychological
+   Taylor-Haslip, V. (2010). Guided reﬂective journals depict a correlation                        Processes. Cambridge, MA: Harvard University Press.
+to the academic success of nursing students. Teach. Learn. Nurs. 5, 68–72.
+                                                                                                      Waggoner-Denton, A. (2018). The use of a reﬂective learning journal
+doi: 10.1016/j.teln.2010.01.002
+                                                                                                   in an introductory statistics course. Psychol. Learn. Teach. 17, 84–93.
+   Threlfall, S. J. (2014). E-journals: towards critical and independent                           doi: 10.1177/1475725717728676
+reﬂective practice for students in higher education. Reﬂect. Pract. 15, 317–332.
+                                                                                                      Woodrow, L. (2006). Anxiety and speaking English as a second language. RELC J.
+doi: 10.1080/14623943.2014.900012
+                                                                                                   37, 308–328. doi: 10.1177/0033688206071315
+   Tripto, J., Ben-Zvi Assaraf, O., Snapir, Z., and Amit, M. (2016). The ‘what is a system’
+                                                                                                       Wu, Q. (2014). Developing process of translators’ competence represented from
+reﬂection interview as a knowledge integration activity for high school students’
+                                                                                                   learning reﬂective journals and its implications upon translation teaching. Chin. Transl.
+understanding of complex systems in human biology. Int. J. Sci. Educ. 38, 564–595.
+                                                                                                   J. 4, 45–53.
+doi: 10.1080/09500693.2016.1150620
+                                                                                                      Yao, B. (2014). Applying students reﬂective journals to improving interpreting
+    Villamizar, A., and Mejía, G. (2019). Fostering learner autonomy and
+                                                                                                   teaching. Foreign Lang. Educ. China 7, 34–97.
+critical reﬂection through digital video-journals in a university foreign
+language course. Reﬂect. Pract. 20, 187–200. doi: 10.1080/14623943.2019.                              Zhu, N. (2021). A study of the impact of reﬂective journals on critical thinking in
+1575195                                                                                            translation teaching. Stat. Foreign Econ. Relat. Trade 7, 148–151.
+
+
+
+
+Frontiers in Psychology                                                                       11                                                                          frontiersin.org
+

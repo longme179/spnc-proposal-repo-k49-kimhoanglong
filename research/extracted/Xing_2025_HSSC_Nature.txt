@@ -1,0 +1,1024 @@
+                  ARTICLE
+                  https://doi.org/10.1057/s41599-025-05821-9               OPEN
+
+                  Exploring the impact of linguistic proﬁciency and
+                  individual difference factors on interpreting
+                  performance among Chinese student interpreters
+                  Xing Xing        1✉
+
+
+
+
+1234567890():,;
+                  This study investigates the interplay between linguistic proﬁciency and individual difference
+                  factors—speciﬁcally, interpreting motivation, personality hardiness, self-efﬁcacy, goal orien-
+                  tation, and interpreting anxiety—in shaping interpreting performance among Chinese student
+                  interpreters. Linguistic proﬁciency was assessed using the Interpreting Comprehensive
+                  Aptitude Test from the China Accreditation Test for Translators and Interpreters (CATTI),
+                  chosen for its relevance and established validity. Individual difference factors were measured
+                  using validated scales tailored for Chinese interpreter trainees to ensure reliability. Inter-
+                  preting performance was evaluated through the CATTI Interpreting Practice Test, providing a
+                  standardized measure of practical skills. A cohort of 64 Chinese undergraduate interpreting
+                  students participated, a sample size consistent with similar studies, though it may limit broad
+                  generalizability. Pearson correlation analyses revealed signiﬁcant correlations between
+                  interpreting performance and both linguistic proﬁciency (r = 0.711) and individual difference
+                  factors, except for goal orientation, with interpreting motivation (r = 0.696) and anxiety
+                  (r = −0.708) showing strong associations. Multiple regression analyses identiﬁed linguistic
+                  proﬁciency, interpreting motivation, and interpreting anxiety as signiﬁcant predictors of
+                  performance. Hierarchical regression analyses indicated that linguistic proﬁciency moderated
+                  the anxiety-performance relationship, with higher proﬁciency mitigating anxiety’s negative
+                  impact. These ﬁndings underscore the complex interaction between linguistic skills and
+                  individual difference factors in interpreting, suggesting that interpreter training programs
+                  should integrate targeted language enhancement with strategies for boosting motivation and
+                  managing anxiety, such as diverse interpreting scenarios and stress management techniques.
+                  This study emphasizes the need for a holistic approach in interpreter education that
+                  addresses both linguistic and individual difference aspects of performance, providing insights
+                  for educators and program developers.
+
+
+
+
+                  1 School of Foreign Languages, South-Central Minzu University, Wuhan, China.   ✉email: vickyxxing@mail.scuec.edu.cn
+
+                  HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9            1
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+
+
+T
+Introduction
+       he ﬁeld of interpreting in China has seen signiﬁcant growth        The AIIC Training Committee emphasizes the necessity for
+       in recent years, driven by the country’s increasing global         interpreters to excel in their non-native languages, a sentiment
+       integration and the rising demand for skilled interpreters.        reﬂected in the stringent language proﬁciency tests required by
+This rapid expansion has spurred the development of numerous              most European interpreter training schools (Timarová and
+interpreting programs across Chinese universities (Wang and               Ungoed-Thomas, 2008). Similarly, Chinese programs prioritize
+Mu, 2009). While technological advances, including computer-              foreign language proﬁciency (Xing, 2021).
+assisted interpreting and AI-powered tools, are beginning to                 However, studies on linguistic proﬁciency often rely on varied
+inﬂuence the interpreting profession, the fundamental role of             assessment measures, making direct comparisons across contexts
+individual interpreter characteristics remains crucial for inter-         difﬁcult (Yan et al. 2010; Wu and Dai, 2017). This inconsistency
+preting quality and professional development. Linguistic proﬁ-            in the deﬁnition and measurement of proﬁciency underscores the
+ciency continues to be a cornerstone of interpreter competence,           need for standardized metrics to evaluate linguistic competence
+and recent research underscores the critical role of individual           within the ﬁeld of interpreting. While linguistic proﬁciency is
+difference variables—such as motivation, self-efﬁcacy, personality        undeniably important at all stages of interpreter training, research
+hardiness, and anxiety—in shaping interpreting outcomes                   on how it interacts with individual difference factors—such as
+(Rosiers et al. 2011; Lee, 2017; Xing and Zeng, 2022).                    anxiety and motivation—remains limited. This gap is particularly
+   Individual difference factors can signiﬁcantly impact inter-           signiﬁcant in the Chinese context, where students often work with
+preting performance. For instance, high self-efﬁcacy boosts               languages that are structurally and culturally different from their
+interpreters’ conﬁdence and enhances performance, while inter-            native Chinese, such as English (Wei et al. 2020). Theoretically,
+preting anxiety can detract from effectiveness by increasing stress       Cognitive Load Theory (Sweller, 1988) provides a compelling
+and reducing mental clarity (Xu and Liu, 2023; Yan and Liang,             explanation for the critical role of proﬁciency: higher linguistic
+2022). However, despite the growing recognition of these factors,         competence reduces cognitive load during language processing,
+a comprehensive understanding of how individual difference                freeing mental resources for the complex cognitive operations
+factors interact with linguistic proﬁciency remains limited, par-         required in interpreting, thus establishing proﬁciency as a
+ticularly among Chinese undergraduate interpreting students.              fundamental predictor of interpreting success.
+   This study seeks to ﬁll this gap by exploring the relationships
+among six key attributes: linguistic proﬁciency, interpreting
+motivation, personality hardiness, self-efﬁcacy, goal orientation,        Interpreting motivation. Motivation is a critical determinant of
+and interpreting anxiety. Through a cohort of 64 participants and         success in second language acquisition and, by extension, in
+the use of validated psychometric tools, this research aims to            interpreting (Ushioda, 2012; Csizér and Dörnyei, 2010). In
+uncover how these factors contribute to interpreting perfor-              interpreting training, where students are expected to practice
+mance. By bridging the gap between linguistic and individual              intensively, motivation not only inﬂuences how much effort
+difference dimensions of interpreting competence, this study              students put into language acquisition but also affects their ability
+intends to offer a more integrated perspective on interpreter             to develop interpreting skills (Wu, 2016). However, the rela-
+education, one that is both locally relevant for China and globally       tionship between motivation and interpreting competence
+applicable to interpreter training programs worldwide.                    remains complex and sometimes inconsistent. Some studies
+                                                                          report a positive correlation between motivation and performance
+                                                                          (Cai and Dong, 2017), while others ﬁnd more nuanced or mixed
+Literature review
+                                                                          results (Shaw, 2011; Rosiers et al. 2011; Horváth and Kálmán,
+The interpreting profession is experiencing rapid technological
+                                                                          2021).
+transformation through computer-assisted interpreting and arti-
+                                                                             These inconsistencies may result from different conceptualiza-
+ﬁcial intelligence applications. However, despite these technolo-
+                                                                          tions and measurement tools used to assess motivation. For
+gical advances, human interpreter performance continues to
+                                                                          example, Cai and Dong (2017) developed a scale speciﬁcally for
+depend fundamentally on individual characteristics and cap-
+                                                                          Chinese students, focusing on intrinsic and instrumental
+abilities. While technology can enhance efﬁciency and provide
+                                                                          motivations, while other studies have examined motivation in
+support tools, the cognitive processing, linguistic competence,
+                                                                          relation to professional goals or broader cognitive and individual
+and psychological resilience required for high-quality interpreting
+                                                                          difference factors. These varied approaches highlight the need for
+remain distinctly human attributes. This study, therefore, focuses
+                                                                          standardized instruments to measure motivation in interpreting
+on examining the individual difference variables that inﬂuence
+                                                                          contexts. Despite measurement challenges, Self-Determination
+interpreting performance among Chinese student interpreters,
+                                                                          Theory (Ryan and Deci, 2017) suggests that motivation
+contributing to the understanding of human factors that remain
+                                                                          fundamentally inﬂuences performance through enhanced effort
+central to interpreter education and professional development.
+                                                                          allocation, persistence during difﬁculties, and active engagement
+   Interpreter training is a multifaceted process that requires not
+                                                                          with learning opportunities, thus positioning motivation as a key
+only technical language skills but also the ability to manage
+                                                                          predictor of interpreting achievement.
+cognitive and emotional demands under pressure. As such,
+numerous factors have been identiﬁed as contributing to inter-
+preting performance, including linguistic proﬁciency, motivation,
+                                                                          Personality hardiness. Personality hardiness, a concept rooted in
+personality hardiness, self-efﬁcacy, goal orientation, and anxiety.
+                                                                          existential psychology, refers to an individual’s ability to cope
+Each of these factors plays a role in shaping how interpreters
+                                                                          with stress and adversity. It is characterized by the traits of
+navigate the challenges of real-time language transfer. This review
+                                                                          commitment, control, challenge, and persistence (Kobasa and
+examines these key factors, focusing on how they interact in the
+                                                                          Puccetti, 1983; Lu et al. 2012). While personality hardiness has
+context of Chinese undergraduate interpreters, and highlights the
+                                                                          been extensively studied in high-stress domains such as military
+implications for interpreter training programs.
+                                                                          and sports settings (Bartone et al. 2008; Hystad et al. 2011), its
+                                                                          relevance to interpreting has only recently been explored. The
+Linguistic proﬁciency. Linguistic proﬁciency has long been                demands of interpreting, particularly the pressure to perform
+recognized as a cornerstone of interpreter training (Russo, 2011).        under time constraints and the need for cognitive resilience,
+
+2                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                         ARTICLE
+
+suggest that hardiness traits could signiﬁcantly impact an inter-            Interpreting anxiety. Interpreting is a cognitively demanding
+preter’s performance.                                                        task that requires not only technical skill but also effective anxiety
+   Although research on hardiness in interpreting is limited, Xing           management. Studies by Moser-Mercer (1985), Longley (1989),
+and Zeng (2022) found that interpreters with higher levels of                and Gile (2009) highlight the critical role of anxiety in inter-
+hardiness tend to perform better under stress. However, more                 preting performance. Anxiety in interpreting can manifest in
+empirical studies are needed to establish how these traits                   various forms, including trait anxiety (a stable tendency to
+inﬂuence interpreting outcomes across diverse contexts. Given                experience anxiety), state anxiety (temporary feelings of
+interpreting’s inherently stressful nature, stress and coping                anxiousness), foreign language anxiety, and interpreting-speciﬁc
+frameworks (Lazarus and Folkman, 1984) suggest that hardiness                anxiety.
+components—commitment to goals, sense of control over                           Research on Chinese interpreting students consistently points
+outcomes, and challenge orientation—enable individuals to                    to the detrimental impact of foreign language anxiety on
+maintain performance under pressure by transforming potential                performance. Chiang (2010), Wei et al. (2020), and Yan and
+stressors into manageable challenges rather than overwhelming                Liang (2022) demonstrate that foreign language anxiety particu-
+threats.                                                                     larly hinders students when working with languages structurally
+                                                                             different from Chinese, such as English. This anxiety often
+                                                                             interferes with their ability to focus, recall vocabulary, and process
+Self-efﬁcacy. Self-efﬁcacy, according to Bandura’s social cognitive
+                                                                             language quickly, ultimately impeding interpreting success.
+theory, refers to an individual’s belief in their ability to success-
+                                                                                In addition to foreign language anxiety, interpreting-speciﬁc
+fully execute actions to achieve desired outcomes (Bandura,
+                                                                             anxiety—related to the cognitive and emotional demands of
+1986/1997). High levels of self-efﬁcacy are linked to increased
+                                                                             interpreting itself—has been identiﬁed as another signiﬁcant
+effort, persistence, and resilience in the face of challenges. In the
+                                                                             barrier. Dong et al. (2013), Kang (2012), and Zhao et al. (2023)
+context of language learning, elevated self-efﬁcacy is associated
+                                                                             highlight how anxiety related to the pressures of message transfer,
+with reduced anxiety, improved academic performance, and
+                                                                             accuracy, and speed can negatively affect performance. Dong
+greater motivation (Kim et al. 2021). In interpreting, self-efﬁcacy
+                                                                             et al. (2013) also emphasize the complex relationship between
+has been shown to predict competence across varying levels of
+                                                                             foreign language anxiety and interpreting-speciﬁc anxiety,
+experience (Bontempo and Napier, 2011). Jiménez et al. (2014)
+                                                                             suggesting that improving language proﬁciency could help
+further demonstrated a positive correlation between self-efﬁcacy
+                                                                             alleviate some of the stress associated with interpreting tasks.
+and interpreting performance among undergraduate students.
+                                                                             This insight supports the notion that a holistic approach to
+   Research by Xu and Liu (2023) suggests that self-efﬁcacy also
+                                                                             anxiety management—one that addresses both language compe-
+plays a role in managing anxiety and fostering enjoyment during
+                                                                             tencies and interpreting-speciﬁc stressors—may be the most
+interpreting tasks, which are crucial for successful performance.
+                                                                             effective way to support interpreting students.
+Ferdowsi and Razmi (2022) extended these ﬁndings to simulta-
+                                                                                The role of self-concept, or the way individuals perceive their
+neous interpreting, showing that higher self-efﬁcacy improves
+                                                                             own abilities, has also been linked to anxiety levels in interpreting.
+performance, particularly when interacting with cognitive factors
+                                                                             Arnáiz Castro and Pérez-Luzardo Díaz (2016) found that higher
+like ﬁeld dependence/independence. These empirical ﬁndings
+                                                                             levels of anxiety were correlated with lower self-concept,
+align with Social Cognitive Theory’s central prediction that self-
+                                                                             indicating that students with low self-esteem are more likely to
+efﬁcacy beliefs inﬂuence performance through three primary
+                                                                             experience anxiety during interpreting tasks. This relationship
+mechanisms: increased effort investment, enhanced persistence
+                                                                             suggests that interventions aimed at improving self-concept, such
+when facing difﬁculties, and more effective strategy selection
+                                                                             as conﬁdence-building exercises, may help reduce anxiety and
+during task execution (Bandura, 1997).
+                                                                             improve performance.
+                                                                                Furthermore, research by Ferdowsi and Razmi (2024) cate-
+Goal orientation. Achievement goal theory, developed by Dweck                gorizes various factors that contribute to interpreter trainees’
+(1986) and Ames (1992), posits that individuals pursue speciﬁc               anxiety, including individual factors, input-related factors (lan-
+goals based on their orientation towards achievement. This theory            guage proﬁciency and speaker characteristics), note-taking skills,
+identiﬁes two main orientations: mastery, which focuses on                   environmental factors (noise and distractions), output-related
+intrinsic growth and learning, and performance, which focuses on             factors (such as delivery and accuracy), and teacher-related
+demonstrating competence relative to others. Within the per-                 factors (such as testing conditions and teacher behavior). Their
+formance orientation, there are further distinctions: performance-           ﬁndings suggest that anxiety in interpreting is a multifaceted
+approach goals (to outperform peers) and performance-                        issue, requiring targeted strategies for management across
+avoidance goals (to avoid appearing incompetent).                            different dimensions. This complexity aligns with Cognitive Load
+   Research on goal orientation in interpreting is more limited but          Theory’s (Sweller, 1988) explanation that anxiety consumes
+suggests that goal orientation can inﬂuence interpreting perfor-             cognitive resources essential for interpreting tasks, creating
+mance. Wu and Dai (2017) found that both mastery and                         interference that particularly impairs performance when cognitive
+performance-approach goals were positively associated with                   demands are already high, as is typical in interpreting contexts.
+interpreting competence among Chinese students. In contrast,
+Bontempo and Napier (2011) reported mixed results in their
+study of sign language interpreters. These discrepancies may arise           Theoretical integration. Based on the theoretical foundations
+from differences in the cultural and educational settings of the             established above, this study adopts an integrated framework that
+studies, as well as the speciﬁc demands of different types of                considers interpreting performance as the result of complex
+interpreting (spoken vs. sign language). Achievement Goal                    interactions among cognitive efﬁciency (linguistic proﬁciency),
+Theory provides a framework for understanding these patterns:                motivational drivers (motivation, self-efﬁcacy, goal orientation),
+mastery goals typically promote deep learning strategies and                 stress resilience (personality hardiness), and cognitive inter-
+sustained engagement, performance-approach goals can motivate                ference (interpreting anxiety). This framework provides the the-
+competence demonstration, while performance-avoidance goals                  oretical foundation for investigating both main effects and
+may impair performance by creating anxiety and shifting focus                interactive effects among these factors in the Chinese under-
+from skill development to failure prevention (Dweck, 1986).                  graduate interpreting context.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                       3
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+Research questions                                                        populations (e.g., Dong and Lin, 2013; Timarová and Salaets,
+This integrated framework guides the formulation of three pri-            2011; Rosiers et al. 2011; Yan and Liang, 2022; Xu and Liu, 2023).
+mary research questions:
+   RQ1: What is the correlational relationship between Chinese
+student interpreters’ linguistic proﬁciency, individual difference        Ethical considerations. Ethical approval was obtained from the
+variables, and their interpreting performance?                            university’s Ethics Committee. Participants received compre-
+   RQ2: To what extent do linguistic proﬁciency and individual            hensive information about the study’s purpose, procedures, and
+difference variables predict the interpreting performance of              potential risks. Informed consent was obtained, ensuring parti-
+Chinese student interpreters?                                             cipants’ rights to withdraw at any time. All data were anonymized
+   RQ3: How do linguistic proﬁciency and individual difference            and securely stored, with consent for potential publication of
+variables interactively inﬂuence the interpreting performance of          anonymized results.
+Chinese student interpreters?
+
+Research methods                                                          Instruments. A combination of established and culturally rele-
+This study employs a rigorous methodological approach, com-               vant instruments was used.
+bining psychometric assessments with performance evaluations to
+explore the inﬂuence of linguistic proﬁciency and individual              Linguistic proﬁciency and interpreting performance. Participants’
+difference factors on interpreting performance.                           linguistic proﬁciency and interpreting performance were assessed
+                                                                          using the Interpreting Comprehensive Aptitude Test and the
+                                                                          Interpreting Practice Test from the China Accreditation Test for
+Research design. This study adopts a correlational research               Translators and Interpreters–Level 3 (CATTI3). These tests are
+design with two-phase data collection, measuring individual dif-          relevant to the Chinese interpreting education context and
+ference variables at the beginning of the semester and interpreting       comprehensively evaluate skills crucial for interpreting.
+performance at the end of the semester. This design examines                 CATTI certiﬁcates1 are divided into Senior Translator, Level 1,
+different constructs at each time point rather than tracking              Level 2, and Level 3. Senior and Level 1 translators are expected to
+changes in the same variables over time. Speciﬁcally, baseline            handle “high-challenge professional translation” tasks, while
+linguistic proﬁciency and individual difference factors (measured         Level 2 translators should manage work “with a certain degree
+at Time 1) serve as predictors of subsequent interpreting per-            of difﬁculty”. Level 3 is aimed at “completing general interpreta-
+formance (measured at Time 2). The research questions focus on            tion or translation work”, making it suitable for assessing student
+predictive relationships between individual difference variables          interpreters’ developing skills.
+and interpreting competence, rather than measuring skill devel-
+opment or learning gains over time.                                       Interpreting comprehensive aptitude test: Adapted from the
+   This design approach is aligned with the study’s three research        CATTI Level 3 framework, this test evaluates key aspects of lin-
+questions, which examine correlational relationships, predictive          guistic proﬁciency, including reading comprehension, listening
+effects, and interactive inﬂuences among variables. The temporal          skills, and language production. Its structure provides insights
+separation allows for the examination of how stable individual            into foundational interpreting skills, such as conveying original
+characteristics relate to performance outcomes, which addresses           intentions with correct pronunciation and intonation. For third-
+the core theoretical interest in understanding which baseline             year student interpreters, this test is appropriate as it aligns with
+factors are associated with interpreting success.                         their expected proﬁciency level, bridging foundational knowledge
+   The separation of measurement time points serves to reduce             and more advanced abilities.
+potential method bias that can occur when all variables are
+assessed simultaneously. This approach is particularly relevant for       Interpreting practice test: This test directly evaluates practical
+understanding factors that may inﬂuence performance outcomes              consecutive interpreting skills in both Chinese-English and
+in educational contexts, as it enables the investigation of               English-Chinese contexts. It simulates real-life scenarios to assess
+individual difference effects while participants experience equiva-       participants’ ability to handle interpreting tasks under conditions
+lent instructional conditions.                                            resembling professional settings.
+   All participants followed the same academic curriculum and
+received equivalent instructional exposure throughout the                 Interpreting motivation. The Interpreting Learning Motivation
+semester, providing a standardized learning environment for               Scale (ILMS; Cai and Dong, 2017) was selected for its speciﬁc
+examining individual difference effects on interpreting perfor-           focus on interpreting motivation within the Chinese context,
+mance. While linguistic skills may develop during the semester,           assessing intrinsic and instrumental motivation, performance
+the focus on individual differences in baseline characteristics and       goals, and intended efforts. Its high reliability (KMO = 0.764,
+their relationship to ﬁnal performance outcomes remains                   Cronbach’s α = 0.973) ensures its suitability for capturing moti-
+methodologically sound for addressing the stated research                 vational dimensions relevant to Chinese interpreting students.
+questions.
+                                                                          Personality hardiness. The Hardiness Scale (HS; Lu et al. 2012)
+Participants. This study involved 64 third-year undergraduate             was employed, which expands on the original dimensions of
+students (ages 20–23 years, M = 21.5, SD = 0.8) from a Trans-             commitment, control, and challenge (Kobasa and Puccetti, 1983)
+lation and Interpreting program at a prominent university in              by including persistence (Lu et al. 2012), a trait particularly
+China. At this stage, students transition from foundational               relevant to Chinese populations. This culturally adapted instru-
+courses to more specialized and advanced content. By their third          ment (Cronbach’s α = 0.962, KMO = 0.892) allows us to explore
+year, they have acquired core theoretical knowledge and practical         hardiness in relation to interpreting performance.
+skills, preparing to engage with more complex aspects of
+interpreting.                                                             Self-efﬁcacy. The Interpreting Self-Efﬁcacy Scale (ISE; Lee, 2014) is
+   The sample size of 64 aligns with those commonly used in               speciﬁcally designed for undergraduate interpreting students,
+interpreting research, particularly in studies involving student          consisting of 21 items across three subscales. Its high reliability
+
+4                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                             ARTICLE
+
+ Table 1 Constructs of scales and sample items.
+
+ Scales items    Dimensions                               Sample of items                                                                      Number
+ ILMS            Intrinsic motivation                     I enjoy the process of learning interpreting.                                        3
+                 Instrumental motivation                  I learn interpreting because it is a practical skill.                                3
+                 Performance goals                        I hope I will outperform my classmates in interpreting.                              3
+                 Intended efforts                         I am willing to practice more than the exercises assigned by my teacher.             3
+ HS              Commitment                               I look forward to committing myself to work/study every day.                         6
+                 Control                                  I manage to overcome adversities.                                                    8
+                 Challenge                                I like to try new, stimulating experiences.
+                 Perseverance                             I can always achieve the goal through my own efforts.                                6
+ ISE             Self-conﬁdence                           I am conﬁdent I can listen to a speech in an analytical way and deduce ideas based   9
+                                                          on context.
+                 Self-regulatory efﬁcacy                  I can successfully overcome challenges that arise in learning interpreting.          4
+                 Preference for task difﬁculty            I prefer an interpreting task that requires domain knowledge, even if the task is    8
+                                                          difﬁcult.
+ PALS-PAGOS      Mastery goal orientation                 One of my goals is to master a lot of new skills this year.                          5
+                 Performance-approach goal orientation    It is important to me that I look smart compared to others in my class.              5
+                 Performance-avoid goal orientation       It is important to me that my teacher does not think that I know less than my        4
+                                                          classmates.
+ IAS             Tasks anxiety                            To do interpreting requires so many skills that I cannot handle.                     6
+                 Service anxiety                          Failure to convey the meaning of the speaker makes me nervous.                       7
+                 Lack of conﬁdence                        Others always do better than me.                                                     7
+
+(α = 0.962, KMO = 0.935) makes it ideal for assessing students’              Phase 1 (beginning of the semester). Participants completed all
+conﬁdence and perceived competence in interpreting tasks.                    psychometric scales via the online platform wjx.cn and sat for the
+                                                                             Interpreting Comprehensive Aptitude Test. This initial phase
+Goal orientation. The Personal Achievement Goal Orientation                  aimed to assess their baseline linguistic proﬁciency and individual
+Scale (PAGOS), based on the Patterns of Adaptive Learning                    difference factors.
+Survey (PALS; Midgley et al. 1998), evaluates mastery and per-
+formance orientations. With a Cronbach’s α of 0.901 and a KMO                Phase 2 (end of the semester). Participants completed the audio-
+value of 0.811, it effectively explores how different goal orienta-          recorded Interpreting Practice Test. This timing allowed for the
+tions inﬂuence interpreting performance in a competitive aca-                examination of how baseline characteristics relate to interpreting
+demic environment.                                                           performance after a semester of coursework and skill
+                                                                             development.
+Interpreting anxiety. The Interpreting Anxiety Scale (IAS; Dong                 The ~16-week interval between the two phases provided
+et al. 2013) focuses on interpreting-speciﬁc stressors for Chinese           sufﬁcient time for academic progress while maintaining the focus
+student interpreters. Its high reliability (α = 0.962, KMO = 0.904)          on examining relationships between initial individual character-
+is crucial for understanding the unique anxiety challenges faced             istics and subsequent performance outcomes.
+by the participants, enabling targeted analysis of anxiety’s impact
+on interpreting performance.                                                 Evaluation and analysis. The Interpreting Practice Test was
+   Refer to Table 1 for representative items of each utilized scale.         evaluated by two expert CATTI raters, who are also experienced
+                                                                             interpreters, using the ofﬁcial CATTI rubric. Each rater inde-
+                                                                             pendently scored participants on two main dimensions: Expres-
+Procedures. The research procedure consisted of four main                    sion (30% of total score), which includes pronunciation, ﬂuency,
+phases: instrument translation, pilot testing, main data collection,         clarity, and adaptability; and Content (70% of total score), which
+and data analysis.                                                           encompasses information conveyance, bilingual proﬁciency, and
+                                                                             coherence.
+Instrument translation. The ISE and PAGOS instruments, ori-
+ginally in English, were translated into Chinese through the fol-            Scoring process. Each rater provided scores for both Expression and
+lowing steps: (a) Initial translation by a bilingual expert; (b) Back-       Content components, which were then combined according to the
+translation by a second bilingual expert; (c) Reconciliation of              CATTI weighting system (Expression × 0.3 + Content × 0.7) to
+discrepancies; (d) Review by a panel of interpreting experts for             generate a total score for each participant from each rater. The ﬁnal
+content validity; (e) Pilot testing with a small group of students           interpreting performance score used as the dependent variable was
+for clarity and cultural appropriateness.                                    calculated as the average of the two raters’ total scores.
+Preliminary pilot test. A pilot test was conducted with 10 sopho-            Inter-rater reliability. Inter-rater reliability was assessed using
+more interpreting students (not part of the main study) to reﬁne the         Pearson correlation analysis based on the total scores assigned by
+survey. This test revealed: (a) The need for clearer instructions on         the two raters, yielding a high correlation coefﬁcient (r = 0.832,
+some PAGOS items; (b) Minor wording adjustments for two ISE                  p < 0.001), indicating strong agreement between raters.
+items in Chinese; (c) The importance of short breaks between scales             Data were analyzed using SPSS version 25.0, employing
+to prevent fatigue. These insights informed reﬁnements in the                appropriate statistical methods to address the research questions.
+survey design and administration procedure for the main study.
+
+Main data collection. The main study data collection occurred in             Results
+two phases to capture both baseline characteristics and sub-                 This section presents the ﬁndings on the relationships between
+sequent interpreting performance:                                            various factors and interpreting performance. We begin by
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                          5
+ARTICLE                                                   HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+
+ Table 2 Means (M), standard deviations (SD) and inter-correlations.
+
+                 M                  SD               LP                       LC                IM             PH               SE          GO               IA
+ IP              66.36              9.53             1                        0.711**           0.696**        0.540**          0.303*      −0.030           −0.708**
+ LP              46.31              8.83             0.711**                  1                 0.359**        0.477**          0.167       0.148            −0.642**
+ IM              3.04               0.71             0.696**                  0.359**           1              0.508**          0.319*      0.079            −0.312*
+ PH              2.35               0.58             0.540**                  0.477**           0.508**        1                0.500**     0.345**          −0.301*
+ SE              2.50               0.63             0.303*                   0.167             0.319*         0.500**          1           0.331**          −0.117
+ GO              2.92               0.69             −0.030                   0.148             0.079          0.345**          0.331**     1                −0.050
+ IA              2.90               0.83             −0.708**                 −0.642**          −0.312*        −0.301*          −0.117      −0.050           1
+
+ n = 64.
+ IP interpreting performance, LP linguistic proﬁciency, IM interpreting motivation;
+ PH personality hardiness, SE self-efﬁcacy, GO goal orientation, IA interpreting anxiety.
+ **p < 0.01 (two-tailed), *p < 0.05 (two-tailed).
+
+
+
+
+ Table 3 Model summary of learner factors on interpreting performance.
+
+                         R2          Adjusted R2            R2 change           F           B             β         t            Durbin–Watson   Tolerance        VIF
+ Model 1                 0.810       0.794                  0.810               49.499***                                        1.734
+ IP (Constant)                                                                              42.790                  6.958***
+ LP                                                                                         0.312         0.289     3.548**                      0.494            2.024
+ IM                                                                                         5.854         0.440     6.464***                     0.705            1.418
+ PH                                                                                         0.697         0.043     0.545                        0.526            1.900
+ SE                                                                                         0.755         0.051     0.757                        0.736            1.359
+ IA                                                                                         −4.205        −0.367    −4.872***                    0.578            1.729
+
+ ***p < 0.001, **p < 0.01.
+
+
+
+examining correlations between each factor and interpreting                                         Interpreting anxiety demonstrated a strong negative correlation
+performance, followed by an analysis of their predictive power,                                  with performance (r = −0.708, p < 0.01), indicating that as
+and conclude with an exploration of potential moderating effects.                                anxiety levels increase, interpreting performance tends to
+                                                                                                 decrease. This robust relationship aligns with previous research
+                                                                                                 (Chiang, 2010; Dong et al. 2013) and emphasizes the potentially
+Correlation between various factors and interpreting perfor-                                     detrimental impact of anxiety on interpreting performance. The
+mance. Pearson correlation analyses revealed several signiﬁcant                                  strength of this correlation suggests that anxiety management
+associations between various factors and interpreting perfor-                                    strategies could be crucial for improving student outcomes.
+mance (Table 2), supporting most of the hypothesized                                                Goal orientation did not show signiﬁcant associations with
+relationships.                                                                                   interpreting performance. This unexpected ﬁnding contrasts with
+   Linguistic proﬁciency demonstrated a strong positive correla-                                 some previous research (e.g., Pintrich, 2000) and warrants further
+tion with interpreting performance (r = 0.711, p < 0.01). This                                   investigation.
+robust relationship aligns with previous ﬁndings (e.g., Liu, 2001;
+Dong et al. 2019) and underscores the fundamental role of
+linguistic proﬁciency in interpreting. The strength of this                                      Predictive impact of learner factors on interpreting perfor-
+correlation suggests that enhancing students’ linguistic abilities                               mance. To assess the predictive validity of different factors for
+could signiﬁcantly improve their interpreting performance.                                       interpreting performance, we conducted a multiple regression
+   Interpreting motivation showed a strong positive correlation                                  analysis examining ﬁve factors: linguistic proﬁciency, interpreting
+with performance (r = 0.696, p < 0.01). This ﬁnding corroborates                                 motivation, personality hardiness, self-efﬁcacy, and interpreting
+earlier research by Timarová and Salaets (2011), highlighting the                                anxiety.
+crucial role of motivation in interpreting success. This implies
+that fostering student motivation could be a key strategy for
+improving interpreting outcomes.                                                                 Results of the regression analysis. The multiple regression model
+   Self-efﬁcacy showed a weak but signiﬁcant positive relationship                               (Table 3) signiﬁcantly predicted interpreting performance
+with interpreting performance (r = 0.303, p < 0.05). This ﬁnding                                 (F = 49.499, p < 0.001), explaining 79.4% of the variance
+partially supports Lee’s (2014) work on interpreter self-efﬁcacy                                 (R2 = 0.810, adjusted R2 = 0.794). Among the predictor variables,
+but suggests that other factors may have a more substantial                                      interpreting motivation demonstrated the strongest positive effect
+impact on performance.                                                                           (β = 0.440, p < 0.001), followed by interpreting anxiety
+   Personality hardiness exhibited a moderate positive association                               (β = −0.367, p < 0.001) and linguistic proﬁciency (β = 0.289,
+with interpreting performance (r = 0.540, p < 0.01). This result                                 p < 0.01). Personality hardiness and self-efﬁcacy did not show
+extends previous ﬁndings on the importance of resilience in                                      signiﬁcant effects on interpreting performance in this model.
+interpreting (Bontempo and Napier, 2011) and echoes Xing and                                        These results suggest that interpreting motivation and
+Zeng’s study (2022) on the role of personality hardiness in                                      linguistic proﬁciency are signiﬁcant positive predictors of
+students’ interpreting competence. This suggests that developing                                 interpreting performance, while interpreting anxiety is a negative
+hardy personality traits might enhance students’ ability to cope                                 predictor. The non-signiﬁcance of personality hardiness and self-
+with the challenges of interpreting and thus improve interpreting                                efﬁcacy may reﬂect the dominance of stronger predictors like
+performance.                                                                                     interpreting motivation. Future research could explore potential
+
+6                                      HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                       ARTICLE
+
+ Table 4 Skewness and Kurtosis test.                                         Predicative power test of sub-dimensions of interpreting
+                                                                             motivation and anxiety on performance. Further analyses of
+                                                                             speciﬁc dimensions within interpreting motivation and anxiety pro-
+                                        Skewness                Kurtosis
+                                                                             vided additional insights into their impact on interpreting perfor-
+ Interpreting performance               −0.263                  −0.234       mance. Two separate multiple regression analyses were conducted to
+ Linguistic proﬁciency                  −0.064                  −0.121       examine the predictive power of sub-dimensions of interpreting
+ Interpreting motivation                −0.657                  −0.051
+                                                                             motivation and interpreting anxiety, respectively (Table 5).
+ Personality hardiness                  −0.248                  −0.517
+ Self-efﬁcacy                           −0.627                  0.012
+ Goal orientation                       −0.678                  0.354        Results of the regression analysis. For interpreting motivation
+ Interpreting anxiety                   −0.477                  −0.752       (Model 1), four sub-dimensions were assessed: intrinsic motiva-
+ IA*LP                                  0.278                   1.440        tion, instrumental motivation, performance goals, and intended
+ IM*IA                                  0.243                   −0.553
+                                                                             efforts. The model signiﬁcantly predicted interpreting perfor-
+ Performance goals                      0.161                   0.018
+ Intended efforts                       −0.615                  −0.369
+                                                                             mance (F = 14.636, p < 0.001), explaining 46.4% of the variance
+ Instrumental motivation                −0.062                  −0.006       (R2 = 0.498, adjusted R2 = 0.464). Notably, intrinsic motivation
+ Intrinsic motivation                   −0.254                  −0.158       had the strongest positive effect (β = 0.294, p < 0.01), followed by
+ Lack of Conﬁdence                      −0.279                  −0.854       performance goals (β = 0.273, p < 0.05) and instrumental moti-
+ Task anxiety                           −0.064                  0.030        vation (β = 0.262, p < 0.05). Intended efforts, however, did not
+ Service anxiety                        0.010                   −0.611       signiﬁcantly inﬂuence performance. This may be due to the fact
+                                                                             that, while trainees may intend to exert effort, the lack of sufﬁ-
+                                                                             cient experience and effective cognitive strategies might limit the
+                                                                             ability to translate effort into high-quality performance. In aca-
+                                                                             demic settings, particularly among student interpreters, effort
+                                                                             alone may not sufﬁce in complex tasks without appropriate
+                                                                             strategies and intrinsic motivation (Schunk and Zimmerman,
+                                                                             2019).
+                                                                                For interpreting anxiety (Model 2), three sub-dimensions were
+                                                                             analyzed: task anxiety, service anxiety, and lack of conﬁdence.
+                                                                             This model also signiﬁcantly predicted performance (F = 20.884,
+                                                                             p < 0.001), accounting for 48.6% of the variance (R2 = 0.511,
+                                                                             adjusted R2 = 0.486). Lack of conﬁdence (β = −0.395, p < 0.01)
+                                                                             and Task anxiety (β = −0.269, p < 0.05) had signiﬁcant negative
+                                                                             impacts on performance, while service anxiety did not. This may
+                                                                             be because, as student interpreter trainees, they are not yet
+                                                                             engaged in professional interpreting services and therefore might
+                                                                             not experience the same level of service-related anxiety as
+                                                                             practicing interpreters.
+                                                                                These results provide a deeper understanding of how speciﬁc
+                                                                             aspects of interpreting motivation and anxiety inﬂuence perfor-
+                                                                             mance. Intrinsic motivation is particularly inﬂuential in enhan-
+                                                                             cing performance, while lack of conﬁdence and task anxiety are
+Fig. 1 Box plot of interpreting performance.                                 the most detrimental anxiety factors.
+
+mediating factors or examine these variables in different contexts,
+as their impact might not be fully captured in the current analysis.         Validation of regression assumptions. To validate these two
+                                                                             models, multiple regression assumptions were examined:
+                                                                                Normality: Normal P–P plots suggest residuals follow a normal
+Validation of regression assumptions. To ensure the validity of              distribution (Figs. 3 and 4).
+the regression model, the following assumptions are examined:                   Linearity and homoscedasticity: Scatterplots of standardized
+   Normality: Skewness and kurtosis tests indicated that all                 residuals showed no clear patterns, indicating these assumptions
+variables fell within the acceptable range of ±2, suggesting no              were reasonably met (Figs. 3 and 4).
+violation of normality (see Table 4).                                           Multicollinearity: VIF values were well below 10 (range:
+   Outliers: A box plot analysis of interpreting performance                 1.276–1.706), indicating no multicollinearity concerns (Table 5).
+revealed no apparent outliers (Fig. 1).                                         Independence of errors: The Durbin–Watson statistics for
+   Linearity and homoscedasticity: A scatter plot of standardized            Models 1 (0.898) and 2 (0.812) indicate some positive
+residuals against predicted values showed no clear pattern,                  autocorrelation. While lower than ideal, this is not uncommon
+suggesting these assumptions were reasonably met (Fig. 2).                   in cross-sectional psychological research and may reﬂect inherent
+   Normality of residuals: The normal P–P plot indicated that the            data characteristics, such as the order of test items (Tabachnick
+residuals largely followed the diagonal line (Fig. 2).                       and Fidell, 2013; Field, 2018).
+   Multicollinearity: VIF values for all predictors were well below             Despite this limitation, other critical assumptions were
+10 (range: 1.359–2.024), indicating no multicollinearity concern             satisﬁed, and both models exhibited substantial explanatory
+(Table 3).                                                                   power (adjusted R2 = 0.464 for Model 1 and 0.486 for Model 2).
+   Independence of errors: The Durbin–Watson statistic was 1.734,            Future research could employ alternative analytical approaches,
+suggesting no signiﬁcant autocorrelation in the residuals (Table 3).         such as generalized least squares or robust standard errors, to
+   Overall, the validation of regression assumptions indicates that          address autocorrelation. Additionally, longitudinal designs or
+the model is robust and the results are reliable, providing valuable         hierarchical linear modeling could further explore these relation-
+insights into the factors inﬂuencing interpreting performance.               ships over time and contexts.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                     7
+ARTICLE                                   HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+
+
+Fig. 2 Normal P–P plot and scatter plot for interpreting the performance prediction model.
+
+
+Moderators of the relationship between interpreting anxiety                  impact of anxiety on performance outcomes (MacIntyre and
+and performance. Building on initial ﬁndings, we aim to deepen               Gardner, 1994; Onwuegbuzie et al. 1999). In the context of inter-
+the understanding of the complex interplay between factors                   preting, two factors emerged as particularly salient: linguistic pro-
+affecting interpreting performance. Previous research in language            ﬁciency and interpreting motivation. Linguistic proﬁciency can
+learning suggests that individual differences may moderate the               buffer against the negative effects of anxiety in language tasks
+
+8                           HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                                  ARTICLE
+
+ Table 5 Model summary of dimensions of IM and IA on interpreting performance.
+
+                                        R2      Adjusted R2   R2 change   F            B         β         t           Durbin–Watson     Tolerance   VIF
+ Model 1                                0.498   0.464         0.498       14.636***                                    0.898
+ IP (Constant)                                                                         37.420              9.594***
+ Intrinsic motivation                                                                  2.620     0.294     2.822**                       0.784       1.276
+ Instrumental motivation                                                               2.897     0.262     2.426*                        0.731       1.368
+ Performance goals                                                                     2.885     0.273     2.603*                        0.775       1.291
+ Intended efforts                                                                      1.208     0.139     1.258                         0.697       1.434
+ Model 2                                0.511   0.486         0.511       20.884                                       0.812
+ IP (Constant)                                                                         90.277              27.976***
+ Task anxiety                                                                          −2.853    −0.269    −2.524*                       0.716       1.396
+ Service anxiety                                                                       −1.763    −0.195    −1.651                        0.586       1.706
+ Lack of conﬁdence                                                                     −3.634    −0.395    −3.369**                      0.592       1.688
+
+ ***p < 0.001, **p < 0.01, *p < 0.05.
+
+
+
+(Pöchhacker and Liu, 2014). Similarly, motivation may inﬂuence an                     variance among variables, such as common underlying factors
+individual’s ability to cope with the high-pressure demands of the                    inﬂuencing both anxiety and performance. In the study, the
+task, potentially altering the anxiety–performance relationship.                      complex interplay between linguistic proﬁciency and motivation
+   To explore these interactions, we conducted hierarchical                           might contribute to this pattern, reﬂecting nuanced relationships
+regression analyses examining how linguistic proﬁciency and                           rather than indicating a fundamental issue with the model. Fur-
+interpreting motivation might moderate the relationship between                       ther analysis could help clarify these dynamics and ensure the
+interpreting anxiety and performance. This approach allowed us                        robustness of the ﬁndings.
+to investigate whether the strength of the anxiety-performance                           Despite this limitation, the model shows strong overall
+relationship varies depending on an interpreter’s language                            performance across several validity metrics. Its statistical
+proﬁciency or motivation level.                                                       signiﬁcance (p < 0.001) and substantial explanatory power
+                                                                                      provide strong support for its reliability. These ﬁndings illuminate
+                                                                                      the intricate relationships between interpreting anxiety, linguistic
+Results of the regression analysis. As seen in Table 6, Model 1,
+                                                                                      proﬁciency, and performance in interpreting tasks. Notably, the
+which included interpreting anxiety and linguistic proﬁciency as
+                                                                                      results highlight the critical role of linguistic proﬁciency as both a
+predictors, signiﬁcantly accounted for 60.1% of the variance in
+                                                                                      direct predictor of interpreting performance and a potential
+interpreting performance (F = 48.407, p < 0.001, R2 = 0.613,
+                                                                                      mitigating factor against the adverse effects of anxiety. These
+adjusted R2 = 0.601). Both interpreting anxiety (β = −0.428,
+                                                                                      insights have important implications for interpreter training
+p < 0.001) and linguistic proﬁciency (β = 0.437, p < 0.001) were
+                                                                                      programs, suggesting that bolstering linguistic skills could be an
+signiﬁcant predictors.
+                                                                                      effective strategy for enhancing overall interpreting performance
+   Model 2 added the interaction term between interpreting
+                                                                                      and alleviating anxiety-related challenges.
+anxiety and linguistic proﬁciency, demonstrating a signiﬁcant
+improvement in explanatory power (ΔR2 = 0.057, F = 10.848,
+p < 0.01). This model accounted for 65.5% of the total variance                       Discussion
+(R2 = 0.670, adjusted R2 = 0.655). The signiﬁcant interaction                         This study sheds light on the multifaceted factors inﬂuencing
+term (β = −1.255, p < 0.01) suggests that linguistic proﬁciency                       interpreting performance among Chinese interpreting students,
+moderates the relationship between interpreting anxiety and                           with particular focus on the roles of linguistic proﬁciency,
+performance. The negative coefﬁcient indicates that higher levels                     interpreting anxiety, and their interaction. The ﬁndings reveal
+of linguistic competence may attenuate the detrimental effects of                     intricate relationships between these variables, suggesting both
+interpreting anxiety on performance, supporting the language                          direct and moderating effects that contribute to interpreting
+threshold hypothesis in interpreting (Liu, 2011).                                     outcomes.
+   Contrary to expectations, adding interpreting motivation and
+its interaction with interpreting anxiety in Model 3 did not yield a
+                                                                                      The interplay of linguistic proﬁciency, interpreting anxiety,
+signiﬁcant improvement (ΔR2 = 0.015, F = 3.838, p > 0.05). This
+                                                                                      and performance. The complex interplay between linguistic
+indicates that interpreting motivation did not signiﬁcantly
+                                                                                      proﬁciency, interpreting anxiety, and performance underscores
+moderate the relationship between interpreting anxiety and
+                                                                                      the multifaceted nature of interpreter success. Linguistic proﬁ-
+performance.
+                                                                                      ciency serves as a critical foundation for effective interpreting,
+                                                                                      equipping interpreters with the skills to process and convey
+Validation of regression assumptions. Model 2 underwent                               meaning across languages. However, interpreting anxiety, parti-
+comprehensive diagnostic assessments to evaluate its validity and                     cularly task-related anxiety and lack of conﬁdence, signiﬁcantly
+reliability. Visual inspections of the normal P–P plot and the                        hinders performance.
+scatterplot of standardized residuals (Fig. 5) indicate that the
+assumptions of normality, linearity, and homoscedasticity are                         Linguistic proﬁciency as a strong predictor of interpreting perfor-
+generally upheld. Additionally, variance inﬂation factor (VIF)                        mance. Consistent with previous research (Russo, 2011; Timarová
+values suggest that multicollinearity is not a signiﬁcant concern.                    and Ungoed-Thomas, 2008; Xing, 2021), linguistic proﬁciency
+However, the Durbin–Watson statistic (0.693) reveals some                             emerged as a robust predictor of interpreting performance. The
+positive autocorrelation (Table 6). While this statistic is below the                 CATTI-based assessment highlights the comprehensive nature of
+ideal threshold, it’s important to recognize that positive auto-                      linguistic competence, emphasizing the need for both passive
+correlation can occur in cross-sectional studies, particularly those                  language knowledge and active processing skills essential for
+involving psychological constructs. This may be due to shared                         simultaneous comprehension and production.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                                   9
+ARTICLE                                   HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+
+
+Fig. 3 Normal P–P plot and scatterplot of standardized residuals for Model 1.
+
+
+   Given the strong predictive power of linguistic proﬁciency,                  problem-solving—can help trainees meet the multifaceted
+these ﬁndings emphasize the importance of well-rounded                          demands of interpreting tasks. Future research could explore
+language    skills in     interpreter training      programs.                   which speciﬁc components of linguistic proﬁciency most
+Strengthening proﬁciency across all core areas—including                        strongly predict success, thus enabling more tailored inter-
+listening comprehension, oral production, and cross-linguistic                  ventions in interpreter education.
+
+10                           HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                         ARTICLE
+
+
+
+
+Fig. 4 Normal P–P plot and scatterplot of standardized residuals for Model 2.
+
+
+The role of interpreting anxiety: a complex interaction with per-               1989; Gile, 2009), which emphasize that the high cognitive load
+formance. This study revealed that interpreting anxiety, particu-               inherent in interpreting tasks elevates anxiety, leading to perfor-
+larly task-related anxiety and lack of conﬁdence, negatively                    mance disruptions. The time pressure characteristic of inter-
+affected performance. These ﬁndings align with cognitive and                    preting further compounds these anxiety effects, as research
+emotional theories of interpreting (Moser-Mercer, 1985; Longley,                demonstrates that temporal constraints can impair cognitive
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                      11
+ARTICLE                                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+
+ Table 6 Model summary of moderating effect on interpreting performance.
+
+                         R2             Adjusted R2    R2 change     F             B            β          t              Durbin–Watson      Tolerance   VIF
+ Model 1                 0.613          0.601          0.613         48.407***
+ IP (Constant)                                                                     58.799                  7.443***
+ IA                                                                                −4.909       −0.428     −4.123***                         0.588       1.700
+ LP                                                                                0.471        0.437      4.207***                          0.588       1.700
+ Model 2                 0.671          0.655          0.057         10.484**                                             0.693
+ IP(Constant)                                                                      −0.808                  −0.041
+ IA                                                                                13.499       1.177      2.331*                            0.525       1.906
+ LP                                                                                1.643        1.523      4.362***                          0.544       1.838
+ IA*LP                                                                             −0.371       −1.255     −3.238**                          0.887       1.128
+ Model 3                 0.767          0.755          0.015         3.838                                                1.266
+ IP (Constant)                                                                     84.706                  7.242***
+ IM                                                                                0.004        0.000      0.001                             0.813       1.230
+ IA                                                                                −12.927      −1.127     −3.698***                         0.902       1.109
+ IM*IA                                                                             2.215        0.664      1.959                             0.883       1.132
+
+ ***p < 0.001, **p < 0.01, *p < 0.05.
+
+
+
+processing and increase anxiety levels (Maule et al. 2000). Task                        complex input, maintaining accuracy, and delivering ﬂuent out-
+anxiety, tied to concerns about task complexity, and lack of                            put (Gile, 2009). Higher linguistic competence reduces the cog-
+conﬁdence, often rooted in self-doubt, were the most signiﬁcant                         nitive burden of basic language processing, freeing up resources
+individual difference barriers identiﬁed.                                               to handle these challenges.
+   Zhao et al. (2023) further reﬁne this understanding by                                  The ﬁndings suggest that this buffering effect operates through
+demonstrating that anxiety increases speech disﬂuencies, such                           both cognitive and individual difference pathways. On the
+as ﬁllers and repetitions, in student interpreters’ output. Even                        cognitive side, proﬁciency facilitates faster and more accurate
+among interpreters with high linguistic proﬁciency scores, Zhao                         language comprehension and production, alleviating the mental
+found a 45% increase in ﬁllers and a 38% increase in repetitions                        strain caused by task complexity. On the individual difference
+due to anxiety. This highlights that linguistic proﬁciency alone                        side, proﬁciency enhances interpreters’ conﬁdence, reducing self-
+does not fully mitigate anxiety’s impact, particularly under high-                      doubt and the fear of failure—two major contributors to anxiety
+pressure conditions. This study builds on Zhao’s work by                                (Ferdowsi and Razmi, 2024). This dual effect allows interpreters
+showing that linguistic proﬁciency can buffer some of anxiety’s                         to perform more effectively, even under pressure.
+negative effects, enabling interpreters to handle task complexity                          Zhao (2022) underscores the limitations of linguistic proﬁ-
+more effectively. However, as Zhao noted, the relationship                              ciency in completely mitigating anxiety. While proﬁciency helps
+between anxiety and performance cannot be solely attributed to                          interpreters manage task demands, unmanaged anxiety signiﬁ-
+cognitive factors but involves a dynamic interaction with                               cantly disrupts ﬂuency by increasing speech disﬂuencies, such as
+individual difference factors.                                                          ﬁllers and repetitions. This indicates that linguistic proﬁciency
+   Ferdowsi and Razmi (2024) complement this perspective by                             alone cannot fully counteract the detrimental effects of anxiety,
+identifying key individual difference sources of interpreting                           reinforcing the need for concurrent anxiety-reduction strategies.
+anxiety, such as perfectionism and general anxiety, which                                  Ferdowsi and Razmi (2024) highlight the importance of
+exacerbate interpreters’ sensitivity to errors and external evalua-                     addressing input-related anxiety factors, such as unfamiliar
+tion. For example, perfectionism was found to intensify the fear of                     accents and complex materials. While linguistic proﬁciency
+making mistakes, mirroring the observation that lack of                                 reduces the stress associated with these challenges, exceptionally
+conﬁdence is a critical barrier to interpreting success. These                          high task demands may still overwhelm interpreters, even those
+ﬁndings suggest that task complexity and individual difference                          with advanced proﬁciency. These ﬁndings emphasize that
+challenges dynamically interact, compounding the negative effects                       interpreter training programs should adopt a dual approach:
+of anxiety.                                                                             building linguistic proﬁciency to mitigate task-related stress while
+   Interestingly, service anxiety was not found to be a signiﬁcant                      incorporating stress management techniques to address the
+predictor of performance in the study. This may be attributed to                        persistent impact of anxiety.
+the limited exposure of the participants—student interpreters—to                           These ﬁndings suggest that interpreter training programs
+real-world professional interpreting contexts. Without the                              should prioritize not only the development of linguistic skills but
+external demands and high-stakes environments that characterize                         also strategies to address anxiety. Enhancing proﬁciency in
+professional practice, service-related stressors are likely less                        handling complex inputs, such as exposure to diverse accents or
+relevant for this group. This highlights the importance of                              advanced terminology, can reduce task-related stress. Concur-
+distinguishing between the sources of anxiety in educational                            rently, programs should incorporate stress management training
+versus professional settings.                                                           to directly address anxiety, recognizing its independent and
+                                                                                        persistent impact on performance quality.
+Moderation of anxiety by linguistic proﬁciency: a cognitive load
+perspective. A key ﬁnding in this study is that linguistic proﬁ-
+ciency moderates the relationship between interpreting anxiety                          The role of interpreting motivation in performance. Under-
+and performance. This aligns with cognitive load theory (Sweller,                       standing the role of motivation in interpreting performance is
+1988), which posits that when cognitive resources are stretched                         crucial, particularly given the increasing demand for skilled
+due to anxiety, individuals with higher proﬁciency are better able                      interpreters in China. This discussion explores how motivation
+to allocate their cognitive resources effectively. Interpreting tasks                   serves as a signiﬁcant predictor of interpreting performance and
+often require managing multiple demands, such as processing                             examines the interplay between motivation and anxiety,
+
+12                                      HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                    ARTICLE
+
+
+
+
+Fig. 5 Normal P–P plot and scatterplot of standardized residuals for IA*LP model.
+
+
+elucidating how these factors inﬂuence performance through                   Napier, 2011) by establishing interpreting motivation as a sig-
+distinct mechanisms.                                                         niﬁcant predictor of performance among Chinese interpreting
+                                                                             students. Notably, motivation emerged as the strongest predictor
+Motivation as a predictor of performance. This study corroborates            in the regression model (β = 0.440, p < 0.001), even surpassing
+previous research (Timarová and Salaets, 2011; Bontempo and                  linguistic proﬁciency (β = 0.289, p < 0.01). This ﬁnding, while
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                13
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+initially surprising given the well-established centrality of lin-        ﬁnding aligns with Cai et al.’s (2023) observation that while
+guistic competence in interpreting, aligns with recent longitudinal       motivation levels may ﬂuctuate, anxiety’s negative impact on
+research by Cai et al. (2023), which demonstrates that motivation         performance remains stable throughout training.
+signiﬁcantly contributes to the development of interpreting                  The temporal dynamics of these factors may explain this lack
+competence during training.                                               of moderation. Motivation typically inﬂuences long-term skill
+   The prominence of motivation may reﬂect several factors                development and engagement, while anxiety manifests acutely,
+speciﬁc to the study context. As third-year undergraduate                 affecting cognitive processing during interpreting tasks (Eysenck
+students, participants had achieved a threshold level of                  et al., 2007). This distinction highlights the importance of
+linguistic competence through intensive training. This poten-             addressing both motivation and anxiety in interpreter training
+tially narrowed individual differences in basic language skills.          programs. Speciﬁcally, while fostering long-term motivation is
+At this developmental stage, motivational factors may become              essential for skill development, targeted interventions to manage
+more discriminating predictors of performance variation, as               anxiety are crucial for enhancing immediate performance
+suggested by the substantial explanatory power of the motiva-             outcomes.
+tional sub-dimensions analysis.                                              Future research could explore how motivation might be
+   The predictive power of motivation aligns with Self-                   leveraged to develop anxiety resilience over time, even if it does
+Determination Theory (SDT) (Ryan and Deci, 2017), which                   not provide immediate buffering effects during performance.
+posits that both intrinsic and extrinsic motivations signiﬁcantly         Such investigations could further elucidate the intricate relation-
+inﬂuence behavior and performance through enhanced effort                 ships between motivation, anxiety, and performance in the ﬁeld
+allocation, persistence during difﬁculties, and active engagement         of interpreting, potentially leading to more effective training
+with learning opportunities. In the context of Chinese interpret-         strategies and interventions.
+ing students, intrinsic motivation—rooted in genuine interest in
+language and cross-cultural communication—combined with
+instrumental motivation linked to promising career prospects in           Self-efﬁcacy, personality hardiness, and goal orientation in
+China’s evolving job market, provides both immediate engage-              interpreting performance. The study revealed intriguing ﬁndings
+ment and sustained commitment to skill development.                       regarding the roles of self-efﬁcacy, personality hardiness, and goal
+   The sub-dimensional analysis further illuminates this relation-        orientation in interpreting performance among Chinese under-
+ship, revealing that intrinsic motivation (β = 0.294, p < 0.01) had       graduate students. Contrary to expectations based on previous
+the strongest effect among motivational components, followed by           research in other domains (Bandura, 1997; Kobasa and Puccetti,
+performance goals (β = 0.273, p < 0.05) and instrumental motiva-          1983), self-efﬁcacy and personality hardiness correlated with but
+tion (β = 0.262, p < 0.05). This pattern suggests that while              did not signiﬁcantly predict interpreting performance. Moreover,
+external motivators remain important, genuine interest and                goal orientation, including its subdimensions of mastery, per-
+enjoyment drive the quality of engagement necessary for                   formance-approach, and performance-avoid orientations, showed
+interpreting excellence. Wu (2016) similarly found that while             no signiﬁcant correlation with interpreting performance.
+the ideal self serves as a primary motivator for Chinese
+interpreting students, both internal and external factors are             Self-efﬁcacy and personality hardiness: correlation without pre-
+crucial for sustaining motivation during the demanding training           diction. The correlation of self-efﬁcacy and personality hardi-
+process.                                                                  ness with interpreting performance, absent predictive power,
+   The strong predictive relationship between motivation and              points to a more complex relationship than previously theo-
+interpreting performance can be primarily attributed to sustained         rized in interpreting contexts. One plausible explanation for
+engagement and effective resource allocation. Highly motivated            this result lies in the speciﬁc characteristics of the sample. As
+students are more likely to invest consistent effort in skill             third-year undergraduate students with extensive interpreting
+development over time, engage in deliberate practice, and persist         training, participants may have developed relatively uniform
+through the inevitable challenges of interpreting training. This          levels of self-efﬁcacy and hardiness speciﬁc to interpreting
+sustained commitment translates into enhanced overall compe-              tasks. This homogeneity could result in a restricted range of
+tence, particularly in the Chinese context, where students often          these variables, diminishing their predictive power while
+navigate highly competitive academic environments that reward             maintaining correlation with performance (Goodwin and
+persistent effort (Wang and Byram, 2019).                                 Leech, 2006). Research in expertise development supports this
+   However, the ﬁndings revealed that intended efforts, a                 notion, suggesting that as individuals progress in skill acquisi-
+component of motivation, did not signiﬁcantly inﬂuence                    tion, the variability in certain psychological traits may decrease,
+performance. This unexpected result may be explained by the               potentially reducing their predictive power for performance
+intention-behavior gap, a well-documented phenomenon in                   (Macnamara et al. 2014).
+psychological research (Sheeran and Webb, 2016; Gollwitzer                   The Chinese educational context may also play a crucial role in
+and Sheeran, 2021). Liu’s (2022) dynamic systems theory study             these ﬁndings. While the emphasis on external effort and
+offers additional insight, revealing that high initial motivation         structured learning in Chinese education has been well-
+does not guarantee sustained performance, as motivational                 documented (Wang and Byram, 2019), its speciﬁc impact on
+dynamics evolve throughout the training process. In interpreting          self-efﬁcacy and hardiness in higher education settings remains
+contexts, students may express high levels of intended effort, but        less clear. Recent studies have shown that the relationship
+various factors—such as inadequate strategic knowledge or                 between self-efﬁcacy and academic performance in Chinese
+ineffective study approaches—can hinder the translation of these          university students can be moderated by factors such as learning
+intentions into performance-enhancing behaviors.                          approaches and motivational beliefs (You et al. 2020). This
+                                                                          suggests that in the Chinese context, the inﬂuence of self-efﬁcacy
+Motivation, anxiety, and performance dynamics. Notably, while             and hardiness on performance may be more complex than direct
+motivation strongly predicted performance, the study found that           prediction, potentially involving mediating or moderating factors.
+it did not moderate the anxiety-performance relationship. This               Indeed, the ﬁndings about the moderating role of linguistic
+suggests that motivation and anxiety inﬂuence interpreting per-           proﬁciency on anxiety’s impact provide support for this complex-
+formance through distinct psychological mechanisms. This                  ity. The fact that higher proﬁciency mitigated anxiety’s negative
+
+14                        HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                                 ARTICLE
+
+impact suggests that the relationship between psychological                  Conclusion
+factors (including self-efﬁcacy) and interpreting performance                This study investigated the relationships among linguistic proﬁ-
+may be mediated by more proximal factors such as linguistic                  ciency, individual difference variables, and interpreting perfor-
+competence. This aligns with research showing that self-efﬁcacy              mance among Chinese student interpreters. The ﬁndings reveal
+can inﬂuence performance through its effects on goal-setting,                that interpreting motivation, linguistic proﬁciency, and inter-
+persistence, and strategy use (Honicke and Broadbent, 2016).                 preting anxiety serve as signiﬁcant predictors of performance,
+Similarly, hardiness has been found to affect performance                    with linguistic proﬁciency also moderating the anxiety-
+through its impact on coping strategies and stress management                performance relationship. These results highlight the complex
+(Eschleman et al. 2010). In the context of interpreting, these               interplay between linguistic and individual difference factors in
+mediating processes might be particularly relevant given the high            interpreting success.
+cognitive and emotional demands of the task.                                    The study emphasizes the importance of adopting a holistic
+   It’s important to note that the lack of predictive power does not         approach in interpreter training that addresses both linguistic
+negate the importance of self-efﬁcacy and hardiness in interpret-            proﬁciency development and individual difference variables such
+ing education. Rather, it suggests that their role may be more               as motivation enhancement and anxiety management. While
+complex than previously thought, potentially involving indirect              linguistic proﬁciency remains fundamental, the strong predictive
+pathways or interactions with other variables. Future research               power of motivation and the detrimental effects of anxiety
+should aim to elucidate these pathways, perhaps through                      underscore the need for comprehensive training strategies that
+longitudinal designs that can capture the dynamic interplay                  integrate linguistic skill development with targeted interventions
+between psychological traits, learning processes, and performance            addressing individual differences.
+outcomes over time.                                                             However, several limitations should be acknowledged, includ-
+                                                                             ing the cross-sectional design and focus on a speciﬁc demo-
+Goal orientation: lack of correlation with interpreting perfor-              graphic, which may limit generalizability. Future research should
+mance. The absence of correlation between goal orientation                   employ longitudinal designs, include more diverse populations,
+and interpreting performance is particularly noteworthy,                     and explore how emerging technologies such as computer-
+given the construct’s established relevance in educational                   assisted interpreting tools interact with the individual difference
+psychology (Payne et al. 2007). This ﬁnding suggests that the                variables identiﬁed in this study.
+relationship between goal orientation and performance in                        This research contributes to understanding the multifaceted
+interpreting may differ fundamentally from that in other                     nature of interpreting performance and provides evidence for
+academic domains.                                                            integrated approaches to interpreter education. By highlighting
+   The nature of interpreting tasks offers one potential explana-            the intertwined roles of linguistic proﬁciency and individual
+tion for this discrepancy. Interpreting demands rapid, real-time             difference variables, it offers insights for developing more effec-
+processing and decision-making, which may not align well with                tive training programs that prepare students for the demands of
+the more reﬂective, long-term orientations typically assessed in             interpreting in an increasingly complex professional
+goal orientation measures (Gile, 2009). The cognitive load                   environment.
+imposed by interpreting tasks might supersede the inﬂuence of
+goal-related cognition, rendering them less relevant to immediate            Data availability
+performance outcomes.                                                        The datasets analysed during the current study are available from
+   Moreover, the measurement of goal orientation in interpreting             the corresponding author on reasonable request.
+contexts may require reﬁnement. Standard instruments, even
+those adapted for linguistic tasks (Wu and Dai, 2017), may not               Received: 23 February 2024; Accepted: 21 August 2025;
+capture the speciﬁc goal structures relevant to interpreting
+performance. The development of interpreting-speciﬁc goal
+orientation measures could provide more insight into this
+relationship in future research.                                             Note
+   The developmental stage of the participants may also                      1 https://www.catticenter.com/cattiksjj/1848
+contribute to this ﬁnding. As third-year undergraduates, these
+students may still be focusing on basic skill acquisition rather             References
+than higher-order goal pursuits in their interpreting practice. This         Ames C (1992) Classrooms: goals, structures, and student motivation. J Educ
+stage-speciﬁc focus could temporarily diminish the relevance of                   Psychol 84(3):261–271. https://doi.org/10.1037/0022-0663.84.3.261
+broader goal orientations to performance outcomes.                           Arnáiz Castro P, Pérez-Luzardo Díaz J (2016) A study on the correlation between
+   These ﬁndings have important implications for interpreter                      anxiety and academic self-concept in interpreter trainees. Círc Lingüíst Apl
+                                                                                  Comun 67:57–88. https://doi.org/10.5209/CLAC.53477
+training and research. While self-efﬁcacy and hardiness may                  Bandura A (1986) Social foundations of thought and action: a social cognitive
+contribute to interpreting performance, their role appears more                   theory. Prentice Hall, Englewood Cliffs, NJ
+complex than simple direct prediction. To enhance interpreting               Bandura A (1997) Self-efﬁcacy: the exercise of control. Macmillan
+education, training programs should consider integrating targeted            Bartone P, Roland R, Picano J, Williams T (2008) Psychological hardiness predicts
+interventions that foster self-efﬁcacy and hardiness, such as                     success in US Army Special Forces candidates. Int J Sel Assess 16(1):78–81.
+                                                                                  https://doi.org/10.1111/j.1468-2389.2008.00412.x
+workshops focused on stress management and coping strategies                 Bontempo K, Napier J (2011) Evaluating emotional stability as a predictor of
+tailored to the demands of interpreting. Additionally, developing                 interpreter competence and aptitude for interpreting. Interpreting
+domain-speciﬁc measures of personality hardiness and goal-                        13(1):85–105. https://doi.org/10.1075/intp.13.1.06bon
+orientation could provide more accurate assessments of these                 Cai L, Lin J, Dong Y (2023) Psychological factors and interpreting competence in
+constructs in interpreting contexts, allowing educators to better                 interpreting students: a developmental study. Interpret Transl Train
+                                                                                  17(2):246–263. https://doi.org/10.1080/1750399X.2023.2182590
+support students’ psychological readiness. By addressing these               Cai R, Dong Y (2017) Developing and validating an interpreting learning moti-
+areas, interpreter training programs can better prepare students                  vation scale. Foreign Lang World 183(6):45–52
+for the cognitive and emotional challenges of interpreting,                  Chiang Y (2010) Foreign language anxiety and student interpreters’ learning
+ultimately enhancing their performance and professional                           outcomes: implications for the theory and measurement of interpretation
+readiness.                                                                        learning anxiety. Meta 55(3):589–601. https://doi.org/10.7202/045079ar
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                                 15
+ARTICLE                                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9
+
+
+Csizér D, Dörnyei Z (2010) Language learners’ motivational proﬁles and their            MacIntyre P, Gardner R (1994) The subtle effects of language anxiety on cognitive
+      motivated learning behavior. Lang Learn 55(4):613–659. https://doi.org/10.              processing in the second language. Lang Learn 44(2):283–305. https://doi.org/
+      1111/j.0023-8333.2005.00319.x                                                           10.1111/j.1467-1770.1994.tb01103.x
+Dong Y, Lin J (2013) The effect of note-taking on consecutive interpreting per-         Macnamara B, Hambrick D, Oswald F (2014) Deliberate practice and performance
+      formance. Interpreting 15(1):74–95. https://doi.org/10.1075/intp.15.1.04don             in music, games, sports, education, and professions: a meta-analysis. Psychol
+Dong Y, Chen H, Yu Z (2013) Development of interpreting anxiety scale. Foreign                Sci 25(8):1608–1618. https://doi.org/10.1177/0956797614535810
+      Lang World 159(6):57–64                                                           Maule A, Hockey G, Bdzola L (2000) Effects of time-pressure on decision-making
+Dong Y, Li Y, Zhao N (2019) Acquisition of interpreting strategies by student                 under uncertainty: changes in affective state and information processing
+      interpreters. Interpret Transl Train 13(4):408–425. https://doi.org/10.1080/            strategy. Acta Psychol 104(3):283–301. https://doi.org/10.1016/S0001-
+      1750399X.2019.1617653                                                                   6918(00)00033-0
+Dweck C (1986) Motivational processes affecting learning. Am Psychol                    Midgley C, Kaplan A, Middleton M (1998) The development and validation of
+      41(10):1040–1048. https://doi.org/10.1037/0003-066X.41.10.1040                          scales assessing students’ achievement goal orientations. Contemp Educ
+Eschleman K, Bowling N, Alarcon G (2010) A meta-analytic examination of                       Psychol 23(2):113–131. https://doi.org/10.1006/ceps.1998.0965
+      hardiness. Int J Stress Manag 17(4):277–307. https://doi.org/10.1037/             Moser-Mercer B (1985) Screening potential interpreters. Meta 30(1):97–100.
+      a0020476                                                                                https://doi.org/10.7202/002176ar
+Eysenck M, Derakshan N, Santos R, Calvo M (2007) Anxiety and cognitive per-             Onwuegbuzie A, Bailey P, Daley C (1999) Factors associated with foreign language
+      formance: attentional control theory. Emotion 7(2):336–353                              anxiety. Appl Psycholinguist 20(2):217–239. https://doi.org/10.1017/
+Ferdowsi S, Razmi M (2022) Examining associations among emotional intelligence,               S0142716499002039
+      creativity, self-efﬁcacy, and simultaneous interpreting practice through the      Payne S, Youngcourt S, Beaubien J (2007) A meta-analytic examination of the goal
+      mediating effect of ﬁeld dependence/independence: a path analysis approach.             orientation nomological net. J Appl Psychol 92(1):128–150
+      J Psycholinguist Res 51(2):255–272. https://doi.org/10.1007/s10936-022-           Pöchhacker F, Liu M (2014) Aptitude for interpreting. In: Mikkelson H, Jourdenais
+      09836-0                                                                                 R (eds) The Routledge handbook of interpreting. Routledge, pp 107–121
+Ferdowsi S, Razmi M (2024) Anxiety-provoking factors in consecutive interpreting:       Pintrich P (2000) An achievement goal theory perspective on issues in motivation
+      a qualitative study of Iranian student interpreter trainees. Asian-Pac J Second         terminology, theory, and research. Contemp Educ Psychol 25(1):92–104.
+      Foreign Language Educ 9. https://doi.org/10.1186/s40862-024-00260-6                     https://doi.org/10.1006/ceps.1999.1017
+Field A (2018) Discovering statistics using IBM SPSS statistics. Sage Publications      Rosiers A, Eyckmans J, Bauwens D (2011) A story of attitudes and aptitudes?
+Gile D (2009) Basic concepts and models for interpreters and translator training.             Investigating individual difference variables within the context of interpret-
+      John Benjamins, Amsterdam/Philadelphia                                                  ing. Interpreting 13(1):53–69. https://doi.org/10.1075/intp.13.1.04ros
+Gollwitzer P, Sheeran P (2021) Implementation intentions and goal achievement: a        Ryan R, Deci E (2017) Self-determination theory: basic psychological needs in
+      meta‐analysis of effects and processes. Adv Exp Soc Psychol 54:81–142.                  motivation, development, and wellness. Guilford Press
+      https://doi.org/10.1016/S0065-2601(06)38002-1                                     Russo M (2011) Aptitude testing over the years. Interpreting 13(1):5–30. https://
+Goodwin L, Leech N (2006) Understanding correlation: factors that affect the size             doi.org/10.1075/intp.13.1.04rus
+      of r. J Exp Educ 74(3):249–266. https://doi.org/10.3200/JEXE.74.3.249-266         Schunk D, Zimmerman B (2019) Motivation and self-regulated learning: theory,
+Honicke T, Broadbent J (2016) The inﬂuence of academic self-efﬁcacy on academic               research, and applications. Routledge
+      performance: a systematic review. Educ Res Rev 17:63–84. https://doi.org/10.      Shaw S (2011) Cognitive and motivational contributors to aptitude: a study of
+      1016/j.edurev.2015.11.002                                                               spoken and signed language interpreting students. Interpreting 13(1):70–84.
+Horváth I, Kálmán C (2021) Motivational disposition of translation and inter-                 https://doi.org/10.1075/intp.13.1.05sha
+      preting graduates. Interpret Transl Train 15(3):287–305. https://doi.org/10.      Sheeran P, Webb T (2016) The intention–behavior gap. Soc Personal Psychol
+      1080/1750399X.2020.1828405                                                              Compass 10(9):503–518. https://doi.org/10.1111/spc3.12265
+Hystad S, Eid J, Laberg J, Bartone P (2011) Psychological hardiness predicts            Sweller J (1988) Cognitive load during problem solving: effects on learning. Cogn
+      admission into Norwegian military ofﬁcer schools. Mil Psychol                           Sci 12(2):257–285. https://doi.org/10.1207/s15516709cog1202_4
+      23(4):381–389. https://doi.org/10.1080/08995605.2011.589333                       Tabachnick B, Fidell L (2013) Using multivariate statistics. Pearson
+Jiménez I, Pinazo C, Ruiz F (2014) Self-efﬁcacy and language proﬁciency in              Timarová S, Ungoed-Thomas H (2008) Admission testing for interpreting courses.
+      interpreter trainees. Interpret Transl Train 8(2):167–182. https://doi.org/10.          Interpret Transl Train 2(1):29–46. https://doi.org/10.1080/1750399X.2008.
+      1080/1750399X.2014.908552                                                               10798766
+Kang Z (2012) Interpreting anxiety effects and their impact on consecutive              Timarová S, Salaets H (2011) Learning styles, motivation and cognitive ﬂexibility in
+      interpreting. Chin Sci Technol Transl J 25(1):20–23                                     interpreter training: Self-selection and aptitude. Interpreting 13(1):31–52.
+Kim D, Wang C, Sun T, Liu L (2021) Measuring English language self-efﬁcacy:                   https://doi.org/10.1075/intp.13.1.03tim
+      psychometric properties and use. Engl Lit Lang Rev 7(1):15–23. https://doi.       Ushioda E (2012) Motivation: L2 learning as a special case. Palgrave Macmillan,
+      org/10.32861/ellr.71.15.23                                                              UK
+Kobasa S, Puccetti M (1983) Personality and social resources in stress resis-           Wang B, Mu L (2009) Interpreter training and research in mainland China: recent
+      tance. J Personal Soc Psychol 45(4):839–850. https://doi.org/10.1037/                   developments. Interpreting 11(2):267–283. https://doi.org/10.1075/intp.11.2.
+      0022-3514.45.4.839                                                                      08wan
+Lazarus R, Folkman S (1984) Stress, appraisal, and coping. Springer Publishing          Wang L, Byram M (2019) International doctoral students’ experience of super-
+      Company                                                                                 vision: a case study in a Chinese university. Camb J Educ 49(3):255–274
+Lee S (2014) An Interpreting Self-Efﬁcacy (ISE) scale for undergraduate students        Wei L, Chang C, Zhang H (2020) Self-investigation into foreign language anxiety in
+      majoring in consecutive interpreting: construction and preliminary valida-              Chinese–English bilingual oral interpretation class. In: Proceedings of the 2nd
+      tion. Interpret Transl Train 8(2):183–203. https://doi.org/10.1080/1750399X.            China-ASEAN international conference 2020 & the 2nd international con-
+      2014.929371                                                                             ference on tourism, business, & social sciences 2020: insight to China and
+Lee S (2017) Exploring a relationship between students’ interpreting self-efﬁcacy             ASEAN’s wellness, tourism, & innovation. Dhurakij Pundit University,
+      and performance: triangulating data on interpreter performance assessment.              Bangkok, pp 546–557
+      Interpret Transl Train 12(3):1–22. https://doi.org/10.1080/1750399X.2017.         Wu Z (2016) Towards understanding interpreter trainees’ (de)motivation: an
+      1359763                                                                                 exploratory study. Int J Transl Interpret Res 8(2):13–25. https://doi.org/10.
+Liu M (2001) Expertise in simultaneous interpreting: a working memory analysis.               12807/ti.108202.2016.a02
+      Unpublished doctoral dissertation, University of Texas at Austin                  Wu Z, Dai Y (2017) The constituents and the model of aptitude for interpreting: an
+Liu M (2011) Methodology in interpreting studies: a methodological review of                  Empirical Study. J Guangdong Univ Foreign Stud 28(1):70–77
+      evidence-based research. In Nicodemus B, Swabey L (eds) Advances in               Xing X (2021) Research on aptitude testing for interpreting: a survey and intro-
+      interpreting research: inquiry in action. John Benjamins, pp 85–119                     spection on Chinese MTI admission tests. Foreign Lang Learn Theory Pract
+Liu J (2022) A dynamic approach to understanding motivation in an interpreting                174(2):126–135
+      course. Lang Sci 92:101472. https://doi.org/10.1016/j.langsci.2022.101472         Xing X, Zeng H (2022) Exploring the effects of personality hardiness on inter-
+Longley P (1989) The use of aptitude testing in the selection of students for                 preters’ performance with interpreting anxiety as a mediator: an explanatory
+      conference interpretation training. In: Gran L, Dodds J (eds) The theoretical           sequential mixed-methods study. Across Lang Cult 23(2):187–205. https://
+      and practical aspects of teaching conference interpretation. Campanotto                 doi.org/10.1017/S1366728916000845
+      Editore, Udine, pp 105–108                                                        Xu Y, Liu M (2023) Relations among and predictive effects of anxiety,
+Lu G, Yu R, Liang B (2012) Psychological health diathesis assessment system: the              enjoyment and self-efﬁcacy on chinese interpreting majors’ self-rated
+      development of hardiness scale for Chinese adults. Stud Psychol Behav                   interpreting competence. Educ Sci 13(5):436–453. https://doi.org/10.
+      10(5):321–325                                                                           3390/educsci13050436
+
+
+
+16                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-025-05821-9                                                                       ARTICLE
+
+Yan J, Pan J, Wang H (2010) Learner factors, self-perceived language ability and           Informed consent
+     interpreting learning. Interpret Transl Train 4(2):173–196. https://doi.org/10.       Written informed consent was obtained from all participants between February and June
+     1080/13556509.2010.10798803                                                           2023. Consent was obtained after participants were fully informed about the study’s
+Yan J, Liang J (2022) Foreign language anxiety and dependency distance in                  purpose, procedures, scope of data use, potential risks and beneﬁts, and their right to
+     English–Chinese interpretation classrooms. Front Psychol 13:952664. https://          withdraw at any time without penalty. All participants consented to both participation
+     doi.org/10.3389/fpsyg.2022.952664                                                     and the publication of anonymized data. No identifying information is included in this
+You J, Dang M, Lim S (2020) Effects of student perceptions of workload on the              manuscript.
+     quality of learning in higher education. Stud High Educ 45(11):2369–2387
+Zhao L, Li X, Yang Q, Peng Y, Jiang L, Jia P, Shi W (2023) The longitudinal
+     association between internet addiction and depressive and anxiety symptoms
+                                                                                           Additional information
+                                                                                           Correspondence and requests for materials should be addressed to Xing Xing.
+     among Chinese adolescents before and during the COVID-19 pandemic.
+     Front Public Health 10:1096660. https://doi.org/10.3389/fpubh.2022.1096660
+                                                                                           Reprints and permission information is available at http://www.nature.com/reprints
+Zhao N (2022) Speech disﬂuencies in consecutive interpreting by student inter-
+     preters: The role of language proﬁciency, workingmemory, and anxiety. Front
+                                                                                           Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+     Psychol 13:881778. https://doi.org/10.3389/fpsyg.2022.881778
+                                                                                           published maps and institutional afﬁliations.
+
+
+Acknowledgements
+The author gratefully acknowledges the support of Hubei Provincial Department of
+Education of China (2022182).                                                                                Open Access This article is licensed under a Creative Commons
+                                                                                                             Attribution-NonCommercial-NoDerivatives 4.0 International License,
+                                                                                           which permits any non-commercial use, sharing, distribution and reproduction in any
+Author contributions                                                                       medium or format, as long as you give appropriate credit to the original author(s) and
+Xing Xing designed the study, collected and analyzed the data, and wrote the manuscript.   the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+                                                                                           the licensed material. You do not have permission under this licence to share adapted
+Competing interests                                                                        material derived from this article or parts of it. The images or other third party material
+The author declares no competing interests.                                                in this article are included in the article’s Creative Commons licence, unless indicated
+                                                                                           otherwise in a credit line to the material. If material is not included in the article’s
+                                                                                           Creative Commons licence and your intended use is not permitted by statutory
+Ethical approval                                                                           regulation or exceeds the permitted use, you will need to obtain permission directly from
+This study was approved by the Ethics Committee of South-Central Minzu University          the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+(Approval No. SCMU-SFL-20221202; Date of approval: December 10, 2022). All pro-            licenses/by-nc-nd/4.0/.
+cedures were conducted in accordance with institutional and national research com-
+mittee standards and the Declaration of Helsinki (1964) and its later amendments. The
+approval covered participant recruitment, data collection, data management, and dis-       © The Author(s) 2025
+semination of anonymized ﬁndings.
+
+
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2025)12:1449 | https://doi.org/10.1057/s41599-025-05821-9                                                                        17
+
