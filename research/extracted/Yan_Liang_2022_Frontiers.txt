@@ -1,0 +1,727 @@
+                                                                                                          TYPE Original Research
+                                                                                                          PUBLISHED   26 October 2022
+                                                                                                          DOI 10.3389/fpsyg.2022.952664
+
+
+
+
+                                          Foreign language anxiety and
+OPEN ACCESS                               dependency distance in
+EDITED BY
+Meihua Liu,
+Tsinghua University, China
+                                          English–Chinese interpretation
+REVIEWED BY
+Chin-Hsi Lin,
+                                          classrooms
+The University of Hong Kong,
+Hong Kong SAR, China
+J. Lake,                                  Jackie Xiu Yan1* and Junying Liang2
+Fukuoka Jo Gakuin University, Japan       1
+                                           Department of Linguistics and Translation, City University of Hong Kong, Kowloon, Hong Kong
+*CORRESPONDENCE                           SAR, China, 2 Department of Linguistics, Zhejiang University, Hangzhou, China
+Jackie Xiu Yan
+ctjackie@cityu.edu.hk
+
+SPECIALTY SECTION
+                                          Foreign language anxiety (FLA) has been identified as a crucial affective
+This article was submitted to
+Educational Psychology,                   factor in language learning. Similar to the situation in language classes,
+a section of the journal                  university students in interpretation classes are required to perform in a foreign
+Frontiers in Psychology
+                                          language when their language skills are inadequate. Investigations are needed
+RECEIVED 25 May 2022
+ACCEPTED 03 October 2022
+                                          to determine the specific impact of FLA on interpretation learning. This study
+PUBLISHED 26 October 2022                 investigated the effects of the specific interpretation classroom FLA (ICFLA)
+CITATION                                  on interpretation learning and dependency distance (DD) as an indicator of
+Yan JX and Liang J (2022) Foreign
+                                          learners’ cognitive load. The participants were 49 undergraduate and graduate
+language anxiety and dependency
+distance in English–Chinese               students enrolled in English–Chinese interpretation classes at a university in
+interpretation classrooms.                Hong Kong. The results showed a significant negative correlation between
+Front. Psychol. 13:952664.
+doi: 10.3389/fpsyg.2022.952664            ICFLA levels and consecutive interpretation achievement scores. ICFLA was
+COPYRIGHT                                 also negatively correlated with DD in consecutive interpretations. Four factors
+© 2022 Yan and Liang. This is an          underlying ICFLA were identified. The findings of this study would provide
+open-access article distributed under
+the terms of the Creative Commons
+                                          useful insights for researchers and educators to understand the nature and
+Attribution License (CC BY). The use,     effect of FLA in different settings.
+distribution or reproduction in other
+forums is permitted, provided the
+original author(s) and the copyright      KEYWORDS
+owner(s) are credited and that the        foreign language anxiety, cognitive load, dependency distance, interpretation,
+original publication in this journal is
+                                          language learning, interpretation learning, sight translation, consecutive
+cited, in accordance with accepted
+academic practice. No use, distribution
+                                          interpretation
+or reproduction is permitted which
+does not comply with these terms.
+
+
+                                          Introduction
+                                              Foreign language anxiety (FLA) has been identified as a crucial affective factor
+                                          in students’ language learning (Fallah, 2017; Abdurahman and Rizqi, 2020). College
+                                          students’ foreign/second language skills are still developing. When they are required to
+                                          communicate in this language, they tend to feel anxious. Even though their command of
+                                          the language is immature, their “individual communication attempts will be evaluated
+                                          according to uncertain or even unknown linguistic and sociocultural standards, second
+                                          language communication entails risk-taking and is necessarily problematic” (Horwitz
+                                          et al., 1986, p. 31). Anxiety has been documented in both foreign language and
+                                          interpretation classes (Chiang, 2010), and the negative effect of FLA on language
+                                          learning has been found by many studies (e.g., Cheng et al., 1999; Yan and Wang, 2001;
+
+
+
+
+Frontiers in Psychology                                        01                                                           frontiersin.org
+Yan and Liang                                                                                                  10.3389/fpsyg.2022.952664
+
+
+
+
+Argaman and Abu-Rabia, 2002; Yan and Detaramani, 2008).                  Eginli and Solhi, 2020; Wang et al., 2022), self-confidence
+Only a few studies have been conducted on the effect of                  (Bensalem and Thompson, 2022), self-esteem (Rubio-Alcalá,
+FLA on the learning of interpretation see Chiang (2009);                 2017), learning autonomy (Ahmadi and Izadpanah, 2019),
+Chiang (2010); Wei et al. (2020). More studies are needed to             learning strategies (Abdurahman and Rizqi, 2020; Demir and
+investigate FLA in interpretation classes. More importantly,             Zaimoğlu, 2021), motivation (Duvernay, 2009; Saito et al.,
+as both language and interpretation learning involve complex             2018; Alamer and Almulhim, 2021; Ismail and Hastings,
+cognitive operations, it is important to see the role of FLA in          2021), learner beliefs (Aslan and Thompson, 2021), and
+affecting cognitive functions. This study is an attempt in this          personality (Dewaele, 2017; Šafranj, 2018; Šafranj and Zivlak,
+direction: It investigated the effects of FLA on interpretation          2019).
+learning and cognitive load. The findings of this study are                   When students feel anxious about learning or using a
+expected to advance our knowledge of FLA in interpretation and           foreign language, their “worry and negative emotional reaction
+language learning.                                                       [are] aroused” (MacIntyre, 1999, p. 27), but it remains to be
+                                                                         established why FLA exerts a debilitating influence on students’
+                                                                         language learning and performance. Researchers have proposed
+Literature review                                                        a number of mechanisms to explain the connection between
+                                                                         the two. Krashen’s (1987) affective filter hypothesis suggests
+    Foreign language anxiety (FLA) is defined as a “distinct             that when the affective filter is active, input information can
+complex of self-perceptions, beliefs, feelings, and behaviors            be filtered out and fail to reach the learners’ brains. FLA
+related to classroom language learning arising from the                  may therefore activate and raise students’ affective filter and
+uniqueness of the language learning process” (Horwitz et al.,            block their understanding of the input information. Researchers
+1986, p. 128). According to this definition, FLA is a situation-         have observed and attempted to explain the interference of
+specific construct (MacIntyre, 1999; Teimouri et al., 2019),             FLA with learners’ cognitive systems in each of their input,
+which suggests that people who do not normally feel anxious              processing, and output stages see MacIntyre (1995); Shao et al.
+may be struck by anxiety in language classrooms. The Foreign             (2013). During the input stage, students’ attention might be
+Language Classroom Anxiety Scale (FLCAS), constructed by                 attracted by task-irrelevant concerns, for example, fear of
+Horwitz et al. (1986) based on this understanding, has been used         negative evaluation from their peers or teachers. When students
+as a standard instrument in studies of FLA (Horwitz, 2010).              cannot concentrate on the language learning task, the input
+With the breakthrough in conceptualizing this construct and              information cannot reach their brains. Following the input
+the aid of this highly valid and reliable instrument, researchers        stage, students’ speed and accuracy in storing information in
+have been able to conduct systematic investigations (e.g.,               the processing stage and the quality of their products in the
+MacIntyre and Gardner, 1991; Phillips, 1992; Aida, 1994; Saito           output stage can also be affected by FLA (Abdurahman and
+and Samimy, 1996; Cheng et al., 1999; Yan and Detaramani,                Rizqi, 2020). MacIntyre and Gardner (1994) examined the
+2008; Liu and Li, 2019), and a consistent negative correlation           effect of induced anxiety in the three stages of vocabulary
+has been found between FLA and achievement. The adverse                  learning. Stage-specific anxiety scales and stage-specific tasks
+effect of FLA on language achievement has been confirmed                 were used to assess the “more specific, subtle effects of
+by studies on the learning of different languages (e.g., Kitano,         language anxiety” (p. 284). Their results showed that the
+2001; Yan and Wang, 2001; Kondo and Yang, 2004; Matsuda                  effects of anxiety were evident during the input and processing
+and Gobel, 2004; Elkhafaifi, 2005; Frantzen and Magnan, 2005),           stages, but not at the output stage of language learning. The
+and various aspects of language proficiencies (e.g., Oh, 1992;           increased effort during the previous stages ultimately reduced
+Cheng et al., 1999; Saito et al., 1999; Kim, 2000; Sellers,              the effects of anxiety at the output stage. This supported
+2000; Argaman and Abu-Rabia, 2002; Elkhafaifi, 2005; Liu,                Eysenck’s (1979) suggestion that increased effort may sometimes
+2006).                                                                   compensate for the effects of anxiety on the quality of observed
+    Based on the understanding of the negative influence of              performance.
+FLA on language performance, some researchers have devoted                    Similar to the situation in language classes, university
+themselves to the search for sources of FLA (e.g., Young,                students in interpretation classes are required to perform
+1991; Liu, 2006; Yan and Horwitz, 2008). Additionally, more              in a foreign language even though their language skills are
+and more studies have focused on the relationship between                still inadequate (Yan et al., 2010). The use of interpretation
+language anxiety and other learning variables (Oteir and Al-             classes to complement language learning and vice versa has
+Otaibi, 2019). For example, studies on the relationship of               attracted research interest. Interpretation has been used as a
+FLA with the following variables: Willingness to communicate             tool for foreign language teaching. It is not uncommon for
+(Liu and Jackson, 2008; Rastegar and Karami, 2015; Yan                   students to sign up for interpretation training to improve their
+et al., 2018; Kalsoom et al., 2020; Zhou et al., 2020), learning         foreign language proficiency (Chiang, 2006), and interpretation
+style (Bailey et al., 1999), self-efficacy (Mills et al., 2006;          classes are often part of language programs (Pan and Yan,
+
+
+
+
+Frontiers in Psychology                                             02                                                      frontiersin.org
+Yan and Liang                                                                                                        10.3389/fpsyg.2022.952664
+
+
+
+
+2012). Yagi’s (2000) research findings showed that simultaneous                  As the interpreting task tends to push interpreters close
+interpretation (SI) can be used as an effective tool for English            to the saturation of their working memory capacity (Gile,
+as a foreign language (EFL) and confirmed that SI not only                  2009), it is plausible to assume stronger correlations between
+greatly contributes to students’ oral English fluency but is also           interpreters’ cognitive load and the DD of their interpretation,
+effective in identifying their grammar and vocabulary abilities.            making DD a promising index to help investigate and
+Although Zannirato (2008) pointed out that language skills                  quantify potential relationships between FLA and interpreting
+are not synonymous with translation skills, he investigated the             performance/learning. Because there is a universal tendency to
+feasibility of using various interpretation techniques in foreign           reduce cognitive load, given the principle of least effort (Zipf,
+language acquisition. It is therefore understood that foreign               1949), there is a tendency to syntactically restructure sentences
+language training and interpretation training could be mutually             to minimize the overall DD (Liu et al., 2017). According to Liang
+beneficial. The relationship between foreign language teaching              et al. (2017), this least effort tendency is found across different
+and interpretation training is interesting and interlocking.                languages (Liu, 2008; Futrell et al., 2015), genres (Wang and Liu,
+     Given the above similarity in foreign language learning,               2017), and code-switching discourses (Wang and Liu, 2013),
+the impact of FLA on interpretation learning is worth                       suggesting that it is affected by external constraints, especially
+exploring. There are many causes and various types of                       that of limited working memory. Thus, this propensity can also
+anxiety in interpretation classes, but only a few studies have              affect interpretation processes. Their study found that different
+been conducted on the impact of FLA on interpretation                       interpreting types “yield different DD” (Liang et al., 2017, p 1),
+learning. Chiang, Chiang’s (2009, 2010) studies confirmed the               and consecutive interpreting (CI) texts entail smaller DD than
+negative correlation between FLA and interpretation learning                those of SI and read-out translated speech, indicating that the
+achievement. These studies used the 33-item FLCAS developed                 cognitive demands are higher for CI than that of SI and read-out
+by Horwitz et al. (1986), which is designed to measure students’            translated speech.
+anxiety in foreign language classrooms. Most of the items on the                 Based on Liang et al. (2017), we used in the present study
+scale are not suitable for interpretation classroom learning; thus,         a directed acyclic graph to present the dependency structure
+it is necessary to adapt the wording of these items and choose
+                                                                            of a sentence as in Figure 1. The dependency analysis for the
+those that are relevant to interpretation classes.
+                                                                            sentence “The girl ate an apple” is illustrated below.
+     Interpretation is a highly complex cognitive activity, and it
+                                                                                 Figure 1 shows the dependency relations between words
+has a close association with working memory (Liang et al., 2017).
+                                                                            in a sentence. For each pair of words linked by a dependency
+It is still not clear how anxiety in general and FLA, in particular,
+                                                                            relation, one is called the dependent and the other the governor.
+interfere with the interpretation process and affect interpreters’
+                                                                            The labeled arc extends from the governor to the dependent
+performance.
+                                                                            (Liu, 2008). The directed edge from governor to dependent
+     Interpretation requires several patterns of attention-sharing
+                                                                            illustrates the asymmetrical relation between these two units.
+and can overload the working memory, which tends to
+                                                                            The numbers below indicate the linear position of each word
+overwhelm students during interpreting practice. This cognitive
+                                                                            within the entire sentence. Liu et al. (2009) used the term
+overload could be a crucial factor mediating between FLA
+                                                                            Dependency Distance, and calculated the mean dependency
+and interpreter performance. However, due to the absence of
+                                                                            distance (MDD) of a sentence with the following formula,
+pertinent physiological approaches, it has been quite elusive
+                                                                            where n is the number of words in a sentence and DDi is the
+to attempt to directly measure the working memory load or
+                                                                            dependency distance of the i-th syntactic link in the sentence:
+burden in such a complicated language processing activity.
+The dependency grammar approach (Hudson, 1995; Liu et al.,                                                               n−1
+2017) comes right to the methodological rescue. Dependency                                                         1 X
+                                                                                          MDD(the sentence) =          | DDi |               (1)
+grammar defines any grammatical relation in terms of a binary                                                     n−1
+                                                                                                                         i=1
+and asymmetric dependency relation between two syntactically
+related words, i.e., the head and the dependent, and accordingly
+proposes Dependency Distance (DD) as a measure of syntactic
+processing complexity. DD, coined by Heringer et al. (1980) and
+extended by Hudson (1995), is conceived simply as the linear
+word order difference between the head and dependent of a
+dependency. It has been theoretically and empirically validated
+as an effective means of quantifying the memory burden
+imposed on language processing that reflects the dynamic
+                                                                               FIGURE 1
+cognitive load of language processing demands (Hudson, 1995;                   Dependency structure of sample sentence “The girl ate an
+Liu, 2008; Futrell et al., 2015; Liu et al., 2017; Wang and Liu,               apple” (Liang et al., 2017).
+2019; Jiang and Jiang, 2020).
+
+
+
+
+Frontiers in Psychology                                                03                                                         frontiersin.org
+Yan and Liang                                                                                                    10.3389/fpsyg.2022.952664
+
+
+
+
+    This formula can also be used to examine the MDD of a text            Instruments
+or a treebank:
+                                          n−s                                 The questionnaire had three sections. The first was a scale to
+                                     1 X
+            MDD(the sample) =            | DDi |              (2)         measure students’ FLA levels in their interpretation classes. The
+                                    n−s
+                                          i=1                             scale was designed by the first author with reference to the 33-
+                                                                          item FLCAS by Horwitz et al. (1986). Only the items relevant
+where n is the total number of words in the sample, s is the total
+                                                                          to interpretation classes were included, and the wording was
+number of sentences in the sample, and DDi is the dependency
+                                                                          adapted to suit interpretation learning. For example, item 1 in
+distance of the i-th syntactic link of the whole text.
+                                                                          the FLCAS (“I never feel quite sure of myself when I am speaking
+     Thus, in the sample sentence, The girl ate an apple, a
+                                                                          in my foreign language class”) was changed to “I never feel quite
+series of DDs can be obtained: 1 1 0 1 2. Each DD is
+                                                                          sure of myself when I am speaking English in my interpretation
+obtained by subtracting the number of the word and that of its
+                                                                          class.” The adapted FLCAS comprised 15 items. The FLCAS 5-
+governor. Then, using Formula (1), the MDD of this sentence is
+                                                                          point Likert rating scale was retained in the adapted one, ranging
+obtained as 5/4 = 1.25.
+                                                                          from 1 (strongly disagree) to 5 (strongly agree). Some of the
+     This study investigated the effects of FLA on interpretation
+                                                                          items were negatively worded and reverse-scored during the
+learning and cognitive load. An adapted FLCAS was used to
+                                                                          analysis. The internal consistency of the scale using Cronbach’s
+measure the specific interpretation of classroom FLA (ICFLA).
+                                                                          alpha was 0.86, indicating fairly high reliability. The second
+Factors underlying ICFLA and the effect of ICFLA on students’
+                                                                          section gathered students’ demographic information, including
+self-perceived English ability were also explored. Five research
+                                                                          age, gender, grade level, and years of training in interpretation.
+questions were posed:
+                                                                          The third section examined the students’ self-perceived English
+                                                                          and interpreting competence, and the items were rated on a
+  1. Is ICFLA related to learners’ interpretation of learning
+                                                                          five-point Likert scale.
+     outcomes?
+  2. Is ICFLA related to DD?
+  3. Do CI and sight translation (ST) entail different cognitive
+     demands?                                                             Data collection and analysis
+  4. What are the factors underlying ICFLA?
+  5. Is ICFLA related to students’ language competence (self-                  The questionnaires were administered to the participants
+     perceived)?                                                          in class at the end of the semester during which they had
+                                                                          taken interpretation classes on a weekly basis. The researchers
+                                                                          first assured the students that the data collected would be
+                                                                          used only for research purposes and that their participation
+Materials and methods                                                     was entirely voluntary. The participants signed a consent form
+                                                                          before filling in the questionnaire, which took approximately
+Participants                                                              15 min to complete. Learning achievement was assessed
+                                                                          using test scores from two quizzes that covered English-
+    The subjects were 49 undergraduate and graduate students              to-Chinese and Chinese-to-English ST and CI. Here is the
+enrolled in English–Chinese interpretation classes at a university        design of the quizzes: Quiz 1: ST (English to Chinese), CI
+in Hong Kong. Twenty of them were undergraduates (14 in                   (Chinese to English); Quiz 2: ST (Chinese to English), and
+Year 4 and 6 in Year 3) and 29 graduate students; there were              CI (English to Chinese). The test materials were authentic
+43 females and 6 males.                                                   speeches or materials covering various topics (e.g., ceremony,
+    The courses were elective and students were mainly trained            international exchange, foreign policy, science, and education).
+in CI and ST. In CI training, they normally engaged in                    The quizzes tested the students’ ability in translating orally
+a two-stage process in which they are required to listen                  the source text they had read (in ST) or heard (in CI). The
+to the speech first, and then start translating it orally into            Chinese-to-English ST and CI parts of the tests, which are
+the target language right after the speaker pauses. In ST                 texts in English, were transcribed and used for DD analysis.
+exercises, they were instructed to process the written text               There are around 569 Chinese characters on average in a CI
+in the source language and translate it orally into the                   source text and 457 Chinese characters on average in an ST
+target language. They had a range of years of exposure to                 source text. The data obtained from the questionnaires were
+interpretation training.                                                  analyzed using SPSS.
+
+
+
+
+Frontiers in Psychology                                              04                                                       frontiersin.org
+Yan and Liang                                                                                                                                 10.3389/fpsyg.2022.952664
+
+
+
+
+Results                                                                                     TABLE 3 Pearson product–moment correlation between
+                                                                                            interpretation classroom language anxiety levels and average test
+                                                                                            score at a Hong Kong tertiary institution.
+Descriptive statistics                                                                      Correlation
+
+    Table 1 reports descriptive statistics of the gender and grade                                                                             Average test        ICFLA
+levels of the subjects.                                                                                                                           score
+    Table 2 reports descriptive statistics of test scores, self-                            Average test score          Pearson correlation            1            −0.32*
+perceived language competence, and ICFLA scores.                                                                        Sig. (2-tailed)                                0.02
+                                                                                            ICFLA                       Pearson correlation         −0.32*               1
+                                                                                                                        Sig. (2-tailed)               0.02
+Foreign language anxiety and                                                                *Significant at the 0.05 level (2-tailed).
+interpretation performance
+                                                                                            TABLE 4 Pearson product–moment correlation between
+                                                                                            interpretation classroom foreign language anxiety levels and CI
+    Pearson product–moment correlation analysis was                                         test performance.
+used to examine whether interpretation classroom foreign
+language anxiety (ICFLA) was correlated with student learning                               Correlation
+achievement in interpretation classes. As shown in Table 3,                                                                                   ICFLA          CI test score
+there was a significant negative correlation between ICFLA
+                                                                                            ICFLA                   Pearson correlation         1                −0.29*
+levels and average test scores. This result suggests that the
+                                                                                                                    Sig. (2-tailed)                               0.04
+higher the students’ language anxiety levels, the lower their test
+                                                                                            CI test score           Pearson correlation       −0.29*               1
+scores were likely to be.
+                                                                                                                    Sig. (2-tailed)            0.04
+
+                                                                                            *Significant at the 0.05 level (2-tailed).
+
+Interpretation of classroom foreign
+language anxiety and test type                                                              Interpretation of classroom foreign
+                                                                                            language anxiety and dependency
+    Although the students’ foreign language anxiety levels                                  distance
+showed a significant negative correlation with their CI scores,
+as seen in Table 4, they were not significantly correlated with                                 The audio recordings of the students’ ST and CI tests were
+their ST scores. These results suggest that higher anxiety levels                           transcribed, and the DD (indicating cognitive load) was run
+were related to lower consecutive test scores but not necessarily                           to calculate the students’ cognitive load while they performed
+to ST scores.                                                                               ST and CI. To determine whether FLA in the interpretation
+                                                                                            classroom was related to DD, the Pearson product-moment
+TABLE 1 Descriptive statistics of gender and grade level.                                   correlation analysis between these two variables was computed.
+                                                                                            Table 5 shows a significant negative correlation between ICFLA
+                                        Frequency Percent Cumulative
+                                                           percent                          level and DD during the CI tests. This suggests that the higher
+                                                                                            the students’ ICFLA level, the shorter the DD and the higher the
+Gender          Male                        6             12.2           12.2               cognitive load for students. However, no significant correlation
+                Female                      43            87.8       100.0                  was found between ICFLA levels and DD in the ST tests.
+                Total                       49           100.0                                  Factor structure of the adapted FLCAS measuring ICFLA
+Grade level Undergraduate students          20            40.8           40.8               to explore the factor structure of the 15-item adapted FLCAS,
+                Graduate students           29            59.2       100.0                  principal component analysis with varimax rotation was
+                Total                       49           100.0                              conducted. The selection of the best-rotated solution was based
+                                                                                            on the eigenvalues > 1 and scree test criteria. Four components
+TABLE 2 Descriptive statistics of test scores, SPLC, and interpretation                     had eigenvalues greater than 1 and accounted for 65.305% of the
+classroom foreign language anxiety (ICFLA) scores.
+                                                                                            total variance.
+                        N    Minimum        Maximum              Mean           SD              Table 6 shows the rotated component matrix (sorted by
+                                                                                            factor). Factor 1 was defined by seven items (Q5, Q8, Q9,
+Test score              49      69.25            89.75           80.45          4.68
+                                                                                            Q13, Q6, Q12, and Q1) mainly related to fear of speaking in
+CI test score           49      66.00            88.50           78.76          5.81
+                                                                                            class. This factor was labeled “public speaking fear.” Factor
+ST test score           49      67.50            91.00           81.52          5.32
+                                                                                            2 was defined by three factors (Q2, Q11, and Q10) related
+SPLC                    48      12.00            25.00           19.77          2.78
+                                                                                            mainly to difficulty in understanding the source text. This factor
+ICFLA                   49      20.00            66.00           42.65          7.80
+                                                                                            was labeled “listening comprehension difficulty.” Factor 3 was
+SPLC, self-perceived language competence.                                                   defined by three items (Q3, Q7, and Q15) mainly about fear
+
+
+
+Frontiers in Psychology                                                                05                                                                    frontiersin.org
+Yan and Liang                                                                                                                                        10.3389/fpsyg.2022.952664
+
+
+
+
+TABLE 5 Pearson product-moment correlation between                                           TABLE 7 Pearson product–moment correlation between
+interpretation classroom foreign language anxiety levels and                                 interpretation classroom foreign language anxiety levels and
+dependency distance at a Hong Kong institution (CI test).                                    self-perceived language competence.
+
+Correlation                                                                                                                                                   Anxiety
+
+                                                 ICFLA            DD in CI test                                                                    Pearson                    Sig.
+                                                                                                                                                  correlation              (2-tailed)
+ICFLA                   Pearson correlation          1                      0.30*
+                        Sig. (2-tailed)                                     0.04             Self-perceived overall English ability                 −0.35*                      0.01
+DD in CI test           Pearson correlation        0.30*                     1               Self-perceived English speaking skill                  −0.56**                     0.00
+                        Sig. (2-tailed)            0.04                                      Self-perceived English listening skill                 −0.39**                     0.01
+                                                                                             Self-perceived English reading skill                   −0.082                      0.58
+*Significant at the 0.05 level (2-tailed).
+                                                                                             Self-perceived English writing skill                   −0.20                       0.18
+                                                                                             Self-perceived interpreting skill                      −0.62**                     0.00
+of speaking in front of peers. This factor was labeled “fear of
+                                                                                             *Correlation is significant at the 0.05 level (2-tailed); **Correlation is significant at the
+negative evaluation by peers.” Factor 4 comprised two items (Q4                              0.01 level (2-tailed).
+and Q14) related to nervousness around native speakers and
+was labeled “apprehension about communicating with native                                    interpretation and foreign language (English) learning except
+speakers.”                                                                                   for their self-perceived English reading and writing skills.
+
+
+Interpretation classroom foreign                                                             Discussion
+language anxiety level and
+self-perceived language/interpretation                                                           Numerous studies over more than three decades have
+competence                                                                                   shown that FLA negatively affects students’ language learning.
+                                                                                             However, relatively few studies have explored FLA in an
+     The correlation between self-perceived language                                         interpreter training context, and its effect in interpretation
+competence (five aspects) and FLA in the interpretation                                      classes is still unknown. Some studies (e.g., Chiang, 2009,
+classroom was explored, and a Pearson product-moment                                         2010) have identified negative correlations between FLA
+correlation analysis was conducted on the relationships                                      and interpretation achievements, but the conceptualization
+between the ICFLA Levels and each of the abovementioned                                      and instruments used were not directly related to FLA in
+self-perceived competencies. As displayed in Table 7, significant                            interpretation classes. For example, Chiang (2009, 2010) used
+negative correlations were found between the students’ foreign                               the 33-item FLCAS (Horwitz et al., 1986) to measure students’
+language anxiety levels and their self-perceived competence in                               FLA levels. Many FLCAS items are relevant only for foreign
+
+TABLE 6 Factor analysis of ICFLCAS.
+
+Rotated component matrix
+
+                                                                                                                                                  Component
+
+                                                                                                                          1                   2                   3                    4
+
+Q5. I feel confident when I speak English in interpretation classes.                                                     0.75
+Q8. I feel very self-conscious about speaking English in front of other students.                                        0.72
+Q9. I get nervous and confused when speaking English in my interpretation class.                                         0.68
+Q13. I am afraid that the other students will laugh at me when I speak English.                                          0.64
+Q6. I am afraid that my interpretation teacher is ready to correct every mistake I make in English.                      0.57
+Q12. I feel overwhelmed by the large vocabulary you have to learn to speak English.                                      0.55
+Q1. I never feel quite sure of myself when speaking English in my interpretation class.                                  0.55
+Q2. It frightens me when I don’t understand the source text in English.                                                                     0.74
+Q11. I feel overwhelmed by the number of rules you have to learn to speak English.                                                          0.69
+Q10. I get nervous when I don’t understand every word in the English source text.                                                           0.68
+Q3. I keep thinking that the other students in the interpretation class are better at language than I am.                                                       0.83
+Q7. I always feel that the other students speak English better than I do.                                                                                       0.76
+Q15. I feel embarrassed to open my mouth because I think I have poor pronunciation and intonation.                                                              0.57
+Q4. I would not be nervous speaking English with native speakers.                                                                                                                   0.87
+Q14. I would probably feel comfortable around native speakers of English.                                                                                                           0.55
+
+
+
+
+Frontiers in Psychology                                                                06                                                                              frontiersin.org
+Yan and Liang                                                                                                       10.3389/fpsyg.2022.952664
+
+
+
+
+language classes and not for interpretation classes. For example,          communicating with native speakers.” During interpretation
+item 26 in the FLCAS includes the statement: “I feel more tense            classes, students are required to listen to (as source text) and
+and nervous in my English class than in my other classes.”                 speak (translate orally as target text or answer the instructor’s
+In the present study, the undergraduate and graduate student               questions) in a foreign language that they are still learning.
+participants no longer had English classes in their curriculum.            This explains the identification of the first two factors, which
+Therefore, if comparable items had been used, the participants             are related to speaking and listening. In addition, during CI
+would have had to recall situations from secondary school when             training, students are likely to be required to speak in front
+they last took English classes. If the “English class” is changed          of others, while simultaneous interpretation is conducted in
+to “interpretation class,” this item would not have directly               booths. Therefore, the first factor is intuitively related to CI. The
+addressed their FLA experiences during interpreting classes,               third factor, “fear of negative evaluation from peers,” is easily
+because students may feel tense or nervous for other reasons in            understood because students are frequently required to perform
+interpretation classes, for example, their poor translation skills.        in front of their peers, whose language and interpreting skills
+In contrast, the 15-item ICFLA asks students questions that                vary greatly. The fourth factor, which relates to communicating
+are directly related to their FLA experience in interpretation             with native speakers, is also explicable because interpretation
+classes, which enabled this study to identify the degrees and              activities usually serve native foreign language speakers’ needs.
+impact of FLA during interpretation training. Indeed, the                  However, students often report that the natural speech of native
+appropriate design and use of an instrument to measure FLA in              foreign language speakers is difficult to follow because of their
+interpretation classes are important in foreign language classes,          fast speed, wide-ranging vocabulary, and complex grammatical
+a setting in which the FLCAS has contributed greatly to the                structures. The four factors underpinning ICFLA are related
+understanding of the roles of FLA.                                         to, but different from the three components of FLA, which are
+     As expected, a clear-cut negative correlation was identified          communication apprehension, test anxiety, and fear of negative
+between FLA and interpretation learning when the appropriate               evaluation in the foreign language classroom (Horwitz et al.,
+instrument was used. In the two classes examined in this study,            1986), indicating unique features of their respective learning
+two types of skill were tested: CI and ST. In CI, the students             context.
+listened to the source text and then interpreted it. In ST, the                 Students’ self-perceptions of their learning achievements
+students read the source text. The ICFLA scores correlated with            have been found to be highly reliable, which is helpful when
+the CI scores but not with the ST scores. This implies that the            estimating their real level of achievement (Cheng, 2002; Yan
+students felt more anxious during CI and found the task more               and Horwitz, 2008; Yan et al., 2010; Yan and Wang, 2012).
+difficult when listening to the source text than when reading it.          Using the ICFLAS, the students’ FLA levels were found to
+     Interestingly, the correlation between ICFLA and DD in                be significantly negatively correlated with their self-perceived
+the CI test also echoes the above findings. That is, language              overall English ability and listening and speaking skills, but
+anxiety was correlated with CI but not with ST. This finding               not with their self-perceived reading and writing skills. These
+may imply that CI is cognitively more demanding than ST. Liang             results are reasonable because interpreting activities involve only
+et al. (2017) also found that different types of interpretation            listening and speaking. In addition, the higher the students’
+yielded different DDs; specifically, CI entailed the smallest DD           FLA levels, the lower their perceived listening and speaking
+and imposed heavier cognitive demands than simultaneous                    skills. FLA had a greater effect on the students’ self-perceived
+interpretation. This finding has been corroborated by a                    speaking skills than on any other measured item, as shown by
+series of interpreting studies from multiple different linguistic          this relationship having the largest correlation coefficient. FLA
+perspectives, such as lexical simplification, lexical category             was also significantly negatively correlated with the students’
+distribution, language sequences, and syntactic networks (Liang            self-perceived interpretation skills, with a correlation coefficient
+et al., 2019; Lv and Liang, 2019; Jia and Liang, 2020; Lin et al.,         of −0.615; this was much larger than the correlation coefficient
+2021).”                                                                    between FLA and the students’ real interpretation achievement
+     Compared with CI, ST is considered to be closer in                    (−0.293). Therefore, it is likely that FLA affected the students’
+nature to simultaneous interpreting, and it is often used as               self-perceptions and real performance in turn.
+a preparatory exercise for simultaneous interpreting practices.
+In this sense, this study’s results confirmed the finding of
+Liang et al. (2017) that CI is cognitively more demanding than             Conclusion
+simultaneous interpreting. This study is the first to examine the
+relationship between FLA and DD in classroom learning. More                    Adapting the FLCAS and using it to measure specifically
+investigations along this line could yield further insights into           FLA in interpretation classrooms, this study found clear-
+how FLA affects students’ language and interpretation learning.            cut negative correlations between FLA and students’ CI
+     Four factors were identified underpinning ICFLA: “fear                achievements, self-perceived interpretation ability, and speaking
+of public speaking,” “difficulty in listening comprehension,”              and listening skills. These findings indicated the negative effects
+“fear of negative evaluation by peers,” and “apprehension about            of FLA in interpretation classes. More importantly, this study
+
+
+
+Frontiers in Psychology                                               07                                                          frontiersin.org
+Yan and Liang                                                                                                                                10.3389/fpsyg.2022.952664
+
+
+
+
+revealed a negative relationship between FLA and DD in                                     University of Hong Kong. The patients/participants provided
+CI, which showed that the more anxious the students were,                                  their written informed consent to participate in this study.
+the heavier their cognitive burden during CI. However, in
+contrast to CI, ST was not significantly affected by FLA and
+the students were less cognitively burdened by ST activities.                              Author contributions
+Four factors were found to underlie the construct of ICFLA:
+“fear of public speaking,” “difficulty in listening comprehension,”                            JXY conceived and designed the research, collected the
+“fear of negative evaluation by peers,” and “apprehension about                            data, analyzed the data except for the part related to
+communicating with native speakers.” These findings provide                                dependency distance, and wrote the manuscript. JL performed
+useful insights for researchers and educators to understand the                            the data analysis concerning dependency distance. Both authors
+nature of FLA in different settings and facilitate appropriate                             contributed to the article and approved the submitted version.
+methods for reducing its effect.
+    The findings have important implications for classroom
+teaching. In interpretation classes, there are different types
+of anxiety. The findings of this study may help teachers                                   Funding
+differentiate FLA from other types of anxiety. Arrangements can
+be made to facilitate students coping with FLA. For example,                                  This work was partly supported by the City University
+teachers may discuss with the students the different speaking                              of Hong Kong research projects (Grant Nos. 7004739 and
+styles of native and non-native speakers; let students talk with                           6000744) and the Hong Kong UGC Teaching-and-Learning
+their peers before inviting an individual student to answer the                            Project (Grant No. 6390212).
+teacher’s questions or demonstrate interpretation in class; adjust
+the speaking speed of the speakers so that the students can
+gradually improve their listening comprehension in a foreign                               Acknowledgments
+language; help students conduct guided peer evaluation.
+    Although the present study has revealed some interesting                                   We would like to thank the student assistants at the City
+and important findings in FLA and interpretation learning,                                 University of Hong Kong and Zhejiang University for their help
+several limitations can be found. First, the problem is the small                          in processing the data. Special thanks go to Liu Meilong, Ma
+sample size, which resulted from the small interpretation classes.                         Jinchen, Wang Shuting, Hu Zhinan, and Lv Qianxi for their
+A larger sample size may reveal more interesting and convincing                            assistance in the research.
+findings. Second, some important relationships have been
+established between several variables. More investigations on
+various factors associated with the relationship are needed in the                         Conflict of interest
+future. In addition, qualitative investigations like focus groups
+or individual interviews can be conducted to find out more                                     The authors declare that the research was conducted in the
+about students’ FLA and cognitive load in interpretation classes.
+                                                                                           absence of any commercial or financial relationships that could
+                                                                                           be construed as a potential conflict of interest.
+
+Data availability statement
+   The raw data supporting the conclusions of this article will                            Publisher’s note
+be made available by the authors, without undue reservation.
+                                                                                               All claims expressed in this article are solely those of the
+                                                                                           authors and do not necessarily represent those of their affiliated
+Ethics statement                                                                           organizations, or those of the publisher, the editors and the
+                                                                                           reviewers. Any product that may be evaluated in this article, or
+   The studies involving human participants were reviewed                                  claim that may be made by its manufacturer, is not guaranteed
+and approved by Human Subjects Ethics Sub-Committee, City                                  or endorsed by the publisher.
+
+
+
+References
+  Abdurahman, N. H., and Rizqi, M. A. (2020). Indonesian students’ strategies to              Ahmadi, M., and Izadpanah, S. (2019). The study of relationship between
+cope with foreign language anxiety. TEFLIN J. 31, 1–18. doi: 10.15639/eflinjournal.        learning autonomy, language anxiety, and thinking style: The case of Iranian
+v31i1/1-18                                                                                 university students. Int. J. Res. English Educ. 4, 73–88. doi: 10.29252/ijree.4.2.73
+
+
+
+
+Frontiers in Psychology                                                               08                                                                     frontiersin.org
+Yan and Liang                                                                                                                                    10.3389/fpsyg.2022.952664
+
+
+
+
+  Aida, Y. (1994). Examination of Horwitz, Horwitz, and Cope’s construct of                  S. Sosnovsky, R. Luckin, and V. Dimitrova (Cham: Springer), 202–207. doi: 10.
+foreign language anxiety: The case of students of Japanese. Mod. Lang. J. 78,                1007/978-3-030-78270-2_36
+155–168. doi: 10.1111/j.1540-4781.1994.tb02026.x
+                                                                                               Jia, H., and Liang, J. (2020). Lexical category bias across interpreting
+  Alamer, A., and Almulhim, F. (2021). The interrelation between language                    types: Implications for synergy between cognitive constraints and language
+anxiety and self-determined motivation: A mixed methods approach. Front. Educ.               representations. Lingua 239:102809. doi: 10.1016/j.lingua.2020.102809
+6:618655. doi: 10.3389/feduc.2021.618655
+                                                                                               Jiang, X., and Jiang, Y. (2020). Effect of dependency distance of source text on
+  Argaman, O., and Abu-Rabia, S. (2002). The influence of language anxiety on                disfluencies in interpreting. Lingua 243:102873. doi: 10.1016/j.lingua.2020.102873
+English reading and writing tasks among native Hebrew speakers. Lang. Cult.
+Curric. 15, 143–160. doi: 10.1080/07908310208666640                                             Kalsoom, A., Soomro, N. H., and Pathan, Z. H. (2020). How social support and
+                                                                                             foreign language anxiety impact willingness to communicate in English in an EFL
+  Aslan, E., and Thompson, A. S. (2021). The interplay between learner beliefs and           classroom. Int. J. English Linguist. 10, 80–91. doi: 10.5539/ijel.v10n2p80
+foreign language anxiety: Insights from the Turkish EFL context. Lang. Learn. 49,
+189–202. doi: 10.1080/09571736.2018.1540649                                                     Kim, J.-H. (2000). Foreign language listening anxiety: A study of Korean students
+                                                                                             learning English. Ph.D. thesis. Austin, TX: University of Texas at Austin.
+  Bailey, P., Daley, C. E., and Onwuegbuzie, A. J. (1999). Foreign language anxiety
+and learning style. Foreign Lang. Ann. 32, 63–76. doi: 10.1111/j.1944-9720.1999.               Kitano, K. (2001). Anxiety in the college Japanese language classroom. Mod.
+tb02376.x                                                                                    Lang. J. 85, 549–566. doi: 10.1111/0026-7902.00125
+
+   Bensalem, E., and Thompson, A. S. (2022). Multilingual effects on EFL learning:             Kondo, D. S., and Yang, Y. L. (2004). Strategies for coping with language anxiety:
+A comparison of foreign language anxiety and self-confidence experienced by                  The case of students of English in Japan. ELT J. 58, 258–265. doi: 10.1093/elt/58.
+bilingual and multilingual tertiary students. Int. J. Biling. Educ. Biling. 25, 2653–        3.258
+2667. doi: 10.1080/13670050.2021.1943306                                                       Krashen, S. D. (1987). Principles and practice in second language acquisition.
+  Cheng, Y. (2002). Factors associated with foreign language writing anxiety.                Englewood Cliffs, NJ: Prentice-Hall International.
+Foreign Lang. Ann. 35, 647–656. doi: 10.1111/j.1944-9720.2002.tb01903.x                        Liang, J., Fang, Y., Lv, Q., and Liu, H. (2017). Dependency distance differences
+  Cheng, Y.-S., Horwitz, E. K., and Schallert, D. L. (1999). Language anxiety:               across interpreting types: Implications for cognitive demand. Front. Psychol.
+Differentiating writing and speaking components. Lang. Learn. 49, 417–446. doi:              8:2132. doi: 10.3389/fpsyg.2017.02132
+10.1111/0023-8333.00095                                                                        Liang, J., Lv, Q., and Liu, Y. (2019). Quantifying interpreting types: Language
+   Chiang, Y.-N. (2006). Connecting two anxiety constructs: An interdisciplinary             sequence mirrors cognitive load minimization in interpreting tasks. Front. Psychol.
+study of foreign language anxiety and interpretation anxiety. Ph.D. thesis. Austin,          10:285. doi: 10.3389/fpsyg.2019.00285
+TX: The University of Texas at Austin.                                                         Lin, Y., Xu, D., and Liang, J. (2021). Differentiating interpreting types:
+  Chiang, Y.-N. (2009). Foreign language anxiety in Taiwanese student                        Connecting complex networks to cognitive complexity. Front. Psychol.12:590399.
+interpreters. Meta 54, 605–621. doi: 10.7202/038318ar                                        doi: 10.3389/fpsyg.2021.590399
+
+   Chiang, Y.-N. (2010). Foreign language anxiety and student interpreters’                    Liu, H. (2008). Dependency distance as a metric of language comprehension
+learning outcomes: Implications for the theory and measurement of interpretation             difficulty. J. Cogn. Sci. 9, 159–191. doi: 10.17791/jcs.2008.9.2.159
+learning anxiety. Meta 55, 589–601. doi: 10.7202/045079ar                                      Liu, H., Hudson, R., and Feng, Z. (2009). Using a Chinese treebank to measure
+   Demir, A. N., and Zaimoğlu, S. (2021). The relationship between foreign                  dependency distance. Corpus Linguist. Linguist. Theory 5, 161–175. doi: 10.1515/
+language anxiety and decision-making strategies among university students.                   CLLT.2009.007
+J. Lang. Linguist. Stud. 17, 18–32. doi: 10.17263/jlls.903294                                  Liu, H., Xu, C., and Liang, J. (2017). Dependency distance: A new perspective on
+   Dewaele, J.-M. (2017). “Psychological dimensions and foreign language anxiety,”           syntactic patterns in natural languages. Phys. Life Rev. 21, 171–193. doi: 10.1016/j.
+in The routledge handbook of instructed second language acquisition, eds S. Loewen           plrev.2017.03.002
+and M. Sato (London: Routledge), 433–450. doi: 10.4324/9781315676968-24                        Liu, M. (2006). Anxiety in EFL classrooms: Causes and consequences. TESL Rep.
+  Duvernay, N. (2009). Motivation and anxiety in the Korean EFL classroom.                   39, 13–32.
+KLing 3, 1–20.                                                                                 Liu, M., and Jackson, J. (2008). An exploration of Chinese EFL learners’
+  Eginli, I., and Solhi, M. (2020). Perceived social self-efficacy and foreign               unwillingness to communicate and foreign language anxiety. Mod. Lang. J. 92,
+language anxiety among undergraduate English teacher candidates: The case of                 71–86. doi: 10.1111/j.1540-4781.2008.00687.x
+Turkey. Novitas R. 14, 13–24.                                                                  Liu, M., and Li, X. (2019). Changes in and effects of anxiety on English test
+  Elkhafaifi, H. (2005). Listening comprehension and anxiety in the Arabic                   performance in Chinese postgraduate EFL classrooms. Educ. Res. Int. 2019, 1–11.
+language classroom. Mod. Lang. J. 89, 206–220. doi: 10.1111/j.1540-4781.2005.                doi: 10.1155/2019/7213925
+00275.x                                                                                        Lv, Q., and Liang, J. (2019). Is consecutive interpreting easier than simultaneous
+   Eysenck, M. W. (1979). Anxiety, learning and memory: A reconceptualization.               interpreting? A corpus-based study of lexical simplification in interpretation.
+J. Res. Pers. 13, 363–385. doi: 10.1016/0092-6566(79)90001-1                                 Perspectives 27, 91–106. doi: 10.1080/0907676X.2018.1498531
+  Fallah, N. (2017). Mindfulness, coping self-efficacy and foreign language                    MacIntyre, P. D. (1995). How does anxiety affect second language learning? A
+anxiety: A mediation analysis. Educ. Psychol. 37, 745–756. doi: 10.1080/01443410.            reply to Sparks and Ganschow. Mod. Lang. J. 79, 90–99. doi: 10.1111/j.1540-4781.
+2016.1149549                                                                                 1995.tb05418.x
+  Frantzen, D., and Magnan, S. S. (2005). Anxiety and the true beginner-false                  MacIntyre, P. D. (1999). “Language anxiety: A review of the research for
+beginner dynamic in beginning French and Spanish classes. Foreign Lang. Ann.                 language teachers,” in Affect in Foreign language and second language learning:
+38, 171–190. doi: 10.1111/j.1944-9720.2005.tb02483.x                                         A practical guide to creating a low-anxiety classroom atmosphere, ed. D. J. Young
+                                                                                             (Boston, MA: McGraw-Hill College), 24–45.
+  Futrell, R., Mahowald, K., and Gibson, E. (2015). Large-scale evidence of
+dependency length minimization in 37 languages. Proc. Natl. Acad. Sci. U.S.A. 112,             MacIntyre, P. D., and Gardner, R. C. (1991). Language anxiety: Its relationship
+10336–10341. doi: 10.1073/pnas.1502134112                                                    to other anxieties and to processing in native and second languages. Lang. Learn.
+                                                                                             41, 513–534. doi: 10.1111/j.1467-1770.1991.tb00691.x
+  Gile, D. (2009). Basic concepts and models for interpreter and translator training:
+Revised edition. Amsterdam: John Benjamins. doi: 10.1075/btl.8                                 MacIntyre, P. D., and Gardner, R. C. (1994). The subtle effects of language
+   Heringer, H. J., Wimmer, R., and Strecker, B. (1980). Syntax: Fragen, lösungen,           anxiety on cognitive processing in the second language. Lang. Learn. 44, 283–305.
+alternativen. München: Wilhelm Fink Verlag.                                                  doi: 10.1111/j.1467-1770.1994.tb01103.x
+
+  Horwitz, E. K. (2010). Foreign and second language anxiety. Res. Timeline 43,                Matsuda, S., and Gobel, P. (2004). Anxiety and predictors of performance in the
+154–167. doi: 10.1017/S026144480999036X                                                      foreign language classroom. System 32, 21–36. doi: 10.1016/j.system.2003.08.002
+  Horwitz, E. K., Horwitz, M. B., and Cope, J. (1986). Foreign language classroom              Mills, N., Pajares, F., and Herron, C. (2006). A reevaluation of the role of anxiety:
+anxiety. Mod. Lang. J. 70, 125–132. doi: 10.1111/j.1540-4781.1986.tb05256.x                  Self-efficacy, anxiety, and their relation to reading and listening proficiency.
+                                                                                             Foreign Lang. Ann. 39, 276–295. doi: 10.1111/j.1944-9720.2006.tb02266.x
+  Hudson, R. (1995). Measuring syntactic difficulty. Draft of manuscript. London:
+London University College.                                                                     Oh, J. (1992). The effects of L2 reading assessment methods of anxiety level.
+                                                                                             TESOL Q. 26, 172–176. doi: 10.2307/3587386
+  Ismail, D., and Hastings, P. (2021). “Way to go! Effects of motivational support
+and agents on reducing foreign language anxiety,” in Artificial intelligence in                Oteir, I. N., and Al-Otaibi, A. N. (2019). Foreign language anxiety: A systematic
+education. AIED 2021. Lecture notes in computer science, eds I. Roll, D. McNamara,           review. Arab World English J. 10, 309–317. doi: 10.24093/awej/vol10no3.21
+
+
+
+
+Frontiers in Psychology                                                                 09                                                                        frontiersin.org
+Yan and Liang                                                                                                                                   10.3389/fpsyg.2022.952664
+
+
+
+
+  Pan, J., and Yan, J. X. (2012). Learner variables and problems perceived by                  Wang, Y., and Liu, H. (2017). The effects of genre on dependency distance
+students: An investigation of a college interpreting program in China. Perspectives          and dependency direction. Lang. Sci. 59, 135–147. doi: 10.1016/j.langsci.2016.0
+20, 199–218. doi: 10.1080/0907676X.2011.590594                                               9.006
+  Phillips, E. M. (1992). The effects of language anxiety on students’ oral test                Wang, Y., and Liu, H. (2019). The effects of source languages on syntactic
+performance and attitudes. Mod. Lang. J.76, 14–25. doi: 10.1111/j.1540-4781.1992.            structures of target languages in the simultaneous interpretation: A quantitative
+tb02573.x                                                                                    investigation based on dependency syntactic treebanks. Glottometrics 45,
+                                                                                             89–113.
+  Rastegar, M., and Karami, M. (2015). On the relationship between foreign
+language classroom anxiety, willingness to communicate and scholastic success                  Wei, L. W., Chang, C. C., and Zhang, H. Y. (2020). “Self-investigation into
+among Iranian EFL learners. Theory Pract. Lang. Stud. 5, 2387–2394. doi: 10.                 foreign language anxiety in Chinese-English bilingual oral interpretation class,”
+17507/tpls.0511.25                                                                           in Proceedings of the 2nd China-ASEAN international conference 2020 & the 2nd
+                                                                                             international conference on tourism, business, & social sciences 2020: Insight to
+  Rubio-Alcalá, F. (2017). “The links between self-esteem and language anxiety               China and ASEAN’s wellness, tourism, & innovation (Bangkok: Dhurakij Pundit
+and implications for the classroom,” in New insights into language anxiety, eds C.           University), 546–557.
+Gkonou, M. Daubney, and J. M. Dewaele (Bristol: Multilingual Matters), 198–216.
+doi: 10.21832/9781783097722-012                                                                Yagi, S. M. (2000). Language labs and translation booths: Simultaneous
+                                                                                             interpretation as a learner task. Lang. Cult. Curric. 13, 154–173. doi: 10.1080/
+   Šafranj, J. (2018). Effects of gender and interaction of gender and personality           07908310008666596
+traits on foreign language anxiety. J. Plus Educ. 2, 67–82.
+                                                                                               Yan, J. X., and Detaramani, C. (2008). A comparison of language anxiety in
+  Šafranj, J., and Zivlak, J. (2019). Effects of big five personality traits and fear        English and Mandarin learning in Hong Kong. English Teach. Learn. 32, 45–85.
+of negative evaluation on foreign language anxiety. Croat. J. Educ. 21, 275–306.
+doi: 10.15516/cje.v21i1.2942                                                                   Yan, J. X., and Horwitz, E. K. (2008). Learners’ perceptions of how anxiety
+                                                                                             interacts with personal and instructional factors to influence their achievement in
+   Saito, K., Dewaele, J. M., Abe, M., and In’nami, Y. (2018). Motivation, emotion,          English: A qualitative analysis of EFL learners in China. Lang. Learn. 58, 151–183.
+learning experience, and second language comprehensibility development in                    doi: 10.1111/j.1467-9922.2007.00437.x
+classroom settings: A cross-sectional and longitudinal study. Lang. Learn. 68,
+                                                                                               Yan, J. X., Pan, J., and Wang, H. (2010). Learner factors, self-perceived language
+709–743. doi: 10.1111/lang.12297
+                                                                                             ability and interpreting learning. Interpret. Transl. Train. 4, 173–196. doi: 10.1080/
+  Saito, Y., Horwitz, E. K., and Garza, T. J. (1999). Foreign language reading               13556509.2010.10798803
+anxiety. Mod. Lang. J. 83, 202–218. doi: 10.1111/0026-7902.00016                                Yan, J. X., and Wang, H. (2012). Second language writing anxiety and
+   Saito, Y., and Samimy, K. K. (1996). Foreign language anxiety and language                translation. Interpret. Transl. Train. 6, 171–194. doi: 10.1080/13556509.2012.
+performance: A study of learner anxiety in beginning, intermediate, and advanced-            10798835
+level college students of Japanese. Foreign Lang. Ann. 29, 239–251. doi: 10.1111/j.           Yan, J. X., and Wang, P. (2001). The impact of language anxiety on students’
+1944-9720.1996.tb02330.x                                                                     Mandarin learning in Hong Kong. Lang. Teach. Res. 6, 1–7.
+  Sellers, V. D. (2000). Anxiety and reading comprehension in Spanish as a foreign              Yan, J. X., Pan, J., and Wang, H. (2018). Research on translator and interpreter
+language. Foreign Lang. Ann. 33, 512–521. doi: 10.1111/j.1944-9720.2000.tb01                 training: A collective volume of bibliometric reviews and empirical studies on
+995.x                                                                                        learners. Singapore: Springer. doi: 10.1007/978-981-10-6958-1
+  Shao, K. Q., Yu, W. H., and Ji, Z. M. (2013). An exploration of Chinese EFL                  Young, D. J. (1991). Creating a low-anxiety classroom environment: What does
+students’ emotional intelligence and foreign language anxiety. Mod. Lang. J. 97,             language anxiety research suggest? Mod. Lang. J. 75, 426–439. doi: 10.1111/j.1540-
+917–929. doi: 10.1111/j.1540-4781.2013.12042.x                                               4781.1991.tb05378.x
+  Teimouri, Y., Goetze, J., and Plonsky, L. (2019). Second language anxiety and                Zannirato, A. (2008). “Teaching interpreting and interpreting teaching: A
+achievement: A meta-analysis. Stud. Second Lang. Acquis. 41, 363–387. doi: 10.               conference interpreter’s overview of second language acquisition,” in Translator
+1017/S0272263118000311                                                                       and interpreter training, ed. J. Kearn (London: Continuum), 19–38.
+  Wang, C., Teng, M. F., and Liu, S. (2022). Psychosocial profiles of university               Zhou, L., Xi, Y., and Lochtman, K. (2020). The relationship between second
+students’ emotional adjustment, perceived social support, self-efficacy belief, and          language competence and willingness to communicate: The moderating effect
+foreign language anxiety during COVID-19. Educ. Dev. Psychol. 1–12. doi: 10.                 of foreign language anxiety. J. Multiling. Multicult. Dev. 1–15. doi: 10.1080/
+1080/20590776.2021.2012085 [Epub ahead of print].                                            01434632.2020.1801697 [Epub ahead of print].
+  Wang, L., and Liu, H. (2013). Syntactic variations in Chinese-English code-                  Zipf, G. K. (1949). Human behavior and the principle of least effort: An
+switching. Lingua 123, 58–73. doi: 10.1016/j.lingua.2012.10.003                              introduction to human ecology. New York, NY: Hafner
+
+
+
+
+Frontiers in Psychology                                                                 10                                                                       frontiersin.org
+

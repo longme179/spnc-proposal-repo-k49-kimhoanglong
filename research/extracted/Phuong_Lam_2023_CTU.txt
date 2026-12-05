@@ -1,0 +1,994 @@
+Can Tho University Journal of Science                                                        Vol. 15, No. 1 (2023): 8-21
+
+
+
+
+                                                                                   DOI: 10.22144/ctu.jen.2023.002
+
+Students’ perceptions of using note-taking in consecutive interpreting assignments
+Phuong Hoang Yen, Lam Thi Cam Tu and Le Thanh Thao*
+School of Foreign Languages, Can Tho University, Viet Nam
+*Correspondence: Le Thanh Thao (email: thaole@ctu.edu.vn)
+Article info.                           ABSTRACT
+
+Received 23 Oct 2022                    Note-taking is critical in helping interpreters memorize detailed
+Revised 28 Oct 2022                     information both quickly and accurately. Therefore, the present study was
+Accepted 29 Oct 2022                    conducted as a questionnaire survey at a university in the Mekong Delta
+                                        of Vietnam to investigate how students, specifically student interpreters,
+                                        perceive note-taking in consecutive interpreting assignments. In detail, this
+Keywords                                study explores the students’ perceptions of the benefits and the challenges
+                                        of using note-taking in consecutive interpreting assignments. The
+Consecutive interpreting                participants in this study comprised 160 students majoring in English
+assignments, note-taking                Interpretation and Translation. Furthermore, they have taken consecutive
+                                        interpreting courses and experienced taking notes in consecutive
+                                        interpreting tasks. The findings of this study indicated that most students
+                                        had good perceptions about note-taking used in consecutive interpretation
+                                        and perceived its benefits and challenges. Moreover, some pedagogical
+                                        implications for both students and teachers are made. Specifically, the
+                                        study suggests that students should frequently practice it to acquire good
+                                        note-taking skills. Teachers should make effective lecture designs to help
+                                        students improve their note-taking skills and consecutive interpreting
+                                        performance.
+
+1. INTRODUCTION                                                more foreign languages except for their mother
+                                                               tongue were bound to act as interpreters (Qiang,
+Over the past decades, due to the existence of
+                                                               2013; Sofer, 2006). Because of those needs,
+multiple languages and the demand for
+                                                               interpretation has been widely used as a crucial tool
+communication, it is evident that interpretation
+                                                               for communication worldwide and has become an
+plays a vital role in helping people communicate
+                                                               indispensable part of the job market.
+with one another easily. Wilson and Bruce (2016)
+once stated that there is no alternative to help people        Interpretation can be divided into two main kinds
+who do not share the same language communicate                 based on the circumstances where the interpreting
+with each other except through interpretation.                 process occurs: simultaneous interpreting and
+                                                               consecutive interpreting (Nolan, 2005). These two
+The concept of interpretation has appeared for a
+                                                               types of interpreting differ in how the interpreter
+long time. However, there is no evidence of when
+                                                               conveys messages. Expressly, in consecutive
+exactly the use of interpretation started (Biamah,
+                                                               interpreting, the message is transmitted between
+2013) besides the fact that in the past, to exchange
+                                                               chunks of the speech to be interpreted. In contrast,
+goods, negotiate or threaten each other, neighboring
+                                                               in simultaneous interpreting, the message is
+tribes and countries had to communicate with each
+                                                               interpreted simultaneously when the original speech
+other. Therefore, those who were good at one or
+                                                               is made. However, consecutive interpretation has
+
+                                                           8
+Can Tho University Journal of Science                                                      Vol. 15, No. 1 (2023): 8-21
+
+
+been widely used for a long time because it can be            interprets right after the speaker has finished one or
+performed anywhere and in any situation without               more ideas in the source language (SL) (Russell,
+the support of electronic devices such as booths,             2005). Furthermore, CI also means that the
+microphones, and headphones like the other kind of            consecutive interpreters (hereafter CIs) listen to
+interpreting.                                                 what the speaker says and then reproduces the same
+                                                              message in another language only after a pause from
+Due to the importance of consecutive interpreting
+                                                              the speaker (Russell & Takeda, 2015). According to
+and its popularity, more and more students wish to
+                                                              Obler (2012), CI is one of the most complicated
+take interpreter training courses at the university
+                                                              language processing tasks. In particular, Dong et al.
+level in Vietnam. Every year, a considerable number
+                                                              (2018) used to claim that in the interpreting process,
+of students choose to study English Interpretation
+                                                              the CIs are required to listen to a stretch of a
+and Translation (EI&T) major at many well-known
+                                                              message or idea that the speaker wants to express in
+universities in order to become professional
+                                                              the SL and then try to recall the message or view as
+interpreters and translators. However, since
+                                                              precisely as possible in another language. These
+consecutive interpreting is complex, most student
+                                                              perspectives suggest that CI is a sophisticated
+interpreters will likely encounter many challenges
+                                                              language processing task that only occurs when the
+during their training. For example, one of the most
+                                                              speaker has completed a few connected sentences or
+common problems interpreters face is dealing with
+                                                              a reasonably long paragraph. It is a challenging but
+their memory capacity, particularly their short-term
+                                                              interesting activity from both cognitive and
+memory. In interpreting, they usually have trouble
+                                                              linguistic points of views.
+memorizing detailed information such as numbers,
+time, and locations. Therefore, to deal with this             CI is wildly used in various settings because the CIs
+issue, many memory-supporting techniques have                 can perform their job everywhere without well-
+been applied. Of the memory assistant strategies,             equipped booths or complicated wiring systems
+note-taking is commonly used and widely                       vital to the other kind of interpreting (Lu, 2013).
+considered influential in memorizing information              Moreover, according to Russell and Takeda (2015),
+during consecutive interpretation (Sheng, 2017).              CI is suitable for face-to-face dialogues and
+Note-taking can be regarded as writing down some              international meetings where the number of
+keywords, main ideas, abbreviations, and symbols              participants is relatively small. For example, CI is
+that depend on the note-taker’s style while listening         usually utilized in global conferences, press
+to the original speech delivered by the speaker.              conferences, academic seminars, after-dinner
+Because of its benefits, several studies in this field        speeches, business meetings, and patient-doctor
+have been conducted lately all over the world                 sessions (Kohn & Albl-Mikasa, 2002). Furthermore,
+(Marani & Tabrizi, 2018; Chen, 2016).                         CI may take place in settings where sensitive issues
+                                                              are discussed, such as diplomatic or political
+Although student interpreters find it beneficial to
+                                                              meetings, legal proceedings, courtrooms, and a
+their memory, it is inevitable for them to face some
+                                                              variety of other face-to-face settings (Russell &
+challenges in the note-taking process. As a result, it
+                                                              Takeda, 2015).
+is critical to be aware of both the benefits and
+challenges of note-taking in consecutive                      2.2. Note-taking
+interpreting assignments. Student interpreters can
+                                                              Seleskovitch (1968) considered note-taking as a
+take advantage of it and look for practical solutions
+                                                              memory aid that allows practitioners to recall what
+to improve their consecutive interpreting
+                                                              they heard. Besides, notes are made while
+performances. However, there has been little
+                                                              simultaneously listening to the source material, so
+research on this field in the Vietnamese context. As
+                                                              notes are known as their written condensations.
+a result, this study investigates students’ perceptions
+                                                              Note-taking is also a memory-supporting tool
+of using note-taking in consecutive interpreting
+                                                              involving the process of receiving and producing a
+assignments.
+                                                              notation text (Michaela, 2008). Furthermore, note-
+2. LITERATURE REVIEW                                          taking is regarded as a cognitively demanding
+                                                              activity in which pieces of information are
+2.1. Consecutive Interpretation
+                                                              systematically recorded by writing them down.
+Theoretically, consecutive interpreting (hereafter            Peverly and Wolf (2019) also believed that note-
+CI), known as conference interpreting, is considered          taking is a form of writing containing written
+the process of interpreting in which the interpreter          information for others to read. The reasons why
+
+
+                                                          9
+Can Tho University Journal of Science                                                        Vol. 15, No. 1 (2023): 8-21
+
+
+people take notes are varied. Several researchers              1964). Furthermore, due to the complexity and
+noted that the primary function of note-taking is to           difficulty of CI tasks, the CIs must master language
+collect information delivered in multiple                      skills, acquire general knowledge and deal with
+circumstances, such as classrooms, trials,                     unexpected problems which may arise during their
+boardrooms, and interpretations that must be                   task to achieve a reasonable interpretation.
+memorized (Hartley, 1976; Kiewra, 1989).
+                                                               2.4. Stages of CI Process
+According to Thiéry (1981), the ultimate purpose of
+taking notes is to reduce the processing process as            Dam (1996) claimed that there were two stages
+much as possible. Individuals also want to take                during the process of CI. These are reception (where
+notes to enhance memory performance and provide                the CIs listen to the original discourse in the SL) and
+a brief record of information. From all of the                 production (where the CIs convey the discourse in
+perspectives above, note-taking can be defined as a            the target language (TL)). However, Jones (2002)
+memory-supporting technique that refers to writing             divided CI into four phases: listening,
+down essential information needed to be                        comprehending, analyzing and re-expressing.
+remembered, whilst listening to one or several                 However, this current study adapted the framework
+source materials.                                              developed by Vuai (2017), including the three main
+                                                               stages:     comprehension        of   the     meaning,
+Additionally, note-taking is a sophisticated task that
+                                                               deverbalization and re-expression of the meaning.
+includes understanding, selecting necessary
+information, and reproducing it in written form                Comprehension of the meaning: At this phase, the
+(Dijk & Kintsch, 1983). Note-taking is also defined            CIs listen to the original speech and comprehend its
+as selecting and transcribing essential information in         meaning. After that, they must utilize their cognitive
+an individual style of writing to memorize and use             knowledge to decode the speech. Therefore, this
+later. Generally, note-taking can be distinguished             stage plays a critical role in the process of CI. The
+into two main stages: transcription and notes review.          CIs might interpret the wrong message the speaker
+To take good notes, note-takers must have                      is trying to convey if they do not understand the
+reasonable interpretation and transcription skills.            speech. As a result, to do a good job, the CIs must
+They must be good at generating ideas and                      have excellent listening skills and comprehension.
+recording them fast. In reviewing notes, the note-             In a nutshell, comprehension of the meaning is the
+takers must have linguistic skills and background              first, but essential step to help the CIs achieve the
+knowledge to understand what has been written and              accuracy of the interpretation, avoid going off track
+add additional information.                                    and ensure the quality of the interpretation.
+2.3. Classifications of CI                                     Deverbalization: This stage is also known as
+                                                               correspondence which means that at this step, the
+Theoretically, CI is divided into two main types
+                                                               CIs have to separate the meaning of the discourse
+based on the purpose of a given communicative
+                                                               from its language form and then immediately find
+event. These are CI for dialogic face-to-face
+                                                               the corresponding language form in their “mother
+communication between two parties and CI for
+                                                               tongue”. This allows the CIs to keep in their mind
+monologic one-to-many communication with little
+                                                               the meaning that they fully understood in the form
+interaction with the audience. In particular, the first
+                                                               of non-language consciousness and then quickly
+category of CI means that the interpreter typically
+                                                               move to the final stage. According to Seleskovitch
+works with two people who do not understand the
+                                                               (1968), deverbalization is regarded as a crucial step
+other’s language. The process of CI takes place
+                                                               in the process of the CI because meanings cannot be
+among these three. Precisely, the interpreter
+                                                               extracted, and the CI task cannot be completed
+conveys what the first person said to the other
+                                                               without this phase.
+person in the listener’s language. Turning to the
+second category of CI, it is often used at                     Re-expression of the meaning: Re-expression or re-
+international conferences or seminars where people             formulation means that the CIs are supposed to find
+come from various parts of the world with different            out the best ways to express or convey the sense of
+cultures and backgrounds. In this case, the                    the original wording and idioms being divorced
+interpreter works not only with the speaker but also           from the SL, which has to be as appropriate as
+with the audience. No matter which kind of CI the              possible to the usage and cultures of the TL.
+CIs have to deal with, they must be linguistically             Therefore, it is an essential phase for the CIs to
+competent and good at switching languages (Nida,               achieve a good interpretation. This stage requires
+
+
+                                                          10
+Can Tho University Journal of Science                                                        Vol. 15, No. 1 (2023): 8-21
+
+
+the CIs to be good at both SL and TL. Furthermore,             interpretation, which leads to a good interpretation
+they need to be creative, quick-witted, and deeply             (Luo & Ma, 2019).
+understand the cultures of both SL and TL to                   Minimizing the CIs’ effort: One of the essential
+achieve great accuracy of interpretation. In a                 benefits of note-taking is reducing the interpreters'
+nutshell, CIs cannot render the original speech in             effort in the production stage (Gillies, 2009).
+another language without this crucial step.                    Without the support of note-taking, the CIs must
+2.5. Benefits of note-taking in CI                             handle many tasks in a short period. Due to dealing
+                                                               with multiple tasks, they can feel overloaded,
+Note-taking is considered a useful tool that allows            stressed, and exhausted quickly. Under high
+the interpreter to recall the original speech (Gillies,        pressure, the CIs may not perform well and face
+2013). Therefore, most CIs prefer to use it as a               mental issues after the interpretation. Therefore, the
+memory technique to support their CI performance.              CIs need to use the note-taking technique because it
+For instance, Jie and Chaolun (2004) once                      helps them minimize their effort during the CI
+emphasized the benefits of note-taking in CI                   process, especially in the production phase. Thanks
+through his own experience. Here are several                   to note-taking, it takes less time for them to recall
+advantages of using note-taking during the process             the original message. Thus, the CIs can have more
+of CI:                                                         time to consider the best way to express the speech
+Reducing memory burden: As stated earlier, note-               in the TL.
+taking is defined as a memory aid; therefore, it is            Avoiding missing important information: The CIs
+believed that the primary use of note-taking is to             must interpret sufficiently, yet only memory is not
+reduce memory burden. Lin (2004) pointed out that              adequate to maintain all of the detailed information
+interpreters can support their short-term memory               (Mahmoodzadeh, 1992). In fact, during the long CI,
+using the note-taking technique. This is because               a vast amount of information can be delivered to be
+taking notes during the process of CI can help the             interpreted. The CIs, therefore, may miss some
+CIs reduce the tremendous amount of information                crucial information if they depend only on their
+needed to be memorized, which in turn allows the               memory capacity (Li, 2010). In order to ensure the
+CIs to reduce the intensity of memory effort. No               adequacy of the interpretation, the CIs can write
+matter how competent and professional the CIs are,             down some main ideas or hard-to-remember
+they cannot deal with lengthy speeches without                 information. Although they can ask the speakers to
+note-taking. This is because note-taking can help              repeat their idea, it is time-consuming, and some
+them avoid being overloaded quickly by minimizing              speakers can get angry at the delay or do not even
+exceptionally detailed information such as numbers,            remember what they just said. In this case, note-
+dates, proper names, ages, and locations which                 taking may be the best way to help the CIs avoid
+needs to be memorized (Mahmoodzadeh, 1992). By                 missing information in their interpretation,
+writing down keywords in the original message, the             supporting them in improving the quality of
+CIs need to review their notes and interpret them              interpretation.
+accurately in the TL. Cutting down information that
+                                                               Enhancing the quality of the CI performance: Hanh
+needs to be remembered helps the CIs perform their
+                                                               (2006) once claimed that note-taking was an
+job over a long period without being tired and
+                                                               effective and beneficial tool for the interpreter
+becoming stressed.
+                                                               working consecutively. In detail, note-taking can
+Ensuring accuracy: To ensure the quality of the                support the improvement of the quality of the CI
+interpretation, the CIs have to ensure that they               performance by helping the CIs become more
+accurately interpret what the speaker says. Several            confident in performing their work. Additionally,
+critical points, such as numbers, proper names, new            note-taking can facilitate the analysis of the original
+terms, dates, and locations, may be delivered by the           speech by enhancing the interpreters’ attention
+speaker during the CI. However, it is pretty tricky            during listening comprehension.
+for the CIs to memorize all of them exactly. As a
+result, to achieve accuracy of the interpretation, the         2.6. Challenges of note-taking in CI
+CIs are supposed to take notes. Note-taking can help           Although note-taking is regarded as a memory-
+the CIs quickly and accurately interpret main points           supporting technique that is useful for the process of
+and detailed information. In other words, it is                CI, there are still several issues that the CIs may
+necessary to take notes during the process of CI               encounter as they take notes during the CI process.
+because it helps to ensure the accuracy of the
+
+
+                                                          11
+Can Tho University Journal of Science                                                        Vol. 15, No. 1 (2023): 8-21
+
+
+Obstructing the interpreter’s listening and                     Difficulty in taking good notes: Sometimes, CIs can
+attention: To interpret something, the CIs first have           be interfered with recalling original information if
+to comprehend the meaning of the original speech                they do not know how to take notes. In other words,
+by intentionally listening to it. However, it is                taking notes based on experiences may not help
+challenging for them to listen to all of the                    them retrieve information precisely. Inappropriate
+information to be interpreted while taking notes,               notes can lead the CIs to get confused about the
+even though they have excellent listening                       message that the speaker wants to convey.
+comprehension skills. When taking notes, the CIs                Therefore, they cannot interpret strictly and
+are required to simultaneously deal with many tasks             faithfully. It is not easy to take good notes unless
+such as listening to the speech, understanding its              they invest time practicing. Consequently, learning
+meaning, picking up key points, writing down some               to take notes and practice them frequently is
+essential words in a short form that is easy to                 necessary.
+retrieve, and then continuing to listen to the
+                                                                3. RESEARCH METHODOLOGY
+subsequent information. Therefore, note-taking can
+divert the CIs’ attention from listening (Gile, 2009).          3.1. Research Design
+Since the CIs often try to write down too many
+                                                                This study used a quantitative design to investigate
+words, they may not hear the rest of the speech.
+Consequently, this leads the CIs to be unable to                students’ perceptions of using note-taking in CI
+accurately analyze and comprehend the original                  assignments. Moreover, this study focused on
+                                                                surveys with closed-ended questions. A survey is a
+speech to convey it in another language.
+                                                                research method used for gathering a particular
+Difficulty in understanding their own notes: One of             group of people by asking closed-ended questions.
+the most common problems that the CIs have to deal              Although closed-ended questions give limited
+with when taking notes in CI is that they do not even           insights, they can be easily collected and analyzed
+understand their notes to accomplish the interpreting           for quantitative data.
+task. For instance, due to the lack of note-taking
+skills and experiences, the CIs cannot decipher what            3.2. Research Instrument
+they wrote in their notes. In this case, note-taking            In order to explore students’ perceptions of using
+can be considered an “evil” (Lu, 2013) that prevents            note-taking in CI assignments, a questionnaire was
+the CIs from recalling information to be interpreted.           developed. In recent years, questionnaires have been
+Therefore, they must practice taking notes regularly            widely considered a comparatively cost-effective
+based on Rozan (1956) seven principles. However,                tool to collect a massive amount of information in a
+it takes much time and effort for the CIs to acquire.           short period (Cresswell, 2012). It can also help
+Furthermore, they should develop their notes                    participants show their honest opinions in a more
+instead of using others’ note-taking systems because            accessible manner. Furthermore, the data analysis
+they can recognize and decipher what they write                 can be consistent and coherent by using
+more efficiently. All in all, the CIs have to find their        questionnaires (Malhotra et al., 2006). Therefore, a
+own solution to this issue because they cannot                  questionnaire with available statements was used in
+perform their job without understanding what they               this study to answer the two research questions.
+need to interpret.
+Being over-dependent on notes: As the CIs depend                Generally, the questionnaire was divided into three
+too much on their notes, they can have trouble                  main parts: A, B, and C. Part A encompassed the
+working in difficult circumstances where they                   introduction of the researchers’ background, the
+cannot take notes. Once the CIs overuse note-taking             introduction and purpose of the study, and the
+in their CI assignments, they may lose their                    definition of note-taking in CI to ensure that all of
+confidence and memory skills which are essential to             the participants had a complete understanding of the
+succeed in the interpreting task. Furthermore, they             study and the questionnaire. Part B included five
+even cannot perform the task without taking notes.              clusters asking for background information about
+However, note-taking is only a means which                      the participants. Part C consisted of 34 closed-ended
+facilitates the CI (Viezzi, 2013). Therefore, to                questions aiming to examine the participants’
+successfully perform CI, the CIs should consider                opinions on the benefits and challenges of using
+note-taking as only a memory aid used to support                note-taking during the process of CI. More
+their assignments.                                              specifically, according to the two main research
+                                                                questions, 34 items were divided into two sections
+                                                                to find answers for each research question. Since
+
+                                                           12
+Can Tho University Journal of Science                                                      Vol. 15, No. 1 (2023): 8-21
+
+
+these two research questions were independently               numbered from 1 to 20. The other one included 14
+designed in the questionnaire, the ordinal number of          items about the participants’ perceptions of the
+items in each research question was separate. In              challenges of using note-taking in CI assignments.
+detail, the first section contained 20 items intending        These 14 items were numbered from 1 to 14 and
+to investigate the respondents’ perceptions of the            divided into four clusters according to the
+benefits of using note-taking in CI assignments.              challenges presented in the literature review. Part C
+These 20 items were separated into five clusters              of the questionnaire is presented in Table 1.
+following the five benefits mentioned earlier and
+Table 1. The questionnaire
+Benefits of using note-taking in CI assignments
+Cluster 1       Reducing memory burden                                                            Item 1-4
+Cluster 2       Ensuring accuracy                                                                 Item 5-7
+Cluster 3       Minimizing the CIs’ effort                                                        Item 8-14
+Cluster 4       Avoiding missing important information                                            Item 15-16
+Cluster 5       Enhancing the quality of the CI performance                                       Item 17-20
+Challenges of using note-taking in CI assignments
+Cluster 1       Obstructing the interpreter’s listening and attention                             Item 1-4
+Cluster 2       Difficulty in understanding their own notes                                       Item 5-7
+Cluster 3       Being over dependent on notes                                                     Item 8-10
+Cluster 4       Difficulty in taking good notes                                                   Item 11-14
+Depending on the 5-point Likert-scale format, the             After piloting the questionnaire and testing for its
+participants freely showed their opinions on each             reliability had been finished, the questionnaire was
+item by choosing one appropriate scale among five             adjusted and ready to be distributed to the 160
+points (namely 1=strongly disagree, 2=disagree,               participants. The questionnaire was then sent to the
+3=neutral, 4=agree, 5=strongly agree) in the matter           participants through Google Forms. The number
+of how strongly they agree or disagree with the               completed questionnaires reached 160 within one
+given items. Besides, the questionnaire was                   week. Consequently, the collected data were
+designed in two parallel languages: English and               reviewed and analyzed.
+Vietnamese, to ensure that all of the students                3.5. Data Analysis
+participating in this research could completely               In this study, the quantitative data gathered from the
+understand each item.                                         questionnaires were statistically analyzed using the
+3.3. Participants                                             program Statistical Package for Social Science
+This research was conducted with the participation            (SPSS) version 22. The responses from 34 items
+of 160 students, including 136 females and 24                 applying the Five-point Likert scale were all
+males. They all major in EI&T at a higher education           converted into numbers (1=strongly disagree,
+institution in the Mekong Delta of Vietnam. Since             2=disagree, 3=neutral, 4=agree, 5=strongly agree).
+all participants have studied CI courses and used to          The other items, including gender, age, major, and
+take notes to support their CI tasks, they were               course, were also recorded into numbers and input
+invited to participate in this study.                         into SPSS to be analyzed. The researchers used
+                                                              SPSS with reliability and descriptive statistics tests
+3.4. Procedures
+                                                              in this research. Frequency distribution and
+After being designed, the questionnaire was piloted           percentage count were also employed to analyze the
+to check its reliability. A group of 30 English-major         results. Ultimately, the study’s findings were shown
+students     voluntarily      participated   in   the         in percentage and arithmetic means.
+questionnaire. Their responses were gathered and
+                                                              4. FINDINGS AND DISCUSSION
+tested for reliability through Cronbach’s alpha (α).
+The data collected from the questionnaire in this             4.1. Students’ perceptions towards the benefits
+study were tested for reliability, and the result                   of using note-taking in CI assignments
+showed that the Cronbach’s alpha was at the level of          Concerning the first research question, “What are
+a reasonable scale (α = .81). Therefore, it could be          students’ perceptions towards the benefits of using
+confirmed that the questionnaire employed in this             note-taking in CI assignments?” the results were
+research was reliable.                                        divided into detailed subdivisions based on the
+                                                              benefits. The overall result is presented in Table 2.
+
+
+                                                         13
+Can Tho University Journal of Science                                                     Vol. 15, No. 1 (2023): 8-21
+
+
+Table 2. Students’ perceptions towards the benefits of using note-taking in CI assignments
+                                                                                   Min      Max       Mean SD
+Reducing memory burden                                                             1.00     5.00        3.81 .90
+Ensuring accuracy                                                                  1.00     5.00        3.94 .88
+Minimizing the CIs’ effort                                                         1.00     5.00        3.55 .57
+Avoiding missing important information                                             1.00     5.00        3.89 .77
+Enhancing the quality of the CI performance                                        1.00     5.00        3.84 .63
+                                                              “Minimizing the CIs’ effort” (M=3.55). “Avoiding
+Table 2 shows that the mean scores of students’
+                                                              missing important information” also gets a very
+perceptions of the five benefits of note-taking in CI
+                                                              high mean score (M=3.89), followed by “Enhancing
+assignments are all relatively high (M>3.40). This
+                                                              the quality of the CI performance” (M=3.84), and
+implies that the participants positively perceived the
+                                                              then “Reducing memory burden” (M=3.81). The
+benefits of note-taking used during the CI process.
+                                                              following tables present a specific analysis of
+Specifically, “Ensuring accuracy” gets the highest
+                                                              students’ perceptions of the benefits of using note-
+mean score (M=3.94), while the lowest goes to
+                                                              taking in CI assignments.
+
+Table 3. The percentage of students’ perceptions towards the memory burden in the CI context
+                                                                                               Percentage
+Items Statements
+                                                                                          Disagree Neutral Agree
+  1   Note-taking increases my short-term memory.                                              6.3   15.6 78.1
+  2   Note-taking helps me relax my mind during the consecutive interpreting process.         25.6   39.4     35
+      Note-taking helps me avoid getting overloaded quickly during the consecutive
+  3                                                                                              4.4      15 80.7
+      interpreting process.
+      Note-taking reduces my pressure because I usually have to memorize too much
+  4                                                                                              7.5      9.4 83.1
+      information.
+                                        Total:                                                10.95    19.85 69.23
+In terms of reducing memory burden, Table 3                   during the CI process. Besides, 78.1% agreed that
+indicates that the percentage of agreement is                 note-taking could increase their short-term memory
+relatively high (69.23%). Specifically, the highest           (Item 1). Unexpectedly, 39.4% of students had no
+percentages of agreement go to Item 4 and Item 3,             idea about Item 2, “Note-taking helps me relax my
+with 83.1% and 80.7%, respectively, because the               mind during the consecutive interpreting process.”
+students believed note-taking could reduce their              To sum up, students can reduce their memory
+pressure and help them avoid overloading quickly              burden by taking advantage of note-taking.
+
+Table 4. The percentage of students’ perceptions towards the interpretation accuracy in the CI context
+                                                                                               Percentage
+Items Statements
+                                                                                          Disagree Neutral Agree
+      Note-taking allows me to accurately memorize detailed information such as dates,
+  5                                                                                             4.4     11.3 84.4
+      numbers, locations, and so on.
+  6   Note-taking helps me to recall the original information accurately.                       6.9     26.9 66.3
+      Note-taking helps me faithfully and accurately convey the speaker’s message in
+  7                                                                                             8.7     23.8 67.5
+      the target language.
+                                         Total:                                                6.67    20.67 72.73
+A large proportion of respondents (72.73%) agreed             message in the target language,” and Item 6, “Note-
+that note-taking could help them ensure accuracy              taking helps me recall the original information
+during the CI process. As can be seen, the majority           accurately,” also receive much agreement, with a
+of students (84.4%) supposed that “Note-taking                percentage of 67.5 and 66.3, respectively.
+allows them to accurately memorize detailed                   Consequently, these percentages prove that the
+information such as dates, numbers, locations, and            students benefited from note-taking to ensure
+so on” (Item 5). Item 7, “Note-taking helps me                accuracy.
+faithfully and accurately convey the speaker’s
+
+
+
+                                                         14
+Can Tho University Journal of Science                                                Vol. 15, No. 1 (2023): 8-21
+
+
+Table 5. The percentage of students’ perceptions towards the CIs’ effort in the CI context
+                                                                                         Percentage
+Items Statements
+                                                                                    Disagree Neutral Agree
+       Note-taking minimizes my effort of memory during the consecutive
+  8                                                                                         35    23.1 41.9
+       interpreting process.
+       Note-taking supports me to work over a long time without putting much
+   9                                                                                       33.2   31.9    35
+       effort.
+       Note-taking helps me handle a lot of tasks during the process of consecutive
+  10                                                                                       35.6   23.1 41.2
+       interpreting without putting much effort.
+       Note-taking reduces a huge amount of information that needs to be
+  11                                                                                       21.3   18.8    60
+       remembered.
+       Note-taking allows me to easily memorize detailed information such as
+  12                                                                                        3.1    8.8 88.2
+       dates, numbers, locations, and so on.
+  13 Note-taking helps me to recall the original information easily and quickly.            4.4   13.8 81.9
+  14 Note-taking helps me save time from recalling information.                             5.6   16.3 78.1
+                                        Total:                                          19.74     19.4 60.9
+                                                          process,” and Item 10, “Note-taking helps me
+In regards to minimizing the CIs’ effort, the
+                                                          handle a lot of tasks during the process of
+percentage of agreement was much higher than that
+                                                          consecutive interpreting without putting much
+of disagreement, 60.9% and 19.74%, respectively.
+                                                          effort,” have similar percentages, with 41.9% and
+In particular, students who agreed that note-taking
+                                                          41.2% respectively. The percentages of students
+supports them to quickly memorizing detailed
+                                                          among Item 11 “Note-taking reduces a huge amount
+information such as dates, numbers, locations, and
+                                                          of information that needs to be remembered,” Item
+so on (Item 12) account for 88.2% of the total. In
+                                                          13 “Note-taking helps me to recall the original
+contrast, only 35% of respondents found that note-
+                                                          information easily and quickly,” and Item 14 “Note-
+taking can help them work over a long time without
+                                                          taking helps me save time from recalling
+much effort (Item 9). In addition, the percentages of
+                                                          information” are also pretty high, ranging between
+disagreement and neutrality in Item 9 are high and
+                                                          60% and 81.9%. In a nutshell, most students
+nearly similar, with 33.2% and 31.9%, respectively.
+                                                          supposed that note-taking could minimize their
+Significantly, Item 8, “Note-taking minimizes my
+                                                          effort while undertaking the CI.
+effort of memory during the consecutive interpreting
+Table 6. The percentage of students’ perceptions towards the important information in the CI context
+                                                                                         Percentage
+Items Statements
+                                                                                    Disagree Neutral Agree
+
+ 15 Note-taking helps me avoid missing essential information to be interpreted.           6.3       8.1 85.6
+
+       Note-taking helps me sufficiently memorize all necessary information that
+ 16                                                                                       11.3     26.3 62.6
+       needs to be interpreted.
+                                       Total:                                              8.8     17.2 74.1
+Regarding avoiding missing important information,        more than 60% of them found that note-taking helps
+the percentage of agreement (74.1%) was higher           them to sufficiently memorize all necessary
+than that of disagreement (8.8%) and neutrality          information that needs to be interpreted (Item 16).
+(17.2%). As expected, most students (85.6%) agreed       As a result, students perceive that avoiding missing
+with Item 15 “Note-taking helps me avoid missing         important information is one of the essential
+essential information to be interpreted.” Similarly,     benefits of note-taking.
+
+
+
+
+                                                     15
+Can Tho University Journal of Science                                                   Vol. 15, No. 1 (2023): 8-21
+
+
+Table 7. The percentage of students’ perceptions towards the quality of the CI performance in the CI
+        context
+                                                                                            Percentage
+Items Statements
+                                                                                       Disagree Neutral Agree
+       Note-taking enhances the quality of the consecutive interpreting
+ 17                                                                                          3.8       9.4 86.9
+       performance.
+       Note-taking helps me become more confident in performing the consecutive
+  18                                                                                         4.4        20 75.7
+       interpreting task.
+       Note-taking helps me improve my concentration during the consecutive
+  19                                                                                        18.1      21.9    60
+       interpreting.
+  20 Note-taking facilitates the analysis of the original speech.                            9.4      24.4 66.3
+                                        Total:                                              8.93 18.93 72.23
+Turning to the quality of the CI performance, many         being quickly overloaded, and reduce their stress
+students (72.23%) believed that note-taking could          and pressure.
+enhance the quality of their CI performance. In
+                                                           Moreover, the findings in this study are similar to
+detail, the percentage of respondents who agreed
+                                                           those of Luo and Ma (2019), which figured out that
+with Item 17, “Note-taking enhances the quality of
+                                                           note-taking can help the CIs ensure the accuracy of
+the consecutive interpreting performance,” was the
+                                                           the consecutive interpretation. Surprisingly, a
+largest, at 86.9%, while the percentage of
+                                                           considerable number of the students taking part in
+disagreement was merely 3.8%. Over three-quarters
+                                                           this study answered that they could accurately
+of students agreed that their CI performance may be
+                                                           memorize detailed information such as dates,
+improved because they can gain confidence in doing
+                                                           numbers, locations, etc., thanks to note-taking.
+the CI task thanks to note-taking (Item 18). Item 19,
+                                                           Meanwhile, the questionnaire's two statements,
+“Note-taking helps me improve my concentration
+                                                           “Note-taking helps me to recall the original
+during the consecutive interpreting,” and Item 20,
+                                                           information accurately” and “Note-taking helps me
+“Note-taking facilitates the analysis of the original
+                                                           faithfully and accurately convey the speaker’s
+speech,” also make up high percentages, rated at
+                                                           message in the target language,” unexpectedly
+60% and 66.3%, respectively. In summary, students
+                                                           received a slightly high percentage of neutrality.
+believed that the quality of their CI performance
+                                                           This demonstrates that although the participants
+could be enhanced by taking notes.
+                                                           consented that note-taking allows them to ensure the
+In a nutshell, the overall percentage of agreement         interpretation accuracy, some still are suspicious
+was high in regards to the benefits of using note-         about this argument. However, through the high
+taking in CI assignments, proving that the                 percentage of agreement, they believed that note-
+participants found note-taking beneficial for them in      taking can ensure the accuracy of the interpretation,
+performing the CI assignments. However, they still         which proves that the research of Luo and Ma is still
+had some “neutral” and “disagree” opinions on its          valid. In addition, Gillies (2009) once stated that
+benefits.                                                  note-taking could reduce the CIs’ effort; this study's
+                                                           results had the same viewpoint as Gillies.
+Regarding the benefits of note-taking in CI
+                                                           Specifically, 60.9% of students answered that their
+assignments, the research findings were highly
+                                                           effort during the CI task could be decreased thanks
+positive. In detail, according to the studies by Lin
+                                                           to note-taking.
+(2014) and Mahmoodzadeh (1992), note-taking
+positively influences interpreters’ memory capacity,       By taking notes, the students could minimize their
+leading to the reduction of memory burden. As              memory effort caused by memorizing too much
+expected, the responses received from the                  information, such as incredibly detailed
+questionnaire in this research showed the same idea.       information, in a short period. This also helped them
+For instance, nearly 70% of the participants believed      have more time to deal with other tasks during the
+note-taking could help them reduce their memory            process of CI. Note-taking might reduce a
+burden. Due to the limitation of human memory, the         tremendous amount of information that needs to be
+participants perceived that using note-taking in the       remembered, making the CI performance less effort.
+process of CI can increase their short-term memory,        Furthermore, many students admitted that note-
+help them relax their minds a little bit, avoid them       taking could help them avoid missing necessary
+                                                           information to be interpreted, which mirrors the
+
+
+                                                       16
+Can Tho University Journal of Science                                                        Vol. 15, No. 1 (2023): 8-21
+
+
+result in Li’s study (2010). Detailed information     confident in doing their job because they were no
+such as places, times, and dates are complicated for  longer afraid of missing essential information that
+the students to remember. It was also hard for them   needs to be interpreted. In summary, student
+to memorize information when the speaker spoke        interpreters should take advantage of note-taking in
+very fast and when too much information was           CI because of its numerous benefits to enhancing CI
+delivered. Therefore, most participants answered      performance.
+that note-taking is useful for sufficiently
+                                                      4.2. Students’ perceptions towards the
+memorizing information. Ultimately, most students
+                                                            challenges of using note-taking in CI
+believed that the quality of their CI performance
+                                                            assignments
+could be enhanced with note-taking, supporting the
+same findings from the research by Hanh (2006).       Turning to the second research question, “What are
+Specifically, they figured out that note-taking       students’ perceptions towards the challenges of
+facilitates the analysis of the original speech       using note-taking in consecutive interpreting
+because they were always required to actively listen  assignments?” the overall results are divided into
+to the original speech, fully understand it and       four clusters depending on the challenges in
+recognize the main ideas in order to take good notes. Table 8.
+Their concentration was also improved, thanks to
+taking notes. Besides, they might feel more
+Table 8. Students’ perceptions towards the challenges of using note-taking in CI assignments
+                                                                                     Min Max Mean             SD
+Obstructing the interpreter’s listening and attention                                1.00 5.00         3.46 0.81
+Difficulty in understanding their own notes                                          1.00 5.00         3.55 0.67
+Being over dependent on notes                                                        1.00 5.00         3.55 0.68
+Difficulty in taking good notes                                                      1.00 5.00         3.55 0.68
+Table 8 shows that the mean scores of students'                which are “Difficulty in understanding their own
+perceptions of the four challenges of note-taking in           notes,” “Being overdependent on notes,” and
+CI assignments are pretty high (M>3.40). In detail,            “Difficulty in taking good notes,” share the same
+the lowest mean score falls on “Obstructing the                mean score (M=3.55). In addition, the students’
+interpreter’s listening and attention” (M=3.46). As            opinions about each item from the four main
+can be seen clearly in the Table, the three clusters,          challenges are shown explicitly as follows.
+
+Table 9. The percentage of students’ perceptions towards the interpreter’s listening and attention in the
+         CI context
+                                                                                                Percentage
+Items Statements
+                                                                                           Disagree Neutral Agree
+  1    I find it difficult to take notes while listening to the source speech.                 14.4    14.4 71.2
+       I find it difficult to hear the rest of the speech if I listen to the source speech
+   2                                                                                                14.4    17.5 68.1
+       and take notes at the same time.
+       Note-taking makes me miss some necessary information because I cannot
+   3                                                                                                23.2    27.5 49.4
+       hear the rest of the speech while taking notes.
+   4 Note-taking distracts my attention and concentration.                                            35    27.5 37.5
+                                            Total:                                                21.75 21.73 56.55
+Regarding the problem of obstructing the CIs’                    information that needs to be interpreted (Item 3)
+listening and attention, 56.55% of students found                (49.4%). However, Item 3 has slightly high
+that note-taking distracts their listening and                   disagreement and neutrality percentages, with
+attention during the process of CI. More                         23.2% and 27.5%, respectively. Remarkably, the
+specifically, the vast majority (71.2%) found it                 percentage of students who agreed that note-taking
+challenging to take notes while listening to the                 distracts their attention and concentration (Item 4)
+source speech (Item 1). They also had trouble                    was quite similar to that of students who disagreed
+hearing the rest of the speech if they listened to the           with that idea, with 37.5% and 35%, respectively.
+source speech and took notes at the same time (Item              Ultimately, it is believed that note-taking takes away
+2) (68.1%), leading them to miss necessary                       the CIs’ listening and attention.
+
+
+                                                          17
+Can Tho University Journal of Science                                                    Vol. 15, No. 1 (2023): 8-21
+
+
+Table 10. The percentage of students’ perceptions towards the understanding their own notes in the CI
+        context
+                                                                                              Percentage
+Items Statements
+                                                                                        Disagree Neutral Agree
+   5 I find it difficult to understand my own notes.                                          7.5       6.9 85.6
+   6 I find it difficult to recall the original speech through my notes.                    26.2      17.5 56.3
+   7 I spend much time in deciphering what I have written in my notes.                      27.6      21.9 50.7
+                                        Total:                                             20.43     15.43 64.2
+With respect to difficulty in understanding notes, the      recall the original speech through their notes (Item
+percentage of agreement was relatively high                 6). Fir item 7, “I spend much time in deciphering
+(64.2%). Specifically, the most significant                 what I have written in my notes,” the percentage of
+percentage of agreement goes to Item 5, “I find it          agreement was nearly twice that of disagreement,
+difficult to understand my own notes,” with 85.6%.          reaching 50.7% and 27.6%, respectively. In short,
+Furthermore, 56.3% also found it challenging to             they found it difficult to understand their own notes.
+
+Table 11. The percentage of students’ perceptions towards the dependence on notes in the CI context
+                                                                                            Percentage
+Items Statements
+                                                                                     Disagree Neutral Agree
+   8 I always depend on note-taking when doing the consecutive interpretation.              15     20.6 64.4
+   9 I feel nervous when working at places where I cannot take notes.                     13.2     28.1 58.7
+  10 I cannot sufficiently interpret without note-taking.                                 23.7       25 51.2
+                                        Total:                                            17.3 24.57 58.1
+Concerning the issue of being over-dependent on           sufficiently interpret without note-taking (Item 10)
+notes, the percentage of agreement was not that high      (51.2%). Surprisingly, the number of participants
+(58.1%), while nearly a quarter of students remained      who had a neutral opinion about these three items,
+neutral on this issues. Unpredictably, 64.4% always       including 8, 9, and 10, was fairly high, ranging
+depend on note-taking when undertaking the CI             between 20.6% and 28.1%. This illustrates that
+(Item 8). They also agreed that they may feel             students agreed that they depend too much on notes
+nervous when working in places where they cannot          during the CI process.
+take notes (Item 9) (58.7%) and that they cannot
+Table 12. The percentage of students’ perceptions towards the difficulty in taking good notes in the CI
+         context
+                                                                                             Percentage
+Items Statements
+                                                                                      Disagree Neutral Agree
+  11 I find it difficult to take good notes when the speaker speaks fast.                    7.6     19.4 73.1
+  12 I find it difficult to take appropriate notes.                                        18.2      23.1 58.8
+  13 I find it difficult to pick up key points and main ideas in order to take notes.      25.6      26.3 48.2
+  14 I take notes based on my own experiences                                              26.9      21.9    82
+                                          Total:                                          19.58 22.68 65.53
+Involving the difficulty of taking good notes, the         (Item 11). Students also found it difficult to take
+percentage of agreement was somewhat high                  appropriate notes (58.8%). In short, students found
+(65.53%). In detail, students who agreed with Item         it challenging to take good notes in the CI process.
+14, “I take notes based on my own experiences,”
+                                                           Regarding the challenges of using note-taking in the
+constituted 82% of the total, which was the highest
+                                                           CI process, the number one problem the students
+percentage of agreement. On the contrary, the
+                                                           encountered was difficulty in understanding their
+lowest percentage of agreement went to Item 13 “I
+                                                           own notes. This is because inappropriate notes
+find it difficult to pick up key points and main ideas
+                                                           prevent them from recalling the original piece of
+in order to take notes.” However, over half of the
+                                                           information. Moreover, they have to spend
+students disagreed and had no idea about this item.
+                                                           additional deciphering what was written in their
+Remarkably, 73.1% of students consented that the
+                                                           notes. In addition, notes became useless and even
+speaker's speed influenced their note-taking ability
+
+
+                                                       18
+Can Tho University Journal of Science                                                         Vol. 15, No. 1 (2023): 8-21
+
+
+obstructed the CIs’ performance if the CIs did not              memorizing information, which helps student
+know how to take the right notes. As a result,                  interpreters perform their job well. In other words,
+difficulty in taking good notes was the second                  it is beneficial for the CIs to use note-taking during
+problem that most students encountered. Perhaps                 the CI process, since it brings several advantages.
+everyone knows how to take notes, but not many                  Note-taking can support them in reducing their
+people know how to take appropriate notes. This                 memory burden, ensuring accuracy, minimizing
+was demonstrated through the participants’                      their effort, avoiding missing essential information,
+responses to the questionnaire. Many students found             and enhancing the overall quality of the CI
+it difficult to take good notes when delivering a               performance. However, everything has both
+speech quickly. They also could not take appropriate            strengths and limitations. It means that the student
+notes because they found it difficult to pick up key            interpreters also have to confront many
+points and the main ideas. This is why many people              disadvantages when using note-taking in CI
+are aware of the benefits of note-taking used in the            assignments. According to the findings in this study,
+CI, but still decide not to utilize it. To deal with the        it is challenging for them to take notes when making
+two above issues, the students should follow the                consecutive interpretations. Remarkably, most
+seven principles developed by Rozan (1956) to                   student interpreters find it challenging to take good
+know how to take notes fully. According to Viezzi               notes because they have not been trained to become
+(2013), who stated that note-taking is just a means             good note-takers and to take notes based on their
+of supporting the CIs’ memory, the findings in this             own experiences and interests. Furthermore, they
+study showed disagreement. Approximately three-                 also had trouble deciphering what they had written
+fifths of students reported that they depended too              in their notes, performing their job without note-
+much on note-taking. In detail, they admitted that              taking, and taking notes while focusing on listening
+they always depended on note-taking when making                 to the original speech. To sum up, understanding the
+consecutive interpretations, because they could not             benefits and challenges of the note-taking technique
+sufficiently convey a message in another language               in CI tasks is the first, but critical step to improving
+in the absence of note-taking. They also said they              the CI assignments since it helps the students
+might feel nervous and worried if they could not                understand what they need to do and pay attention
+take notes to support their interpretation. This shows          to in their learning process and their practices as
+that student interpreters depended too much on note-            well.
+taking, which is not ideal because the consecutive
+                                                                6. IMPLICATIONS
+interpretation mainly requires memory instead of
+this memory-supporting aids. Therefore, it is                   The research findings were positive, proving that
+suggested that note-taking should be used when                  students are aware of the benefits and challenges of
+necessary.                                                      using note-taking in CI assignments. Thanks to its
+                                                                numerous benefits, students can use note-taking as
+With regard to the final challenge, the findings are
+                                                                an indispensable memory aid during the CI process.
+similar to Gile’s (2009), which claimed that note-
+                                                                They should take action to learn the best way of
+taking distracts the CIs’ listening and attention.
+                                                                taking notes through note-taking courses instead of
+Over half of the participants agreed with this
+                                                                depending on their own experiences. Firstly, they
+statement, because they found it difficult to hear the
+                                                                should learn to take notes by seeking functional
+rest of the original speech if they listened to it and
+                                                                materials on websites or libraries. They should learn
+took notes simultaneously. This leads them to miss
+                                                                simple ways to be familiar with note-taking.
+necessary information, which is unacceptable in the
+                                                                Specifically, they could use simple symbols and
+CI. This suggests that student interpreters need to
+                                                                learn to write abbreviated words. In order to take
+improve their listening comprehension. However,
+                                                                good notes, the best choice for them is to follow the
+no matter how good their listening skills are, it is not
+                                                                seven principles guide by Rozan. They will be
+sure that they can avoid this problem. Therefore, to
+                                                                trained to take notes step by step to make sure that
+handle this issue, the CIs should practice it
+                                                                the notes taken are appropriate and easy to be
+regularly, and it is better to take note-taking courses.
+                                                                recalled. After being fluent in taking notes, they can
+5. CONCLUSION                                                   create their way of taking notes. Besides, student
+                                                                interpreters must be excellent in listening
+Note-taking plays an essential role in performing CI
+                                                                comprehension, since listening and note-taking
+assignments. Depending on the research results,
+                                                                are intertwined. Acquiring good listening
+note-taking is considered an effective method of
+                                                                comprehension skills allows students to take notes
+
+
+                                                           19
+Can Tho University Journal of Science                                                          Vol. 15, No. 1 (2023): 8-21
+
+
+quickly. However, according to the findings of this              Awareness of students’ perceptions of using note-
+study, students also face many challenges while                  taking in CI assignments allows the university,
+taking notes in CI tasks. As a result, thanks to this            especially school administrators and department
+research, they can recognize the problems they                   heads, to support students’ learning by providing a
+encounter in note-taking, helping them take care to              practical and attractive learning environment. In
+avoid these issues and propose some effective note-              addition, this research allows school administrators
+taking strategies as well. Most importantly, students            to make appropriate strategies to support teachers in
+should keep in mind that note-taking is only a                   their teaching process.
+memory aid, so they should be aware of its benefits
+                                                                 7. LIMITATIONS AND
+and drawbacks in order to take advantage of it in a
+                                                                    RECOMMENDATIONS
+proper manner and be able to avoid overlying on it
+too much.                                                        As this study just focused on the benefits and
+                                                                 challenges of using note-taking in the CI process, it
+This study is beneficial not only for students, but
+                                                                 could be improved if the researcher investigates
+also for teachers. It cannot be denied that teachers
+                                                                 some methods of note-taking to help the students
+play a crucial role in developing students’ note-
+                                                                 know exactly how to take good notes and provide
+taking skills. Thanks to having a complete
+                                                                 some strategies to help students deal with the
+understanding of students’ perceptions of the
+                                                                 disadvantages. Since this study focused merely on
+benefits and challenges of using note-taking in CI
+                                                                 the benefits and challenges of using note-taking in
+tasks, teachers can appropriately adjust their
+                                                                 CI assignments, other researchers must conduct
+lectures and teaching materials to enhance students’
+                                                                 some research on each aspect to understand each
+CI performances. In detail, although it is often not
+                                                                 one. For example, a researcher can conduct a study
+enough time for teachers to teach multiple skills of
+                                                                 to investigate a particular advantage or disadvantage
+CI to students in a class, they should sometimes
+                                                                 of note-taking in CI tasks. Moreover, it would to
+apply some effective methods of note-taking to their
+                                                                 ideal to have a study on the effects or the practice of
+lectures to help their students get used to the note-
+                                                                 using note-taking during the CI process. The
+taking technique. Since most students perceive
+                                                                 researcher can also use other data collection
+difficulty in taking good notes as the biggest
+                                                                 methods, such as interviews and tests, to validate the
+challenge, teachers should figure out the best way to
+                                                                 data.
+guide their students in taking improved notes during
+the CI process. In addition, they should provide their           Due to limited time and the researchers' capacity,
+students with some valuable note-taking materials to             the questionnaire was only made to collect the data
+help them freely practice and find their own way of              in this study. However, an interview should be
+taking notes. Students also found that they had                  conducted to ensure triangulation of the data. In
+trouble listening while taking notes; Therefore, in              addition, further studies need to be conducted in
+addition to educating students on how to take good               various universities and learning contexts in
+notes, teachers should focus on their students’                  Vietnam to explore how students in different areas
+listening comprehension ability. They must spend                 perceive this field.
+more time practicing listening skills to ensure that
+their students can completely understand what the                The number of participants involved in this study
+                                                                 was relatively small, so the findings would have
+speaker says, which is the most important thing to
+be able to take good notes. Eventually, teachers                 been more interesting if more students had agreed to
+should facilitate their students to practice note-               participate. Finally, other researchers should expand
+                                                                 the respondents to generalize an overall conclusion
+taking skills in every CI assignment.
+                                                                 applicable to all student interpreters.
+
+REFERENCES
+Biamah, J. J. S. O. (2013). Factors that necessitate                literature. The Journal of Specialized
+   interpretation of sermons in      churches in Uasin              Translation, 26(1), 151-171.
+   Gishu County, Kenya. Journal of Emerging Trends               Cresswell, J. W. (2012). Educational research:
+   in Educational Research and Policy Studies, 4(2),                Planning, conducting, and evaluating quantitative
+   327-332.                                                         and qualitative research. Pearson.
+Chen, S. (2016). Note taking in consecutive interpreting:        Dam, H. V. (1996). Text condensation in consecutive
+   A review with special focus on Chinese and English               interpreting-summary of a Ph. D.
+
+
+
+                                                            20
+Can Tho University Journal of Science                                                          Vol. 15, No. 1 (2023): 8-21
+
+
+     dissertation. HERMES-Journal of Language and               Lin, C. (2004). Field interpreting. Foreign Language
+     Communication in Business, (17), 273-281.                      Teaching and Research        Press.
+Dijk, T. A., & Kintsch, W. (1983). Strategies of                Lu, W. (2013). Developing note-taking skills in
+     discourse comprehension. Academic Press.                       consecutive interpreting. Linguistics, Culture &
+Dong, Y., Liu, Y., & Cai, R. (2018). How does                       Education, 2, 72-81.
+     consecutive interpreting training influence working        Luo, J., & Ma, X. (2019). Reflection on consecutive
+     memory: A longitudinal study of potential links                interpreting note-taking textbooks published in
+     between the two. Frontiers in Psychology, 9, 875.              China. International Journal of Applied Linguistics
+Gile, D. (2009). Conference interpreting, historical and            and Translation, 5(1), 9-14.
+     cognitive perspectives. Routledge encyclopedia of          Mahmoodzadeh, K. (1992). Consecutive interpreting: Its
+     translation studies. Routledge.                                principles and techniques. In Teaching Translation
+Gillies, A. (2009). Note-taking for consecutive                     and Interpreting (p. 231). John Benjamins.
+     interpreting: a short course. Shanghai Foreign             Malhotra, N. K., Kim, S. S., & Patil, A. (2006). Common
+     Language Education Press.                                      method variance in IS research: A comparison of
+Gillies, A. (2013). Conference interpreting. Rutledge.              alternative approaches and a reanalysis of past
+                                                                    research. Management Science, 52(12), 1865-1883.
+Hanh, N. T. (2006). Note-taking in consecutive
+     interpreting. (BA thesis, Hanoi      University of         Peverly, S. T., & Wolf, A. D. (2019). Note-taking. In J.
+     Foreign Studies).                                              Dunlosky & K. A. Rawson (Eds.), The Cambridge
+Hartley, J. (1976). Lecture handouts and student note‐              handbook of cognition and education (pp. 320–
+     taking. Programmed Learning and Educational                    355). Cambridge University Press.
+     Technology, 13(2), 58-64.                                  Qiang, N. (2013), The Interpreters in Consecutive and
+Marani, R., & Tabrizi, H. H. (2018). Note-taking in                 Simultaneous Interpreting. Journal of Interpreting, 5
+     Persian-English Consecutive Interpreting:                      (2), 40 - 53.
+     Considering Iranian Translation Teachers’ and              Rozan, J. F. (1956). La prise de notes en interprétation
+     Students’ Opinions. Journal of Language Teaching               consécutive. Georg.
+     and Research, 9(3), 504-509.                               Russell, D. & Takeda, K. (2015). The routledge
+Michaela, A. M. (2008). (Non-)sense in note-taking for              handbook of interpreting. Routledge.
+     consecutive interpreting. John Benjamins Publishing        Russell, D. (2005). Consecutive and simultaneous
+     Company, 10(2), 197-231.                                       interpreting. John Benjamins Publishing Company.
+Nida, E. A. (1964). Toward a science of translating: with       Seleskovitch, D. (1978). Interpreting for international
+     special reference to principles and procedures                 conferences: Problems of language and
+     involved in Bible translating. Brill Archive.                  communication. Pen & Booth.
+Nolan, J. (2005). Interpretation. Techniques and                Sheng, Y. (2017). New perspectives of note-taking
+     exercises. Multilingual Matters Ltd.                          training in consecutive interpreting. At the 4th
+Obler, L. K. (2012). Conference interpreting as extreme            international conference on advanced education and
+     language use. International Journal of                        management.
+     Bilingualism, 16(2), 177-182.
+                                                                Sofer, M. (2006). The translator’s handbook. Schreiber Pub.
+Jie, L., & Chaolun, L. (2004). Deleterious effects of diatom
+                                                                Thiéry, C. (1981). L’enseignement de la prise de notes
+     in high concentration on copepod reproduction. Acta
+                                                                   en interprétation consécutive: Un faux problème.
+     Ecologica Sinica, 24(11), 2664-2670.
+                                                                   L’Enseignement de la Traduction et de
+Jones, R. (2002). Conference interpreting explained. St.           l’Interprétation. De la Théorie à la Pédagogie.
+     Jerome.                                                       Ottawa: Éditions de l’Université d’Ottawa, 99-112.
+Kiewra, K. A. (1989). A review of note-taking: The              Viezzi, M. (2013). Simultaneous and consecutive
+     encoding-storage paradigm and beyond. Educational             interpreting (non-conference settings). In C. Millán
+     Psychology Review, 1(2), 147-172.                             and F. Bartrina (Eds), The Routledge handbook of
+Kohn, K., & Albl-Mikasa, M. (2002). Note-taking in                 translation studies. Routledge.
+     consecutive interpreting. On the reconstruction of an      Vuai, M. M. (2017). Investigating challenges of
+     individualized language. Linguistica Antverpiensia,           consecutive interpreting: A case of my love film
+     New Series – Themes in Translation Studies, 1, na.            (Doctoral dissertation, The Univesity of Dodoma).
+Li, C. (2010). Coping strategies for fast delivery in           Wilson, B. R., & Bruce, S. (2016). Religion in secular
+     simultaneous interpretation. The Journal of                   society: Fifty years on. Oxford University Press.
+     Specialized Translation, 13, 19-23.
+
+
+
+
+                                                           21
+

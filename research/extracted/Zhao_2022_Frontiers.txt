@@ -1,0 +1,514 @@
+                                                                                                                                             ORIGINAL RESEARCH
+                                                                                                                                             published: 27 May 2022
+                                                                                                                                    doi: 10.3389/fpsyg.2022.881778
+
+
+
+
+                                            Speech Disfluencies in Consecutive
+                                            Interpreting by Student Interpreters:
+                                            The Role of Language Proficiency,
+                                            Working Memory, and Anxiety
+                                            Nan Zhao*
+                                            Department of Translation, Interpreting and Intercultural Studies, Hong Kong Baptist University, Kowloon, Hong Kong SAR,
+                                            China
+
+
+                                            Growing research has revealed that interpreters’ individual cognitive differences impact
+                                            interpreting. In this article, I examined how an interpreter’s language proficiency, working
+                                            memory, and anxiety level impact speech disfluencies in target language delivery.
+                                            Fifty-three student interpreters took part in three cognitive tests, respectively, of their
+                                            proficiency in English (their non-native language), working memory, and anxiety level.
+                                            Then they consecutively interpreted an English speech into Mandarin (their native
+                                            language); their target language output was coded for different types of disfluencies
+                         Edited by:
+                       Yan Jing Wu,         (pauses, fillers, repetitions, and articulatory disfluency). It was found that anxiety
+             Ningbo University, China       level, but not language proficiency and working memory, impacted the occurrence of
+                    Reviewed by:            disfluencies in general. In particular, more anxious interpreters tended to have more
+                        Dechao Li,
+   Hong Kong Polytechnic University,
+                                            fillers, such as er and um, and more repetitions of words and phrases. I discuss these
+            Hong Kong SAR, China            findings in terms of how anxiety may impact the cognitive processes of interpreting and
+                    Xingcheng Ma,           how to reduce student interpreters’ anxiety level in interpreting teaching and learning.
+         Southeast University, China
+                 *Correspondence:           Keywords: interpreting, language proficiency, working memory, anxiety, disfluency
+                         Nan Zhao
+               nanzhao@hkbu.edu.hk
+                                            INTRODUCTION
+                   Specialty section:
+         This article was submitted to      Interpreters translate from a source language to a target language. Such a task is often delivered
+                  Language Sciences,        under time pressure, in front of an audience, and requires multitasking. For instance, in consecutive
+               a section of the journal     interpreting, a speaker delivers a segment of speech (varying from one to a dozen sentences) and the
+               Frontiers in Psychology      interpreter needs to quickly transcode the source language (e.g., words, syntactic structure) into the
+        Received: 23 February 2022          target language, which they keep in their working memory (or on a note); then, when the speaker
+         Accepted: 07 March 2022            pauses, they output the target language as fluently and accurately as possible to an audience. Thus,
+           Published: 27 May 2022
+                                            to successfully accomplish an interpreting task, the interpreter needs to, among other things, be
+                             Citation:      fully proficient in both the source and target language, actively keep a large amount of linguistic
+                Zhao N (2022) Speech        information in their working memory, and overcome the anxiety and stress of public speaking.
+           Disfluencies in Consecutive
+                                                In this article, I focus on one important aspect of target language delivery, namely speech
+  Interpreting by Student Interpreters:
+    The Role of Language Proficiency,
+                                            disfluencies in the target language. I examine how speech disfluencies vary as a function of
+        Working Memory, and Anxiety.        the interpreter’s cognitive traits: language proficiency, working memory, and anxiety. Below, I
+           Front. Psychol. 13:881778.       first review how these different cognitive traits may impact interpreting and then review speech
+     doi: 10.3389/fpsyg.2022.881778         disfluencies in interpreting, before reporting my own study.
+
+
+Frontiers in Psychology | www.frontiersin.org                                     1                                            May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                     Cognitive Factors on Interpreting Disfluencies
+
+
+
+
+Language Proficiency in Interpreting                                      or private. Students training to become interpreters have to
+As interpreters often interpret between a native language and             overcome anxiety and stress about having to speak (interpret) in
+a non-native language, proficiency in the non-native language             public. Indeed, researchers have long considered the capacity to
+is critical for interpreting. Blasco Mayor (2015) showed that             control anxiety and stress as an important requisite for a good
+student interpreters’ listening comprehension ability predicts            interpreter (Cooper et al., 1982; Moser-Mercer, 1985; Longley,
+their interpreting performance. She argued that it’s important            1989; Klonowicz, 1994; Gile, 1995; Moser-Mercer et al., 1998) and
+to train students’ listening skills in interpreting teaching and          a predictor of an interpreter’s competence (Alexieva, 1997; Dong
+learning. Jiménez Ivars et al. (2014) showed that both interpreting       et al., 2013a). Some researchers have proposed to take the capacity
+performance and self-efficacy in student interpreters increased as        to control anxiety and stress while interpreting into account in
+a function of their non-native language proficiency. Christoffels         interpreting entrance exams (e.g., Moser-Mercer, 1985).
+et al. (2003) also showed that the speed with which interpreters              Empirical research has emphasized professional interpreters
+retrieve translation equivalents between languages and the                at work, focusing mainly on physiological responses to stress
+speed with which they name pictures are correlated with                   during interpreting: cardiovascular activity (Klonowicz, 1994),
+their interpreting performance, again highlighting the role of            causes of anxiety and stress (Cooper et al., 1982), and chemical
+language proficiency in interpreting. Indeed, there is evidence           and physiological analysis (Moser-Mercer et al., 1998). There
+that interpreting training often improves student interpreters’           is now good evidence that interpreting leads to anxiety and
+language skills compared to non-interpreting bilingual controls           stress for the interpreter (e.g., Cooper et al., 1982; Kurz, 1997,
+(Tzou et al., 2011).                                                      2003). Thus, it is likely that interpreters, especially inexperienced
+                                                                          ones like student interpreters, may experience a high level of
+                                                                          anxiety when delivering target language, resulting in speech
+Working Memory in Interpreting                                            disfluencies (e.g., Cho and Roger, 2010). Indeed, people tend
+Working memory has been shown to play a critical role                     to stutter more when they are anxious (Craig, 1990; Menzies
+in many aspects of language processing, including language                et al., 1999; Messenger et al., 2004). Because stuttering is an
+comprehension (e.g., Daneman and Carpenter, 1983; Waters                  extreme example of disfluency, it is likely that anxiety may
+and Caplan, 2005) and language production (e.g., Belke, 2008;             also lead to disfluencies in speech. Indeed, anxiety has long
+Martin and Slevc, 2014). As interpreting involves both the                been associated with foreign language speaking (e.g., MacIntyre
+comprehension of the source language and the production of                and Noels, 1996), leading to disfluencies in foreign language
+the target language, it is no surprise that working memory has            speech (Arnaiz and Pérez-Luzardo, 2014) and public speaking
+long been assumed to likewise play a critical role in interpreting        (Andrade and Williams, 2009).
+models (Gerver, 1975; Moser, 1978; Darò and Fabbro, 1994).
+There is also empirical evidence for the role of working memory
+in interpreting. First, it has been shown that trained interpreters       Speech Disfluencies in Language
+outperformed bilingual controls on working memory tests                   Production and in Interpreting
+(Christoffels et al., 2006; Hodáková, 2009; Tzou et al., 2011),           Disfluencies are generally described as interruptions of the
+suggesting that cognitive resources (i.e., working memory) are            execution of a speech plan (Postma et al., 1990). As a form
+a critical sub-capacity for interpreting. However, other studies          of language production, target language output is also filled
+have not found a reliable difference in working memory capacities         with speech disfluencies. Some research has looked into speech
+between interpreters and bilinguals controls (Liu et al., 2004;           disfluencies in simultaneous interpreting. Pöchhacker (1995)
+Köpke and Nespoulous, 2006).                                              examined speech repairs (e.g., false starts, lexical blends, and
+   Instead of comparing interpreters with bilingual controls,             syntactic blends) in conference source speech and corresponding
+other studies have investigated whether interpreting performance          simultaneous interpreting output (between English and German
+relates to an interpreter’s working memory capacity. Timarová             in both directions). More speech repairs were found in the
+(2008) showed that some working memory functions                          target language output than in the source language output.
+(especially the capacity to inhibit irrelevant information)               There were more simple errors and false starts in the output of
+correlate with simultaneous interpreting performance.                     speakers, whereas in the output of interpreters, the most frequent
+Christoffels et al. (2003) showed that working memory                     disfluencies were lexical and structural blends.
+makes a contribution to interpreting skills independent of                   Mead (2000) examined the control of pauses when students
+an interpreter’s language proficiency. There is also evidence             interpreted into their native or non-native language. Using
+that a sign interpreting performance correlates with working              Gósy’s (2007) taxonomy, a series of papers were published on
+memory span (Van Dijk et al., 2012). These findings thus                  speech disfluencies in the output of simultaneous interpreters
+point to a positive correlation between working memory and                working in Hungarian.
+interpreting performance.                                                    Tissi (2000) attempted to come up with a simultaneous
+                                                                          interpreting–specific taxonomy of disfluencies and at the same
+Anxiety in Interpreting                                                   time stressed the communicative value and the strategic use
+It goes without saying that interpreting is a very stressful              of disfluencies in interpretation. She focused on silent pauses
+activity because it involves performing a series of complex               (the two subcategories being grammatical and/or communicative
+cognitive and psychomotor for an audience, whether in public              pauses and non-grammatical pauses) and disfluencies (including
+
+
+Frontiers in Psychology | www.frontiersin.org                         2                                        May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                                        Cognitive Factors on Interpreting Disfluencies
+
+
+
+TABLE 1 | Classification of disfluencies in interpreting, with examples.
+
+Type of disfluency              Definition and example
+
+Pause (DP)                      A silence inside a clause
+                                E.g., And companies like China Mobile. . .                   <DP>                              . . .. . .
+Filler (DF)                     The use of speech signals such as “uh,” “mm,” etc., to fill a pause
+                                E.g., I need 100 million units. . .        . . .. . .<DF>,   . . .. . .<DF>                ,   . . .. . .
+Repetition (DRe)                The repetition of a single Chinese morpheme, a whole word or a phrase (in order to buy time for subsequent lexical access)
+                                E.g., I watch all the time, students made perfectly beautiful programs                 ,         <DRe>                       ,                         ,
+                                   <DRe>
+Articulatory disfluency (DAr)   The stuttering of a morpheme within a word
+                                E.g., 1: And the reason I’m focused on children is because. . .               <DAr>,            . . .. . . E.g., 2: We want to make. . .
+                                                                    <DAr>, <DAr>, . . .. . .
+Other disfluency                Unidentified disfluencies that don’t fit into the above categories
+
+In the examples, the English text is the source language and the Chinese text is the target language. Letter strings in brackets (e.g., <DP>) are codes for different disfluency
+types and are used here to indicate the position of the disfluency.
+
+
+fillers such as vocalized hesitations, vowel and consonant                                   (e.g., of ), and auxiliaries (e.g., do) more often than content
+lengthenings, and interruptions such as repeats, restructuring                               words such as nouns and verbs (e.g., Fox and Jasperson, 1995),
+and false starts). Tissi found large individual variations, and                              probably because function words tend to begin a phrase (e.g.,
+argued that no clear trends can be identified and that the                                   Clark and Wasow, 1998). Furthermore, another type of word that
+influence of the source speech is not as direct as one would                                 is often repeated is pronouns, especially when they begin a phrase
+assume. She also found that vowel and consonant lengthenings                                 (Clark and Wasow, 1998). For instance, it was shown that the
+are much more numerous in the target speech, and false                                       possessive her (e.g., her son) was repeated more frequently than
+starts occur only in the target speech. She also noticed the                                 the accusative pronoun her (e.g., love her), despite the fact that
+communicative, sometimes even strategic, use of disfluencies by                              they have the same form (Clark and Wasow, 1998).
+the interpreter (e.g., silent or filled pauses before a correction),                             Finally, speech can be disrupted when the speaker experiences
+lengthenings of the tonic vowel, and retrospective repeats.                                  articulatory disfluencies such as stuttering. Articulatory
+    In this article, following the psycholinguistic literature (e.g.,                        disfluencies can be seen in non-stuttering interpreters/speakers,
+Postma et al., 1990; Fox Tree, 1993), I propose that interpreting                            often manifesting as difficulty producing a syllable in the middle
+disfluencies mainly include pauses, fillers, repetitions, and                                of a word (e.g., sec..secondary). Articulatory disfluencies thus
+articulatory disfluencies, among others (see Table 1 below)1 .                               occur as a result of difficulties during speech programming rather
+    Speech is often disrupted by (silent) pauses and fillers (filled                         than intentionally repeating a word (as a repetition).
+pauses). Pauses are a period of silence in the middle of an
+utterance, often caused by speech-planning problems. But in                                  The Current Study
+interpreting (as in conversation), a pause in speech may be                                  The quality of interpreting depends on, among other things, two
+ambiguous to the speaker and the audience, who may take                                      important criteria: accurate delivery of content in the source
+it to signal the end of the interpreting. Thus, interpreters (as                             language and fluent delivery of the target language (e.g., Zhao
+speakers) tend to have filled pauses (or fillers) during speech.                             and Dong, 2013). The former can be reflected in the likelihood of
+Fillers specifically refer to uh and um (and equivalents in other                            erroneous interpreting (see Zhao et al., 2021) and the latter can be
+languages), which are very common in speech production (e.g.,                                reflected in the (dis)fluency of interpreting output. In this article,
+Clark and Fox Tree, 2002), and have received much attention in                               I focus on speech disfluencies in interpreting. In particular, I
+recent years. According to Clark and Fox Tree, uh and um in                                  examine how different types of interpreting disfluencies relate
+English are signals that allow the speaker to keep the floor during                          to a student interpreter’s cognitive traits, in particular, to a
+conversation so that he/she will have more time for language                                 student interpreter’s language proficiency, working memory
+planning (e.g., searching for words or framing the message).                                 span, and anxiety.
+Thus, I also assume that interpreters use fillers strategically to                               As I reviewed above, there is much evidence that language
+hold the floor during interpreting, especially when there is a                               proficiency, working memory, and anxiety impact how well
+speech planning problem.                                                                     the interpreter conducts interpreting. As a specialized form of
+    Repetitions occur when an interpreter or a speaker repeats a                             bilingual language processing, consecutive interpreting involves
+word or words without any grammatical or apparent semantic                                   both the comprehension of a source language and the production
+purposes (e.g., she. . . she likes it). In natural speech, speakers tend                     of a target language. Therefore, it is critical that interpreters
+to repeat function words such as articles (e.g., the, a), prepositions                       have sufficient proficiency in both the source and target language
+1
+                                                                                             (Blasco Mayor, 2015). In addition, consecutive interpreting
+ Arguably speech repair is also a form of disfluency. However, I did not include
+                                                                                             requires the storage of much source language information in
+this in the current study because speech repair is better treated as a form of speech
+monitoring (e.g., Levelt, 1983) and is thus beyond the scope of the current study.           working memory before it can be delivered in the target language;
+Interested readers can refer to Zhao (2015).                                                 hence, working memory capacity is also shown to be critical in
+
+
+Frontiers in Psychology | www.frontiersin.org                                            3                                                        May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                       Cognitive Factors on Interpreting Disfluencies
+
+
+
+interpreting performance (e.g., Christoffels et al., 2006). Finally,        The Working Memory Test
+consecutive interpreting is a form of public speaking where                 The working memory test was adapted from the paradigm
+interpreters convey a message to an audience, often in a formal             developed in Mizera (2006), in which participants memorized
+setting; therefore, the capacity to control anxiety has traditionally       a list of Chinese words [e.g.,         (math),       (modern),
+been considered one of the requisites for interpreting (e.g.,               (area)] and then made a sentence for each word. The materials
+Moser-Mercer et al., 1998) and a predictor of interpreting                  were 100 two-character Chinese words; all were high-frequency
+competence (e.g., Alexieva, 1997).                                          words according to the Modern Chinese Word Frequency
+   To examine how language proficiency, working memory                      Dictionary. There were 5 sets of test items, respectively, with 2,
+and anxiety may impact interpreting disfluencies, I conducted               3, 4, 5, and 6 memory words in a trial. There were 5 trials in
+an experiment where 53 student interpreters consecutively                   each set, with a total of 25 trials. In each trial, participants first
+interpreted an English speech into Chinese. I also measured                 read the words one by one on a computer screen, with each word
+their proficiency in English (the source language), working                 being presented for 1 s. After the presentations, a cue sentence
+memory span in English listening, working memory span                       appeared on the screen asking participants to make up a sentence
+in Chinese speaking, and their general anxiety about public                 for each of the words presented. Participants pressed the spacebar
+speaking. Interpreting output of the student interpreters was               and made up the sentences. All responses were digitally recorded.
+coded for disfluencies (see Table 1 for a taxonomy of interpreting          Trials were randomly presented. There was a practice session with
+disfluencies). I then used regression analyses to examine the               two trials, one with 2 memory words and one with 3. The score
+relationship between student interpreters’ cognitive traits and             for the test was the proportion of words (out of 100) with which
+interpreting disfluencies.                                                  a grammatical sentence was composed.
+
+                                                                            The Anxiety Questionnaire
+                                                                            Note that anxiety in interpreting may be a multifaceted factor
+MATERIALS AND METHODS                                                       that consists of a student interpreter’s general daily anxiety (e.g.,
+                                                                            when dealing with people and when doing a job) and his/her
+Participants                                                                anxiety about interpreting (e.g., not being very good at English
+Fifty-three fourth-year college students (45 females and 8                  or having a poor memory). In order to exclude language-related
+males; the imbalance of gender reflects female dominance in                 and memory-related factors (which were covered by language
+interpreting students in China) majoring in interpreting and                proficiency and working memory tests already), I decided to
+translation participated in the consecutive interpreting test in a          use a scale developed in Zhang and Schwarzer (1995) and
+session of their interpreting module. These students all spoke              translated into Chinese by Dong et al. (2013b; see Supplementary
+Mandarin Chinese as their first language and had learned English            Appendix 2 for sample questions). The scale consisted of two
+as a second language since primary school. In addition, they                parts. Part 1 tested self-efficacy anxiety (i.e., the anxiety one feels
+all majored in English in college and had used English in both              regarding whether he can do a particular task) and Part 2 tested
+their courses and daily life. Thus, they were all unbalanced                state-trait anxiety (anxiety level as a personal characteristic). An
+Chinese-English bilinguals who were proficient in English. All              answer was scored 1, 2, 3, or 4 points depending on the response,
+these participants trained in English language in the first 2 years         and a person’s total score for anxiety was the sum of all the points
+of their university education and started to train in interpreting          in the 30 test items.
+from the 3rd year onward (i.e., they had already had 1 year of
+interpreting training at the time they participated in this study).
+                                                                            The Interpreting Test
+                                                                            The source language (English) speech was adapted from a real
+The Language Proficiency Test                                               international conference speech on computer technology (see
+All 53 participants further took part in a language proficiency             Supplementary Appendix 3). The original speech lasted for
+test. I developed our test on the basis of the Test for English             about 10 min, with a speech rate about 180 words per minute;
+Majors Band 8, which is a national official test of English                 such a speech rate is deemed to the most natural and pleasing
+language proficiency for English majors in the fourth BA year               speed for broadcasting (Boyd, 2003). The speech was delivered
+(such as our participants). As some of the test items were not              in a standard American accent. The speech was segmented to
+relevant to language proficiency (e.g., test items on linguistics           make it suitable for consecutive interpreting. In line with the
+and English literature), I selected only test items that were related       common practice of the China Aptitude Test for Translators
+to proficiency in real language usage; these included the reading           and Interpreters (CATTI) for consecutive interpreting Level II,
+comprehension part, the listening comprehension part, and the               following each segment of speech (2–5 sentences in length) was a
+writing composition part (see Supplementary Appendix 1 for                  pause that lasted for about 1.5 times the duration of the preceding
+a description of the test items). The total score was 56. In the            segment, where student interpreters provided their interpreting.
+test, after test papers and answer sheets were distributed to the               The interpreting test was conducted by a teacher in a
+participants, they began the test with the listening comprehension          multimedia lab where participants had their interpreting classes.
+part, followed by the reading comprehension part, and then by               Participants sat in front of a computer with their headphones.
+the writing composition part.                                               The teacher gave verbal instructions regarding the interpreting
+
+
+Frontiers in Psychology | www.frontiersin.org                           4                                        May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                               Cognitive Factors on Interpreting Disfluencies
+
+
+
+test. In the test, participants heard the speech segment by                               with a trend of disfluencies decreasing as a function of working
+segment, during which note-taking was allowed. At the end                                 memory. There is a significant effect of anxiety, with increasing
+of each segment, participants heard an audio signal “ding” as                             disfluencies as a function of participants’ anxiety level.
+a cue to start their interpreting. Participants’ interpreting was                            Finally, I looked at how different types of disfluencies varied as
+individually recorded. The test lasted about 25 min.                                      a function of the three cognitive factors. Pauses did not vary as a
+   I then invited two experienced professional interpreters to                            function of any cognitive factor. Fillers did not vary as a function
+rate student interpreters’ performance. Both raters had worked as                         of language proficiency and working memory, but increased as
+professional consecutive and simultaneous interpreters for over                           a function of anxiety. Repetitions did not vary as a function of
+8 years and taught interpreting courses on BA and MA level at                             language proficiency and working memory, but increased as a
+a university for 6 years by the time of rating. They took part in                         function of anxiety. Finally, articulatory disfluencies did not vary
+a rater training session on the rating scale before conducting the                        as a function of any cognitive factor. It should, however, be noted
+rating. They then rated two interpreting recordings (not part of                          that the occurrences of pauses and articulatory disfluencies were
+the recordings in the current study) using the scale. For rating                          rare and the lack of cognitive influences on these disfluencies
+discrepancies, they discussed and reached a common ground.                                could be due to a floor effect.
+After this, they separately rated each student’s interpreting
+according to the rating scale (with a full score of 100; Zhao and
+Dong, 2013). I computed an average score for each participant.                            DISCUSSION
+Then the recordings of interpreting were transcribed. On the
+basis of the transcriptions, disfluencies were coded according to                         In this study, I explored how a student interpreter’s cognitive
+the taxonomy I reviewed above (see also Table 1 for examples).                            traits, namely language proficiency, working memory and anxiety
+                                                                                          level, impacted speech disfluencies in target language delivery.
+                                                                                          Student interpreters were judged as worse in interpreting
+RESULTS                                                                                   performance if they produced more disfluencies. Importantly,
+                                                                                          I showed that the occurrence of disfluencies is influenced by
+I first tested how interpreting score varied as a function of
+                                                                                          a student interpreter’s anxiety level but not their language
+the three cognitive factors (see Supplementary Material for the
+data). Participants’ interpreting scores increased as a function
+of their language proficiency (β = 1.07, SE = 0.33, t = 3.4,
+p = 0.002), increased as a function of their working memory                               TABLE 3 | Different types of disfluencies as a function of the cognitive factors
+                                                                                          (significant p-values in bold).
+(β = 0.36, SE = 0.10, t = 3.40, p = 0.002), and decreased as a
+function of their anxiety level (β = −0.22, SE = 0.08, t = −2.66,                                                         Estimate             SE             t              p
+p = 0.011). I also found a significant correlation between a
+                                                                                          Total disfluencies
+participant’s interpreting score and their total disfluency rate
+                                                                                          (Intercept)                      50.62             60.40           0.84          0.406
+(r = −0.40, t = −3.11, p = 0.004): participants who had a
+                                                                                          Language proficiency             −0.53              1.12          −0.47          0.639
+higher overall disfluency rate tended to do more poorly in their
+                                                                                          Working memory                   −0.62              0.35          −1.75          0.086
+interpreting performance.
+                                                                                          Anxiety                           0.92              0.28           3.25          0.002
+    I next examined the occurrence of disfluencies and how they
+                                                                                          Pauses
+might be impacted by cognitive factors. In general, there were
+                                                                                          (Intercept)                      −2.48              8.13          −0.31          0.762
+about 45 disfluencies out of 1,000 morphemes/characters in the
+                                                                                          Language proficiency              0.03              0.15           0.17          0.866
+target language output. Among the different disfluency types,
+                                                                                          Working memory                    0.02              0.05           0.42          0.674
+the most common one is fillers, followed by repetitions. Pauses
+                                                                                          Anxiety                           0.03              0.04           0.81          0.422
+and articulatory disfluencies were rare (see Table 2). I conducted
+                                                                                          Fillers
+regression analyses on the rate of total disfluencies (i.e., number
+                                                                                          (Intercept)                      37.66             57.49           0.66          0.516
+of disfluencies out of 1,000 characters in the output speech), using
+                                                                                          Language proficiency             −0.23              1.06          −0.22          0.829
+language proficiency, working memory and anxiety as predictors.
+                                                                                          Working memory                   −0.55              0.34          −1.63          0.109
+As shown in Table 3; see also Figure 1, there is no significant
+                                                                                          Anxiety                           0.70              0.27           2.60          0.012
+effect. There is a marginally significant effect of working memory,
+                                                                                          Repetitions
+                                                                                          (Intercept)                      12.74             15.88           0.80          0.426
+                                                                                          Language proficiency             −0.28              0.29          −0.97          0.339
+TABLE 2 | Descriptive statistics of different disfluency rates (out of 1,000
+characters in target output).                                                             Working memory                   −0.08              0.09          −0.83          0.413
+                                                                                          Anxiety                           0.17              0.07           2.27          0.028
+Type                                   Range                 Mean              SD         Articulatory disfluencies
+                                                                                          (Intercept)                       1.27              2.76           0.46          0.649
+Total disfluencies                   8.6–144.4                45.3             26.6
+                                                                                          Language proficiency             −0.01              0.05          −0.14          0.887
+Pauses                                 0–16.4                  2.0             3.1
+                                                                                          Working memory                   −0.01              0.02          −0.60          0.551
+Fillers                              0.4–128.4                34.5             24.2
+                                                                                          Anxiety                           0.01              0.01           0.92          0.361
+Repetitions                             0–28                   7.4             6.5
+Articulatory disfluencies               0–4.4                  1.1             1.1        significant p-values in bold.
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                         5                                                  May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                           Cognitive Factors on Interpreting Disfluencies
+
+
+
+
+  FIGURE 1 | Total disfluencies, pauses, fillers, repetitions, and articulatory disfluencies as a function of language proficiency, working memory, and anxiety.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                         6                                              May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                             Cognitive Factors on Interpreting Disfluencies
+
+
+
+proficiency or working memory. In particular, student                                      should be an important component of the interpreting training
+interpreters with higher anxiety tended to have more fillers                               curriculum. To do this, it is crucial that we understand the
+and more repetitions in their interpreting output. My findings                             anxiety level of each student interpreter. We can then build
+of the anxiety effects are thus in line with previous theorizing                           an anxiety profile for each student by regularly testing their
+that anxiety control is an important part of interpreting ability                          anxiety level (e.g., Dong et al., 2013b). For anxious students, more
+(Cooper et al., 1982; Moser-Mercer, 1985; Klonowicz, 1994; Gile,                           opportunities should be offered for them to speak in public.
+1995; Alexieva, 1997; Moser-Mercer et al., 1998).                                              In summary, we showed that speech disfluencies, especially
+    But how does anxiety affect the fluency of target language                             fillers and repetitions, tended to increase as a function of a student
+delivery in interpreting? According to the attentional control                             interpreter’s anxiety level. Given that interpretation is expected
+theory of anxiety (Eysenck et al., 2007), an influential theory that                       to be as fluent as possible, the finding suggests that interpreting
+specifically addresses how anxiety affects cognitive performance                           teaching and learning should place more emphasis on reducing
+(which includes interpreting), anxiety increases stimulus-driven                           student interpreters’ anxiety, especially in public speaking.
+attention (i.e., automatic attention to salient things, e.g., a loud
+sound) but decreases goal-driven attention (i.e., attention needed
+to complete a goal, e.g., interpreting a speech). More specifically,                       DATA AVAILABILITY STATEMENT
+when an individual feels anxious, he/she attends more to salient
+properties in the surrounding environment; when the properties                             The datasets presented in this study can be found in
+are not goal-related (e.g., a cough from the audience when an                              online repositories. The names of the repository/repositories
+interpreter is working), the individual is easily distracted, thus                         and accession number(s) can be found in the article/
+leading to processing difficulties (e.g., at finding an appropriate                        Supplementary Material.
+translation word) and in turn to disfluencies (e.g., fillers).
+    According to the attentional control theory, an anxious
+individual is impaired in his/her cognitive functions that are                             ETHICS STATEMENT
+necessary for completing a goal. These cognitive functions
+include inhibition, shifting, and updating (see also Miyake                                The studies involving human participants were reviewed and
+et al., 2000). Inhibition is a cognitive process whereby an                                approved by the Guangdong University of Foreign Studies. The
+individual is less likely to respond to things (e.g., responding to                        patients/participants provided their written informed consent to
+a goal-irrelevant in the audience during interpreting). Shifting                           participate in this study.
+is needed to allocate cognitive resources among different sub-
+tasks (e.g., listening to the source speech while retrieving
+target language expressions) when a cognitive performance                                  AUTHOR CONTRIBUTIONS
+requires multitasking. Finally, updating is a process that helps
+to update and monitor working memory representations (e.g.,                                The author confirms being the sole contributor of this work and
+semantic representations retrieved from the comprehension of                               has approved it for publication.
+the source speech). Both attention and executive functions
+(e.g., inhibition and updating of information) are necessary
+in language processing and thus interpreting. For example, in                              ACKNOWLEDGMENTS
+language production such as interpreting, attentional resources
+are necessary to monitor whether a produced speech contains                                The author would like to thank Yanping Dong for her supervision
+errors, and executive functions such as updating are necessary to                          on the project.
+integrate the message from a new sentence into the context to
+build a coherent model of the topic being comprehended. Thus,
+it is expected that an interpreter’s anxiety has an all-round impact                       SUPPLEMENTARY MATERIAL
+on interpreting (e.g., comprehension of source language, content
+delivery in the target language), not just disfluencies.                                   The Supplementary Material for this article can be found
+    Given the crucial role of anxiety in interpreting, helping                             online at: https://www.frontiersin.org/articles/10.3389/fpsyg.
+student interpreters to become less anxious (especially in public)                         2022.881778/full#supplementary-material
+
+
+REFERENCES                                                                                 Belke, E. (2008). Effects of working memory load on lexical-semantic encoding in
+                                                                                              language production. Psychon. Bull. Rev. 15, 357–363. doi: 10.3758/pbr.15.2.357
+Alexieva, B. (1997). A typology of interpreter-mediated events. Translator 3,              Blasco Mayor, M. J. (2015). L2 proficiency as predictor of aptitude for interpreting:
+   153–174. doi: 10.1080/13556509.1997.10798996                                               an empirical study. Transl. Interpret. Stud. 10, 108–132. doi: 10.1075/tis.10.1.
+Andrade, M., and Williams, K. (2009). Foreign language learning anxiety in                    06bla
+   Japanese EFL university classes: physical, emotional, expressive, and verbal            Boyd, A. (2003). Broadcast journalism: Techniques of radio and television news.
+   reactions. Sophia Jr. Coll. Fac. J. 29, 1–24.                                              Oxford: Focal Press.
+Arnaiz, P., and Pérez-Luzardo, J. (2014). Anxiety in Spanish EFL university lessons:       Cho, J., and Roger, P. (2010). Improving interpreting performance through
+   causes, responsibility attribution and coping. Stud. Angl. Posnaniensia 49,                theatrical training. Interpret. Transl. Train. 4, 151–171. doi: 10.1186/s13063-
+   57–76. doi: 10.2478/stap-2014-0003                                                         016-1291-7
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                          7                                               May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                                Cognitive Factors on Interpreting Disfluencies
+
+
+
+Christoffels, I. K., de Groot, A., and Kroll, J. F. (2006). Memory and language skills        Martin, R. C., and Slevc, L. R. (2014). “Language production and working memory,”
+   in simultaneous interpreters: the role of expertise and language proficiency.                 in The Oxford Handbook of Language Production, eds M. Goldrick, V. Ferreira,
+   J. Mem. Lang. 54, 324–345. doi: 10.1016/j.jml.2005.12.004                                     and M. Miozzo (Oxford: Oxford University Press), 437–450.
+Christoffels, I. K., de Groot, A., and Waldorp, L. J. (2003). Basic skills in a complex       Mead, P. (2000). Control of pauses by trainee interpreters in their A and B
+   task: a graphical model relating memory and lexical retrieval to simultaneous                 languages. Interpret. Newsletter 10, 89–102.
+   interpreting. Biling. Lang. Cogn. 6, 201–211. doi: 10.1017/s1366728903001135               Menzies, R. G., Onslow, M., and Packman, A. (1999). Anxiety and
+Clark, H. H., and Fox Tree, J. E. (2002). Using uh and um in spontaneous speaking.               StutteringExploring a Complex Relationship. Am. J. Speech-Lang. Pathol.
+   Cognition 84, 73–111. doi: 10.1016/s0010-0277(02)00017-3                                      8, 3–10.
+Clark, H. H., and Wasow, T. (1998). Repeating words in spontaneous speech. Cogn.              Messenger, M., Onslow, M., Packman, A., and Menzies, R. (2004). Social anxiety in
+   Psychol. 37, 201–242. doi: 10.1006/cogp.1998.0693                                             stuttering: measuring negative social expectancies. J. Fluen. Disord. 29, 201–212.
+Cooper, C. L., Davies, R., and Tung, R. L. (1982). Interpreting stress: sources of job           doi: 10.1016/j.jfludis.2004.06.002
+   stress among conference interpreters. Multilingua 1, 97–108.                               Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., Howerter, A., and
+Craig, A. (1990). An investigation into the relationship between anxiety and                     Wager, T. D. (2000). The unity and diversity of executive functions and their
+   stuttering. J. Speech Hear. Disord. 55, 290–294. doi: 10.1044/jshd.5502.290                   contributions to complex “frontal lobe” tasks: a latent variable analysis. Cogn.
+Daneman, M., and Carpenter, P. A. (1980). Individual differences in working                      Psychol. 41, 49–100. doi: 10.1006/cogp.1999.0734
+   memory and reading. J. Verbal Learn. Verbal Behav. 19, 450–466.                            Mizera, G. J. (2006). Working memory and L2 oral fluency. Pennsylvania: University
+Daneman, M., and Carpenter, P. A. (1983). Individual differences in integrating                  of Pittsburgh.
+   information between and within sentences. J. Exp. Psychol. 9, 561–584. doi:                Moser, B. (1978). “Simultaneous interpretation: a hypothetical model and its
+   10.1037/0278-7393.9.4.561                                                                     practical application,” in Language interpretation and communication, eds D.
+Darò, V., and Fabbro, F. (1994). Verbal memory during simultaneous                               Gerver and H. W. Sinaiko (Boston, MA: Springer), 353–368. doi: 10.1097/EDE.
+   interpretation: effects of phonological interference. Appl. Linguist. 15, 365–381.            0000000000000236
+   doi: 10.1016/j.cortex.2013.07.012                                                          Moser-Mercer, B. (1985). Screening potential interpreters. Meta 30, 97–100. doi:
+Dong, Y., Cai, R., Zhao, N., and Lin, J. (2013a). An empirical study on interpreting             10.7202/003631ar
+   competence structures in student interpreters. Foreign Lang. 36, 76–86.                    Moser-Mercer, B., Künzli, A., and Korac, M. (1998). Prolonged turns in
+Dong, Y., Chen, H., and Yu, Z. (2013b).                                . Foreign Lang.           interpreting: effects on quality, physiological and psychological stress (Pilot
+   World 6, 57–64.                                                                               study). Interpreting 3, 47–64. doi: 10.1075/intp.3.1.03mos
+Eysenck, M. W., Derakshan, N., Santos, R., and Calvo, M. G. (2007). Anxiety and               Pöchhacker, F. (1995). "Those Who Do.": a Profile of Research (ers) in Interpreting.
+   cognitive performance: attentional control theory. Emotion 7:336. doi: 10.1037/               Target 7, 47–64. doi: 10.1007/s00330-019-06183-y
+   1528-3542.7.2.336                                                                          Postma, A., Kolk, H., and Povel, D. J. (1990). On the relation among speech errors,
+Fox, B. A., and Jasperson, R. (1995). “A syntactic exploration of repair in English              disfluencies, and self-repairs. Lang. Speech 33, 19–29.
+   conversation,” in Alternative linguistics: Descriptive and theoretical modes, ed.          Timarová, Š (2008). “Working memory and simultaneous interpreting,” in
+   P. Davis (Amsterdam: John Benjamins Publishing), 77–134. doi: 10.1111/1460-                   Translation and its Others: Selected Papers of the CETRA Research Seminar in
+   6984.12178                                                                                    Translation Studies 2007, ed. P. Boulogne. Available online at: [https://lirias.
+Fox Tree, J. E. (1993). Comprehension after speech disfluencies. Ph.D. thesis.                   kuleuven.be/retrieve/214722
+   California: Stanford University                                                            Tissi, B. (2000). Silent pauses and disfluencies in simultaneous interpretation: a
+Gerver, D. (1975). A psychological approach to simultaneous interpretation. Meta                 descriptive analysis. Interpret. Newsletter 10, 103–127.
+   20, 119–128. doi: 10.7202/002885ar                                                         Tzou, Y.-Z., Eslami, Z. R., Chen, H.-C., and Vaid, J. (2011). Effect of language
+Gile, D. (1995). Fidelity assessment in consecutive interpretation: an experiment.               proficiency and degree of formal training in simultaneous interpreting on
+   Target 7, 151–164. doi: 10.1075/target.7.1.12gil                                              working memory and interpreting performance: evidence from Mandarin–
+Gósy, M. (2007). Disfluencies and self-monitoring. Govor 24, 91–110.                             English speakers. Int. J. Biling. 16, 213–227. doi: 10.1177/13670069114
+Hodáková, S. (2009). Pamät’ v simultánnom a konzekutívnom tlmočení. [Memory                     03197
+   in simultaneous and consecutive interpreting.]. Ph.D. thesis. Nitra: Konštantin            Van Dijk, R., Christoffels, I., Postma, A., and Hermans, D. (2012). The relation
+   Filozof University                                                                            between the working memory skills of sign language interpreters and the
+Jiménez Ivars, A., Pinazo Catalayud, D., and Ruiz i Fores, M. (2014). Self-efficacy              quality of their interpretations. Biling. Lang. Cogn. 15, 340–350. doi: 10.1017/
+   and language proficiency in interpreter trainees. Interpret. Transl. Train. 8,                s1366728911000198
+   167–182. doi: 10.1016/j.acap.2013.12.002                                                   Waters, G., and Caplan, D. (2005). The relationship between age, processing speed,
+Klonowicz, T. (1994). “Putting one’s heart into simultaneous interpretation,” in                 working memory capacity, and language comprehension. Memory 13, 403–413.
+   Bridging the gap: Empirical research in simultaneous interpretation, eds S.                   doi: 10.1080/09658210344000459
+   Lambert and B. Moser-Mercer (Amsterdam: Benjamins), 213–224. doi: 10.                      Zhang, J. X., and Schwarzer, R. (1995). Measuring optimistic self-beliefs: a Chinese
+   1075/btl.3.16klo                                                                              adaptation of the General Self-Efficacy Scale. Psychologia 38, 174–181.
+Köpke, B., and Nespoulous, J.-L. (2006). Working memory performance in expert                 Zhao, N. (2015). Speech monitoring in consecutive interpreting: The effects of
+   and novice interpreters. Interpreting 8, 1–23. doi: 10.1075/intp.8.1.02kop                    language proficiency, working memory and anxiety. Ph.D. thesis. China:
+Kurz, I. (1997). “Interpreters: stress and Situation-Dependent Control of Anxiety,”              Guangdong University of Foreign Studies
+   in Transferre Necesse Est. Proceedings of the 2nd International Conference on              Zhao, N., and Dong, Y.-P. (2013). A validating study using many-facet Rasch
+   Current Trends in Studies of Translation and Interpreting, eds K. Kinga and J.                analysis on a consecutive interpreting. J. PLA Univ. Foreign Lang. 1, 86–90.
+   Kohn (Budapest: Scholastica), 201–206.                                                     Zhao, N., Dong, Y.-P., and Cai, Z. G. (2021). Speech errors in consecutive
+Kurz, I. (2003). Physiological Stress during Simultaneous Interpreting: a                        interpreting: Effects of language proficiency, working memory, and anxiety.
+   Comparison of Experts and Novices. Interpret. Newsletter 12, 51–67.                           England: University of Essex.
+Levelt, W. J. (1983). Monitoring and self-repair in speech. Cognition 14, 41–104.
+Liu, M., Schallert, D. L., and Carroll, P. J. (2004). Working memory and expertise            Conflict of Interest: The author declares that the research was conducted in the
+   in simultaneous interpreting. Interpreting 6, 19–42. doi: 10.1075/intp.6.1.04liu           absence of any commercial or financial relationships that could be construed as a
+Longley, P. (1989). “The use of aptitude testing in the selection of students for             potential conflict of interest.
+   conference interpretation training,” in The Theoretical and Practical Aspects
+   of Teaching Conference Interpretation, eds L. Gran and J. Dodds (Udine:                    Publisher’s Note: All claims expressed in this article are solely those of the authors
+   Campanotto), 105–108.                                                                      and do not necessarily represent those of their affiliated organizations, or those of
+MacIntyre, P. D., and Noels, K. A. (1996). Using social−psychological variables to            the publisher, the editors and the reviewers. Any product that may be evaluated in
+   predict the use of language learning strategies. Foreign Lang. Ann. 29, 373–386.           this article, or claim that may be made by its manufacturer, is not guaranteed or
+   doi: 10.1111/j.1944-9720.1996.tb01249.x                                                    endorsed by the publisher.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                             8                                                May 2022 | Volume 13 | Article 881778
+Zhao                                                                                                                         Cognitive Factors on Interpreting Disfluencies
+
+
+
+Copyright © 2022 Zhao. This is an open-access article distributed under the terms        copyright owner(s) are credited and that the original publication in this journal
+of the Creative Commons Attribution License (CC BY). The use, distribution or            is cited, in accordance with accepted academic practice. No use, distribution or
+reproduction in other forums is permitted, provided the original author(s) and the       reproduction is permitted which does not comply with these terms.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                        9                                             May 2022 | Volume 13 | Article 881778
+

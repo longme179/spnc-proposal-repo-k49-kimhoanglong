@@ -1,0 +1,761 @@
+                                                                                    Archive ouverte UNIGE
+                                                                                  https://archive-ouverte.unige.ch
+
+
+
+
+    Article scientifique     Article    1998                              Published version     Public access
+
+
+
+
+This is the published version of the publication, made available in accordance with the publisher’s policy.
+
+
+
+
+                                       Prolonged turns in interpreting
+
+
+
+
+Moser-Mercer, Barbara; Künzli, Alexander; Korac Rougemont, Marina
+
+
+
+
+ How to cite
+
+ MOSER-MERCER, Barbara, KÜNZLI, Alexander, KORAC ROUGEMONT, Marina. Prolonged turns in
+ interpreting. In: Interpreting, 1998, vol. 3, n° 1, p. 47–64. doi: 10.1075/intp.3.1.03mos
+
+
+
+
+This publication URL:      https://archive-ouverte.unige.ch/unige:191261
+Publication DOI:           10.1075/intp.3.1.03mos
+
+
+
+
+© This document is protected by copyright. Please refer to copyright holder(s) for terms of use.
+
+Last update in Archive ouverte UNIGE on 05.02.2026 09:06
+                        Prolonged turns in interpreting:
+                    Effects on quality, physiological and
+                        psychological stress (Pilot study)
+
+               BARBARA MOSER-MERCER, ALEXANDER KÜNZLI,
+                                                               MARINA KORAC
+
+
+
+        This paper seeks to investigate the effect of increased time on task in simulta-
+        neous interpreting on the quality of interpretation and on physiological and
+        psychological stress. Interpreters working for longer than approx. 30 minutes,
+        the recommended turn time in simultaneous interpreting under standard work-
+        ing conditions, risk a decline in quality of output which appears to be due to a
+        combination of psychological and physiological factors.
+
+
+
+Introduction
+
+Simultaneous interpreting is a highly complex cognitive activity (Gerver,
+1974; Moser, 1978; Paradis, 1994) that requires the interpreter to simulta-
+neously listen, analyze, comprehend, translate, edit and reproduce in real-
+time a speaker's utterance. All interpreters work with at least two, many with
+three or more languages that must be constantly maintained at a high level of
+proficiency.
+     During a regular 30-minute turn, working from an original speaker
+whose speaking speed is between 100 and 130 words per minute, considered
+more or less comfortable depending on the source language involved, an
+interpreter processes, and delivers final copy of an average of 3000 to 3900
+words (equivalent to approx. 12 to 15 1/2 type-written double-spaced pages).
+With fast speakers, speaking at a rate of 135 to 180 words per minute, the
+interpreter's output can increase to 4050 - 5400 words, or 16 - 211/2pages per
+
+
+
+
+       Interpreting 3:1 (1998), 47-64. DOI 10.1075/intp.3.1.03mos
+       ISSN 1384-6647 / E-ISSN 1569-982X © John Benjamins Publishing Company
+48    BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+30 minute turn. By way of comparison, the output of translators working as
+permanents in an international organization or in a company translation
+service varies between 3 and 10 pages a day.
+     Over time interpreters have developed working conditions designed to
+alleviate fatigue and help ensure high quality of output over the course of a
+normal working day, normal work week and over the course of their career.
+These include a recommendation that simultaneous interpreters not work
+alone for longer than approximately 40 minutes for a single speech or short
+meeting and that they take turns roughly every 30 minutes when working all-
+day meetings. Although the very nature of conferences today, with many
+scientific papers following each other in rapid succession, often dictates
+shorter turns (after each 15 or 20 minutes, i.e. after each paper or presenta-
+tion), there are also keynote lectures that may last between 30 and 60 minutes.
+When this is the case, the same interpreters may wish to continue working in
+order to provide consistent service to delegates to whom a change in interpret-
+ers during one and the same speech may appear disruptive.
+     It is significant that already when simultaneous interpreting was used for
+the very first time in the fall of 1945 during the Nuremberg trials, working
+conditions were established by the chief interpreter to guarantee quality and
+protect the health and well-being of interpreters. The arrangement at the time
+was to provide for 3 complete teams of interpreters: one worked the trial, the
+second was on call in an adjacent room and followed the proceedings via
+intercom to keep informed on the progress of the trial, and the third team was
+allowed to rest. The teams were rotated every 1 1/2 hours, with two interpreters
+working in each "booth" (The Nuremberg Trials, 1946).
+     AIIC, the International Association of Conference Interpreters, built
+upon the experiences gained in Nuremberg in order to elaborate working
+conditions that would ensure high quality of output and protect interpreters'
+health and well-being (AIIC, 1994). As interpreting, and simultaneous inter-
+preting in particular, evolved, with increased variety in types of meetings,
+technical congresses, more intense working sessions, long-distance travel to
+and from conference sites, an ever-increasing number of languages, working
+conditions had to be adapted to continue to ensure high quality of service and
+to protect the health and well-being of interpreters. Considerable improve-
+ments were made in equipment design, booth design (both fixed and mobile
+installations, ISO norms), and in sound equipment. Studies on air quality in
+interpreter booths continue to be carried out to ensure proper working condi-
+                     PROLONGED TURNS IN INTERPRETING                          49
+
+
+tions (Kurz, 1981, 1983; Kurz & Kolmer, 1983; European Parliament, 1994).
+      Regular reviews of working conditions have by and large ensured the
+kind of quality professional conference interpreters are known to provide.
+While most interpreters themselves, and many delegates (AIIC, 1994), main-
+tain that interpreting is a stressful activity, much less research has been
+carried out in this area (Cooper et al., 1982; Klonowitz, 1994; United Nations,
+1957). It is generally accepted that minor stress facilitates memory perfor-
+mance, because it raises the baseline level of arousal, however more intense
+stress produces anxiety; intense stress combined with anxiety creates over-
+arousal which hinders cognitive functioning, including memory performance
+(Searleman & Herrmann, 1994). Cardiovascular activity measures point to
+systematic and increased arousal in simultaneous interpreting producing
+blood pressure changes that mimic those leading to the development of
+essential hypertension (Klonowicz, 1994:222).
+      The present study investigates the effect of prolonged turns, those lasting
+longer than 30 minutes on the quality of interpreters' output as well as the
+interaction between prolonged turns and physiological and psychological
+stress experienced by the interpreters. The investigators based their definition
+of prolonged turns on the working conditions that had been established and
+revised over the years by the profession (AIIC, 1994).
+      Methods used in previous research (Cooper et al., 1982; Klonowitz,
+1994) did not lend themselves readily to investigating potential correlations
+between prolonged turns and stress, because they were either deemed too
+invasive (Klonowitz, 1994), or not suited for the experimental situation
+(Cooper et al., 1982). Looking at other cognitively complex activities that had
+to be carried out under time stress led the investigators to human factors
+research carried out on air traffic controllers (Seamster et al., 1993) and
+measurements of workload and psychophysiological stress reactions in air
+traffic controllers (Zeier, 1994). We were interested in learning first how
+conference interpreters compared to the normal population with regard to
+coping with stressful situations in general (questionnaire 1), and second how
+interpreters' coping mechanisms manifested themselves in the experimental
+situation (questionnaire 2). Both of these parameters were investigated with
+the help of questionnaires. Furthermore, we were interested in comparing
+interpreters' perception of themselves on task (questionnaire 2), as evidenced
+through the second set of questionnaires (and admitted both by themselves
+and users of interpretation — Moser, 1997) with their physiological stress as
+50      BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+assessed through the concentration of secreted Cortisol and immunoglobulin
+A.
+     With regard to sample size the authors encountered some of the very
+same difficulties discussed by Massaro & Shlesinger (1998) and Lonsdale
+(1998), and which are still characteristic of experimental research in simulta-
+neous interpreting.
+     This study of prolonged turns and their effects on quality, physiological
+and psychological stress is the first of a two-part study designed to compare
+interpreters' performance in prolonged and regular turns.
+
+
+Subjects
+
+All subjects selected for this study were experienced conference interpreters,
+with a minimum of 12 and a maximum of 25 years of professional experience
+in the booth, and an average age of 49 years. All had English as their native
+language (language A), and German as their passive (B- or C-) language. Five
+female and three male interpreters participated in the first part of the study.
+For technical reasons the data of 2 male and 1 female interpreter had to be
+excluded from the analysis, leaving a final sample size of 5 (3 female, 2
+male).
+      Subjects did not receive financial compensation for participating in the
+experiment as funding in this emerging discipline is usually quite restricted
+and as a priority limited funds are allocated to transcribing and analyzing
+data.
+
+
+Materials
+
+Texts
+
+Four speeches by German politicians were chosen as realistic source texts.
+They covered highly topical political and economic issues and had been
+delivered between August 1995 and September 1995. These issues had ap-
+peared in the daily press, both in German and English papers.
+     All four texts were recorded by a native speaker of German, at a constant
+rate of 120 words a minute, on a TASCAM 103 grand public recording device
+                     PROLONGED TURNS IN INTERPRETING                          51
+
+
+
+onto audio cassette tapes in the sound-proof recording studio of the Ecole de
+Traduction et d'Interpretation. They were checked for accuracy and speed by
+an independent German speaking judge. For experimental reasons input
+material did not change in quality or quantity during the experiment, whereas
+the original speeches might very well not have been delivered at a constant
+speed.
+
+Recording installation
+
+The experiment was carried out in the professional interpreting installation
+of the Ecole de Traduction et d'Interprétation (TELEVIC/ARTEC). This
+installation provides all the functions that normal conference interpreting
+installations would provide, but allows, in addition, for recording both the
+interpretation and the original onto the same cassette. The size of the inter-
+preting booths, sound quality, air quality, visibility, working surfaces all
+conform to ISO-norms. The interpreters' output was recorded on Revox E 88
+recorders.
+
+Physiological stress measurements
+
+Test tubes (salivettes, Sarstedt, Germany) marked with the personal code-
+number of each subject and containing a small sterile cotton roll were pro-
+vided before the test session, after 30 minutes and at the end of each test
+session. Subjects were instructed to remove the test tube stopper, take the rolls
+out of the test tubes, put them in their mouths and chew them slightly for
+exactly two minutes. Then they had to push the saliva-filled cotton rolls back
+into the test tubes, seal the tubes with the stoppers and return them to the
+investigator. They were immediately shipped to the Ecole Polytechnique
+Federate in Zurich (EPFL, Department of Behavioral Sciences) in order to be
+frozen until further laboratory analysis could be performed. Instructions for
+taking the saliva samples were handed out in written form before the experi-
+ment. The subjects were instructed not to eat, and to rinse their mouths well
+with water 10 minutes before the first saliva collection. Smoking was prohib-
+ited, but drinks, sweets and chewing-gum were allowed. Test tubes were later
+thawed in the laboratory of EPFL Zurich and centrifuged in order to extract
+the saliva from the cotton. The volume of saliva in each vial was recorded.
+Concentrations of Cortisol were determined by laboratory personnel, who had
+52    BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+no knowledge of the experimental conditions of the analyzed samples. Con-
+centrations of free Cortisol were determined using the RIA kit Cortisol Coat-
+A-Count from Diagnostic Products and a gamma counter from
+Canberra-Packard using the RIA-CALC and 4PL programs (Zeier, 1994).
+
+Psychological stress measurements
+
+Subjects were required to complete process questionnaires, relating to the
+experimental situation, at the end of the experimental session for the assess-
+ment of psychological stress (Reicherts & Perrez, 1993). A standardized take-
+home questionnaire (Reicherts & Perrez, 1993) that presented the subjects
+with prototypical stressful situation-sequences (S-R-S-R tasks) was also
+handed to each subject after the experiment and had to be returned to the
+investigators within a week. The questionnaires represent a situation-behav-
+ior approach to stress and coping, and are designed to capture an individual's
+coping mechanisms. The underlying assumption (Perrez & Reicherts. 1992)
+is that stressful events disturb an individual's homeostasis: the disturbance
+begins with the perception of a stressor, which represents a discontinuity in
+configurations of situation characteristics. Through their intensity and/or
+duration these changes condition the organism to respond. Characteristics of
+the stressor can be distinguished from the organism's perception of these
+characteristics: stressors can be internal or external in origin and the distur-
+bance of homeostasis can arise from characteristics of the stressor and the
+perception of it. "The organism reacts to the perceived disturbance with
+automatic adaptive responses, or — depending on the type and extent of the
+disturbance — with adaptive actions that are goal-directed and potentially
+conscious." (Reicherts & Perez, 1993:18). The entire situation-behavior se-
+quence, or situation-action sequence, including its immediate result — posi-
+tive or negative — is called a stressful episode, a prolonged turn for the
+purpose of the current study.
+      The theory builds also on a taxonomy of coping behavior. The first type
+of coping behavior is to change the inner or outer stressor directly (taking a
+valium, e.g.); the second type would change the cognitive representation of
+the situation (stressor) by suppressing or by searching for information about
+the stressor. The third type of behavior is volition- and/or evaluation-oriented,
+i.e. individuals may change their attitude towards a stressful situation. Coping
+operations can also be categorized into three groups: situation-oriented, with
+                      PROLONGED TURNS IN INTERPRETING                           53
+
+
+active influence on the situation, evasion or withdrawal (passivity); represen-
+tation-oriented, with search for information and/or suppression of informa-
+tion; and evaluation-oriented, with a change of intentions or goals or a
+re-evaluation of the situation.
+
+
+Methods
+
+Interpreters participated in the experiment on a day and time chosen by
+themselves in accordance with their own availabily. Evening sessions were
+excluded. Subjects were given information in advance of the experiment, the
+titles of speeches together with the dates and the names of the original
+speakers in order to be able to situate the input material. They were informed
+of the rationale of the larger study, i.e. to compare extended turns with regular
+turns in simultaneous interpreting, of the fact that they would undergo stress
+tests and that take-home questionnaires would have to be filled in and re-
+turned. They were asked to budget at least 3 hours for the experiment.
+      On site, subjects were instructed in the use of the installation, given water
+and drinking cups for their convenience, as well as written instructions on the
+saliva tests and told that they should stop working whenever they felt that the
+quality of their output no longer met their professional expectations.
+      After the first saliva test the first speech was played and the interpreters
+started to work. The first break came after 30 minutes, when the second saliva
+test was administered: total break time was 2 minutes for the test and another
+minute to change recording tapes in the interpreting booth as well as to
+change to the second master tape. The next break came at roughly 50 minutes,
+lasted 2 minutes while the tapes were changed. No subject worked long
+enough to reach a third break.
+
+
+Results
+
+Quality of output
+
+All cassette tapes of the interpreters' output were transcribed. The first 3
+minutes and 3 minutes every 12 minutes were then analyzed for quality
+according to a rating scale adapted for this purpose from similar rating scales
+54    BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+used by researchers in the field of interpreting (Gerver 1974; Barik, 1971).
+     The rating scale included four categories for meaning errors: contre-sens
+— saying exactly the opposite of what the speaker said; faux-sens — saying
+something different from what the speaker said; nonsense — not making any
+sense at all; imprecision — not capturing all of the original meaning (leaving
+out nuances). The scale also contained categories for omissions, additions,
+hesitations, corrections, grammar mistakes and lexical errors. The ranking of
+errors in terms of seriousness starts with contre-sens, being the most serious,
+and ends with lexical errors, the least serious. Transcripts were analyzed by
+two independent judges, the means of their scores were entered in the table.
+
+Table 1. Total number of errors (n=5, elapsed time =15 minute segments)
+
+                         TOTAL NUMBER OF ERRORS
+
+Elapsed time (min.)      0-3         15-18      30-33      45-48      60-63
+contre-sens                                      2.5        5          4.5
+ faux-sens                            8.5        3.5        9.5       16
+nonsense                   3.5        6          9.5       12.5       12
+imprecision                7.5       11          7.5        6          3.5
+omission                  59.5       75         50         70.5       80
+addition                  16.5        8          5          6.5        2.5
+hesitation                 4.5       11          7          3.5        8
+correction                20         11         10          8.5        9.5
+grammar                    9          8.5        7.5       12.5        8
+vocabulary                19         19         14.5       15.5       17
+TOTAL per sample         139.5      158        117        150        161
+
+Looking at the total number of errors we can see that frequency increases
+from 3 minutes to 30 minutes. After 30 minutes there was a break for saliva
+tests and tape change; then the experiment resumed with a new speech, after
+which the total number of errors declined (30-33 minutes), only to rise rapidly
+to the same level as after 15 minutes, and to continue to climb with time on
+task. It should be borne in mind that speeches often tend to be easier in the
+beginning as speakers try to provide a general introduction to their subject;
+this appears to have influenced the decline in total number of errors at 30
+minutes.
+      However, if we single out the category of most serious errors, i.e.
+meaning errors, the picture changes quite dramatically and we can observe a
+continuous rise in meaning errors with increasing time on task. At 60 minutes
+                       PROLONGED TURNS IN INTERPRETING                       55
+
+
+                             Meaning errors (all types)
+
+
+
+
+Figure 1. Meaning errors
+
+
+
+
+subjects had committed a total of 32.5 meaning errors. Considering that each
+meaning error, no matter how minor, does distort the message, a considerable
+increase in the number of meaning errors after 30 minutes on task does
+represent a significant decline in output quality. The interpreters appeared to
+be unaware of this decline in quality, as 3 out of the five subjects included in
+the current analysis continued on task for another 30 minutes. This same lack
+of awareness of deterioration in quality can be seen in less experienced
+interpreters as well: students are usually unaware of how poor their perfor-
+mance can become with increasing time on task. With moderately advanced
+students, the point of diminishing returns appears usually after 10 to 15
+minutes, as they have not yet developed the type of efficient processing
+strategies professionals have. Increased automation of sub-processes leads to
+more efficient utilization of cognitive resources and novices usually still have
+a long way to go (Moser-Mercer & Ktinzli, 1995). One must conclude that the
+professional interpreters included in this analysis decided to stop only once
+their fatigue level had reached such proportions that they felt unable to
+continue. This demonstrates that interpreters' own judgment of output qual-
+ity, whether they are novices or experts, is extremely unreliable after in-
+creased time on task.
+
+Physiological stress
+
+The analysis of Cortisol measurements taken at the beginning, after 30 min-
+utes on task and at the end of extended turns revealed the following picture:
+56     BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+Table 2. Cortisol and Immunoglobulin concentrations
+
+                                N       0 minutes     30 minutes   end of task
+Cortisol (nmol/1)               5        10.6           12.5          9.0
+Immunoglobulin A (mg/dl)        5         5.0           10.5          8.7
+
+
+These results show a remarkable trend towards adaptation to the task. Secre-
+tion of Cortisol and immunoglobulin A increased during the first 30 minutes,
+indicating an increase in physiological stress compared to the beginning of
+the experiment. With further time on task (30-60 minutes) secretion of
+Cortisol and immunoglobulin A decreased, a physiological trend that was
+accompanied by a significant decrease in performance quality. Despite the
+fact that the input material did not change in quality or quantity (speed at
+which speeches were delivered), the interpreters nevertheless experienced,
+on the physiological level, an "increase" in workload compared to the first 30
+minutes on task, as increasing fatigue took its toll. At 60 minutes, values
+decline below pre-session levels, which may be an indication of burnout
+behavior: mental overload may change the interpreter's attitude towards his
+job, less effort is expended and a certain carelessness sets in (for similar
+results and conclusions regarding air-traffic controllers see Zeier, 1998). The
+decline in stress hormones at 60 minutes on task correlates with considerable
+anecdotal evidence from professional interpreters who will readily admit that,
+if put in a situation where they have to exceed their personal limits, they just
+could not care less after a certain time. Given the unreliability of introspection
+(Massaro & Shlesinger, 1998; but see Hoffmann, 1998, with regard to poten-
+tial uses of introspective methods in interpreting research), this will require
+further empirical corroberation.
+
+Psychological stress
+
+Psychological stress was measured with two different questionnaires: a gen-
+eral questionnaire describing four everyday life situations and a questionnaire
+linked to the experimental situation.
+
+General questionnaire (Questionnaire 1)
+
+The values obtained were grouped into different categories: appraisal of the
+situation (ability to control and/or change a situation, negative evaluation of a
+                       PROLONGED TURNS IN INTERPRETING                         57
+
+
+situation); emotional reactions (anxiety/nervousness, depression, aggressive-
+ness/anger); coping goals and intentions (actively influencing situation vs
+passivity; self-directed coping — search for information, information sup-
+pression, re-evaluation of information, blaming self or others, palliation). The
+standard questionnaire allows subjects to report their appraisal of situations,
+their emotions, coping intentions and coping efforts with respect to standard
+stimulus episodes that describe the course of a stressful life event in three
+stages. The results reflect probable reactions to hypothetical situations and
+reveal the effects of type of stressor (short-term social aversive vs. long-term
+loss and failure events), of process (the course of the stressful episode) as well
+as any interaction between the two.
+     The values obtained from the subjects were compared to reference
+values obtained from a representative sample of German-speaking Swiss
+nationals. The mean values for the interpreters in the experimental group
+appeared to be similar to the reference values for a number of parameters such
+as emotional reactions and self-directed coping.
+     Nevertheless, interpreters' mean value for appraisals of changeability of
+a situation was considerably lower, and their mean value for ability to control
+a situation was lower than the respective reference value.
+
+Table 3. Values for Changeability and Controllability
+
+                  N       reference values (Stanine)    experimental values (mean)
+Changeability     5                 3.25                         0.900
+Controllability   5                 2.25                         2.188
+
+Interpreters' values for changeability are markedly lower than expected
+according to the reference population norm (i.e. reference value = 5). This
+seems to indicate that interpreters felt they had little control over the situa-
+tions described in the standard questionnaire and that in their opinion these
+situations were rarely going to change.
+     Interpreters also differed markedly from the reference group in terms of
+their intentions to cope with a situation (actively influencing the situation vs
+passivity, evasion behavior).
+58     BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+Table 4. Values for Passivity and Evasion behavior and Active Influence on Situation
+
+               N              reference values      experimental values (mean)
+Passivity      5                   1.625                      6.75
+Evasion        5                   1.625                      7.50
+Influence      5                   2.156                      1.75
+
+Interpreters displayed much more passive and escapist behavior, as evidenced
+by significantly higher values for these two variables, and their reported
+attempts at actively influencing the stressful situations described in the gen-
+eral questionnaire were far below the average. According to other results
+(Reicherts & Perrez, 1993) this pattern, which differs from the norm, is often
+encountered in pathologic states such as high depressiveness and high anxi-
+ety. The above results could be interpreted as representing a potential threat to
+the mental health of interpreters.
+
+Questionnaire relating to the experimental interpreting situation
+(Questionnaire 2)
+
+This questionnaire, although similar in its conception, related directly to the
+experimental situation and subjects were requested to respond to questions
+that related to thee different phases of the experiment: the beginning of the
+interpreting experiment (t0), after 30 minutes (tj), and after 60 minutes (t2).
+For a number of parameters, such as ability to control a situation and ability to
+change a situation, the questionnaire related only to the first two phases (see
+Fig. 3), since only those two were relevant.
+
+Emotional reactions
+The data related to the level of overall stress emotions or negative emotions
+(anxiety/nervousness, depression, aggressiveness/anger) show a significant
+increase (p< 0.015) between the beginning and the end of the interpreting
+situation, with a more pronounced increase between t0 and t1 (Figure 2). This
+correlates with an increase in stress hormones (cf. Table 2).
+                        PROLONGED TURNS IN INTERPRETING                              59
+
+        3
+
+   2.5
+
+        2
+
+   1.5
+
+        1
+
+   0.5
+
+        0
+             to   t1    t2
+
+
+Figure 2. Emotional reactions (higher values indicate lower levels)
+
+
+
+
+Appraisal of the situation
+The data reveal a pronounced interaction between negative valence (increas-
+ing) and the perception of changeability and controllability (decreasing)
+between t0 and t1 (Figure 3). Although these values do not reach significance
+they confirm a trend that is consistent with the values obtained from the
+general questionnaire.
+
+
+    4
+  3.5
+    3
+  2.5
+    2
+  1.5                                      eval
+    1                                      •control
+  0.5                                      ■change
+    0
+            to    t1         t2
+
+Figure 3. Values for evaluation (all phases), ability to control and to change situation
+          (for two phases, see explanation above)
+60     BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+Coping goals and intentions
+Overall passivity at t0 was higher than expected on the basis of data from the
+general questionnaire, with a subsequent non-significant decrease (p<0.3711)
+between t0 and t1, while the tendency to avoid the situation increased non-
+significantly during the same period (p<0.3173). These trends are of descrip-
+tive value only (Figure 4), but they prompt us to consider interpreters' coping
+style. They are often exposed to objectively uncontrollable situations, espe-
+cially when engaged in simultaneous interpreting, thus coping strategies such
+as not engaging in any attempt to actively influence the situation (passivity) or
+trying to avoid the situation alltogether (evasion) are functional (Perrez &
+Reicherts, 1992). However, the data obtained from the general questionnaire
+lead us to believe that interpreters develop a tendency to perceive even
+objectively controllable situations as uncontrollable and therefore apply non-
+functional coping strategies.
+
+
+
+
+Figure 4. Coping goals and intentions
+
+
+
+
+Discussion
+
+The study of prolonged turns in interpreting provides valuable information as
+to the development of quality of output. The increase in the number of
+meaning errors combined with interpreters' lack of awareness of this drastic
+decrease in quality shed some light on the validity of interpreters' judgment of
+their own output quality. It appears that interpreters, at least on prolonged
+                      PROLONGED TURNS IN INTERPRETING                          61
+
+
+turns, cannot be trusted to assess their performance realistically. This lack of
+judgment appears to be the result of cognitive overload: a situation in which
+the interpreter tries to economize on processing capacity and allocate re-
+sources only to those parts of the interpreting process that will ensure continu-
+ous output (irrespective of the quality provided). It is only after mental fatigue
+reaches a high enough level that interpreters realize that they have no more
+resources to allocate, or that whatever resources they have left are insufficient
+to guarantee the high level of quality they are used to provide. We can
+conclude from this that shorter turns do indeed preserve a high level of quality
+and that interpreters cannot necessarily be trusted to make the right decision
+with regard to time on task beyond what has been established as a sound
+working condition by the profession over time.
+      It might be useful to note that sometimes decisions to decrease turn time
+may depend on the degree of familiarity between booth mates, with friends
+feeling more empowered to adjust turn time to the difficulty of the task, while
+relative strangers feel more inhibited to decrease turn time. This demonstrates
+that extraneous factors, which were not the subject of this study, might also
+play a role in deciding on turn-taking.
+      If interpreters cannot necessarily be trusted as to how much time they
+ should spend on task, it is unlikely that conference organizers would be
+capable of judging, unless they are delegates themselves. Delegates, when
+queried as to the ideal working time for interpreters, by and large feel that the
+interpreter ought to decide (Moser, 1995), or else give a figure that roughly
+corresponds to the 30-minute turn time habitual in the profession (AIIC,
+ 1994). Experience has shown that they can rarely be credited with sound
+judgment as to interpreters' working conditions.
+      As to interpreters' physiological and psychological responses to in-
+ creased time on task at least two tendencies emerge: Interpreters seemed to
+ experience an increase in stress emotions (anxiety, depression, aggressive-
+ ness) during the first 30 minutes, but as task overload set in responded with an
+ "I-couldn't-care-less"-attitude, evidenced by their tendency to avoid the situ-
+ ation alltogether. This is borne out by anecdotal evidence according to which
+ interpreters try to deflect responsibility for the quality of output when they
+ consider the demands to be unrealistic; this would include increased time
+ on task, extremely fast speakers, unintelligible speakers, and long working
+ hours. These two tendencies would certainly explain the increase between
+ t0 and t1 and the subsequent decrease between t1 and t2 in Cortisol and
+62    BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+
+Immunoglublin A levels beyond the normal time on task. As Zeier (1998)
+notes:
+        Analogous to the above mentioned burnout behavior of some air traffic
+        controllers, mental overload in simultaneous interpreting may change the
+        attitude to the job. It is less seriously taken, a certain carelessness occurs.
+        This might be an effective self defence mechanism against mental overload.
+        It seems to occur rather automatically, without being noticed by the per-
+        forming interpreter. (Zeier, 1998:247)
+
+The lower values obtained by interpreters for their efforts to actively influ-
+ence a situation, whether it be a stressful situation in general or the interpret-
+ing situation, may in effect be a contributing factor, which together with
+cognitive overload as time on task increases, produces the decrease in perfor-
+mance observed in this study.
+
+
+Conclusion
+
+This study of prolonged turns and their effects on quality, physiological and
+psychological stress in interpreting, which is the first of a two-part study
+designed to compare interpreters' performance during prolonged and regular
+turns, has provided evidence for the negative effects prolonged turns (those
+lasting longer than 30 minutes) have on the quality of an interpreter's output
+and on his attitude towards the task. It is especially noteworthy that while on
+task interpreters do not seem to be sufficiently aware of the decline in quality
+that occurs in the course of prolonged turns so as to quit when given the
+opportuntiy to do so. We can only speculate about this phenomenon: Perhaps
+cognitive overload, coupled with a below-than-average willingness on part of
+interpreters to actively influence the course of an event, forces the interpreter
+to invoke processing strategies that allow him or her to focus only on the
+essentials, or to leave out seemingly irrevelant material, or to just "catch what
+I can and leave the rest out". Even if we subtract from the potentially stressful
+experimental situation, interpreters' performance in this study confirms that
+working beyond one's limits, and those established pragmatically by the
+profession over the years, is stressful and produces inferior quality.
+      While the complexity of this study, with multiple measurements, ulti-
+mately reduced the number of subjects included in the final analysis to five,
+the authors believe that the trends observed could nevertheless provide im-
+portant insights into the phenomenon of prolonged turns.
+                        PROLONGED TURNS IN INTERPRETING                               63
+
+
+
+Note
+
+The authors wish to acknowledge the support of Prof. Hans Zeier, EPFL
+Zurich, for carrying out the stress hormone analyses, and of Prof. Michael
+Reicherts, University of Fribourg, for his advice and support in carrying out
+the psychological stress analyses. Their contribution to this study was highly
+appreciated.
+
+                                                            Université de Genève
+                                          Ecole de Traduction et d'Interprétation
+
+
+
+References
+
+AIIC (1994). Simultanes Konferenzdolmetschen. Anforderungen und Erwartungen der
+   Benutzer. Geneva: AIIC.
+Barik, H. (1971). A description of various types of omissions, additions, and errors
+   encountered in simultaneous interpretation. MET A, 16, 199-210.
+Cooper, C.L., Davies, R., & Tung, R.L. (1982). Interpreting stress: Sources of job stress
+   among conference interpreters. Multilingua, 1(2), 97-107.
+European Parliament (1994). Air quality in interpreter booths, ESL building. Brussels:
+   European Parliament.
+Gerver, D. (1974). The effects of noise on the performance of simultaneous interpreters:
+   Accuracy of performance. Acta Psychologica, 38, 159-167.
+Hoffman, R.R. (1998). The cognitive psychology of expertise and the domain of inter-
+   preting. Interpreting 2(3/4), 188-230.
+Klonowicz, T. (1994). Putting one's heart into simultaneous interpretation. In: S. Lam-
+   bert & B. Moser-Mercer (Eds.), Bridging the gap: Empirical research in simultaneous
+   interpretation (pp. 213-224). Amsterdam: John Benjamins.
+Kurz, I. (1981). Temperatures in interpreters' booth - a hot iron? A11C Bulletin, 9(4), 39-
+   43.
+Kurz, I. (1983). Temperatures inside and outside booths - a comparative study. AIIC
+   Bulletin, 11(2), 67-72.
+Kurz, I., & Kolmer, H. (1983) Humidity and temperature measurements in booths. AIIC
+   Bulletin, 11(2), 42-43.
+Lazarus, R.S., & Launier, R. (1978). Stress-related transactions between person and
+   environment. In L.A. Pervin & M. Lewis (Eds.) Perspectives in interactional psychol-
+   ogy (pp. 287-327). New York: Plenum Press.
+Massaro, D.W., & Shlesihger, M. (1998). Information processing and a computational
+   approach to the study of simultaneous interpretation. Interpreting, 2(3/4), 13-55.
+Moser, B. (1978). Simultaneous interpretation: A hypothetical model and its practical
+   application. In: D. Gerver & H.W.' Sinaiko (Eds.) Language, interpretation and
+64     BARBARA MOSER-MERCER, ALEXANDER KUNZLI, MARINA KORAC
+
+
+   communication (pp. 353-368). New York: Plenum Press.
+Moser-Mercer, B., & Kunzli, A. (1995). Human strategies for translation and interpreta-
+   tion. In: L. Dreschler-Fischer & S. Pribbenow (Eds.) KI-95 Activities: Workshops,
+   Posters, Demos (pp. 304-306). Bonn: Gesellschaft fur Informatik.
+Moser, P. (1997). Expectations of users of conference interpretation. Interpreting 1(2),
+    145-178.
+Paradis, M. (1994). Towards a neurolinguistic theory of simultaneous translation: The
+   framework. International Journal of Psycholinguistics, 10 (3), 319-335.
+Perrez, M., & Reicherts, M. (1992). Stress, coping, and health. A situation-behavior
+   approach. Theory, methods, applications. Seattle/Bern: Hogrefe & Huber Publishers.
+Reicherts, M., & Perrez, M. (1993). Fragebogen zum Umgang mit Belastungen im
+    Verlauf (UBV). Bern: Huber.
+Seamster, T.L., Redding, R.E., Cannon, J.R., Ryder, J.M., & Purcell J.A. Cognitive task
+   analysis of expertise in air traffic control. The International Journal of Aviation
+   Psychology 3(4), 257-284.
+Searleman, A., & Herrmann, D. (1994). Memory from a broader perspective. New York:
+   McGraw-Hill.
+The Nuremberg Trials. (1945-46). (Film) Original footage from the Nuremberg trials as
+   well as interviews with chief-interpreters at the time. Geneva: AIIC archives.
+United Nations (1957). Health Problems of Interpreters. Report submitted by the medical
+   director of the United Nations, New York, to the Secretary General. Geneva: AIIC
+   archives.
+Zeier, H. (1994). Workload and psychophysiological stress reactions in air traffic control-
+   lers. Ergonomics, 37(3), 525-539.
+Zeier, H. (1996). Effects of work demands on immunolgobulin A and Cortisol in air traffic
+   controllers. Biological Psychology, 42, 413-423.
+Zeier, H. (1998). Psychophysiological stress research. Interpreting 2(3/4), 231-249.
+
