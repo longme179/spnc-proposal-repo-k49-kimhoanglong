@@ -10,12 +10,12 @@ MANUSCRIPT_DIR = os.path.join(ROOT, "manuscript")
 
 PLACEHOLDER_RE = re.compile(r"(\[TODO|\[insert|\?\?\?|\[TBD|\[placeholder)", re.IGNORECASE)
 YEAR_RE = r"(?:19|20)\d{2}[a-z]?"
-# Matches parenthetical & narrative citations like (Ferdowsi & Razmi, 2024), (Dong et al., 2013; Chiang, 2010), Author (2024), Author & Author (2024)
 SURNAME = r"[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'\-]+"
-AUTHOR_SEG = rf"{SURNAME}(?:\s+(?:&|and)\s+{SURNAME}|\s+et\s+al\.)?"
-NARRATIVE_RE = re.compile(rf"\b({AUTHOR_SEG})\s*\(({YEAR_RE})\)")
+COMPOUND_SURNAME = rf"{SURNAME}(?:\s+{SURNAME})?"
+AUTHOR_SEG = rf"{COMPOUND_SURNAME}(?:\s+(?:&|and)\s+{COMPOUND_SURNAME}|\s+et\s+al\.)?"
+NARRATIVE_RE = re.compile(rf"\b({AUTHOR_SEG})(?:'s|’s)?\s*\(({YEAR_RE}(?:\s*,\s*{YEAR_RE})*)\)")
 PAREN_GROUP_RE = re.compile(r"\(([^()]*?(?:19|20)\d{2}[a-z]?[^()]*?)\)")
-PAREN_ITEM_RE = re.compile(rf"({AUTHOR_SEG}),\s*({YEAR_RE})")
+PAREN_ITEM_RE = re.compile(rf"({AUTHOR_SEG}),\s*({YEAR_RE}(?:\s*,\s*{YEAR_RE})*)")
 
 
 def strip_md(text: str) -> str:
@@ -31,22 +31,40 @@ def count_words(text: str) -> int:
     return len(re.findall(r"\b[\w'\-]+\b", clean))
 
 
+STOPWORDS = {
+    "As", "In", "Under", "Following", "For", "Per", "Like", "Unlike",
+    "While", "When", "Since", "Although", "Though", "Because", "Where",
+    "See", "From", "Through", "Beyond", "Within", "Across", "Between",
+    "Among", "Despite", "Given", "Building", "Drawing", "Extending",
+}
+
+
 def first_surname(author_str: str) -> str:
     s = author_str.strip()
     s = re.sub(r"^(?:e\.g\.|i\.e\.|see|cf\.|cited in)\s*,?\s*", "", s, flags=re.IGNORECASE).strip()
-    return s.split()[0].rstrip(",")
+    s = re.sub(r"(?:'s|’s)$", "", s)
+    # Drop trailing "et al." or "& ..." / "and ..."
+    s = re.split(r"\s+(?:et\s+al\.|&|and)\b", s)[0].strip()
+    tokens = s.split()
+    while len(tokens) > 1 and tokens[0].rstrip(",") in STOPWORDS:
+        tokens.pop(0)
+    return tokens[0].rstrip(",")
 
 
 def extract_citations(text: str) -> set[tuple[str, str]]:
     found: set[tuple[str, str]] = set()
     for m in NARRATIVE_RE.finditer(text):
-        found.add((first_surname(m.group(1)), m.group(2)))
+        sn = first_surname(m.group(1))
+        for yr in re.findall(YEAR_RE, m.group(2)):
+            found.add((sn, yr))
     for grp in PAREN_GROUP_RE.finditer(text):
         inner = grp.group(1)
         for item in inner.split(";"):
             m = PAREN_ITEM_RE.search(item)
             if m:
-                found.add((first_surname(m.group(1)), m.group(2)))
+                sn = first_surname(m.group(1))
+                for yr in re.findall(YEAR_RE, m.group(2)):
+                    found.add((sn, yr))
     return found
 
 
