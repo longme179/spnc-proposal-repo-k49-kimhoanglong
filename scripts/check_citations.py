@@ -36,6 +36,7 @@ STOPWORDS = {
     "While", "When", "Since", "Although", "Though", "Because", "Where",
     "See", "From", "Through", "Beyond", "Within", "Across", "Between",
     "Among", "Despite", "Given", "Building", "Drawing", "Extending",
+    "Administering", "Connecting",
 }
 
 
@@ -108,9 +109,20 @@ def main() -> int:
 
     ch1_words = count_words(ch1_text)
     ch2_words = count_words(ch2_text)
-    print(f"Word counts: Ch1={ch1_words} (target 1050-1250), Ch2={ch2_words} (target 6400-7200), Total={ch1_words + ch2_words}")
+    print(f"Word counts: Ch1={ch1_words} (target 650-850), Ch2={ch2_words} (target 5600-6800), Total={ch1_words + ch2_words}")
 
     all_body = ch1_text + "\n" + ch2_text
+
+    # Humanizer tell diagnostics (informational)
+    em_dashes = all_body.count("\u2014")
+    ai_words = re.findall(
+        r"\b(?:additionally|bolstered|crucial|delve|enduring|enhance|enhances|enhanced|garner|highlight|highlights|highlighted|highlighting|interplay|intricate|intricacies|landscape|meticulous|meticulously|pivotal|robust|showcase|showcases|showcasing|tapestry|testament|underscore|underscores|underscored|underscoring|vibrant)\b",
+        all_body,
+        re.I,
+    )
+    not_x_but_y = re.findall(r"\b(?:not\s+(?:merely|just|only)|rather\s+than\s+merely)\b", all_body, re.I)
+    print(f"Humanizer diagnostics: em_dashes={em_dashes}, stock_ai_words={len(ai_words)} ({sorted(set(w.lower() for w in ai_words))[:12]}), not_merely_staging={len(not_x_but_y)}")
+
     cited = extract_citations(all_body)
     ref_keys = {(s, y) for s, y, _ in refs}
 
