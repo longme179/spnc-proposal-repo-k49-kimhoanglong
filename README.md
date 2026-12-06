@@ -14,3 +14,6 @@
 - `research/` — Open-access PDFs (`papers/`), text/OCR extracts (`extracted/`), `SOURCE_REGISTRY.md`, `READING_NOTES.md`, `FRAMEWORK_MATRIX.md`.
 - `reviews/` — Independent audits (`audit-citations-apa7.md`, `audit-focus-and-logic.md`, `WORD_COUNT_REPORT.md`).
 - `scripts/` — `extract_pdf.py`, `check_citations.py`, `build_main.py`.
+
+## Writing skill
+Install once: `git clone --depth 1 https://github.com/Master-cai/Research-Paper-Writing-Skills.git tools/Research-Paper-Writing-Skills` (not vendored here).
