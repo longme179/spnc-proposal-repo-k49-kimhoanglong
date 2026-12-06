@@ -1,12 +1,16 @@
-# HCMUE K49 SPNC Proposal Repository (Group 2)
+# HCMUE K49 SPNC Proposal Repository — Introduction & Literature Review
 
 **Topic**: *An Investigation into Anxiety-Provoking Factors in Consecutive Interpreting among HCMUE Third-Year English Language Interpreting Students*
 
-## Repository Structure (Paper-as-Code)
-- `manuscript/` — Modular chapters (`00-frontmatter.md`, `01-introduction.md`, `02-literature-review.md`, alignment outlines `03–05`, `06-references.md`, `07-appendices-outline.md`).
-- `research/papers/` — Original open-access PDFs & verified full-text captures.
-- `research/extracted/` — Extracted plain-text files (`pdftotext` / `tesseract` OCR).
-- `research/SOURCE_REGISTRY.md`, `READING_NOTES.md`, `FRAMEWORK_MATRIX.md` — Verified source audit & synthesis.
-- `reviews/` — Independent verifier audits (`audit-citations-apa7.md`, `audit-focus-and-logic.md`, `WORD_COUNT_REPORT.md`).
-- `scripts/` — `extract_pdf.py`, `check_citations.py`, `build_docx.py`.
-- `dist/` — Compiled deliverables (`SPNC_Group2_Ch1_Ch2_Draft.md`, `SPNC_Group2_Ch1_Ch2_Draft.docx`).
+**Scope**: **ONLY** Chapter 1 (Introduction), Chapter 2 (Literature Review), and APA 7th References for citations used in Chapters 1–2.
+
+## Final Deliverables (Repo Root)
+- `main.md` — Complete assembled final manuscript (Title + Chapter 1 + Chapter 2 + References).
+- `main.docx` — Formatted APA 7th Word document compiled directly from `main.md`.
+
+## Repository Layout (Paper-as-Code)
+- `main.md`, `main.docx` — Final assembled deliverables.
+- `manuscript/` — Modular chapter sources (`01-introduction.md`, `02-literature-review.md`, `02a-litrev-foundations.md`, `02b-litrev-factors.md`, `06-references.md`).
+- `research/` — Open-access PDFs (`papers/`), text/OCR extracts (`extracted/`), `SOURCE_REGISTRY.md`, `READING_NOTES.md`, `FRAMEWORK_MATRIX.md`.
+- `reviews/` — Independent audits (`audit-citations-apa7.md`, `audit-focus-and-logic.md`, `WORD_COUNT_REPORT.md`).
+- `scripts/` — `extract_pdf.py`, `check_citations.py`, `build_main.py`.

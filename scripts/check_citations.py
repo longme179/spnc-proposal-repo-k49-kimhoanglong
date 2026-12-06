@@ -108,7 +108,7 @@ def main() -> int:
 
     ch1_words = count_words(ch1_text)
     ch2_words = count_words(ch2_text)
-    print(f"Word counts: Ch1={ch1_words} (target 1200-1500), Ch2={ch2_words} (target 4500-5200), Total={ch1_words + ch2_words}")
+    print(f"Word counts: Ch1={ch1_words} (target 1050-1250), Ch2={ch2_words} (target 6400-7200), Total={ch1_words + ch2_words}")
 
     all_body = ch1_text + "\n" + ch2_text
     cited = extract_citations(all_body)
