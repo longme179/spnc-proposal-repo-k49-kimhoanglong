@@ -1,0 +1,1099 @@
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                   126
+
+
+
+                      A STUDY ON ASSESSMENT CRITERIA
+                         FOR ENGLISH – VIETNAMESE
+                     CONSECUTIVE INTERPRETING TESTS*
+
+                               Tran Phuong Linh**, Do Minh Hoang
+       VNU University of Languages and International Studies, Pham Van Dong, Cau Giay, Hanoi, Vietnam
+
+                                           Received 05 April 2022
+                                 Revised 11 June 2022; Accepted 15 July 2022
+
+         Abstract: The study investigates the reliability and user feedback about the rubrics to evaluate
+English – Vietnamese consecutive interpreting tests taken by undergraduates at VNU-ULIS created by
+Tran and Do (2022). Five VNU-ULIS raters – two experienced raters and three novice ones –
+independently rated ten different interpreting tests and provided their feedback on the rubrics. The
+results reveal the newly created rubrics is mostly considered user-friendly and practical application for
+interpreting evaluation. Overall, inter-rater reliability, which was presented through Cronbach’s alpha
+and the single measure intra-class coefficient, was acceptable. Besides, the value among the novice
+raters was higher than that between the two experienced ones. The raters’ perception of each quality
+criterion and their rating process may account for the differences in their score decisions. The findings
+also suggest further improvements in terms of descriptor wording, weightings and rater training.
+         Keywords: consecutive interpreting tests, assessment criteria, rubrics
+
+1. Introduction                                          reliability is needed to facilitate validity
+                                                         (Sawyer, 2004; Moore & Young, 1997). The
+        Regarding effectiveness testing of               study is limited to the reliability of the new
+evaluating tools, Lee (2008) pointed out that            interpreting quality assessment set for
+the central concepts in all assessments are              English-Vietnamese consecutive interpreting
+validity and reliability. The validity is “the           established in Tran and Do (2022)’s study.
+extent to which we can interpret a test score
+                                                                  It should be noted that the goal of
+as an indicator of the ability we want to
+                                                         assessment criteria developed in Tran and
+measure” (Bachman & Palmer, 1996, p. 21,
+                                                         Do (2022)’s study was to evaluate
+as cited in Lee, 2008). For example, the level
+                                                         undergraduate students’ competence to
+of interpreting skills or interpreting quality
+                                                         provide a good interpreting performance in
+should be the only thing being assessed in an
+                                                         their final test of an interpreting course,
+interpreting test. Reliability, meanwhile,
+                                                         rather than assessment for real-life
+refers to the consistency of measurement of
+                                                         interpreting or accreditation. By ‘good’
+one assessor in various tests or many
+                                                         performance, the researchers referred to the
+different assessors in one test. These are
+                                                         ability to synthesize information from a
+“two interlocking concepts” in which test
+                                                         complicated type of speech and to deliver
+score is nothing without reliability and
+                                                         accurate interpretation fluently, confidently
+
+                                                          **
+*
+     This research has been completed under the             Corresponding author.
+    sponsorship of the University of Languages and         Email address: linhtp@vnu.edu.vn
+    International Studies (ULIS, VNU) under the            https://doi.org/10.25073/2525-2445/vnufs.4795
+    Project N.21.07
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                127
+
+
+and coherently1. In this study, the                       or impossible in the setting in which the
+researchers focus on the effectiveness of the             meetings take place. For example,
+established assessment benchmark to                       government visits or technical experts’
+evaluate undergraduate students’ English-                 working trips often involve going around
+Vietnamese interpreting performances in the               many locations to see how things have been
+Consecutive Interpreting course’s final test              done in another country and the interpreter(s)
+at VNU-ULIS.                                              is expected to get out of the “fully equipped
+                                                          conference centre” to accompany the clients.
+2. Literature Review                                      It means the interpreter(s) has to interpret all
+                                                          descriptions and explanations consecutively.
+2.1. Consecutive Interpreting
+                                                          Or in another case, CI is also the only option
+        Consecutive interpreting is one of the            because the simultaneous equipment has
+three modes of interpreting that make up                  broken down.
+conference interpreting (AIIC, 1982).                              There are other reasons why CI is
+        It involves listening to what someone             chosen rather than the fact that the setting
+        has to say and then, when they have               does not allow SI. Firstly, it is widely
+        finished, reproducing the same                    believed that CI may “achieve greater
+        message in another language. The                  accuracy of interpretation” (Van Hoof,
+        speech may be anything between a                  1962; Weber, 1989, as cited in Gillies, 2019;
+        minute and 20 minutes in length and               Hale, 2007, pp. 27-30; Pienaar & Cornelius,
+        the interpreter will rely on a                    2015, pp. 199-200). Because of the nature of
+        combination of notes, memory and                  CI mode, in which the interpretation is
+        general knowledge to recreate their               produced after the speaker(s) have finished,
+        version of the original. This form of             the CI interpreter may have time (even it is
+        consecutive is sometimes called                   only a few seconds before starting
+        “long consecutive” to distinguish it              interpreting) to analyze the SL Content and
+        from “short consecutive”, which                   clarify vague information by asking the
+        usually involves a speaker stopping               speaker directly. Therefore, the interpreter is
+        after each sentence (or a couple of               “less likely to fall victim to misguided
+        sentences) for the interpreter to                 anticipation”, which can happen more easily
+        translate. (Gillies, 2019, p. 1)                  in SI as the interpretation is delivered nearly
+        CI used to be “the standard for                   at the same time as the SL. Also, note-taking
+international meetings of every kind” before              and corrections are totally possible in CI;
+being overtaken by SI or, to be more exact,               hence, it is argued that consecutive
+the invention of equipment to make SI                     interpreters can reformulate all the elements
+possible in the 1920s. However, CI has not                of the source speech, including tone and
+vanished. In fact, there are numerous                     nuances. While SI only requires medium
+situations in which CI is required, such as               levels of accuracy with a strong focus on
+ceremonial speeches, business trips, guided               Content, CI provides high levels of accuracy
+tours, high-level bi-laterals, negotiations,              including the manner of speaking (Hale,
+depositions / court testimony, press                      2007, pp. 27-30). That is why CI is preferred
+conferences, company in-house training                    in settings where sensitive issues are
+courses, etc. CI will be used whenever                    discussed or the verbatim records of
+complicated equipment for SI is unsuitable                interpretation are kept for evidence, such as
+
+
+1
+    Cited from Course guide of Advanced Interpreting course at VNU-ULIS.
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                         128
+
+
+in legal proceedings. Secondly, CI helps           approaches to evaluate an interpreting
+assure the effectiveness of the delivery of the    performance in the educational context,
+interpretation through the interpreter’s           namely the holistic marking method and the
+interaction with both the speaker(s) and           analytic marking method.
+audience. For example, it is totally easy and             Holistic marking method
+acceptable for the interpreter to make eye
+contact with the participants, clarify what                The holistic method has gained
+has been said as well as manage the                popularity in both training and the industry
+discourse turns (Russell & Takeda, 2015, as        since the 20th century (Beeby, 2000, p. 185;
+cited in Gillies, 2019). It is also obvious that   Valero-Garcés, Vigier, & Phelan, 2014, as
+CI is chosen because of its convenience and        cited in Hale et al., 2012, p. 31). In this
+lower costs. Given that SI booths cost more        marking method, the quality of an
+money and a single consecutive interpreter         interpreting performance will be assessed
+can be responsible for a two-language              based on the assessor’s              “overall
+meeting instead of a team of at least two like     impression”, “against a predetermined
+in SI, event organizers who want to cut down       total”. That is also why this method is often
+the expenses will undoubtedly prefer CI to         considered “intuitive’ and “impressionistic”
+SI (Ouvrard 2013, p. 85, as cited in Gillies,      (Bontempo & Hutchinson, 2011; Lee, 2009).
+2019).                                             One obvious advantage of the holistic
+         In addition to several reasons            marking method is that it is fairly easy to
+mentioned above, CI still plays an essential       understand and usually used for large scale
+role in interpreting training. In most             assessment in which no “specific reference
+translation training programmes including          to performance features” or just decision
+ones at VNU-ULIS, CI training is                   about pass or fail is required. (Hunter et al.,
+considered the first and foremost element          1996, as cited in Lee, 2015). However, it is
+which offers trainees not only fundamental         true that holistic marking method would not
+knowledge and skills relating to interpreting      be a wise choice for inexperienced raters or
+but also the foundation for further study on       the ones who are not skillfully trained in it.
+SI. Consequently, the study on this                Green and Hawkey (2010) pointed out that
+interpreting mode is necessary, especially         there were radical differences among raters
+when the number of papers about CI in the          rating the same interpreting performance
+educational context is quite limited.              from holistic perspective because the raters
+                                                   had distinct views on how to interpret and
+2.2. Methods for Interpreting Assessment           what a good performance should be. As a
+in Educational Context                             result, different raters may give different
+        There are various methods to assess        weights to a particular feature of the
+an interpreting performance, including             performance.
+scoring impression, error counts, checklist,              Analytic marking method
+analytic scales, etc. (Lee, 2015). Each
+method has its own advantages and can be                    The nature of this method was
+used to serve particular assessing purposes.       pointed out by Mariana et al. (2015, p. 155)
+For example, checklist has been widely used        in her definition relating the translation
+for “recording observations”, especially in        testing:
+peer assessment and self-assessment (Brown                  [The analytic method] is a way to
+& Abeywickrama, 2010). The way to                           assess the quality of a translation by
+conduct the assessment and its purposes may                 looking at segments of the text [...]
+be varied, but, in general, two main                        and awarding or deducting points
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                           129
+
+
+        to the overall score of the translation     comprehensive view while evaluating the
+        based on whether each text unit             quality of interpreting performance. In other
+        meets certain criteria.                     words, the assessors have to consider
+        In interpreting testing, instead of         “a wide range of factors”, like meaning,
+segments of text, the raters usually look at        terminology, style, delivery and the ability
+separate interpreting parts across criteria and     of the interpreter, etc., to decide the final
+finalize the score by using all the various         score. Because of that, this marking method
+points. So, it can be seen that unlike the          allows interpreting to be assessed as not only
+holistic method in which the score is               a product but also a process. Secondly,
+generated through overall impression, the           because the rubrics are always attached with
+analytic one asks the raters to give points         a full set of descriptors for each
+based on “pre-specified” criteria. Besides,         distinguished level, it can be useful for the
+the definition provided by Mariana et al.           post-marking stage. For example, trainer(s)
+(2015) above also mentioned two distinct            can use descriptors, well-designed and
+ways to rate an interpreting performance            written only, to write a detailed and
+using the analytical marking method which           meaningful report of results for their
+are (1) error deduction and (2) criterion-          students. It is also easier to justify the result
+referencing (awarding with the use of scales        by pointing to the descriptors selected in
+of descriptors). In some translation tests, the     case there are any disputes from students
+combination of these two can be employed            over the testing results.
+to assess the translation quality (Turner et al.,            However, the rubric-based approach
+2010, as cited in Hale et al., 2012, p. 53).        still has its potential flaws. Firstly, to have
+                                                    the rubrics valid, assessing criteria and
+        Rubrics-based marking method
+                                                    construct has to be chosen and devised
+        It is undeniable that the error-focused     carefully (Angelelli, 2009, p. 22). Secondly,
+marking system has become less popular              it is important to revise and carefully write
+recently. Instead, the scholars’ attention          the descriptors because any vague terms or
+tended to switch to criterion-referencing,          expressions can lead to room for differences
+especially rating scales or rubrics (Angelelli,     in what each level means. Besides, because
+2007, 2009; Lee, 2005; Lee, 2008; Jacobson,         it is obvious that the rubrics-based method is
+2009; Lee, 2015) or both methods. The               more complicated than the holistic method.
+rating scales or rubrics contain one or some        An extensive and intensive training and trial
+criteria of the skills being assessed and           marking are required for all raters before
+several sets of descriptors of the criteria         officially conducting evaluation.
+plotted against levels of achievement.                       Notwithstanding        these     above
+A numeric grade or titles like ‘poor’, ‘good’,      disadvantages, rating scales or to be more
+‘excellent’ are assigned to each level. In fact,    specific, rubrics still showed it usefulness in
+at an early stage in the marking process the        subjective assessment like language
+assessor still needs to identify the errors that    proficiency      or      interpreting    quality
+the assesses made. However, the score of an         performances. The authors firmly believed
+interpreting performance is awarded as the          that the advantages outweigh its
+assessor compares and chooses the level             disadvantages and use of rubrics is a good
+which has the most closely matched                  method of assessment in this study. Firstly,
+descriptors in the rubrics.                         because assessment means measurement,
+        One of the strengths of the rubrics-        rubrics with specialized bands for separate
+based marking method is that it provides            criteria will absolutely allow numeric results
+assessors with a bigger and more                    to be used in interpreting summative
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                       130
+
+
+assessment at VNU-ULIS. Secondly,                included in Roberts’ (2000) research,
+descriptors in rubrics can not only assure the   Pöchhacker’s (2001) model and Lee’s
+comprehensiveness but also be a more             (2015) interpreting feedback form. It is also
+reliable source for raters who do not have       similar to “equivalence” proposed by
+much experience in their assessment.             Riccardi (2002) or “equivalent intended
+                                                 effect” in Pöchhacker’s (2001) and includes
+2.3. Consecutive Interpreting Assessment
+                                                 intelligibility and informativeness in Carroll
+Criteria
+                                                 (1966)’s study. The quality of accuracy here
+        This study used the findings in Tran     should “go beyond lexical similarity
+and Do (2022)’s study in which a set of          between the source speech and the
+criteria was created for CI test marking         interpreted rendition” (Lee, 2008). The
+purpose in educational context. From 132         interpretation is considered as a “faithful
+criteria in total for interpreting assessment,   image” (Gile 1991, p. 198) or “exact and
+the researchers analyzed and created the         faithful reproduction” (Jones, 1998, p. 5) of
+rubrics with three macro criteria which also     the original discourse. As it is based on the
+received considerable agreement among            accurate comprehension of the source
+various scholars including content fidelity,     speech, the interpreted version may achieve
+target language quality, delivery. This          the same effect on the target audience as on
+assures there would not be too much              the source language audience.
+pressure on evaluators’ memory to                         In     addition     to      ‘accuracy’,
+memorize all the criteria but still provides     ‘completeness’ also plays a crucial role in
+adequate explanation for each to produce         interpreting assessment (Kurz, 2001). The
+more correct numeric assessment.                 completeness         of     an      interpreting
+       Content fidelity                          performance, at first, is generally defined as
+                                                 the percentage of what is reproduced among
+         Content fidelity is most widely used
+                                                 all propositional units, as if CI is a variation
+and “invariably deemed essential” in
+                                                 of typical prose recall (for example,
+interpretation rating practice. (Liu, Chang, &
+                                                 Goldman & Varnhagen, 1986; O’Brien &
+Wu, 2008, as cited in Liu, 2013; Pöchhacker,
+                                                 Myers, 1987). In ecologically sound
+2001). This concept, in fact, has been given
+                                                 interpreting research, however, the concept
+different names and expressions by different
+                                                 of completeness may be more trained and
+researchers. In this study, Content fidelity
+                                                 contextualised to assessors. It is not the
+includes accuracy and completeness of
+                                                 relative completeness, but the optimal
+information or meaning transferred from the
+                                                 completeness that interpreters should aim to
+source language to the target language. This
+                                                 achieve most of the time, particularly in CI.
+definition was taken from the description of
+                                                 This idea was succinctly captured by Setton
+the rating scales used in Chinese and English
+                                                 (2005, p. 288, as cited in Setton & Dawrant,
+Translation and Interpretation Competency
+                                                 2016) in a relevance-theoretical framework:
+Examinations (ECTICE exams) for both
+translation and CI (Liu, 2013).                           Any global measure of quality
+                                                          should therefore include a measure
+         ‘Accuracy’ was mentioned in
+                                                          of procedural effectiveness, i.e. of
+previous studies by various terms. Bühler
+                                                          how effectively the interpreter’s
+(1986), Gile (1995, 1999), Kurz (2001)
+                                                          discourse evokes the relevant
+claimed sense consistency with original
+                                                          context, in addition to the traditional
+messages is a fundamental aspect of
+                                                          check on whether information
+interpreting quality. This concept is close to
+                                                          explicitly encoded is sufficiently
+the core quality criteria “accurate rendition”
+                                                          explicitly rendered. Recognising the
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                            131
+
+
+        role of inference in communication                           Target          language        quality       or
+        will lead to a very different                          language use
+        assessment of completeness: for                                 Target language quality or target
+        example, referents not explicitly                      language use is associated with “the quality
+        reproduced in the output will not be                   of the rendition in terms of linguistic
+        penalised as omissions if they are                     ‘correctness’, naturalness, and contextual
+        easily inferable. (Jin, 2017, p. 8)                    appropriateness of language” (Lee, 2008).
+        In the testing system, the level of                    This criterion is similar to the “adequate
+fidelity may be reflected in the extent to                     target language expression” in Pöchhacker
+which certain deviations are observed in                       (2001)’s model, “form” in Lee (2015)’s
+interpreting performance. These deviations                     feedback form and “target text features” in
+are meaning units, unjustified changes or                      Wang et al. (2015). It should be noted that
+distortions, omission, additions of the                        Content fidelity and Target language quality
+meaning and intention, and logical cohesion.                   are two independent criteria. While the
+They are easily recognizable and countable;                    former focuses on the equivalence and
+hence the marking can be done more                             amount of information rendered from the
+precisely and easy to seek agreement among                     source to target speech, the latter targets
+different raters. Besides, ‘coherence’ or idea                 specifically at the quality of the target
+organization is also an important element in                   language. A qualified interpretation should
+meaning transferring. This sub-criterion                       achieve a greater level of not only
+examines whether the interpreted text is                       terminology and grammar accuracy but also
+arranged in an orderly and consistent manner                   tone and nuances2. It should sound a newly
+and whether the different parts of the oral                    created speech in the target language.
+rendering are well integrated into a whole                              The sub-criteria for target language
+(Ouyang, 2017).                                                quality are features of terminology,
+        It is also important to note that the                  naturalness or idiomatic target-language
+rating units for this criterion cannot be                      expressions, grammatical aspects, and
+individual sentences as individual sentences                   register and style. Ineffective source
+can "convey at least the 'core' meaning" in                    language interference may be included in
+the original sentences (Carroll, 1966, p. 56).                 this criterion.
+Considering the nature of consecutive
+interpretation and the difficulty to match                               Delivery
+individual target language sentences with                              According to Pöchhacker (2001), the
+source language sentences, a segment of                        quality of an interpreting performance
+several sentences that cohesively form an                      cannot be “pinned down” to linguistic
+idea is regarded as the rating unit. This is                   aspects only. The level of communicative
+also suitable with the final interpreting test                 effect and impact on the interaction within
+structure at VNU-ULIS, in which the whole                      particular situational and institutional
+consecutive interpreting is divided into four                  constraints must be considered during the
+to five segments. Each segment can contain                     evaluation process. Sharing the same
+two to three meaning units.                                    opinion, Wadensjö (1998, p. 287) said “in
+                                                               practice, there are no absolute and
+
+2
+    Consecutive interpreters hear the entire utterance before delivering the interpretation, which means they can take
+    more time to reformulate all the elements of the source speech and it is easier for bilinguals who are present to
+    notice interpreting errors. Therefore, all the elements of language, including linguistic accuracy, tone and
+    nuances, in CI are often assumed and required to be at a higher level than those in SI. (Russel & Takeda, 2014)
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                             132
+
+
+unambiguous criteria for defining a mode of          Vietnamese as soon as possible and
+interpreting which would be ‘good’ across            complete it within that amount of time.
+the board. Different activity-types with                     While some researchers or existing
+different goal structures, as well as the            framework include “accent” as a marking
+different concerns, needs, desires and               element (ATA Certification Exam &
+commitments of primary parties, imply                Zwischenberger, 2010), it is still a matter of
+various demands on the interpreters.”                controversy whether it should be considered
+         Unlike the other two criteria, content      in the evaluation. The reason is it is really
+fidelity and target language quality, the third      hard to measure how good or acceptable an
+criterion under the name of “delivery” can           accent should be. In Vietnam, for example,
+be assessed without reference to the source          Vietnamese people in the North may find it
+language or source speech. Delivery features         difficult to fully understand the speech or
+invoke public speaking or, more broadly              interpretation conducted by people with
+speaking, effective communication skills             Central or Southern accent as there are three
+(Lee, 2008). It is similar to “successful            main accents belonging to three main
+communicative interaction” in Pöchhacker            regions of the country. Therefore, the
+(2001)’s model.                                      researchers decided to exclude this micro
+         The criterion ‘delivery’ in this study      criterion in this research.
+measures a number of different elements.                     All three mentioned macro criteria
+Fluency is the first and foremost one. This          (content fidelity, target language quality and
+element can be shown through the number of           delivery) were then used to write a rubric for
+hesitations, length of pauses, frequency of          evaluating interpreting final tests at VNU-
+fillers and false starts, repetitions and self-      ULIS. It is a 6-point scale from level ‘0’ to
+corrections. A successful delivery can also          level ‘5’. All the descriptors start with
+be measured through other obvious elements           “action words” to depict the interpreting and
+such as articulation, voice, confidence and          linguistic competences which test takers
+pace. Articulation is also known as                  achieve. Here are some verbs used in the
+pronunciation, diction or enunciation, in            rubric: ‘convey’, ‘make’, ‘organize’,
+which in a good interpreting performance,            ‘demonstrate’, ‘produce’, ‘show’, ‘have’,
+all the words have to be pronounced                  ‘interpret’, ‘reflect’, ‘display’, ‘lack’, ‘fail’.
+correctly with appropriate stress and                The length of rubric does not exceed two A4
+intonation, pleasant voice and easy-to-hear          pages (in case landscape orientation is
+volume. Confidence or poise is a                     applied).
+recognizable element and affects the                         The      level     of    quality     was
+effectiveness of every communication                 differentiated by the following adjectives:
+situation. As a result, it is also a sub-criterion   namely, ‘skillful, ‘good’, ‘adequate’, ‘weak’
+in this assessment category. Confidence              and ‘inappropriate’; while the gravity of
+indicates in both speaking manner and how            deviations was differentiated by the
+the interpreter respond to errors during their       quantifiers: ‘many’, ‘some’, ‘few’, ‘one’,
+interpreting process. ‘Pace’, in this research,      and ‘no’. In order to add the specification to
+refers to the interpreter’s ability to switch        distinguish such levels, adverbs are also
+between two languages, time lag and ability          used: ‘entirely’, ‘frequently’, ‘mostly’, ‘very
+to finish the interpretation within time limit.      logically’,      ‘logically’,      ‘adequately’,
+All the tests are audio-taped with pre-set           ‘partially’, and ‘rarely’. Regarding the
+time for interpretation among each segment,          weightings, Tran and Do (2022) suggested it
+the students who took the test were required         should be 50% for content fidelity, 25% for
+to start their interpretation from English into
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                    133
+
+
+target language quality and 25% for delivery    Interpreting course by ten different third-
+(for details of the rubrics, see Appendix).     year ULIS students specializing in English
+                                                translation and interpretation. The English-
+3. Methodology                                  Vietnamese consecutive interpreting test
+                                                was about five minutes in length (including
+        The aim of this study is to trial the
+                                                both source language speech and student
+newly developed rubrics through answering
+                                                interpreting time) and divided into
+the following research questions:
+                                                5 subsections of 30-45 seconds each (source
+    1. Does the newly developed rubrics         speech length). Besides, the English source
+        produce reliable assessment when        was from an authentic video in which was
+        assessing the final exam of             performed by a native British speaker at an
+        Consecutive Interpreting course at      average speed of 140 words per minute in his
+        VNU-ULIS?                               real TV show interview. These recordings
+    2. How do the raters comment after          were chosen as the data in this study because
+        using it?                               they were collected from the latest English-
+        The two research questions are          Vietnamese interpreting exam at the study
+addressed from both qualitative and             time.
+quantitative approaches. The quantitative               Before the testing phase, a 30-minute
+(numeric) data are collected and analyzed       face-to-face rater training was conducted to
+through a numerical test, followed by           make sure that all the raters understood the
+another source of qualitative data from an      rubric and how to implement the marking
+interview. From both sources of data, the       process. However, because of differences in
+authors can corroborate findings across data    their working timetable and social distance
+sets and thus reduce the impact of potential    during Covid-19, only one rater could join
+biases that can exist in a single study.        face-to-face training. The others received a
+3.1. Research Participants                      guiding package through email and
+                                                undertook the marking process at their
+        Five ULIS interpreter trainers
+                                                leisure. The package included the procedure
+(distinguished by codes R1, R2, R3, R4 and
+                                                consent form, the newly developed rubric,
+R5 for Rater 1, Rater 2, Rater 3, Rater 4 and
+                                                explanation of the criteria in the rubric, a
+Rater 5 respectively) were invited to
+                                                score sheet, a folder of eleven audio files
+evaluate ten consecutive interpreting from
+                                                with source speech and students’
+English into Vietnamese, using the proposed
+                                                interpretations, English source speech
+rubric. Among those trainers, R1 and R2,
+                                                transcript and its suggested answer of the
+Experienced Raters (ER), have 10 years of
+                                                interpreting, and a marking sample of a test
+experience in interpreting training and
+                                                (see Appendix). The raters were asked to
+assessment, R3, R4 and R5, Novice Raters
+                                                examine the sample carefully and raise
+(NR), have less than four years of
+                                                questions (if any) before marking the rest of
+experience. The five trainers were chosen for
+                                                ten interpreting performances. They worked
+the convenience of the study as they were
+                                                separately without knowing the scores given
+teaching interpreting at the study period and
+                                                by other raters. The scores of each marking
+available to join the research.
+                                                category had to be written in the score sheet
+        In this research, five raters were      and sent back to the researchers within a
+asked to rate the same ten interpreting         week.
+performances. These samples were
+                                                        After the marking procedure, the
+randomly extracted from the audio-taped
+                                                raters were all invited to join an interview.
+recordings of the final test of Consecutive
+                                                The interviews were conducted with three
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                             134
+
+
+raters online (through Zoom.us platform)                        marking were not undertaken in this study,
+and with two offline (right after they finished                 intra-rater reliability was not examined in
+their marking). The manner of conducting                        this study. Inter-rater reliability is the level
+the interview was semi-structured in which                      of agreement between raters or judges. If
+the researchers relied mainly on the given                      everyone agrees, IRR is 1 (or 100%) and if
+interview question log but still may ask                        everyone disagrees, IRR is 0 (0%). Several
+participants to further their answers when                      methods exist for calculating IRR, from the
+necessary. The interview questions were                         simple (e.g. percent agreement3) to the more
+written in English and the interview was                        complex (e.g. Cohen’s Kappa or Fleiss’s
+expected in English as the participants are all                 Kappa)4.
+assumed to be proficient users of the                                   Cronbach’s alpha and intraclass
+language due to their job as English lecturer.                  correlation coefficients (ICC) were chosen
+In case the participants ask to be interviewed                  to measure inter-rater reliability.
+in Vietnamese, the researchers may resort to
+translating her questions into Vietnamese,                               Cronbach’s alpha
+and recording all the answers. All the                                  Cronbach’s alpha, α (or coefficient
+interviews will be recorded using a digital                     alpha), developed by Lee Cronbach in 1951,
+recorder with consent from the interviewees                     measures reliability, or internal reliability5.
+themselves who are informed before the                                  The formula for Cronbach’s alpha is:
+actual interviews begin. During the
+interviews, the raters were encouraged to
+share their experience in interpreting
+                                                                         Where:
+training and marking and provide feedback
+on the newly developed marking rubric.                             N = the number of items.
+                                                                   ̄c = average covariance between item-pairs.
+3.2. Data Analysis
+                                                                   v̄ = average variance.
+        Due to the scope of the study, this
+                                                                         In this study, Cronbach’s alpha was
+research focuses on the reliability of the
+                                                                computed using SPSS by following these steps:
+rating only. Generally, reliability of
+assessment consists of two types: the                                    Step 1: Click “Analyze,” then click
+consistency among different raters on the                       “Scale” and then click “Reliability
+same test(s) or inter-rater consistency and                     Analysis.”
+the consistency within the same rater across                             Step 2: Transfer your variables (q1 to
+various tests or intra-rater reliability                        q5) into “Items,”. The model default should
+(Bachman & Palmer, 1990, p. 222, as cited                       be set as “Alpha.”
+in Lee, 2008). However, because testing and                              Step 3: Click “Statistics” in the
+retesting of the same test takers and double                    dialog box.
+
+
+3
+    Percent agreement is number of agreement scores / total scores. However, chance agreement due to raters
+    guessing is always a possibility - in the same way that a chance “correct” answer is possible on a multiple choice
+    test.
+4
+    Cohen’s kappa statistic measures interrater reliability (sometimes called interobserver agreement). Interrater
+    reliability, or precision, happens when your data raters (or collectors) give the same score to the same data item.
+    In addition, Cohen’s Kappa has the assumption that the raters are deliberately chosen. If your raters are chosen
+    at random from a population of raters, use Fleiss’ kappa instead.
+5
+    Internal consistency reliability is a way to gauge how well a test or survey is actually measuring what you want
+    it to measure.
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                            135
+
+
+         Step 4: Select “Item,” “Scale,” and          confidence interval is 95%.
+“Scale if item deleted” in the box                            Like most correlation coefficients,
+description. Choose “Correlation” in the              the ICC ranges from 0 to 1. A high Intraclass
+inter-item box.                                       Correlation Coefficient (ICC) close to 1
+         Step 5: Click “Continue” and then            indicates high similarity between values
+click “OK”.                                           from the same group. A low ICC close to
+         Regarding the results of Cronbach’s          zero means that values from the same group
+alpha, the table below suggests a widely              are not similar.
+accepted interpretation of the results.                       In addition to ICC, mean and
+  Cronbach’s alpha Internal consistency               standard deviation of ratings were also
+                                                      calculated using SPSS.
+       α >= 0.9              Excellent
+    0.9 > α >= 0.8             Good                   4. Findings and Discussions
+    0.8 > α >= 0.7           Acceptable               4.1. Reliability of Rating
+    0.7 > α >= 0.6          Questionable                       Cronbach’s alpha was high across
+    0.6 > α >= 0.5              Poor                  the board. All the values were above 0.7,
+                                                      which means that the inter-rater reliability is
+        0.5 > α            Unacceptable               acceptable and good. In Table 1, the criterion
+        Like any inter-rater reliability, a           Content fidelity constantly received the
+score of more than 0.7 is generally                   highest numbers in the combined group of
+considered acceptable (Shohamy, 1985, p. 70).         all five raters, as well as within the other two
+        Intraclass correlation coefficients           smaller groups of experienced raters (ER)
+        Intraclass correlation measures               and novice raters (NR); the numbers were
+the reliability of ratings or measurements for        0.936, 0.862 and 0.874 respectively. This
+cluster data that has been collected as groups        indicated inter-rater consistency in ranking
+or sorted into groups. In other words, the            this target criterion in spite of the lack of
+ICC is used to measure a wide variety of              direct or face-to-face rater training.
+numerical data from clusters or groups,               Cronbach’s alpha for TL Quality,
+including:                                            meanwhile, is the lowest. The value for this
+    • How closely relatives resemble each             criterion was good at 0.904 in the combined
+        other with regard to a certain                group and 0.826 in NR group, but it was only
+        characteristic or traits.                     considered acceptable in ER group at 0.717.
+    • Reproducibility          of    numerical        Surprisingly, inter-rater reliability was
+        measurements made by different                higher in the NR group than in the ER group.
+        people measuring the same thing.              While the gap between Cronbach’s alpha for
+        This study takes advantage of the             Content fidelity in the NR group and the ER
+second use. The ICC was also calculated in            group was quite small at 0.012, the figure for
+SPSS with “Two-Way Random” as there                   TL Quality was 0.109, while that for
+were five different raters rating ten tests. The      Delivery was 0.16.
+Table 1
+Inter-Rater Reliability
+                   Cronbach's alpha Content fidelity TL quality Delivery
+                   Combined group             0.936           0.904        0.917
+                   ER                         0.862           0.717        0.745
+                   NR                         0.874           0.826        0.905
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                           136
+
+
+Table 2
+Intra-Class Correlation Coefficient
+           Intraclass correlation coefficient Content fidelity TL quality Delivery
+           Combined group                             0.745          0.652       0.687
+           ER                                         0.757          0.559       0.594
+           NR                                         0.697          0.613        0.76
+
+         In order to check how reliable a rater       process than the experienced group. The
+can be, the single measure intra-class                correlation coefficients for TL quality within
+correlation     coefficients     (with     95%        the NR group was 0.697, but it was only
+confidence interval) were computed. The               0.757 in ER group. It can be seen that the
+results reflected a similar trend with the ones       correlation coefficients in the ER group for
+shown in data about inter-rater reliability           the other two criteria, TL Quality and
+(see Table 2). In the combined group, the             Delivery, were under acceptable level at
+value for Content fidelity was still the              0.559 and 0.594 respectively. However, the
+highest at 0.745, which was 0.058 and 0.093           intra-class correlation coefficient in the ER
+higher than that for Deliver and TL Quality           group was higher than the NR group, which
+respectively. The novice raters seemed to be          was 0.757 for the ER group and 0.697 for the
+more internally consistent in the rating              NR group.
+Table 3
+Mean and Standard Deviation of Ratings by ER Group and NR Group
+                                          ER                      NR
+                                 Mean Std. deviation Mean Std. deviation
+                     S1_CF        1.30         0.00       1.47         0.29
+                     S2_CF        2.40         0.14       2.77         0.25
+                     S3_CF        3.55         0.35       3.47         0.29
+                     S4_CF        2.80         0.71       2.37         0.12
+                     S5_CF        2.15         0.92       2.43         0.40
+                     S6_CF        1.25         0.35       1.13         0.29
+                     S7_CF        1.90         0.14       2.27         0.25
+                     S8_CF        1.50         0.71       1.53         0.25
+                     S9_CF        4.05         0.35       3.37         0.12
+                     S10_CF       1.40         0.14       1.27         0.25
+                     S1_TLQ       2.15         0.21       1.83         0.29
+                     S2_TLQ       2.65         0.50       2.70         0.53
+                     S3_TLQ       3.9          0.14       3.43         0.12
+                     S4_TLQ       3.05         0.35       2.70         0.17
+                     S5_TLQ       2.65         0.21       2.43         0.40
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                           137
+
+
+                     S6_TLQ       2.15        0.21        1.53        0.25
+                     S7_TLQ       2.65        0.50        2.20        0.36
+                     S8_TLQ       2.5         0.71        1.77        0.25
+                     S9_TLQ       3.65        0.50        3.27        0.25
+                     S10_TLQ      2.25        0.35        1.53        0.25
+                     S1_D         2.15        0.50        1.93        0.51
+                     S2_D         3.30        0.00        3.17        0.29
+                     S3_D         4.40        0.14        4.03        0.46
+                     S4_D         3.55        0.35        3.03        0.64
+                     S5_D         3.15        0.21        2.93        0.60
+                     S6_D         2.90        0.14        1.60        0.53
+                     S7_D         3.50        0.71        3.00        0.50
+                     S8_D         3.15        0.21        2.43        0.12
+                     S9_D         4.50        0.71        4.43        0.81
+                     S10_D        2.75        0.35        2.03        0.25
+            (S: Student, CF: Content fidelity, TLQ: Target language quality, D: Delivery)
+        It can be seen from Table 3 that ERs         marking process using the newly developed
+tended to give higher scores than NRs by a           rubrics, gave comments about it and
+maximum 0.72 (see Student 10’s mean                  suggested significant changes. Three
+scores for criteria Target language quality          outstanding features of the rubric have been
+and Delivery). Looking at the standard               listed and explained as below.
+deviations for Content fidelity and Target                   Firstly, all three macro-criteria in the
+language quality, the variations in ratings          rubrics were perceived to be adequate and
+were mostly higher in the ER group,                  comprehensive. The newly developed rubric
+indicating that ERs were less reliable in this       was commented to “include the most
+study.                                               important criteria in interpreting quality
+        In short, inter-rater reliability which      assessment” (Rater 1). All raters showed
+was examined through two parameters,                 their agreement with the proposed criteria
+namely Cronbach’s alpha and the single               because they are also the ones they used to
+measure intra-class coefficients, was at             mark      their       students’    interpreting
+acceptable level for three assessment                performances before this research “but
+categories. The criterion Content fidelity           perhaps under different terms” (Rater 3).
+achieved the highest values in both groups,                  Secondly, most participants found
+followed by Delivery and TL Quality. The             the rubric useful and fairly user-friendly.
+findings also revealed that the ERs were             According to Rater 1 and Rater 2, the
+more generous assessors than the NRs, but            descriptors were written “quite detailed with
+not as reliable as the NRs in this study.            highlighted keywords to emphasize the
+4.2. Raters’ Feedback on the Rubric                  differences among different bands”. This is
+                                                     better than “vague guidelines” which is “a
+        Through the interview, five raters           usual challenge” for inexperienced raters
+participating in this research described their
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                        138
+
+
+(Rater 5). It is considered as “a huge            all the raters. Besides, the current descriptors
+advantage” (Rater 4) because after thorough       were mainly approved, but one novice rater
+study on the newly rubrics and sample             still preferred more specific descriptions and
+marking, the rater could “produce immediate       one experienced rater thought the descriptors
+score” when hearing the students’                 were too long. All the raters agreed that the
+interpreting and looking at the band              criterion Delivery was the easiest category to
+descriptors. Some raters thought the rubric is    evaluate because they had no difficulty in
+“helpful” as they can “quantify” the              understanding and differentiating five bands
+interpreting quality, hence it seems to be        in this criterion. As a result, they could make
+“reliable” (Rater 1, Rater 2, and Rater 4).       a very quick and precise decision relating to
+Besides, Rater 2 commented that the rubric        the score of this criterion after only listening
+was still “fairly user-friendly” though it took   once. That the correlation coefficients of
+her a lot of time to understand and               Delivery, which is presented in the previous
+differentiate five bands in each assessment       part, was quite high means level of
+criteria.                                         agreement among different raters in this
+         Thirdly, despite different techniques    criterion was high. The other two macro-
+each rater chose to use, the study showed         criteria, however, were not that easy for the
+that marking ULIS interpreting tests using        raters. The main reason lied in the word
+the rubric required a reasonable amount of        choice for particular bands and it seemed to
+time. The raters responded they needed to         be more challenging for the novice raters
+hear the full recordings once and occasional      compared to the experienced ones.
+incomplete segments to mark the tests. Rater               It is easy to give students band 3 and
+4 and Rater 5, who conducted the marking                   above, but it is much more difficult
+process offline, listened to all ten recordings            to decide between band 1 and 2.
+once only and finished the evaluation within               When I read the descriptors for
+55 minutes. Rater 2 reported that she decided              Content fidelity, I understood that if
+to hear the first two tests twice “to get                  students made some minor or one
+familiar with the evaluation using the new                 major errors in accuracy and
+rubric “and once for the other recordings.                 completeness, they will get band 3.
+Rater 1 and Rater 5 maintained hearing the                 Band 2 will be applied if there are
+audios the second time for a few segments in               some serious errors and band 1
+particular test with different strategies.                 means many serious errors are made.
+While Rater 1 paused after each segment in                 So, what if the student made some
+all the tests, Rater 5 listened to full                    major errors and some minor errors
+recordings and listened again to some parts                at the same time, which band should
+to produce scores ‘carefully’. No matter how               I give them? I was really confused by
+many times the Raters had to listen, it took               this case. (Rater 5)
+them about one hour to mark all ten sample                 It can be seen that due to lack of
+tests in this study. This is good time            experience in interpreting training and
+management as ULIS interpreting assessors         testing, novice raters often had difficulties in
+often have to evaluate up to hundreds             distinguishing between minor and major
+interpreting performances including both          errors and they often strictly based on
+mid-term and end-of-course tests each             quantifiers like ‘one’, ‘some’ or ‘many’ to
+semester.                                         choose suitable bands when marking the
+         When it comes to details of the          interpreting tests. This, however, is less
+rubric, the number of bands was favored by        challenging for experienced raters.
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                          139
+
+
+         I supposed Content fidelity is the               on     making     impression    and
+         easiest marking category. If it is a             contributions to a good interpreting
+         perfect interpreting performance in              performance. (Rater 3)
+         terms of accuracy and completeness,       Table 4
+         which I could not catch any errors, it    Rater’s Views on Weights
+         is absolutely band 5. In band 4, there
+         are a few but still acceptable                         Content         TL
+                                                                                         Delivery
+         mistakes. Band 3 has more errors                       fidelity      quality
+         than band 4… (Rater 1)                     Rater 1       50%          30%         20%
+         Some words or phrases in the rubric        Rater 2       50%          30%         20%
+are also considered vague and require more
+thorough teacher training to assure the             Rater 3       50%          20%         35%
+scoring results among different raters. Rater 2     Rater 4       40%          30%         30%
+was confused between ‘very logically’ and
+                                                    Rater 5       45%          30%         25%
+‘logically’ in idea organization in Content
+fidelity while Rater 4 and 5 required more                  There is one comment on the length
+examples to understand differences between         and the language of the rubric. It was thought
+‘skillful’ and ‘good’ use of vocabulary in TL      to be better for rater if the rubric was written
+Quality or the meaning of ‘idiomatic’.             within one page and in Vietnamese. The
+         At least three out of five raters         shorter the rubric is, the better and faster
+suggested removing the criterion about             raters can learn and memorize. Other
+grammar from the rubric. Their reason is as        suggestions were made relating to test
+Vietnamese is the target language, “the            design and marking guidelines. The current
+naturalness itself is more important than          test includes 5 small segments lasting from
+grammar in Vietnamese’ (Rater 2, Rater 3           30 to 45 seconds, which was considered “too
+and Rater 5); plus, it is hard to judge whether    short to assess how good the language use
+Vietnamese grammar was correct or not”             was” (Rater 2). Moreover, through reflection
+(Rater 5).                                         of marking techniques, all raters gave scores
+                                                   for each individual segment and calculated
+         There was general agreement on            the average to finalize the score for each
+weighting among different raters in which          criterion. This involves a lot of numbers and
+all the raters agreed that the criterion Content   calculation; therefore, it can be time-
+fidelity should be given the biggest weight        consuming and easy to miscalculate.
+(at least 40%). There was greater consensus        A detailed marking guideline is a must to
+on weightings among ERs than NRs. Both             facilitate the assessment. Acknowledged that
+ERs suggested the ideal weightings be 50%          some raters, especially novice ones, may
+for Content fidelity, 30% for TL Quality and       strictly follow the marking guidelines, the
+20% for Delivery. Only one rater thought TL        suggested answer should include more than
+Quality should be given smaller weight than        one way to interpret and point out which
+Delivery.                                          answer should not be accepted. A detailed
+         It’s English-Vietnamese interpreting      but flexible enough answer can save rater a
+         and it occurs to me that Vietnamese       lot of time and increase inter-rater reliability.
+         is not so highly demanded in terms of              The two raters who had just
+         grammar and collocations like             completed interpreting training, stated that
+         English. More importantly, I believe      the design of the rating sheet (see Appendix)
+         that paralinguistic elements in           along with the rubric would help them
+         delivery category have more impact        identify the test takers’ good points and
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                         140
+
+
+mistakes during their interpreting. These          are highlighted as below. The first key
+comments suggest that the use of well-             finding is ERs turned out to be more
+defined and well-written rubric may also be        generous markers than NRs, particularly
+useful for formative assessment or in-class        Rater 1 with 10-year experience and Rater 5
+activity when trainers have to provide             who has just spent only 14 months in
+feedback for their trainees.                       translation training and one semester in
+                                                   interpreting training. This may have been
+4.3. Discussion
+                                                   attributed to different perceptions of quality
+        The study assessed the reliability and     held by ERs and NRs, or different levels of
+users’ feedback about the rubrics to assess        expectation between these two groups of
+interpreting tests at VNU-ULIS created by          raters. Through the interview, both ERs
+Tran and Do (2022). It should be noted that        agreed that experienced interpreting trainers
+a marking rubric is a popular tool in              may be ‘less demanding’ or ‘less strict’ than
+evaluation and all three criteria in the rubrics   those who worked in the industry only. It is
+including Content fidelity, Target language        mostly because they were aware of the
+quality and Delivery was consistent with the       educational context, in which several factors
+findings in the studies conducted by Lee           such as expected learning outcomes of the
+(2008), Lee (2015) and Wang (2015).                course, test design and students’ competence
+        Although rubrics is a reasonable           needed to be considered. The NRs, on the
+choice, weighting was a controversial area         other hand, strictly followed the descriptors
+which requires more investigation. That the        and to some extent, lack of knowledge about
+proposed formula of weightings in which            quality from client or users’ perspective, can
+TOTAL = 50% Content fidelity + 25% TL              show high expectation about how well test
+Quality + 25% Delivery was not completely          takers must perform in order to reach the top
+agreed among interviewed raters may be             levels on the scale.
+attributed to various personal concepts about              Another key finding is that the inter-
+the importance of each criterion among             rater reliability between experienced raters
+raters and special features of the Vietnamese      (Rater 1 and Rate 2) was lower than among
+language. From the interviewees’ opinion,          novice raters (Rater 3, 4 and 5). This finding,
+the authors proposed another formula of            which is surprisingly inconsistent with the
+50% + 20% + 30% for Content fidelity, TL           previous results in Lee (2008)’s study, may
+Quality and Delivery respectively. This            be explained by the following factors. It is
+calculation is also suitable when considering      true that rating can be influenced by raters’
+characteristics of the target language which       backgrounds, experience and expectations,
+grammar does not play an essential role in         or their different interpretations of scales,
+Vietnamese.                                        standards of severity and reactions to
+        Besides, the word choice during the        elements not relevant to scales (McNamara,
+writing level descriptors stage was the main       1996; Lee, 2008; Wang et al., 2015). In this
+cause of confusion among interviewed               study, with 10 years in interpreting training
+raters. These qualifiers and adjectives like       and testing, both experienced raters have
+‘very’, ‘some’, ‘a few’, ‘major’, ‘minor’,         evaluated a wide range of interpreting
+‘good’, ‘skillful’ should be considered            performances; therefore, they may have
+carefully before being added in the                established their own personal standards in
+descriptors.                                       interpreting quality. Additionally, as both
+        In the second phase, the testing of        ERs did not attend face-to-face training,
+newly developed rubrics, several findings          there was no chance for discussion and
+                                                   seeking agreement between them as well as
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                        141
+
+
+nothing to assure that they had investigated               It is noted that rater training plays a
+and strictly followed the guidelines to use       critical role in the marking process. A
+the newly developed rubric without any            thorough rater training is to make rater feel
+different personal assumptions.                   more assured of the whole marking process
+        Thirdly, content fidelity received the    and to narrow down the disparities in ratings.
+highest inter-rater reliability among three       A group face-to-face training before the
+assessment criteria in the newly developed        actual evaluation is compulsory to ensure
+rubric. The reason is fidelity or accuracy or     optimal inter-rater reliability and intra-rater
+any names it may take is the universal and        reliability. Samples with sufficient varieties
+the most important element in interpreting        for each level on a rating scale or different
+quality, which was mentioned in all research      translated options should be provided to
+in this field. The rater’s perception of the      elicit the differences among different bands.
+criterion may be similar; consequently, there     It is also important to give raters adequate
+would be a high percentage of agreement in        time for rating practice and discussion can
+each band score. Besides, the fact that the       also help raters achieve ease and consistency
+criterion Target language quality has the         during actual rating. At the same time, the
+lowest inter-rater reliability and interview      grading protocols, including suggested
+data about weightings suggests that there         timeframes, the marking process and scoring
+should be a change in the total weights. Like     techniques should be agreed upon within the
+what has been discussed in the previous           group of assessors.
+session, the authors proposed the lowest                   During the whole marking process,
+proportion for the criterion Target language      the raters are encouraged to compare
+quality, about 20%. Obviously, the                different students’ performances and scores
+effectiveness of this change still awaits close   to maintain their self-consistency and make
+investigation which is beyond the scope of        marking adjustments to scores if necessary.
+this study.                                       Ideally, all raters should have been gathered
+        Fourthly, at least three out of five      at the end of the assessment process to
+raters answered in the interview that they        discuss: why they gave highly discrepant
+found it difficult to identify the difference     scores to some tests, their views on the
+between band 2 and band 3 for criterion           assessment rubrics and the rating process,
+Content fidelity while one rater claimed she      and their suggestions for ways to achieve
+was confused between band 4 and band 5 for        satisfactory inter-rater reliability.
+criterion TL Quality. This confusion
+                                                  5. Conclusion
+originated from the choice of quantifiers and
+expressions in the descriptors. Obviously, a              The study has made a meaningful
+review and modification are needed to             contribution to addressing the complexity of
+rewrite all the descriptors, especially those     interpreting performance assessment, by
+highlighted with confusion and difficulties       showing the application of rubrics in
+for raters to understand. Nonetheless, it can     assessing English-Vietnamese consecutive
+be a good idea to decrease the number of          interpreting quality in an educational context
+levels in the rubric to four levels instead of    like summative assessment at VNU-ULIS. It
+five like the current one. A four-point scale     can be concluded from the study that the
+will not only reduce level overlapping            newly developed rubric in this research
+among two successive levels, hence it is          might work effectively in multiple
+easier for the raters to award the appropriate    interpreting performance assessments,
+level for performance.                            particularly as a means to enhance rating
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                   142
+
+
+consistency. By using one standardized                                  References
+rubric with detailed descriptors, summative        Angelelli, C. V. (2009). Using a rubric to assess
+assessment in interpreting courses as well as                translation ability: Defining the construct. In
+general interpreting evaluation would be                     C. V. Angelelli & H. E. Jacobson (Eds.),
+more correct and consistent among different                  Testing and assessment in translation and
+raters over time. Another contribution made                  interpreting studies: A call for dialogue
+                                                             between research and practice (pp. 13-47).
+in this study is that novice raters can be more              John Benjamins.
+reliable than experienced ones as long as          Association internationale des interprètes de
+they all have background in interpreter training             conférence. (1982). Practical guide for
+and a careful rater training is provided.                    professional interpreters. International
+         However, this study has inherent                    Association of Conference Interpreters.
+limitations that should be taken into account.     Bontempo, K., & Hutchinson, B. (2011). Striving for
+                                                             an ‘A’ grade: A case study in performance
+A major limitation is that all conclusions                   management of interpreters. International
+regarding inter-rater reliability need to be                 Journal of Interpreter Education, 3(1), 56-
+qualified in light of the small number of                    71.
+raters (N = 5) and the small number of tests       Bühler, H. (1986). Linguistic (semantic) and extra-
+evaluated by all five raters (N = 10). A larger              linguistic (pragmatic) criteria for the
+sample, more than ten raters and or more                     evaluation of conference interpretation and
+                                                             interpreters. Multilingua, 5(4), 231-235.
+than 50 tests, for example, would have
+                                                   Chiaro, D., & Nocella, G. (2004). Interpreters’
+enabled the researchers to run a more
+                                                             perception of linguistic and nonlinguistic
+reliable SPSS analysis.                                      factors affecting quality: A survey through
+         The findings also indicate that a great             the world wide web. Meta, 49(2), 278-293.
+deal of additional research remains to be          Gile, D. (1988). Le partage de l’attention et le
+done to validate the rating scales. Follow-up                ‘modèle     d’effort’     en    interprétation
+                                                             simultanée. The Interpreter’s Newsletter, 1,
+research is also needed in order to implement
+                                                             4-22.
+this rating rubric in a wider context, for
+                                                   Gile, D. (1991). A communication-oriented analysis
+example with bigger samples or in a                          of quality in nonliterary translation and
+different context or with different groups of                interpretation. In M. L. Larson (Ed.),
+raters such as interpreter educators,                        Translation: Theory and practice. Tension
+interpreting practitioners, users. Extensive                 and interdependence (pp. 188-200). John
+feedback from rating scale users would be                    Benjamins.
+helpful not only in fine-tuning the scale, but     Gile, D. (2001). Consecutive vs. simultaneous:
+                                                             Which is more accurate. Interpretation
+also in designing a modified version for a                   Studies, (1), 8-20.
+different assessee group and/or a different
+                                                   Gillies, A. (2019). Consecutive interpreting: A short
+mode of interpreting. Second, the issue of                   course. Routledge.
+establishing      relative    weighting      for   Glen, S. (n.d.). Cronbach’s alpha: Simple definition,
+assessment categories should receive further                 use and interpretation. Statisticshowto.
+attention. How relative weighting can be                     https://www.statisticshowto.com/probabilit
+applied to assessment should be further                      y        and         statistics      statistics-
+researched, using different statistical                      definitions/cronbachs-alpha-spss/
+methods (e.g., factor analysis) in a variety of    Glen,      S.     (n.d.).     Intraclass     correlation.
+                                                             Statisticshowto.
+settings. Third, a comparison of reliability in              https://www.statisticshowto.com/intraclass-
+analytic scoring and holistic scoring or intra-              correlation/
+rater reliability and more importantly,            Hale, S. (2007). Community interpreting. Palgrave
+testing of the validity of the newly created                 Macmillan.
+rubric should be put under further                 Hale, S., Garcia, I., Hlavac, J., Kim, M., Lai, M.,
+investigation.                                               Turner, B., & Slatyer, H. (2012).
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                           143
+
+
+          Improvements to NAATI testing report.                       des intervenants et des interprètes. Régie
+          NAATI.                                                      régionale de la santé et des services sociaux
+          http://www.naati.com.au/PDF/INT/INTFin                      de Montréal-Centre.
+          alReport.pdf                                       Moser-Mercer, B. (1996). Quality in interpreting:
+Jin, Y. (2017). Consecutive interpreting. In C. Shei &                Some        methodological       issues.    The
+          Z. M. Gao, The Routledge handbook of                        Interpreters’ Newsletter, 7, 43-55.
+          Chinese      translation     (pp.     321-335).    Nolan, J. (2005). Professional interpreting in the Real
+          Routledge.                                                  World series: Interpretation techniques and
+Kalina, S. (2005). Quality assurance for interpreting                 exercises. Linguistic services.
+          processes. Journal des traducteurs/Meta:           O’Brien, S. (2012). Towards a dynamic quality
+          Translators' Journal, 50, 768-784.                          evaluation model for translation. Journal of
+Kurz, I. (1989). Conference interpreting: User                        Specialized Translation, 17, 55-77.
+          expectations. In D. Hamond (Ed.), Coming           Ouvrard, G. (2013). L’interprétation consécutive
+          of age: Proceedings of The 30th Annual                      officielle. Traduire, 229, 81-95.
+          Conference of The American Translators
+                                                             Pienaar, M., & Cornelius, E. (2015). Contemporary
+          Association (pp. 143-148). Learned
+                                                                      perceptions of interpreting in South Africa.
+          Information Inc.
+                                                                      Nordic Journal of African Studies, 24(2),
+Lee, J. (2008). Rating scales for interpreting                        186-206.
+          performance assessment. The Interpreter
+                                                             Pöchhacker, F. (2001). Quality assessment in
+          and Translator Trainer, 2(2), 165-184.
+                                                                      conference and community interpreting.
+Lee, S. B. (2015). Developing an analytic scale for                   Meta,               46(2),             410-425.
+          assessing       undergraduate          students’            https://doi.org/10.7202/003847ar
+          consecutive interpreting performances.
+                                                             Riccardi, A. (2002). Evaluation in interpretation:
+          Interpreting, 17(2), 226-254.
+                                                                      Macrocriteria and microcriteria. In E. Hung
+Lee, S. B. (2018). Scale-referenced, summative peer                   (Ed.), Teaching translation and interpreting
+          assessment in undergraduate interpreter                     4: Building bridges (pp. 115-126). John
+          training: Self-reflection from an action                    Benjamins.
+          researcher. Educational Action Research,
+                                                             Roberts, R. P. (2000). Interpreter assessment tools for
+          27(2), 152-172.
+                                                                      different settings. In R. P. Roberts, S. E.
+Liu, M. (2013). Design and analysis of Taiwan’s                       Carr, D. Abraham, & A. Dufour (Eds.), The
+          interpretation certification examination. In                critical link 2: Interpreters in the community
+          D. Tsagari & R. van Deemter (Eds.),                         (pp. 103-120). John Benjamins.
+          Assessment issues in language translation
+                                                             Russell, D., & Takeda, K. (2015). Consecutive
+          and interpreting (pp. 163-178). Peter Lang
+                                                                      interpreting. In R. Jourdenais & H.
+          Edition.
+                                                                      Mikkelson (Eds.), The Routledge handbook
+Mahmoodzahed, K. (1992). Consecutive interpreting:                    of interpreting (pp. 88-102). Routledge.
+          Its principles and techniques. In C. Dollerup
+                                                             Setton, R., & Dawrant, A. (2016). Conference
+          & A. Loddegaard (Eds.), Teaching
+                                                                      interpreting: A complete course. Benjamins.
+          translation and interpreting: Training talent
+          and experience (pp. 231-236). John                 Shuttleworth, M., & Cowie, M. (1997). Dictionary of
+          Benjamins.                                                  translation studies. St. Jerome.
+Mariana, V., Cox, T., & Melby, A. K. (2015). The             Tran, P. L., & Do, M. H. (2022, April 24).
+          multidimensional quality metrics (MQM)                      Interpreting quality assessment criteria and
+          framework: A new framework for                              implications       for     English-Vietnamese
+          translation quality assessment. The Journal                 consecutive interpreting quality assessment
+          of Specialised Translation, 23, 137-161.                    in educational context [Conference
+                                                                      presentation abstract]. ULIS National
+McNamara, C. (1999). General guidelines for
+                                                                      Conference 2022, Hanoi, Vietnam.
+          conducting                           interviews.
+          Managementhelp.org.                                Wang, J.-H., Napier, J., Goswell, D., & Carmichael,
+          https://managementhelp.org/businessresear                   A. (2015). The design and application of
+          ch/interviews.htm                                           rubrics to assess signed language
+                                                                      interpreting performance. The Interpreter
+Mesa, A. M. (1997). L’interprète culturel: Un
+                                                                      and Translator Trainer, 9(1), 83-103.
+          professionel apprécié. Étude sur les services
+          d’interprétation: Le point de vue des clients,
+VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)                                                  144
+
+
+Wu, J., Liu, M., & Liao, C. (20l3). Analytic scoring      Zwischenberger, C. (2010). Quality criteria in
+         in interpretation test: Construct validity and          simultaneous interpreting: An international
+         the halo effect. In H.-H. Liao, T.-E. Kao &             vs. a national view. The Interpreters'
+         Y. Lin (Eds.), The making of a translator.              Newsletter, 15, 127-142.
+         Multiple perspectives (pp. 277-292).
+         Bookman.
+
+
+
+
+        NGHIÊN CỨU VỀ TIÊU CHÍ ĐÁNH GIÁ CHẤT LƯỢNG
+           BÀI THI PHIÊN DỊCH ỨNG ĐOẠN ANH - VIỆT
+
+                                  Trần Phương Linh, Đỗ Minh Hoàng
+             Trường Đại học Ngoại ngữ, ĐHQGHN, Phạm Văn Đồng, Cầu Giấy, Hà Nội, Việt Nam
+
+
+         Tóm tắt: Sử dụng kết quả nghiên cứu của Trần và Đỗ (2022), nghiên cứu này tìm hiểu về độ
+tin cậy và phản hồi của người dùng với rubrics xây dựng bởi hai tác giả để đánh giá bài thi phiên dịch
+ứng đoạn Anh-Việt của sinh viên tại Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội. Năm đánh
+giá viên gồm 2 đánh giá viên nhiều kinh nghiệm và 3 đánh giá viên ít kinh nghiệm đã chấm mười bài
+thi dịch nói khác nhau một các độc lập và đưa phản hồi về rubric này. Kết quả cho thấy rubrics mới
+được xây dựng khá thân thiện với người dùng và có tính ứng dụng trong đánh giá dịch nói. Nhìn chung,
+tính thống nhất trong đánh giá giữa các đánh giá viên, thể hiện qua chỉ số Cronbach’s alpha và hệ số
+tương quan nội bộ, cho kết quả ở mức có thể chấp nhận được. Bên cạnh đó, giá trị thu được giữa các
+đánh giá viên ít kinh nghiệm cao hơn đánh giá viên nhiều kinh nghiệm. Nhận thức của người đánh giá
+về từng tiêu chí và quy trình đánh giá có thể giải thích cho sự khác biệt trong quyết định điểm số của
+họ. Các phát hiện cũng đề xuất cải thiện về từ ngữ sử dụng khi mô tả từng tiêu chí, trọng số và tập huấn
+đánh giá viên.
+         Từ khóa: bài thi phiên dịch ứng đoạn, tiêu chí đánh giá, rubrics
+                                                        Appendix – C1 Test Assessment Rubric
+
+
+
+Band                    Content Fidelity                         Target Language Quality                                      Delivery
+
+ 5     - Conveys a asense of original message with        - Demonstrates skillful use of vocabulary and    - Interprets smoothly with only rare
+         complete accuracy in which there is no             specialist terminology.                          hesitation, pauses, fillers or false starts,
+         opposite meaning and no unjustified change       - Produces idiomatic and on the whole              repetition or self-correction.
+         in meaning.                                        correct expressions, and entirely              - Has excellent voice projection with precise
+       - Transfers all the information with no              appropriate register.                            and easily understandable pronunciation
+         omissions, additions and no differences in       - Shows a master control of TL grammar with        and easily heard volume.
+         numbers and names.                                 very few or no errors                          - Reflects intonation, emphasis and tone
+       - Very logically organizes information and                                                            appropriate to situation.
+         ideas; forms a natural whole.                                                                     - Displays a courteous and confident manner.
+
+
+ 4     - Conveys a sense of original message              - Demonstrates good use of vocabulary and        - Interprets for most parts smoothly with
+         accurately.                                        specialist terminology.                          occasional hesitation and/or pauses, fillers or
+                                                          - Produces general idiomatic and on the            false starts, repetition or self-correction.
+       - Makes only a few minor unjustified
+                                                            whole mostly correct expressions, and          - Has good voice projection with mostly
+         omissions and/or additions or distortions but
+                                                            largely appropriate register.                    understandable pronunciation and easily
+         not affecting transfer or comprehension of
+                                                          - Shows a proficient control of TL grammar         heard volume.
+         information.
+                                                            with occasional minor errors.                  - Reflects intonation, emphasis and tone
+       - Logically organizes information and ideas;
+                                                                                                             appropriate to situation.
+         forms a coherent whole.a
+                                                                                                           - Displays a few signs of nervousness.
+                                                                                                                                                               VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)
+
+
+
+
+ 3     - Adequately conveys a sense of original           - Demonstrates adequate use of vocabulary       - Interprets with some obvious but still
+         message                                            and specialist terminology.                     acceptable hesitation or pauses, ineffective
+       - Makes some minor or one major                    - Produces to certain degree idiomatic and        fillers or false starts or repetition or self-
+         inaccuracy, unjustified omissions, additions       correct expressions, and acceptable register.   correction.
+         and/or distortions.                              - Shows a weak control of TL grammar with       - Occasionally displays faulty pronunciation
+       - Organizes information and ideas with               frequent minor errors.                          but without impairing messages.
+         occasional awkward or oddly placed                                                               - Makes reasonable attempts to reflect
+         elements.                                                                                          suitable intonation, emphasis and tone.
+                                                                                                          - Displays occasional nervous habits.
+                                                                                                                                                               145
+2   - Partially conveys a sense of original message - Demonstrates frequently inappropriate or
+    - Makes some serious inaccuracies, unjustified little use of vocabulary and specialist         - Interprets with many long pauses,
+      omissions, additions and/or distortions.        terminology.                                   numerous ineffective fillers or false starts
+    - Somewhat awkwardly organizes information - Produces unnatural expressions, and                 and unnecessary repetition or self-correction.
+      and ideas with frequent awkward or oddly        inappropriate registers, which impact on     - Has frequent mispronunciation which
+      placed elements.                                comprehension.                                 causes some difficulty for the listener.
+                                                    - Shows some lack of control of TL grammar     - Fails to reflect suitable intonation, emphasis
+                                                      with numerous errors.                          and tone.
+                                                                                                   - Displays many notable nervous habits.
+
+
+1   - Fail to convey a sense of original message.   - Demonstrates excessive inappropriate or no   - Lacks fluency which may result in low
+    - Makes many serious inaccuracies,                uses of vocabulary and specialist              comprehensibility.
+      unjustified omissions, additions and/or         terminology. There may be numerous           - Speech is unintelligible
+      distortions.                                    ineffective SL inferences.                   - Speaks in a flat monotone.
+    - Disorganizes information and ideas. They      - Produces expressions and registers which     - Lacks confidence.
+      do not flow together and are unrelated.         may impede comprehension.
+                                                    - Shows no control of TL grammar.
+
+
+
+
+0    No interpretation is produced                                                                                                                    VNU JOURNAL OF FOREIGN STUDIES, VOL. 38, NO. 5 (2022)
+
+
+
+
+                                                                                                                                                      146
+
