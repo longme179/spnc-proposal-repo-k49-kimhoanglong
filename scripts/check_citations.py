@@ -10,7 +10,7 @@ MANUSCRIPT_DIR = os.path.join(ROOT, "manuscript")
 
 PLACEHOLDER_RE = re.compile(r"(\[TODO|\[insert|\?\?\?|\[TBD|\[placeholder)", re.IGNORECASE)
 YEAR_RE = r"(?:19|20)\d{2}[a-z]?"
-SURNAME = r"[A-ZÀ-ÖØ-Þ][A-Za-zÀ-ÖØ-öø-ÿ'\-]+"
+SURNAME = r"[A-Z\u00C0-\u00D6\u00D8-\u00DE\u0100-\u024F][A-Za-z\u00C0-\u00D6\u00D8-\u00F6\u00F8-\u024F\u1E00-\u1EFF'\-]+"
 COMPOUND_SURNAME = rf"{SURNAME}(?:\s+{SURNAME})?"
 AUTHOR_SEG = rf"{COMPOUND_SURNAME}(?:\s+(?:&|and)\s+{COMPOUND_SURNAME}|\s+et\s+al\.)?"
 NARRATIVE_RE = re.compile(rf"\b({AUTHOR_SEG})(?:'s|’s)?\s*\(({YEAR_RE}(?:\s*,\s*{YEAR_RE})*)\)")
