@@ -14,9 +14,9 @@ Bontempo, K., & Napier, J. (2011). Evaluating emotional stability as a predictor
 
 Chang, K. C. C. (2016). A measure for sight translation anxiety: Questionnaire development and validation. *T&I Review*, *6*, 75–94. https://doi.org/10.22962/tnirvw.2016.6..004
 
-Chen, S. (2016). Note-taking in consecutive interpreting: A review with special focus on Chinese and English. *The Journal of Specialised Translation*, (26), 151–171. https://doi.org/10.26034/cm.jostrans.2016.282
+Chen, S. (2016). Note-taking in consecutive interpreting: A review with special focus on Chinese and English literature. *The Journal of Specialised Translation*, (26), 151–171. https://doi.org/10.26034/cm.jostrans.2016.282
 
-Chen, S. (2017). Note-taking in consecutive interpreting: New data from pen recording. *The International Journal of Translation and Interpreting Research*, *9*(1), 4–23. https://doi.org/10.12807/ti.109201.2017.a02
+Chen, S. (2017). Note-taking in consecutive interpreting: New data from pen recording. *The International Journal for Translation & Interpreting Research*, *9*(1), 4–23. https://doi.org/10.12807/ti.109201.2017.a02
 
 Chiang, Y.-N. (2006). *Connecting two anxiety constructs: An interdisciplinary study of foreign language anxiety and interpretation anxiety* [Doctoral dissertation, University of Texas at Austin]. Texas ScholarWorks.
 
@@ -34,7 +34,7 @@ Dewaele, J.-M., & MacIntyre, P. D. (2014). The two faces of Janus? Anxiety and e
 
 Do, T. T. P., & Le, T. H. P. (2026). Students’ note-taking patterns and interpreting accuracy: An empirical study at a university in Vietnam. In *The Asian Conference on Education 2025: Official Conference Proceedings* (pp. 867–883). IAFOR. https://doi.org/10.22492/issn.2186-5892.2026.66
 
-Dong, Y., Chen, H., & Yu, Z. (2013). 口译焦虑量表的研制 [Developing an interpreting anxiety scale]. *外语界 [Foreign Language World]*, (6), 57–64.
+Dong, Y., Chen, H., & Yu, Z. (2013). 口译焦虑量表的研制 [Developing an interpreting anxiety scale]. *外语界* [Foreign Language World], (6), 57–64.
 
 Elkhafaifi, H. (2005). Listening comprehension and anxiety in the Arabic language classroom. *The Modern Language Journal*, *89*(2), 206–220. https://doi.org/10.1111/j.1540-4781.2005.00275.x
 
@@ -70,7 +70,7 @@ Jiménez Ivars, A., & Pinazo Calatayud, D. (2001). “I failed because I got ver
 
 Jones, R. (2014). *Conference interpreting explained* (2nd ed.). Routledge. https://doi.org/10.4324/9781315760322
 
-Kang, Z. (2010). *口译中听—译两种焦虑模态的认知心理管窥 [A cognitive-psychological study of listening and interpreting anxiety modalities in interpreting]* [Doctoral dissertation, Fudan University].
+Kang, Z. (2010). *口译中听—译两种焦虑模态的认知心理管窥* [A cognitive-psychological study of listening and interpreting anxiety modalities in interpreting] [Doctoral dissertation, Fudan University].
 
 Kao, P.-C., & Craigie, P. (2013). Evaluating student interpreters’ stress and coping strategies. *Social Behavior and Personality: An International Journal*, *41*(6), 1035–1043. https://doi.org/10.2224/sbp.2013.41.6.1035
 
@@ -150,7 +150,7 @@ Yan, J. X., & Liang, J. (2022). Foreign language anxiety and dependency distance
 
 Zhao, N. (2022). Speech disfluencies in consecutive interpreting by student interpreters: The role of language proficiency, working memory, and anxiety. *Frontiers in Psychology*, *13*, Article 881778. https://doi.org/10.3389/fpsyg.2022.881778
 
-Zhao, N., Cai, Z. G., & Dong, Y. (2023). Speech errors in consecutive interpreting: Effects of language proficiency, working memory, and anxiety. *PLoS ONE*, *18*(10), Article e0292718. https://doi.org/10.1371/journal.pone.0292718
+Zhao, N., Cai, Z. G., & Dong, Y. (2023). Speech errors in consecutive interpreting: Effects of language proficiency, working memory, and anxiety. *PLOS ONE*, *18*(10), Article e0292718. https://doi.org/10.1371/journal.pone.0292718
 
 Zhao, N., & Lin, Y. (2025). The roles of language proficiency, working memory, and anxiety in speech error repairs in consecutive interpreting. *Target*, *37*(2), 184–212. https://doi.org/10.1075/target.00032.zha
 
