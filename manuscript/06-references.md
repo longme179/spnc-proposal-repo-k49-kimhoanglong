@@ -1,157 +1,151 @@
 # References
 
-Albl-Mikasa, M. (2008). (Non-)Sense in note-taking for consecutive interpreting. *Interpreting*, *10*(2), 197–231. https://doi.org/10.1075/intp.10.2.03alb
+Alemany-Arrebola, I., Rojas-Ruiz, G., Granda-Vera, J., & Mingorance-Estrada, Á. C. (2020). Influence of COVID-19 on the perception of academic self-efficacy, state anxiety, and trait anxiety in college students. *Frontiers in Psychology*, *11*, 570017. https://doi.org/10.3389/fpsyg.2020.570017
 
-Albl-Mikasa, M. (2017). Notation language and notation text: A cognitive-linguistic model of consecutive interpreting. In Y. Someya (Ed.), *Consecutive notetaking and interpreter training* (pp. 71–117). Routledge.
+Amos, R. M., Hartsuiker, R. J., Seeber, K. G., & Pickering, M. J. (2023). Purposeful listening in challenging conditions: A study of prediction during consecutive interpreting in noise. *PLOS ONE*, *18*(7), Article e0288960. https://doi.org/10.1371/journal.pone.0288960
+
+Artino, A. R., Jr. (2012). Academic self-efficacy: From educational theory to instructional practice. *Perspectives on Medical Education*, *1*(2), 76–85. https://doi.org/10.1007/s40037-012-0012-5
 
 Arumí Ribas, M. (2012). Problems and strategies in consecutive interpreting: A pilot study at two different stages of interpreter training. *Meta*, *57*(3), 812–835. https://doi.org/10.7202/1017092ar
 
-Bandura, A. (1986). *Social foundations of thought and action: A social cognitive theory*. Prentice-Hall.
-
-Bandura, A. (1997). *Self-efficacy: The exercise of control*. W. H. Freeman.
-
-Bontempo, K., & Napier, J. (2011). Evaluating emotional stability as a predictor of interpreter competence and aptitude for interpreting. *Interpreting*, *13*(1), 85–105. https://doi.org/10.1075/intp.13.1.06bon
-
-Chang, K. C. C. (2016). A measure for sight translation anxiety: Questionnaire development and validation. *T&I Review*, *6*, 75–94. https://doi.org/10.22962/tnirvw.2016.6..004
+Carlucci, L., Watkins, M. W., Sergi, M. R., Cataldi, F., Saggino, A., & Balsamo, M. (2018). Dimensions of anxiety, age, and gender: Assessing dimensionality and measurement invariance of the State-Trait Inventory for Cognitive and Somatic Anxiety (STICSA) in an Italian sample. *Frontiers in Psychology*, *9*, 2345. https://doi.org/10.3389/fpsyg.2018.02345
 
 Chen, S. (2016). Note-taking in consecutive interpreting: A review with special focus on Chinese and English literature. *The Journal of Specialised Translation*, (26), 151–171. https://doi.org/10.26034/cm.jostrans.2016.282
 
 Chen, S. (2017). Note-taking in consecutive interpreting: New data from pen recording. *The International Journal for Translation & Interpreting Research*, *9*(1), 4–23. https://doi.org/10.12807/ti.109201.2017.a02
 
-Chiang, Y.-N. (2006). *Connecting two anxiety constructs: An interdisciplinary study of foreign language anxiety and interpretation anxiety* [Doctoral dissertation, University of Texas at Austin]. Texas ScholarWorks.
+Chen, S. (2018). A pen-eye-voice approach towards the process of note-taking and consecutive interpreting: An experimental design. *International Journal of Comparative Literature & Translation Studies*, *6*(2), 1–8. https://doi.org/10.7575/aiac.ijclts.v.6n.2p.1
 
-Chiang, Y.-N. (2009). Foreign language anxiety in Taiwanese student interpreters. *Meta*, *54*(3), 605–621. https://doi.org/10.7202/038318ar
+Chen, S. (2020). The impact of directionality on the process and product in consecutive interpreting between Chinese and English: Evidence from pen recording and eye tracking. *The Journal of Specialised Translation*, (34), 100–117. https://doi.org/10.26034/cm.jostrans.2020.139
 
-Chiang, Y.-N. (2010). Foreign language anxiety and student interpreters’ learning outcomes: Implications for the theory and measurement of interpretation learning anxiety. *Meta*, *55*(3), 589–601. https://doi.org/10.7202/045079ar
+Cheung, A. K. F. (2024). Cognitive load in remote simultaneous interpreting: Place name translation in two Mandarin variants. *Humanities and Social Sciences Communications*, *11*, Article 1238. https://doi.org/10.1057/s41599-024-03767-y
 
-Cooper, C. L., Davies, R., & Tung, R. L. (1982). Interpreting stress: Sources of job stress among conference interpreters. *Multilingua*, *1*(2), 97–108. https://doi.org/10.1515/mult.1982.1.2.97
+Chiang, Y.-N. (2006). *Connecting two anxiety constructs: An interdisciplinary study of foreign language anxiety and interpretation anxiety* [Doctoral dissertation, University of Texas at Austin]. Texas ScholarWorks. https://repositories.lib.utexas.edu/
 
-Dam, H. V. (2004). Interpreters’ notes: On the choice of language. *Interpreting*, *6*(1), 3–17. https://doi.org/10.1075/intp.6.1.03dam
+Chiang, Y.-N. (2010). Foreign language anxiety and student interpreters' learning outcomes: Implications for the theory and measurement of interpretation learning anxiety. *Meta*, *55*(3), 589–601. https://doi.org/10.7202/045079ar
 
 Dang, P. N., & Do, T. T. P. (2025). Enhancing short-term memory in consecutive interpreting training: Evaluating AI-generated speech simulations for English majors at the Diplomatic Academy of Vietnam. *VNU Journal of Foreign Studies*, *41*(6), 101–117. https://doi.org/10.63023/2525-2445/jfs.ulis.5530
 
+Derakshan, N., Smyth, S., & Eysenck, M. W. (2009). Effects of state anxiety on performance using a task-switching paradigm: An investigation of attentional control theory. *Psychonomic Bulletin & Review*, *16*(6), 1112–1117. https://doi.org/10.3758/PBR.16.6.1112
+
 Dewaele, J.-M., & MacIntyre, P. D. (2014). The two faces of Janus? Anxiety and enjoyment in the foreign language classroom. *Studies in Second Language Learning and Teaching*, *4*(2), 237–274. https://doi.org/10.14746/ssllt.2014.4.2.5
 
-Do, T. T. P., & Le, T. H. P. (2026). Students’ note-taking patterns and interpreting accuracy: An empirical study at a university in Vietnam. In *The Asian Conference on Education 2025: Official Conference Proceedings* (pp. 867–883). IAFOR. https://doi.org/10.22492/issn.2186-5892.2026.66
+Dewaele, J.-M., Witney, J., Saito, K., & Dewaele, L. (2018). Foreign language enjoyment and anxiety: The effect of teacher and learner variables. *Language Teaching Research*, *22*(6), 676–697. https://doi.org/10.1177/1362168817692161
 
 Dong, Y., Chen, H., & Yu, Z. (2013). 口译焦虑量表的研制 [Developing an interpreting anxiety scale]. *外语界* [Foreign Language World], (6), 57–64.
 
-Elkhafaifi, H. (2005). Listening comprehension and anxiety in the Arabic language classroom. *The Modern Language Journal*, *89*(2), 206–220. https://doi.org/10.1111/j.1540-4781.2005.00275.x
+Dong, Y., Liu, Y., & Cai, R. (2018). How does consecutive interpreting training influence working memory: A longitudinal study of potential links between the two. *Frontiers in Psychology*, *9*, 875. https://doi.org/10.3389/fpsyg.2018.00875
 
-Eysenck, M. W., Derakshan, N., Santos, R., & Calvo, M. G. (2007). Anxiety and cognitive performance: Attentional control theory. *Emotion*, *7*(2), 336–353. https://doi.org/10.1037/1528-3542.7.2.336
+Fantinuoli, C. (2017). Computer-assisted preparation in conference interpreting. *The International Journal for Translation & Interpreting Research*, *9*(2), 24–37. https://doi.org/10.12807/ti.109202.2017.a02
 
 Ferdowsi, S., & Razmi, M. H. (2024). Anxiety-provoking factors in consecutive interpreting: A qualitative study of Iranian student interpreter trainees. *Asian-Pacific Journal of Second and Foreign Language Education*, *9*(1), Article 38. https://doi.org/10.1186/s40862-024-00260-6
 
-Ghorbani Payborj, M., & Ferdowsi, S. (2025). Examining disfluencies in translation students: The effects of anxiety on English–Persian consecutive interpreting. *Applied Linguistics Inquiry*, *3*(2), 131–141. https://doi.org/10.22077/ali.2025.9244.1134
+Gao, J. (2022). Scales assessing L2 speaking anxiety: Development, validation, and application. *Frontiers in Psychology*, *13*, 972671. https://doi.org/10.3389/fpsyg.2022.972671
 
-Gile, D. (1995). *Basic concepts and models for interpreter and translator training*. John Benjamins. https://doi.org/10.1075/btl.8(1st)
+Gile, D. (1999). Testing the Effort Models' tightrope hypothesis in simultaneous interpreting: A contribution. *HERMES – Journal of Language and Communication in Business*, *12*(23), 153–172. https://doi.org/10.7146/hjlcb.v12i23.25553
 
-Gile, D. (2009). *Basic concepts and models for interpreter and translator training* (Rev. ed.). John Benjamins. https://doi.org/10.1075/btl.8
+Gile, D. (2004). Integrated Problem and Decision Reporting as a translator training tool. *The Journal of Specialised Translation*, (2), 2–20. https://doi.org/10.26034/cm.jostrans.2004.805
 
-Gillies, A. (2017). *Note-taking for consecutive interpreting: A short course* (2nd ed.). Routledge.
+Gile, D. (2009). Interpreting studies: A critical view from within. *MonTI: Monografías de Traducción e Interpretación*, (1), 135–155. https://doi.org/10.6035/monti.2009.1.6
 
-Herring, R., & Walczyński, M. (2024). Emotions, stress and related phenomena in public service interpreter and translator education and training. *FITISPos International Journal*, *11*(1), 9–27. https://doi.org/10.37536/fitispos-ij.2024.11.1.394
+Guo, W., Guo, X., Huang, J., & Tian, S. (2024). Modeling listeners' perceptions of quality in consecutive interpreting: A case study of a technology interpreting event. *Humanities and Social Sciences Communications*, *11*, Article 985. https://doi.org/10.1057/s41599-024-03511-6
+
+Han, L., Lu, J., Wen, Z., & Tian, Y. (2023). Momentary engagement in simultaneous versus consecutive interpreting: Through the lens of translanguaging and CDST. *Frontiers in Psychology*, *14*, 1180379. https://doi.org/10.3389/fpsyg.2023.1180379
+
+Han, Y., Fan, J., Wang, X., Xia, J., Liu, X., Zhou, H., Zhang, Y., & Zhu, X. (2020). Factor structure and gender invariance of Chinese version State-Trait Anxiety Inventory (Form Y) in university students. *Frontiers in Psychology*, *11*, 2228. https://doi.org/10.3389/fpsyg.2020.02228
+
+Ho, D. P. K., & Truong, T. N. N. (2022). Exploring Vietnamese non-English-majored freshmen's English-speaking anxiety at a public university in Vietnam. *VNU Journal of Foreign Studies*, *38*(5), 105–125. https://doi.org/10.25073/2525-2445/vnufs.4789
 
 Hoang, G. T. L., & Ho, O. T. P. (2026). Effects of anxiety on interpreting performance: Insights from an undergraduate interpreting course. *Current Trends in Translation Teaching and Learning E*, *13*, 1–11. https://doi.org/10.51287/cttle20263
 
-Horwitz, E. K. (2001). Language anxiety and achievement. *Annual Review of Applied Linguistics*, *21*, 112–126. https://doi.org/10.1017/S0267190501000071
-
-Horwitz, E. K. (2010). Foreign and second language anxiety. *Language Teaching*, *43*(2), 154–167. https://doi.org/10.1017/S026144480999036X
-
 Horwitz, E. K., Horwitz, M. B., & Cope, J. (1986). Foreign language classroom anxiety. *The Modern Language Journal*, *70*(2), 125–132. https://doi.org/10.1111/j.1540-4781.1986.tb05256.x
 
-Huh, J. (2016). 통역 수업 학습자 불안에 관한 연구 [Interpreting classroom anxiety in student interpreters]. *The Journal of Translation Studies*, *17*(1), 171–197. https://doi.org/10.15749/jts.2016.17.1.008
+Huh, J. (2026). Exploring a framework for gamified self-directed practice for interpreting students. *Humanities and Social Sciences Communications*, *13*, Article 690. https://doi.org/10.1057/s41599-026-07028-y
 
-Huynh, T. L., & Nguyen, U. N. T. (2019). Students’ perceptions and design considerations of flipped interpreting classroom. *Theory and Practice in Language Studies*, *9*(9), 1100–1110. https://doi.org/10.17507/tpls.0909.05
+Huynh, T. L., & Nguyen, U. N. T. (2019). Students' perceptions and design considerations of flipped interpreting classroom. *Theory and Practice in Language Studies*, *9*(9), 1100–1110. https://doi.org/10.17507/tpls.0909.05
 
-Jiang, Z., & Lv, Q. (2026). The effects of task complexity and individual differences in novice interpreters’ consecutive interpreting performance. *Acta Psychologica*, *266*, Article 106829. https://doi.org/10.1016/j.actpsy.2026.106829
+Klatte, M., Bergström, K., & Lachmann, T. (2013). Does noise affect learning? A short review on noise effects on cognitive performance in children. *Frontiers in Psychology*, *4*, 578. https://doi.org/10.3389/fpsyg.2013.00578
 
-Jiménez Ivars, A., & Pinazo Calatayud, D. (2001). “I failed because I got very nervous”: Anxiety and performance in interpreter trainees: An empirical study. *The Interpreters’ Newsletter*, (11), 105–118.
+Klepsch, M., Schmitz, F., & Seufert, T. (2017). Development and validation of two instruments measuring intrinsic, extraneous, and germane cognitive load. *Frontiers in Psychology*, *8*, 1997. https://doi.org/10.3389/fpsyg.2017.01997
 
-Jones, R. (2014). *Conference interpreting explained* (2nd ed.). Routledge. https://doi.org/10.4324/9781315760322
+Kohn, K., & Albl-Mikasa, M. (2002). Note-taking in consecutive interpreting: On the reconstruction of an individualised language. *Linguistica Antverpiensia, New Series – Themes in Translation Studies*, *1*, 257–272. https://doi.org/10.52034/lanstts.v1i.19
 
-Kang, Z. (2010). *口译中听—译两种焦虑模态的认知心理管窥* [A cognitive-psychological study of listening and interpreting anxiety modalities in interpreting] [Doctoral dissertation, Fudan University].
+Korpal, P. (2026). Emotion and interpreting: Does affective language impact interpreting quality? *The International Journal for Translation & Interpreting Research*, *18*(1), 34–48. https://doi.org/10.12807/ti.118201.2026.a03
 
-Kao, P.-C., & Craigie, P. (2013). Evaluating student interpreters’ stress and coping strategies. *Social Behavior and Personality: An International Journal*, *41*(6), 1035–1043. https://doi.org/10.2224/sbp.2013.41.6.1035
+Koshkin, R., Shtyrov, Y., Myachykov, A., & Ossadtchi, A. (2018). Testing the efforts model of simultaneous interpreting: An ERP study. *PLOS ONE*, *13*(10), Article e0206129. https://doi.org/10.1371/journal.pone.0206129
 
-Korpal, P. (2016). Interpreting as a stressful activity: Physiological measures of stress in simultaneous interpreting. *Poznań Studies in Contemporary Linguistics*, *52*(2), 297–316. https://doi.org/10.1515/psicl-2016-0011
+Krashen, S. D. (1982). *Principles and practice in second language acquisition*. Pergamon Press. https://www.sdkrashen.com/content/books/principles_and_practice.pdf
 
-Korpal, P., & Mellinger, C. D. (2025). Stress and accent in community interpreting. *Poznań Studies in Contemporary Linguistics*, *61*(4), 521–542. https://doi.org/10.1515/psicl-2025-0014
+Kuang, H., Li, J., & Weng, Y. (2026). Student-AI interaction in computer-assisted consecutive interpreting: Patterns and performance. *Frontiers in Psychology*, *17*, 1890808. https://doi.org/10.3389/fpsyg.2026.1890808
 
-Krashen, S. D. (1985). *The input hypothesis: Issues and implications*. Longman.
+Liu, M., & Xu, H. (2021). Testing effects of foreign language listening anxiety on Chinese university students' English listening test performance. *Frontiers in Psychology*, *12*, 701926. https://doi.org/10.3389/fpsyg.2021.701926
 
-Kumcu, A., & Duman, D. (2026). Disentangling cognitive and emotional load in interpreting: Multimodal evidence from physiological, acoustic, and self-report measures. *Target*. Advance online publication. https://doi.org/10.1075/target.25176.kum
-
-Kurz, I. (2003). Physiological stress during simultaneous interpreting: A comparison of experts and novices. *The Interpreters’ Newsletter*, (12), 51–67.
-
-Lazarus, R. S., & Folkman, S. (1984). *Stress, appraisal, and coping*. Springer Publishing Company.
-
-Li, X., & Zhu, L. (2026). Exploring the impact of anxiety on Chinese–English consecutive interpreting: Cognitive trade-off patterns. *International Journal of Applied Linguistics*. Advance online publication. https://doi.org/10.1111/ijal.70348
-
-Liu, M. (2024). Effects of technology-based practice on Chinese university students’ interpreting emotions and performance. *Sustainability*, *16*(13), Article 5395. https://doi.org/10.3390/su16135395
-
-Liu, Y., & Zhang, W. (2023). Discourse-based recall, language anxiety and achievement motive: Revisiting interpreting aptitude testing in the Chinese context. *The Interpreter and Translator Trainer*, *17*(1), 54–72. https://doi.org/10.1080/1750399X.2023.2170043
-
-MacIntyre, P. D., & Gardner, R. C. (1991). Methods and results in the study of anxiety and language learning: A review of the literature. *Language Learning*, *41*(1), 85–117. https://doi.org/10.1111/j.1467-1770.1991.tb00677.x
-
-MacIntyre, P. D., & Gardner, R. C. (1994). The subtle effects of language anxiety on cognitive processing in the second language. *Language Learning*, *44*(2), 283–305. https://doi.org/10.1111/j.1467-1770.1994.tb01103.x
+Mohammed, H. G., & Mustafa, B. (2023). Forced to go online: A case study of learning consecutive and simultaneous interpreting under Covid-19 in Iraq. *The International Journal for Translation & Interpreting Research*, *15*(1), 176–199. https://doi.org/10.12807/ti.115201.2023.a09
 
 Moser-Mercer, B., Künzli, A., & Korac, M. (1998). Prolonged turns in interpreting: Effects on quality, physiological and psychological stress (Pilot study). *Interpreting*, *3*(1), 47–64. https://doi.org/10.1075/intp.3.1.03mos
 
-Phuong, H. Y., Lam, T. C. T., & Le, T. T. (2023). Students’ perceptions of using note-taking in consecutive interpreting assignments. *CTU Journal of Innovation and Sustainable Development*, *15*(1), 8–21. https://doi.org/10.22144/ctu.jen.2023.002
+Nguyen, H. Y. (2025). Enhancing student motivation in an interpreting course through mock conferences: An action research. *VNU Journal of Foreign Studies*, *41*(3), 185–202. https://doi.org/10.63023/2525-2445/jfs.ulis.5515
 
-Pöchhacker, F. (2016). *Introducing interpreting studies* (2nd ed.). Routledge.
+Nguyen, T. H., Nguyen, T. M. T., Tran, T. D., & Nguyen, T. T. (2020). Shadowing and interpreting performances of English-majored students. *VNU Journal of Foreign Studies*, *36*(1), 129–141. https://doi.org/10.25073/2525-2445/vnufs.4504
 
-Pöchhacker, F. (2022). *Introducing interpreting studies* (3rd ed.). Routledge. https://doi.org/10.4324/9781003186472
+Nguyen, T. M. T., Lam, Q. D., & Le, M. V. (2026). Leveraging ChatGPT for self-regulated learning in an interpreting course: Students' perspectives and practices. *VNU Journal of Foreign Studies*, *42*(3), 167–184. https://doi.org/10.63023/2525-2445/jfs.ulis.5711
 
-Riccardi, A., Marinuzzi, G., & Zecchin, S. (1998). Interpretation and stress. *The Interpreters’ Newsletter*, (8), 93–106.
+Nguyen, T. M. T., Ngo, T. M. H., & Vu, H. Q. (2024). Smart classrooms and Smartclass software in learning interpretation at a university in Vietnam. *VNU Journal of Foreign Studies*, *40*(3), 120–135. https://doi.org/10.63023/2525-2445/jfs.ulis.5244
 
-Rojo López, A. M., Foulquié-Rubio, A.-I., Espín López, L., & Martínez Sánchez, F. (2021). Analysis of speech rhythm and heart rate as indicators of stress on student interpreters. *Perspectives*, *29*(4), 591–607. https://doi.org/10.1080/0907676X.2021.1900305
+Pahng, P. H., & Kang, S. M. (2023). Voice vs. silence: The role of cognitive appraisal of and emotional response to stressors. *Frontiers in Psychology*, *14*, 1079244. https://doi.org/10.3389/fpsyg.2023.1079244
 
-Rozan, J.-F. (1956). *La prise de notes en interprétation consécutive* [Note-taking in consecutive interpreting]. Georg.
+Phuong, H. Y., Lam, T. C. T., & Le, T. T. (2023). Students' perceptions of using note-taking in consecutive interpreting assignments. *CTU Journal of Innovation and Sustainable Development*, *15*(1), 8–21. https://doi.org/10.22144/ctu.jen.2023.002
 
-Russell, D., & Takeda, K. (2015). Consecutive interpreting. In H. Mikkelson & R. Jourdenais (Eds.), *The Routledge handbook of interpreting* (pp. 96–111). Routledge.
+Pöchhacker, F. (1995). Simultaneous interpreting: A functionalist perspective. *HERMES – Journal of Language and Communication in Business*, *8*(14), 31–54. https://doi.org/10.7146/hjlcb.v8i14.25094
+
+Pöchhacker, F. (2006). Research and methodology in healthcare interpreting. *Linguistica Antverpiensia, New Series – Themes in Translation Studies*, *5*, 135–159. https://doi.org/10.52034/lanstts.v5i.157
+
+Russell, D., & Winston, B. (2014). Tapping into the interpreting process: Using participant reports to inform the interpreting process in educational settings. *The International Journal for Translation & Interpreting Research*, *6*(1), 102–127. https://doi.org/10.12807/ti.106201.2014.a06
 
 Sabrina, S. (2025). Breaking the language barrier: Anxiety, its impacts, and coping mechanisms of student interpreters. *IJELR: International Journal of Education, Language and Religion*, *7*(1), 117–132. https://doi.org/10.35308/ijelr.v7i1.12033
 
-Scovel, T. (1978). The effect of affect on foreign language learning: A review of the anxiety research. *Language Learning*, *28*(1), 129–142. https://doi.org/10.1111/j.1467-1770.1978.tb00309.x
+Sakamoto, A. (2011). An empirical study on the use of note-taking for consecutive interpreting in the teaching of translation. *The Journal of Specialised Translation*, (16), 203–223. https://doi.org/10.26034/cm.jostrans.2011.494
 
-Seleskovitch, D. (1978). *Interpreting for international conferences: Problems of language and communication*. Pen and Booth.
+Shen, L. (2025). Typological differences and cognitive load in manner processing: A corpus-based study of Chinese–English and English–Chinese consecutive interpreting. *Language and Cognition*, *17*, Article e22. https://doi.org/10.1017/langcog.2024.72
 
-Setton, R., & Dawrant, A. (2016). *Conference interpreting: A complete course*. John Benjamins. https://doi.org/10.1075/btl.120
+Sheng, D. (2024). A concept map approach to knowledge competence acquisition for student interpreters. *PLOS ONE*, *19*(1), Article e0296970. https://doi.org/10.1371/journal.pone.0296970
 
-Song, Q., Yanamoto, D., Lin, X., Li, J., & Fei, X. (2026). Self-report and physiological arousal in measuring interpreting-related anxiety: Experimental evidence gleaned from eye-tracking. *Japanese Psychological Research*. Advance online publication. https://doi.org/10.1111/jpr.70033
+Snyder, H. R., Miyake, A., & Hankin, B. L. (2015). Advancing understanding of executive function impairments and psychopathology: Bridging the gap between clinical and cognitive approaches. *Frontiers in Psychology*, *6*, 328. https://doi.org/10.3389/fpsyg.2015.00328
 
-Spielberger, C. D. (Ed.). (1966). *Anxiety and behavior*. Academic Press. https://doi.org/10.1016/b978-1-4832-3131-0.50006-8
-
-Spielberger, C. D. (1983). *Manual for the State-Trait Anxiety Inventory (Form Y)*. Consulting Psychologists Press.
+Song, Q., Song, T., & Fei, X. (2023). Effects of executive functions on consecutive interpreting for Chinese-Japanese unbalanced bilinguals. *Frontiers in Psychology*, *14*, 1236649. https://doi.org/10.3389/fpsyg.2023.1236649
 
 Tran, P. L., & Do, M. H. (2022). A study on assessment criteria for English–Vietnamese consecutive interpreting tests. *VNU Journal of Foreign Studies*, *38*(5), 126–146. https://doi.org/10.25073/2525-2445/vnufs.4795
 
-Tran, T. T. T. (2025). Students’ anxiety levels in interpretation courses at a tertiary institution: How teachers’ intervention helps. *International Journal of Research and Innovation in Social Science*, *9*(3S), 4652–4663. https://doi.org/10.47772/ijriss.2025.903sedu0335
+Tran, T. T. L. (2022). An investigation into the causes of students' anxiety in learning English speaking skills. *International Journal of TESOL & Education*, *2*(3), 183–196. https://doi.org/10.54855/ijte.222312
+
+Tran, T. T. T. (2025). Students' anxiety levels in interpretation courses at a tertiary institution: How teachers' intervention helps. *International Journal of Research and Innovation in Social Science*, *9*(3S), 4652–4663. https://doi.org/10.47772/ijriss.2025.903sedu0335
 
 Walczyński, M. (2021). Polish-English certified interpreters in psycho-affectively challenging contexts. *Current Trends in Translation Teaching and Learning E*, *8*, 394–448. https://doi.org/10.51287/cttle202112
 
-Wang, Y., Zou, D., Gao, Y., & Chen, J. (2026). Effects of source language duration on note-decoding effectiveness in novice interpreters’ consecutive interpreting. *Psychological Research*, *90*(1), Article 32. https://doi.org/10.1007/s00426-026-02242-4
+Wang, Y., Zou, D., Gao, Y., & Chen, J. (2026). Effects of source language duration on note-decoding effectiveness in novice interpreters' consecutive interpreting. *Psychological Research*, *90*(1), Article 32. https://doi.org/10.1007/s00426-026-02242-4
 
-Wang, Z. (2025). Reflective journal writing and interpreting anxiety: Insights from a longitudinal study. *Frontiers in Psychology*, *16*, Article 1671239. https://doi.org/10.3389/fpsyg.2025.1671239
+Wang, Z. (2025). Reflective journal writing and interpreting anxiety: Insights from a longitudinal study. *Frontiers in Psychology*, *16*, 1671239. https://doi.org/10.3389/fpsyg.2025.1671239
 
-Woodrow, L. (2006). Anxiety and speaking English as a second language. *RELC Journal*, *37*(3), 308–328. https://doi.org/10.1177/0033688206071315
+Wieser, M. J., Pauli, P., & Mühlberger, A. (2009). Probing the attentional control theory in social anxiety: An emotional saccade task. *Cognitive, Affective, & Behavioral Neuroscience*, *9*(3), 314–322. https://doi.org/10.3758/CABN.9.3.314
 
 Xiao, J. (2025). *Interpreting anxiety: Where it comes from and how it varies across interpreters of different proficiency* [Doctoral dissertation, University of Wales Trinity Saint David]. UWTSD Research Repository. https://doi.org/10.82227/repository.uwtsd.ac.uk.00004149
 
 Xing, X. (2025). Exploring the impact of linguistic proficiency and individual difference factors on interpreting performance among Chinese student interpreters. *Humanities and Social Sciences Communications*, *12*, Article 1449. https://doi.org/10.1057/s41599-025-05821-9
 
-Xing, X., & Zeng, H. (2022). Exploring the effects of personality hardiness on interpreters’ performance with interpreting anxiety as a mediator: An explanatory sequential mixed-methods study. *Across Languages and Cultures*, *23*(2), 187–205. https://doi.org/10.1556/084.2022.00218
+Yamada, H. (2018). Validity of note-taking for new consecutive interpreting learners: An empirical study of university interpretation courses. *Theory and Practice in Language Studies*, *8*(11), 1387–1396. https://doi.org/10.17507/tpls.0811.02
 
-Xu, Y., & Liu, M. (2023). Relations among and predictive effects of anxiety, enjoyment and self-efficacy on Chinese interpreting majors’ self-rated interpreting competence. *Education Sciences*, *13*(5), Article 436. https://doi.org/10.3390/educsci13050436
+Yan, J. X., & Liang, J. (2022). Foreign language anxiety and dependency distance in English–Chinese interpretation classrooms. *Frontiers in Psychology*, *13*, 952664. https://doi.org/10.3389/fpsyg.2022.952664
 
-Yan, J. X., & Liang, J. (2022). Foreign language anxiety and dependency distance in English–Chinese interpretation classrooms. *Frontiers in Psychology*, *13*, Article 952664. https://doi.org/10.3389/fpsyg.2022.952664
+Yang, C., Hou, S., & Chen, J. (2025). Enhancing interpreting performance, engagement, and self-regulated learning through peer assessment: An attachment theory perspective. *Frontiers in Psychology*, *16*, 1604825. https://doi.org/10.3389/fpsyg.2025.1604825
 
-Zhao, N. (2022). Speech disfluencies in consecutive interpreting by student interpreters: The role of language proficiency, working memory, and anxiety. *Frontiers in Psychology*, *13*, Article 881778. https://doi.org/10.3389/fpsyg.2022.881778
+Yang, S., & Mu, L. (2024). The influence of pre-task preparation on cognitive load in English to Chinese consecutive interpreting process. *International Journal of Chinese and English Translation & Interpreting*, (6), 1–19.
+
+Yu, Z., & Shao, Z. (2025). Does automatic speech recognition help in consecutive interpreting that involves varying accents? Evidence from interpreting performance and cognitive load. *Linguistica Antverpiensia, New Series – Themes in Translation Studies*, *24*, 137–159. https://doi.org/10.52034/lanstts.v24i.837
+
+Zhang, Q., & Jing, Y. (2025). The impact of interpreting students' gestures and speech content on speech fluency of consecutive interpreting. *Frontiers in Psychology*, *16*, 1568341. https://doi.org/10.3389/fpsyg.2025.1568341
+
+Zhao, N. (2022). Speech disfluencies in consecutive interpreting by student interpreters: The role of language proficiency, working memory, and anxiety. *Frontiers in Psychology*, *13*, 881778. https://doi.org/10.3389/fpsyg.2022.881778
 
 Zhao, N., Cai, Z. G., & Dong, Y. (2023). Speech errors in consecutive interpreting: Effects of language proficiency, working memory, and anxiety. *PLOS ONE*, *18*(10), Article e0292718. https://doi.org/10.1371/journal.pone.0292718
 
-Zhao, N., & Lin, Y. (2025). The roles of language proficiency, working memory, and anxiety in speech error repairs in consecutive interpreting. *Target*, *37*(2), 184–212. https://doi.org/10.1075/target.00032.zha
-
-Zhu, Y., & Ruan, H. (2020). An empirical study on impact of suggestopedia on student interpreters’ anxiety. *Babel*, *66*(4–5), 636–654. https://doi.org/10.1075/babel.00186.zhu
+Zhuang, Y., & Chen, L. (2025). Lost in translation: Decoding the errors in consecutive interpreting by Chinese EFL learners. *PLOS ONE*, *20*(12), Article e0337758. https://doi.org/10.1371/journal.pone.0337758

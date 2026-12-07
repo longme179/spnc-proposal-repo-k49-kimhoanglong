@@ -39,7 +39,7 @@ STOPWORDS = {
     "While", "When", "Since", "Although", "Though", "Because", "Where",
     "See", "From", "Through", "Beyond", "Within", "Across", "Between",
     "Among", "Despite", "Given", "Building", "Drawing", "Extending",
-    "Administering", "Connecting",
+    "Administering", "Connecting", "Validating",
 }
 
 
