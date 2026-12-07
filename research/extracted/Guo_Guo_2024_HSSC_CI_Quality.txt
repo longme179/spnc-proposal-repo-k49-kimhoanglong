@@ -1,0 +1,1143 @@
+                  ARTICLE
+                  https://doi.org/10.1057/s41599-024-03511-6               OPEN
+
+                  Modeling listeners’ perceptions of quality in
+                  consecutive interpreting: a case study of a
+                  technology interpreting event
+                  Wei Guo1, Xun Guo1, Junkang Huang1 & Sha Tian1 ✉
+
+
+
+
+1234567890():,;
+                  Understanding listeners’ perceptions of consecutive interpreting (CI) quality is crucial for the
+                  interpreting profession and service management. However, research in this area is still in its
+                  early stages, lacking in-depth exploration of how listeners’ subjective factors impact their
+                  perceived CI quality and the extent of these interactions. This study introduced a research
+                  model based on existing literature, incorporating six key listener variables: listeners’ quality
+                  expectations, perceived characteristics of the interpreter, experiences with CI, domain
+                  knowledge, perceived dependence on CI, and perceived communicative effect. A case-based
+                  survey was conducted during a simulated interpreter-mediated technical conference. We
+                  surveyed 107 conference attendees before and after the technical event, testing 11 proposed
+                  hypotheses using their self-reported data. Data were analyzed using descriptive statistics and
+                  partial least squares structural equation modeling (PLS-SEM). The ﬁndings indicate that (1)
+                  domain knowledge has a negative impact on listeners’ perceived CI quality, while the
+                  remaining ﬁve listener variables positively inﬂuence their CI quality perceptions. Quality
+                  expectations emerge as the most inﬂuential predictor, followed by perceived characteristics
+                  of the interpreter and perceived communicative effect. (2) Listeners’ perceived character-
+                  istics of the interpreter and perceived communicative effect are positively predicted by their
+                  quality expectations, which highlights the fundamental role of quality expectations. (3)
+                  Domain knowledge and experiences with CI are conﬁrmed as signiﬁcant factors inﬂuencing
+                  quality expectations, while perceived characteristics of the interpreter signiﬁcantly drive
+                  perceived communicative effect. Overall, the ﬁndings reveal the complex interplay of these
+                  subjective factors and illustrate how they collectively shape listeners’ perceptions of CI
+                  quality. Theoretical and practical implications for professional interpreting practice and
+                  interpreter training are also discussed.
+
+
+
+
+                  1 School of Foreign Languages, Central South University, Changsha, China.   ✉email: elisetian@163.com; elisetian@csu.edu.cn
+
+                  HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                     1
+ARTICLE                                 HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+
+
+I
+Introduction
+    nterpreting, whether spoken or signed, is a social service             (Cheung, 2013; Setton and Motta, 2007). Moreover, according to
+    facilitating cross-cultural communication (Diriker, 2008). The         García Becerra (2015) and Cheung (2020, 2022), listeners’ pre-
+    quality of interpretation is shaped by the interaction among           ferences for particular quality criteria are likely affected by their
+various stakeholders, such as interpreters, speakers, listeners, and       perceived dependence on CI and the perceived characteristics of
+clients, involving a diverse array of variables and perspectives           the interpreters. Listeners’ perceived communicative effect might
+(Amini et al., 2013). Among these, listeners1 hold particular              also serve as a critical determinant in shaping their perceptions of
+importance in the overall quality framework (Kalina, 2005; Kurz,           interpreting quality, as Pöchhacker (2001) proposes that com-
+2001), as the output of interpreting is ultimately intended for            municative effect is the most signiﬁcant quality standard for
+them (Vuorikoski, 1998). Understanding how listeners perceive              interpreting. Consequently, the question arises as to whether
+quality is essential for interpreters’ profession and service man-         these six constructs have the potential to predict listeners’ per-
+agement (Cheung, 2022). Consequently, quality perception                   ceptions of CI quality.
+research has become a central focus of discussion in Interpreting             Overall, the present study aims to explore the inﬂuences of
+Studies.                                                                   listeners’ quality expectations, perceived characteristics of the
+   Existing research on listeners’ perceptions of interpreting             interpreter, experiences with CI, domain knowledge, perceived
+quality falls into two main strands. The ﬁrst strand, dating back to       dependence on CI, and perceived communicative effect on their
+the late 1980s with Bühler (1986) and Kurz (1989), focuses on              perceptions of CI quality, as well as the inter-relationships
+listeners’ quality expectations. Numerous surveys have been                between each other. The research model is shown in Fig. 2. Given
+conducted to capture listeners’ perceptions of quality parameters          the purpose, a case-based survey was conducted at a simulated
+and their relative weights in different interpreting settings (Amini       interpreter-mediated technical conference. Self-reported data was
+et al., 2013; Cheung, 2013; Gile, 1991; Clifford, 2005; Kurz, 2001;        collected from 107 conference attendees before and after the
+Moser, 1996; Ng, 1992; Pöchhacker, 1994, 2001; Vuorikoski,                 technical event. Data were analyzed using descriptive statistics
+1998). Another line of inquiry has explored the impact of para-            and partial least squares structural equation modeling (PLS-
+linguistic features on listeners’ quality perceptions. Empirical           SEM). Hopefully, the results presented here will stimulate wider
+studies have shown that certain formal weaknesses, such as non-            discussions on quality perceptions and provide a helpful guide for
+native accents (Cheung, 2013; Hale et al., 2011; Stévaux 2007),            clients, interpreters, listeners, and teachers.
+disﬂuency (Rennert, 2010), monotonous intonation (Collados
+Aís, 2002; Holub, 2010), erratic prosody (Garzone, 2003; Lenglet
+and Michaux, 2020), silent pauses (Macías, 2006), and hesitation           Literature review
+(Park, 2014), may lead to negative perceived quality. To conclude,         Interpreting quality. Quality stands as a central and enduring
+prior studies have found that listeners’ perceived interpreting            focus in interpreting research (Pöchhacker, 2001). However, it
+quality might be inﬂuenced by a variety of factors. However, the           remains a complex and elusive concept, involving diverse per-
+majority of analyses have centered on features of interpreting             spectives from different stakeholders and an inﬁnite range of
+outputs rather than on listeners themselves. Thereby, there is a           contextual parameters (AIIC, 1982; Grbić, 2008). Interpreting
+noticeable research gap, with limited exploration into the sub-            quality can be seen as the fulﬁllment of interpreting standards
+jective factors of listeners that inﬂuence how they perceive               (Déjean Le Féal, 1990; Kurz, 1998), actions for communicative
+quality.                                                                   purposes (Garzone, 2003; Shlesinger, 1997), satisfaction of lis-
+   Different from quality assessment, which typically employs a            teners’ expectations (Zauberga, 2001), or an interactively con-
+linguistic approach by comparing linguistic features and func-             structed service (Kurz, 2001). Pöchhacker’s model (2001)
+tions between source and target texts (Kopczyński, 1994), inter-           elucidates relationships between various points of view from
+preting quality perceptions is inherently subjective, based chieﬂy         interpreters, colleagues, speakers, listeners, and clients and
+on listeners’ experiences and impressions (Cheung, 2022). This             establishes two crucial analytical distinctions: research on the
+study contends that subjective factors inﬂuencing listeners’ per-          objective features of the textual product or the overall process of
+ceptions of quality deserve more emphasis. With this research gap          communicative interaction. In general, existing literature on
+and its signiﬁcance in mind, we draw upon prior studies and                interpreting quality research largely aligns with these two main
+adopt six key variables of listeners as the conceptual framework to        perspectives: product-oriented and interaction-oriented research.
+investigate their predictive roles in consecutive interpreting (CI)        Following a thorough literature review, we’ve drawn a conceptual
+mode. These variables include listeners’ quality expectations,             map, as depicted in Fig. 1, to give a complete picture of inter-
+experiences with CI, domain knowledge, perceived dependence                preting quality research. This map serves multiple purposes: it
+on CI, perceived characteristics of the interpreter, and perceived         helps us understand the current research landscape, identify areas
+communicative effect. The reasons for such a decision are two-             where research is lacking, and justify the need for our study.
+fold. Firstly, the interpreter is more visible to listeners in CI than        As depicted, product-oriented research is extensively explored,
+in simultaneous interpreting (SI). This increased visibility intro-        wherein quality is perceived as an absolute, ideal, and static entity.
+duces an interplay where the interpreter’s overall image becomes           Scholars tend to presume the existence of an ideal interpretation
+intertwined with the interpretation evaluation, making listeners’          and focus on establishing general criteria and selecting measures
+perceived quality susceptible to a broader array of inﬂuences.             to assess the objective features of the oral textual product (Amini
+Secondly, the above six subjective factors, well-established in            et al., 2013; Grbić, 2008).
+interpreting research, have shown their potential as variables                Various criteria have been proposed to deﬁne interpreting
+impacting listeners’ perceptions of interpreting quality. Listeners’       quality, with many rooted in Bühler’s seminal study. Bühler
+quality expectations are signiﬁcant in deﬁning the parameters of           pioneered this research in 1986 and listed 16 different linguistic
+good interpreting (Amini et al., 2015). Diverse experiences with           and extra-linguistic criteria. Kurz (1989) built on Bühler’s
+CI may lead to different expectations of its quality (Cheung,              framework, highlighting parameters such as sense consistency,
+2022). Listeners’ domain knowledge may be another signiﬁcant               logical cohesion, correct terminology, completeness of interpreta-
+predictor, as an individual’s grasp of the conference subject              tion, ﬂuency of delivery, correct grammatical usage, pleasant
+empowers them to discern the interpreter’s command of technical            voice, and native accent. Gile supported these criteria
+terms and the accuracy and coherence of their interpretation               (1991, 2003) and introduced his own, including informational
+
+2                          HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                     ARTICLE
+
+
+
+
+Fig. 1 A conceptual map of research on interpreting quality.
+
+ﬁdelity, correct language, and voice quality. Cattaruza and Mack             dimensions of quality separately using sub-scales and associated
+(1995) contributed parameters based on existing surveys, cover-              descriptors (Cheung, 2014; Han, 2015, 2018; Wang et al., 2015).
+ing aspects from being informed, easy to follow, accurate, and               Multi-methods scoring combines error analysis with the checklist
+ﬂuent to pleasant speech rhythm and correct terminology.                     or rubric-referenced rating scale (CCHI, 2012; Han, 2022a),
+Shlesinger (1997) proposed a three-tier model to assess quality              though such integration may lack a solid empirical and
+inter-textually, intra-textually, and instrumentally. Pöchhacker             theoretical basis. Comparative judgment, rooted in psycho-
+(2001, 2007) extended the discussion to the communicative                    physical analysis, requires assessors to compare two similar
+indicators, emphasizing the signiﬁcance of successful commu-                 renditions before selecting the one with better quality (Han,
+nicative interaction and equivalent intended effect. Additionally,           2022b). Although less commonly used, this method holds
+other interpreting scholars such as Clifford (2005), Setton and              potential efﬁciency in measuring interpreting quality (Han,
+Motta (2007), and Wadensjö and Skaaden (2014) have also                      2021, 2022b; Wu, 2010). Lastly, an emerging approach deserves
+placed importance on establishing criteria for interpreting quality.         attention: automatic assessment. This approach comprises two
+Despite the diversity of quality criteria proposed over the years,           research strands: corpus-based linguistic analysis (Han et al.,
+there seems to be consensus on three core issues: content,                   2020; Liu, 2021; Ouyang et al., 2021) and NLP-based statistical
+language, and delivery. These core criteria primarily center on              analysis (Wang and Yuan, 2023, and others). On this basis,
+faithfully reproducing the original (Gile, 2003) and basically               scholars now envision a human-machine synergy in the quality
+explore interpreting as an oral text production activity.                    assessment of interpretation output. In conclusion, these
+   Accordingly, diverse measures have been developed to assess               measures vary in criteria inclusion, assessment purposes,
+oral interpretation, ranging from atomistic analysis, checklists,            contexts, and techniques. It is important to note the distinctive
+and rubric-referenced rating scales to multi-methods scoring,                features of each measure.
+comparative judgment, and automatic assessment. Atomistic or                    The diverse criteria and measures mentioned ﬁnd application
+error analysis quantiﬁes error frequencies as indicators of                  across various domains, serving distinct purposes such as
+interpretation output quality (Goulden, 1992; Han, 2022a). This              professional practice and training (Grbić, 2008). They cater to
+method has long been used in interpreting assessments and is                 various stakeholders, including interpreters, employers, users,
+frequently found in early literature (Barik, 1971; Cokely, 1986;             teachers, and peers (Pöchhacker, 2004). In professional
+Goulden, 1992). A checklist is an inventory of assessment grids              practice, researchers and institutions utilize them to guide
+through which assessors can record qualitative comments on each              various evaluation activities for high-quality interpreting
+criterion (Hartley et al., 2003; Riccardi, 1998) or generate                 services and continuous professional development. Multiple
+quantitative ratings using Likert-type scales (Cheung, 2015; Lee,            perspectives have been gathered from different stakeholders
+2015). Rubric-referenced rating scales have seen increased use in            involved in the interpreting scene, including interpreters
+recent years, employing a series of descriptors to evaluate the              (Kopczyński, 1994; Feldweg, 1996; Han and Slatyer, 2016;
+interpretation output at various levels (Han, 2021). There are two           Hearn, 1981, among others), service employers (Gile, 1991;
+main types: holistic scales, where assessors judge overall quality           Grbić, 2008; Kadric, 2000), and users (Amini et al., 2015;
+based on multiple criteria (Han, 2022b; Setton and Dawrant,                  Bühler, 1986; Collados Aís, 1998; Kurz, 2001, 2003, among
+2016), and analytic scales, where assessors evaluate individual              others). In educational settings, these assessment criteria and
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                   3
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+tools are pivotal in shaping training programs for students.                 Since 1989, a dozen researchers have explored listeners’ quality
+Teachers employ them to evaluate students’ performance,                   expectations (Andres, 2000; Cheung, 2013, 2020; Gile, 1991;
+providing constructive feedback to hone their skills. This                Kadric, 2000; Kopczyński, 1994; Kurz, 1989, 1998; Mesa, 2000;
+assessment is not limited to individual evaluation (Cheung,               Moser, 1995, 1996; Ng, 1992; Pöchhacker, 2001; Vuorikoski,
+2015; Goulden, 1992; Han, 2015, 2018, 2021, 2022a, 2022b; Lee,            1998). They typically conducted surveys using questionnaires to
+2015; Ouyang et al., 2021; Schjoldager, 1996, among others) but           gather listeners’ opinions on the relative weight of quality criteria
+also incorporates peer assessment (Fowler, 2007; Han, 2018;               in various interpreting settings, mainly focusing on SI mode. On
+Hartley et al., 2003; Lee, 2017; Su, 2019). Simultaneously, self-         the one hand, some ﬁndings have indicated that content-related
+evaluation is crucial, encouraging students to reﬂect on their            criteria, such as accuracy and completeness, are often considered
+own performances (Bartłomiejczyk, 2014; Han and Riazi, 2018;              more crucial than formal features (Chiaro and Nocella, 2005;
+Hartley et al., 2003; Postigo Pinazo, 2008; Russo, 1995).                 Collados Aís, 2002; Moser,1996; Zwischenberger and Pöchhacker,
+   While a plethora of literature focuses on product-oriented             2010, among others). For example, Kurz (1989) modiﬁed Bühler’s
+research, primarily assessing the output of interpreting, it is           criteria (1986) and highlighted the signiﬁcance of sense
+crucial to note that the established quality criteria and measures        consistency in her 1996 SI survey. Pöchhacker’s study (1994)
+are not inherently built into the actual communicative interac-           suggested that the quality of verbal expression was deemed most
+tion. Instead, they are based on the norms of an abstract or              important by listeners, followed by the mastery of technical
+hypothetical interpreting event, often viewed through the lens of         language and the prosodic features of SI output. Kopczyński
+external observers (Pöchhacker, 2001). Interpreting, at its core,         (1994) concluded in his SI quality research that terminological
+involves facilitating communication across different languages.           accuracy, ﬂuency, and style were on listeners’ list of preferences.
+To truly understand its quality, we must explore it in real,              Notably, certain differences can be found among the weight of
+interactive situations (Grbić, 2008).                                     each parameter, particularly in court and community SI settings
+   However, as illustrated in Fig. 1, the interaction-oriented            (Kadrić, 2000; Pöchhacker, 2001). On the other hand, as
+research in interpreting quality remains relatively under-                Shlesinger (1997) and Cheung (2013, 2020) observed, SI listeners,
+explored. In this line, quality emphasizes the perceptions of             who often struggle to discern the accuracy and completeness of
+the interactivity involved in interpreting rather than merely             interpreted renditions, tend to prioritize paralinguistic features
+assessing the oral text output. From this standpoint, quality             when perceiving quality. This notion was supported by Collados
+perceptions are highly subjective and predominantly rely on the           Aís et al.’s survey (2002), which ranked paralinguistic criteria
+opinions of users, particularly the listeners, within the                 (such as the interpreter’s voice and intonation) above content-
+communicative event (Gile, 1991). Existing research is taking             related parameters. Cheung’s research (2013, 2020) also afﬁrmed
+place from two perspectives, concentrating, on the one hand, on           the interdependence of formal features and listeners’ perceived
+listeners’ quality expectations (Amini et al., 2015; Bühler, 1986;        quality in SI. Overall, despite the wealth of observational data,
+Cheung, 2013; Kurz, 1989, 1998, 2001; Moser, 1995, 1996;                  there is inadequate comparability among individual surveys. One
+Pöchhacker, 1994, 2001; Vuorikoski, 1998), and, on the other              potential reason is that individual listeners’ expectations could
+hand, on the impact of paralinguistic features on listeners’              vary greatly; their quality perceptions are highly subjective and
+quality perceptions (Collados Aís, 2002; Cheung, 2003, 2013;              inﬂuenced by various factors.
+Hale et al., 2011; Holub, 2010; Lenglet and Michaux, 2020;                   Discussions on factors affecting listeners’ quality perceptions
+Stévaux, 2007). Despite this existing body of study, there is still       revolve around the paralinguistic features of interpretation.
+a noticeable gap in this research line compared to the product-           Studies have identiﬁed formal weaknesses in SI, including non-
+oriented line. Recognizing the necessity to ﬁll this gap in               native accents (Cheung, 2003, 2013; Hale et al., 2011; Stévaux
+interaction-oriented research, we should conduct further                  2007), disﬂuency (Rennert, 2010), erratic prosody (Garzone,
+empirical studies to investigate patterns in listeners’ perceptions       2003; Lenglet and Michaux, 2020), silent pauses (Pradas Macías,
+of quality and the inter-subjective factors inﬂuencing it.                2006), monotonous intonation (Collados Aís, 2002; Holub, 2010),
+                                                                          and self-corrections (Garzone, 2003; Park, 2014), as potential
+                                                                          negative inﬂuences on listeners’ perceived quality. Despite this
+Listeners’ perceptions of interpreting quality. In interaction-           focus on formal features, most research concentrated solely on
+oriented research, quality extends beyond the language-speciﬁc            features of interpretation outputs rather than the listeners.
+elements, emphasizing the communicative dynamics intrinsic to             Listeners’ perceptions are inherently subjective, relying heavily
+the interpreting setting (Pöchhacker, 2001). In this context,             on their own judgments (Cheung, 2022; Grbić, 2008). This
+quality is essentially about achieving successful communication,          suggests that factors inﬂuencing listeners’ perceived quality
+which is subjectively perceived by various users in the inter-            extend beyond speciﬁc interpretation features. Listener variables
+lingual communicative event (Gile, 1991; Pöchhacker,                      such as social background, experience, and expectations are more
+2001, 2004). Among these users, listeners hold the central posi-          likely to exert signiﬁcant effects. Surprisingly, few studies have
+tion, as the ultimate purpose of any interpreting output is for           explored how these subjective factors affect listeners’ perceived
+their beneﬁt (Kalina, 2005; Kopczyński, 1994). Scholars such as           quality, especially in CI mode. As such, this paper builds upon
+Amini et al. (2013), Gile (1990, 2003), Grbić (2008), Kopczyński          previous research and employs six key listener variables as a
+(1994), Kurz (2001), Pöchhacker (1994, 2001), and Vuorikoski              conceptual framework to examine their predictive roles in
+(1998) have emphasized the crucial role of listeners as recipients        shaping listeners’ perceptions of quality in the context of CI.
+of interpreting services. They argue that interpreting quality must
+begin with listeners’ needs and end with listeners’ perceptions. It
+is crucial to note that listeners’ perceived quality is not an            Research statement and questions
+exclusive or elitist concept (Grbić, 2008). Instead, it becomes an        Research on listeners’ perceptions of quality in CI is still in its
+output variable determined by whether the service ﬁts its inten-          early stages. There is little research that looks at how listeners’
+ded purpose and satisﬁes listeners’ quality expectations (Kurz,           subjective factors impact their perceived quality of CI and to what
+2003). Consequently, listeners’ quality expectations signiﬁcantly         extent these factors interact with each other. To bridge this gap,
+shape our understanding of their quality perceptions and guide            we draw upon existing studies and propose a research model
+the ways to study quality standards.                                      comprising six key listener variables. Alongside this model, we
+
+4                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                       ARTICLE
+
+
+
+
+Fig. 2 Research model for listeners’ perceptions of quality in CI.
+
+
+present several research hypotheses aimed at thoroughly exam-                satisfaction in a particular purchase or engagement (Parasuraman
+ining the inﬂuences of quality expectations, perceived character-            et al., 1988; Tseng, 2011). In this study, listeners’ quality expec-
+istics of the interpreter, experiences with CI, domain knowledge,            tations are deﬁned as the degree to which they anticipate or desire
+perceived dependence on CI, and perceived communicative effect               an accurate, clear, and professional interpretation by the inter-
+on listeners’ perception of CI quality, as well as their inter-plays.        preter. Studies on interpreting quality expectations have shown
+Accordingly, three research questions were formulated.                       considerable agreement on a number of criteria in two broad
+   RQ1 (research question 1): What are the key subjective factors            aspects: linguistic or content expectations, covering sense con-
+identiﬁed in existing research that signiﬁcantly inﬂuence listeners’         sistency, logical cohesion, correct use of terminology, and well-
+perceptions of quality in CI?                                                informed and easy-to-follow renditions; paralinguistic or form
+   RQ2 (research question 2): What are the causal relations                  expectations, including ﬂuent and conﬁdent delivery, non-native
+among these factors concerning listeners’ perceptions of                     accent, pleasant voice, and good rhythm and intonation (Gile,
+quality in CI?                                                               1990; Kopczyński, 1994; Kurz, 1989, 2001; Pöchhacker
+   RQ3 (research question 3): What implications do the ﬁndings               2001, 2004; Vuorikoski, 1998). According to marketing experts,
+have for professional interpreting practice and interpreter                  varying perceptions of services arise from different expectations
+training?                                                                    of quality (Choi et al., 2013; Kotler and Armstrong, 1994; Shanka
+                                                                             and Taylor, 2005). Given that CI is a service, listeners’ quality
+                                                                             expectations are likely to inﬂuence their perceptions of it: CI
+Research model and hypotheses
+                                                                             perceptions are positive if its quality meets or exceeds expecta-
+After thoroughly reviewing existing literature, we’ve identiﬁed six
+                                                                             tions and negative if it falls below expectations (Cheung, 2020).
+key factors that signiﬁcantly shape listeners’ perceptions of
+                                                                             This causal relationship has been theoretically established in a
+quality in CI: quality expectations, perceived characteristics of the
+                                                                             variety of interpreting quality research (Cheung, 2022; Grbić,
+interpreter, experiences with CI, domain knowledge, perceived
+                                                                             2008; Kurz, 2001). Therefore, it is reasonable to predict that
+dependence on CI, and perceived communicative effect. These
+                                                                             higher quality expectations could lead to potential dissatisfaction
+factors have been either theoretically proposed or empirically
+                                                                             due to the increased likelihood of a mismatch between expected
+shown to impact CI quality perceptions, and in some cases, they
+                                                                             and actual quality. It thus leads to the ﬁrst hypothesis (H1).
+may even mutually inﬂuence each other. Based on this literature
+                                                                                Furthermore, García Becerra (2015, 2016) found that people
+review, we’ve established a research model incorporating these six
+                                                                             often form impressions of others based on preconceived
+listener variables (see Fig. 2). The arrows stemming from each
+                                                                             expectations. Grischechko (2013) and Onyshchak et al. (2023)
+variable represent hypotheses derived from existing research and
+                                                                             noted that listeners evaluate the perceived communicative effect
+relevant ﬁndings associated with that construct. These hypotheses
+                                                                             of a speech act by comparing what they actually receive to what
+suggest both the direct effects of each factor on CI quality per-
+                                                                             they expect. Therefore, in this study, we assume that listeners’
+ceptions and their inter-plays.
+                                                                             quality expectations have a negative effect on their perceived
+                                                                             characteristics of the interpreter and the perceived communica-
+Listeners’ quality expectations. Quality expectations refer to an            tive effect. Accordingly, the second (H2) and third (H3)
+individual’s predictions of performance level, features, and overall         hypotheses are proposed.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                      5
+ARTICLE                                 HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+  H1. Listeners’ quality expectations can signiﬁcantly and                 enabling individuals to effectively navigate and solve problems
+negatively affect their perceived quality of CI.                           within that speciﬁc area (Devine and Kozlowski, 1995; Monchaux
+  H2. Listeners’ quality expectations can signiﬁcantly and                 et al., 2015). In the context of a CI-mediated conference, listeners’
+negatively affect their perceived characteristics of the interpreter.      domain knowledge is characterized by their specialized under-
+  H3. Listeners’ quality expectations can signiﬁcantly and                 standing of the conference’s subject. This expertise allows them to
+negatively affect their perceived communicative effect.                    comprehend and interact with the interpreted content more
+                                                                           effectively. Previous research has conﬁrmed the signiﬁcant
+Perceived characteristics of the interpreter. Perceived char-              inﬂuence of listeners’ educational level on their linguistic or
+acteristics are associated with the process through which indivi-          content quality expectations (Zwischenberger and Pöchhacker,
+duals draw inferences about the target person based on available           2010). On this basis, this study assumes that domain knowledge
+information, including aspects like voice, appearance, gender, and         can be another predictor of CI quality expectations, leading to the
+age (Gonzalez, 2000). In this study, perceived characteristics of          formulation of the eighth hypothesis (H8).
+the interpreter refer to the initial impression listeners form during         Moreover, Kalina (2005) suggested a hypothetical link between
+brief encounters within the interpreting event. Since listeners            listeners’ interest in a given subject and their assessments of SI
+cannot easily check the accuracy of interpretation, they often rely        quality. Cheung (2013) and Setton and Motta (2007) observed
+on the characteristics they pick up from the interpreter to judge          that listeners’ prior knowledge can help them detect apparent
+the quality. In SI, these perceived characteristics are often trig-        errors in SI even without access to the source language. Based on
+gered by the interpreter’s verbal signals, such as voice, accent,          these ﬁndings, this study predicts that listeners with domain
+rhythm, and intonation (Cheung, 2013; García Becerra, 2015; De             knowledge tend to evaluate the quality of CI more critically.
+Groot and Gooty, 2009). In CI, where the interpreter is visible,           Subsequently, we propose the ninth hypothesis (H9).
+additional cues inﬂuencing the ﬁrst impression formation could                H8. Listeners’ domain knowledge can signiﬁcantly and
+include the interpreter’s physical appearance and delivery style.          positively affect their quality expectations.
+   Cheung (2013, 2020) demonstrated that sociocultural features               H9. Listeners’ domain knowledge can signiﬁcantly and
+manifested in simultaneous interpreter’s utterances can inﬂuence           negatively affect their perceived quality of CI.
+listeners’ perceptions of SI communication. García Becerra
+(2015, 2016) also observed a positive correlation between
+listeners’ ﬁrst impressions of the interpreter and their perceptions       Perceived dependence on CI. Perceived dependence typically
+of SI quality and its communicative function. Therefore, we                refers to an individual’s subjective feeling of reliance on a parti-
+extend this argument to posit that listeners’ perceived quality of         cular factor, service, or entity (Billieux et al., 2007). In this study,
+CI would be more positive if they formed a favorable perception            perceived dependence is the extent to which individuals perceive
+of the interpreter’s characteristics. Thus, this study postulates the      themselves relying on the CI services provided. Listeners’ proﬁ-
+two hypotheses listed below (H4 and H5).                                   ciency in the source language (SL) is a key factor in determining
+   H4. Listeners’ perceived characteristics of the interpreter can         their dependence on CI. With the growing use of English as a
+signiﬁcantly and positively affect their perceived quality of CI.          Lingua Franca (ELF) in conferences, individuals with English
+   H5. Listeners’ perceived characteristics of the interpreter can         skills may feel capable of understanding the SL and judging the
+signiﬁcantly and positively affect their perceived communicative           interpreter’s performance (Cheung, 2022). Several empirical stu-
+effect.                                                                    dies have found that listeners with good English tend to trust
+                                                                           English SL interpretation less than those with poor English
+                                                                           (Cheung, 2013; Vuorikoski, 1995). Following these insights,
+Experiences with CI. Experience refers to direct involvement or            Cheung (2022) established a link between listeners’ perceived
+exposure to speciﬁc activities, events, or situations (Feuerstein          dependence on SI and their perceived SI quality. Based on these
+et al., 1991). In the present study, experiences with CI point to          ﬁndings, we suggest a similar connection between listeners’ per-
+whether individuals have been exposed to or participated in                ceived dependence on CI and their perceptions of CI
+activities, events, or situations related to CI. Experience is a           quality (H10).
+variable that has been highlighted for understanding service                  H10. Listeners’ perceived dependence on CI can signiﬁcantly
+quality expectations. Several empirical studies indicated that             and positively affect their perceived quality of CI.
+diverse expectations often result from different service experi-
+ences (Kadlubek and Grabara, 2015; Zeithaml et al., 1990). Hence,
+it is reasonable to assume that listeners with varying experiences         Perceived communicative effect. Perceived communicative effect
+of CI may hold distinct quality expectations. As listeners gain            involves how individuals subjectively assess the effectiveness and
+more experience, their expectations for CI quality are likely to           impact of a communicative act or message in a given situation
+rise, leading to the formulation of the sixth hypothesis (H6).             (Zillmann and Brosius, 2012). This study refers to how listeners
+   Moreover, Amini et al. (2013, 2015) and Setton and Motta                perceive the success and inﬂuence of CI in conveying intended
+(2007) have theoretically suggested that conference-going experi-          meaning and achieving communicative goals. Interpreting serves
+ence predicts perceived quality by listeners. Presumably, as               as a communicative act with the primary goal of facilitating
+audiences accumulate more experience in CI-mediated events,                effective communication between different languages. Based on
+their understanding of various aspects of interpreting improves.           this core idea, Kurz (2003) and Wang and Mu (2013) proposed
+This heightened familiarity may foster a more critical perception          that listeners primarily judge interpreting quality by how effec-
+of CI quality, resulting in the seventh hypothesis (H7).                   tively communication occurs rather than focusing on the lin-
+   H6. Listeners’ experiences with CI can signiﬁcantly and                 guistic details of the renditions. Despite lacking empirical
+positively affect their quality expectations.                              validation, our study builds on their insights and introduces the
+   H7. Listeners’ experiences with CI can signiﬁcantly and                 eleventh hypothesis (H11).
+negatively affect their perceived quality of CI.                              H11. Listeners’ perceived communicative effect can signiﬁ-
+                                                                           cantly and positively affect their perceived quality of CI.
+Domain knowledge. Domain knowledge is the specialized                         In essence, Fig. 2 helps visualize how these six factors
+understanding, skills, and information in a particular subject,            collectively contribute to shaping listeners’ perceptions of CI
+
+6                          HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                       ARTICLE
+
+ Table 1 Demographic characteristics of the participants.                    span, we extracted a concise 12-min segment while ensuring it
+                                                                             retained a complete introduction, gist, and conclusion structure.
+                                     N                              %
+                                                                             Instruments. A questionnaire-based survey was used to examine
+ Gender                                                                      the hypotheses within the proposed research model. The ques-
+   Male                              85                             79.4     tionnaire had two parts: the ﬁrst gathered participants’ demo-
+   Female                            22                             20.6
+                                                                             graphic information (grade, age, and gender), while the second
+ Total                               107                            100
+ Age
+                                                                             included 24 items measuring the seven constructs in our research
+   21                                6                              5.6      model. All measurement items were derived from relevant prior
+   22                                27                             25.2     studies and modiﬁed to ﬁt the context of listeners’ perceived
+   23                                43                             40.2     quality in CI.
+   24                                25                             23.4        The experience scale was drawn from Amini et al. (2013) and
+   25                                6                              5.6      García Becerra (2015). It comprised three items investigating
+ Total                               107                            100      participants’ experiences with CI through media, on-site events,
+                                                                             or other channels. The quality expectations scale, adapted from
+                                                                             the user expectations scales introduced by Bühler (1986), Kurz
+quality, illustrating the complex relationships and dynamics
+                                                                             (1989, 1993), Pöchhacker (1994), and Cattaruza and Mack
+involved in the process.
+                                                                             (1995), included four items. Two items focused on linguistic/
+                                                                             content expectations, such as sense consistency, correct use of
+Methodology                                                                  technical language, and clear and easy-to-follow interpretation.
+To investigate the research questions within the proposed model,             The remaining two items addressed paralinguistic/form expecta-
+we conducted a case study using a questionnaire-based survey in              tions, including ﬂuent and conﬁdent delivery, good pronuncia-
+a simulated interpreting-mediated technical conference with                  tion and intonation, and professional presentation. Participants’
+reference to only one interpreter.                                           domain knowledge was measured using three items drawn from
+                                                                             related studies (Amini et al., 2013; Cheung, 2013; Lenglet and
+Participants. The simulated conference is themed on artiﬁcial                Michaux, 2020). This scale aimed to gauge the extent of
+intelligence (AI) and smart society. To replicate real-world con-            participants’ knowledge about the conference topic and their
+ditions, we employed purposive, convenience sampling to select               expertise in the relevant ﬁeld. The perceived dependence on the
+participants resembling actual conference attendees. A total of              CI scale was adapted from Chiaro’s (2002) and Cheung’s (2022)
+115 students were recruited from the School of Computer Science              work. It consisted of three items exploring participants’ percep-
+and Engineering of Central South University in China based on                tions of how much they rely on CI for obtaining information
+the following criteria: (1) they had to be students of the School of         during the simulated conference. The perceived characteristics of
+Computer Science and have taken courses related to AI; (2) they              the interpreter scale were drawn from García Becerra (2015) and
+had to be interested in the conference topic and willing to par-             Cheung (2020). It included four items covering impressions of the
+ticipate voluntarily and actively. These students received no                interpreter’s physical appearance, accent, delivery, and overall
+ﬁnancial compensation but were part of a campus-wide initiative              credibility. The perceived communicative effect was measured
+offering credits for research project participation.                         with three items informed by Kurz (2003) and Wang and Mu
+   Of the 115 participants recruited, 107 returned valid surveys,            (2013). Minor wording modiﬁcations were made to suit the
+including 85 males and 22 females, aged between 21 and 25 years.             speciﬁc context of this study. The perceived quality of the CI scale
+They represented academic levels from the third year of                      was designed in alignment with the quality expectations scale,
+undergraduate studies to the second year of master’s, thus having            aiming to examine the participants’ perceptions on both
+different degrees of domain knowledge about the conference                   linguistic/content and paralinguistic/form aspects of quality, as
+topic. Their experience with CI has been gained through                      well as the gaps between these perceptions and their expectations.
+international seminars, lectures, and the media, with variations             All items were rated on a 7-point Likert scale, with 1 indicating
+in both frequency and depth. Additionally, their English                     “strongly disagree” and 7 indicating “strongly agree”.
+proﬁciency varies, resulting in different levels of dependence on               The questionnaire development involved several steps. Firstly,
+CI. Table 1 illustrates the demographic characteristics of                   the items were translated into simpliﬁed Chinese and then back-
+participants.                                                                translated into English. The high consistency between the two
+                                                                             English versions attested to their accuracy. Following this, expert
+Materials and instruments                                                    consultation and pilot testing were conducted for validation. Two
+Materials. We created an English presentation for interpretation             language teachers and two interpreting researchers were con-
+into Chinese Mandarin using source materials from the 2023                   sulted regarding the content validity and clarity. Adjustments
+World Computing Conference, co-organized by the People’s                     were made to some statements based on their suggestions.
+Government of Hunan Province and the Chinese Ministry of                     Subsequently, one month before the ﬁnal conference, a pilot
+Industry and Information Technology in September 2023 in                     simulation was conducted with 20 randomly selected computer
+Changsha, China. The selection criteria for the speech included              science majors (not part of the current sample). They watched the
+being in English, having technical depth, and being topically                live CI session, and the internal consistency of the Chinese
+relevant to a broad audience (Lenglet and Michaux, 2020). Ulti-              version of the instrument was assessed during this pilot testing.
+mately, we chose a talk on “AI and Logistics” from the “AI and               Cronbach’s alpha for the seven constructs ranged between 0.833
+Smart Society” sub-forum, presented in English by Areeba                     and 0.945, all exceeding the 0.70 threshold (Hair et al., 2006). The
+Rheman, the founder of Fretbay. Rheman’s speech probed into                  ﬁnal version of the items and references for each scale is
+Fretbay’s AI innovations and the positive impact of technology               presented in Table 2.
+integration on logistics, covering aspects such as supply chain
+optimization, improved transportation efﬁciency, and reduced
+energy consumption. The original speech was approximately                    Experimental procedures and data collection. The experiment
+20 min; however, considering the participants’ limited attention             involved a simulated interpreter-mediated technical conference.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                      7
+ARTICLE                                   HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+
+ Table 2 Measurement items.
+
+ Construct                               Description of items                                                              References
+ Experiences with CI                     EC1: I’ve observed events with CI through various media.                          Amini et al. (2013)
+                                         EC2: I’ve participated in on-site events where CI services were provided.         García Becerra (2015)
+                                         EC3: I’ve used CI to get the information I needed.
+ Quality expectations                    QE1: I expect the interpreter to ensure a sense of consistency and logical        Bühler (1986)
+                                         cohesion in conveying the original speech.                                        Kurz (1989, 1993)
+                                         QE2: I expect the interpreter to use technical language correctly and deliver     Pöchhacker (1994)
+                                         clear and easy-to-follow content.                                                 Cattaruza and Mack (1995)
+                                         QE3: I expect the interpreter to be ﬂuent, conﬁdent, and professional.
+                                         QE4: I expect the interpreter to have a pleasant voice, good pronunciation, and
+                                         sound intonation.
+ Domain knowledge                        DK1: I know some relevant terms related to the conference topics.                 Amini et al. (2013)
+                                         DK2: I know about this ﬁeld, which helps me understand the conference             Cheung (2013)
+                                         content.                                                                          Lenglet and Michaux
+                                         DK3: The conference topics align with my expertise, so I can easily understand    (2020)
+                                         the content.
+ Perceived dependence on CI              PDC1: CI is crucial for my understanding of the conference.                       Chiaro (2002)
+                                         PDC2: I depend on CI for obtaining information during the conference.             Cheung (2022)
+                                         PDC3: Without CI, my conference experience would be signiﬁcantly affected.
+ Perceived characteristics of the        PCI1: The interpreter’s physical appearance gives me a sense of reliability.      García Becerra (2015)
+ interpreter                             PCI2: The interpreter’s pronunciation is native.                                  Cheung (2020)
+                                         PCI3: The interpreter’s delivery is conﬁdent and clear.
+                                         PCI4: The interpreter is generally credible.
+ Perceived communicative effect          PCE1: The CI improves my comprehension of the conference.                         Kurz (2003)
+                                         PCE2: I feel more engaged in the conference because of the CI.                    Wang and Mu (2013)
+                                         PCE3: The CI promotes effective communication between speakers and
+                                         listeners.
+ Perceived quality of CI                 PQC1: The interpreter ensures a logical ﬂow and includes all necessary            Bühler (1986)
+                                         information.                                                                      Kurz (1989)
+                                         PQC2: The interpreter correctly uses technical language and delivers clear,       Pöchhacker (1994)
+                                         easy-to-follow content.                                                           Cattaruza and Mack (1995)
+                                         PQC3: The interpreter is ﬂuent, conﬁdent, and professional.
+                                         PQC4: The interpreter has a pleasant voice, good pronunciation, and sound
+                                         intonation.
+
+
+This section describes the conference organization and data col-                The experiment took place on December 25th, 2023, in the
+lection process. Before initiating the experiment, ethical approval          university lecture hall. The hall can accommodate over 300
+was secured from the Ethics Committee of the School of Foreign               people and features a podium equipped with a long table and ﬁve
+Languages at the participating university. We collected data in              chairs. The audience seating comprises 22 rows, each with 15
+two stages to ensure participants approached each scale with                 seats. We carefully designed several situational elements to
+sufﬁcient rigor and seriousness.                                             replicate real-world conditions. These elements included the
+   We recruited an English speaker in early December to prepare              conference venue setup, the central theme, the organized
+the “AI and Logistics” presentation for interpretation into                  schedule, speaker characteristics, highly dense and unidirectional
+Chinese Mandarin. The speaker, a Pakistani female educated in                information ﬂow, the presence of visual aids, the cultural
+the United States, was ﬂuent in English. She was tasked with                 homogeneity of participants, and the pivotal role of the
+presenting the prepared transcript as if it were her own speech. A           interpreter. The seating arrangement was as follows: Both the
+PowerPoint ﬁle was created for her to make the simulation more               interpreter and the speaker sat at the podium, with the speaker
+realistic. The speaker received ﬁnancial compensation for her                positioned centrally in the middle. A computer was placed on the
+preparation and presentation. In mid-December, we hired a                    table, directly in front of the speaker, allowing her to control
+professional conference interpreter (male) with a language                   presentations during the speech. The interpreter sat on the chair
+combination of Mandarin A and English B and ﬁve years of                     next to the speaker, using the table for note-taking purposes. The
+experience in technological conferences. He was briefed about the            audience sat in the seating area opposite the podium. They were
+topic a week in advance and provided with relevant materials                 mainly concentrated in the ﬁrst ten rows, positioned directly
+such as the term list and PowerPoint. The interpreter was                    facing the speaker and interpreter. During the experiment,
+compensated at the standard professional rate for the simulated              participants observed the live presentation by the English speaker
+session. Then, 115 participants were recruited as conference                 while listening to the Mandarin CI rendition by the interpreter.
+attendees from the School of Computer Science at Central South               Participants were informed in advance about a comprehension
+University. One week prior to the simulated conference, they                 test in the target language following the presentation to encourage
+received an invitation card containing general information about             attentive listening. Prizes were promised to those who answered
+the event, such as the theme, venue, schedule, speech content,               the questions correctly and completed the perceived quality
+speaker, and interpreter. Simultaneously, simpliﬁed Chinese                  survey. This approach aimed to immerse participants in an
+scales measuring experience, quality expectations, and domain                authentic setting, prompting them to engage with the interpreted
+knowledge were distributed to them online. They were assured of              content as genuine attendees seeking valuable information in this
+the anonymity of the questionnaires and that their ratings in the            technical-themed event. After the presentation, participants were
+questionnaire would only be used for research purposes.                      given 10 min to complete comprehension test papers. Once all
+
+8                            HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                        ARTICLE
+
+papers were collected, participants were told to remain seated for           2006). Mean scores for the seven constructs range from 3.184
+the CI quality survey. A QR code was displayed on the screen in              (SD = 0.900) to 5.835 (SD = 0.976) on a 7-point scale.
+the lecture hall. The participants were guided to scan the code to              Notably, experience receives the lowest score (3.184 ± 1.519),
+access the online questionnaire (Chinese version), which included            suggesting limited exposure or experiences with CI services
+scales for perceived dependence on CI, perceived characteristics             among participants. The perceived communicative effect has the
+of the interpreter, perceived communicative effect, and perceived            highest rating (5.835 ± 0.976), closely followed by perceived
+quality of CI. The total time required to complete the                       dependence on CI (5.782 ± 1.342). This suggests that participants
+questionnaire was approximately 15 min. Finally, participants’               heavily depended on CI to obtain information from the speaker
+responses were collected, and they were thanked for their                    and found the overall verbal communication during the
+participation. The research goals were explained, and participants           conference effective. Mean values for the remaining constructs
+were informed that the gifts would be delivered once the                     are all above 5, signifying participants’ good prior knowledge of
+comprehension test results were available.                                   the conference topic and high expectations for CI in information
+                                                                             acquisition. These results also highlight the general positive
+Data analysis. The collected data underwent analysis using par-              impressions of the interpreter and favorable perceptions of CI
+tial least squares structural equation modeling (PLS-SEM).                   quality. Overall, the consistently high ratings across most
+According to Garson (2016) and Hair et al. (2014, 2019), PLS-                constructs likely illustrate their signiﬁcant roles in predicting
+SEM stands out as a statistical variance-based method with                   listeners’ perceived quality of CI.
+notable advantages: (1) it proves effective with small datasets; (2)
+it accommodates both reﬂective and formative variables, making               PLS-SEM model assessment for causal relations (RQ2). The
+it suitable for estimating complex models with multiple rela-                assessment of the PLS-SEM model comprised two phases: Firstly,
+tionships; (3) it is particularly useful for exploratory studies,            we analyzed the measurement model to evaluate how effectively
+especially those focused on predictions or theory development.               the observable indicators represented their respective constructs,
+Given these advantages, PLS-SEM is a ﬁtting approach for the                 ensuring the reliability and validity of the model. Secondly, once
+data analysis in our study.                                                  the measurement model was validated, we shifted our focus to the
+   Prior to employing PLS-SEM, we conducted preliminary                      structural model. Here, we tested the overall model ﬁt and pro-
+checks, including eliminating questionnaires with incomplete,                ceeded to examine the hypothesized relationships among differ-
+invalid, or dubiously answered sections. We also performed                   ent constructs. This process allowed us to uncover causal relations
+descriptive statistics using SPSS 22. The remaining data were                among the subjective factors and gain insights into how they
+processed using the Smart-PLS 3 to validate the measurement                  collectively inﬂuence listeners’ perceptions of CI quality.
+model and examine the structural model. The sequential
+approach ensured a thorough and robust analysis of the dataset.              Analysis of the measurement model. The measurement model was
+                                                                             analyzed by testing the reliability, convergent validity, and dis-
+                                                                             criminant validity (Hair et al., 2019). Overall reliability was
+Results                                                                      determined using Cronbach’s alpha, item factor loadings, and
+Following our review of existing literature, we have identiﬁed six           composite reliability (CR). Convergent validity for each construct
+subjective factors that may signiﬁcantly impact listeners’ per-              was evaluated through the average variance extracted (AVE).
+ceived CI quality (see section “Research model and hypotheses”).             Discriminant validity was examined using the Heterotrait-
+To explore their causal relationships, we constructed a research             monotrait ratio (HTMT), which compares between-trait corre-
+model and employed PLS-SEM to validate the corresponding                     lations to within-trait correlations (Henseler et al., 2015). The
+hypotheses. The reporting logic for the PLS-SEM results typically            analysis results of this are reported in Tables 4 and 5.
+comprised two main steps. Firstly, descriptive analysis was con-                As depicted in Table 4, all factor loadings surpass the 0.7
+ducted as it provided a fundamental overview of the data. This               benchmark, signifying satisfactory quality for each item (Hair et
+included basic measures such as means, ranges, and distributions,            al., 2014). The Cronbach’s alpha ranges from 0.833 to 0.945
+allowing us to grasp the main characteristics of the listener                across constructs, exceeding the recommended 0.7 threshold for
+variables under study (RQ1). Subsequently, we assessed the PLS-              internal consistency. Moreover, all CR values are above the
+SEM model to understand how these constructs interacted, test-               suggested threshold value of 0.7 (Kline, 2005), and AVE for each
+ing the signiﬁcance and strength of the hypothesized causal                  construct exceeds the 0.5 standard (Fornell and Larcker, 1981).
+relations among constructs (RQ2).                                            Table 5 further indicates that all HTMT values are below 0.85,
+                                                                             conﬁrming acceptable discriminant validity between the con-
+Descriptive analysis of key subjective factors (RQ1). Table 3                structs (Kline, 2005). Consequently, the measurement model in
+provides details on the minimum, maximum, means (M), stan-                   this study is validated as reliable and valid.
+dard deviations (SD), and normality data for each construct.
+Skewness and Kurtosis values conﬁrm that all items fall within               Analysis of the structural model. Before proceeding with further
+the desired range for data normality (Kline, 2005; Hair et al.,              analyses, verifying the model ﬁt and predictability is essential. The
+
+ Table 3 Descriptive analysis of each construct.
+
+ Constructs                                               Minimum           Maximum           Means         SD         Skewness         Kurtosis
+ Experiences with CI (EC)                                 1.000             7.000             3.184         1.519      0.999            0.387
+ Quality expectations (QE)                                3.250             7.000             5.633         0.951      −1.081           0.731
+ Domain knowledge (DK)                                    2.000             7.000             5.240         1.201      −0.765           −0.111
+ Perceived dependence on CI (PDC)                         1.333             7.000             5.782         1.342      −1.965           3.738
+ Perceived characteristics of the interpreter (PCI)       2.750             7.000             5.715         0.862      −0.773           0.534
+ Perceived communicative effect (PCE)                     1.667             7.000             5.835         0.976      −1.371           2.703
+ Perceived quality of CI (PQC)                            3.250             7.000             5.561         0.929      −0.733           −0.053
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                        9
+ARTICLE                                    HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+
+ Table 4 Reliability and convergent validity results.
+
+ Constructs                                              Items           Outer loadings            Cronbach’s alpha             CR           AVE
+ Experiences with CI                                     EC1             0.908                     0.851                        0.906        0.762
+                                                         EC2             0.845
+                                                         EC3             0.866
+ Quality expectations                                    QE1             0.893                     0.921                        0.944        0.808
+                                                         QE2             0.870
+                                                         QE3             0.908
+                                                         QE4             0.923
+ Domain knowledge                                        DK1             0.908                     0.866                        0.916        0.785
+                                                         DK2             0.910
+                                                         DK3             0.837
+ Perceived dependence on CI                              PDC1            0.955                     0.945                        0.965        0.901
+                                                         PDC2            0.941
+                                                         PDC3            0.951
+ Perceived characteristics of the interpreter            PCI1            0.787                     0.840                        0.892        0.675
+                                                         PCI2            0.802
+                                                         PCI3            0.836
+                                                         PCI4            0.859
+ Perceived communicative effect                          PCE1            0.871                     0.833                        0.900        0.750
+                                                         PCE2            0.826
+                                                         PCE3            0.899
+ Perceived quality of CI                                 PQC1            0.886                     0.892                        0.925        0.757
+                                                         PQC2            0.863
+                                                         PQC3            0.832
+                                                         PQC4            0.897
+
+
+
+                                                                              model are 0.203, 0.232, 0.416 and 0.781. This implies that the
+ Table 5 Heterotrait-Monotrait Ratio (HTMT) results.                          perceived quality of CI can be predicted by 78.1% through
+                                                                              experiences with CI, domain knowledge, perceived dependence
+         EC        QE        DK        PDC       PCI        PCE      PQC      on CI, quality expectations, perceived characteristics of the
+ EC
+                                                                              interpreter, and perceived communicative effect. Quality expecta-
+ QE      0.229                                                                tions can explain 23.2% of the variance in perceived character-
+ DK      0.106     0.430                                                      istics of the interpreter, whereas, in turn, 20.3% of the variance in
+ PDC     0.261     0.432     0.115                                            quality expectations can be predicted by domain knowledge and
+ PCI     0.139     0.539     0.649     0.227                                  experiences with CI. Furthermore, the perceived communicative
+ PCE     0.149     0.583     0.451     0.493     0.690                        effect can be affected by 41.6% by quality expectations and
+ PQC     0.311     0.816     0.287     0.613     0.702      0.770             perceived characteristics of the interpreter. According to Chin
+                                                                              (1998), R2 values of 0.19, 0.33, and 0.67 signify weak, moderate,
+                                                                              and substantial effect sizes, respectively. All R2 values in this study
+                                                                              are acceptable, suggesting a high predictive power of the model.
+ Table 6 Model ﬁt of the proposed model.                                         The Q2 values, when larger than zero for an endogenous latent
+                                                                              variable, afﬁrm the model’s satisfactory ability to predict a speciﬁc
+                                                                              dependent construct (Hair et al., 2014). In this study, the Q2
+ Construct                                      AVE        R2       Q2
+                                                                              values are 0.147 (quality expectations), 0.171 (perceived char-
+ Experiences with CI                            0.762                         acteristics of the interpreter), 0.077 (perceived communicative
+ Domain knowledge                               0.785                         effect), and 0.223 (perceived quality of CI), all falling within an
+ Perceived dependence on CI                     0.901
+                                                                              appropriate range. This implies the model has sufﬁcient
+ Quality expectations                           0.808      0.203    0.147
+ Perceived characteristics of the interpreter   0.675      0.232    0.171
+                                                                              predictive relevance based on the initially observed values.
+ Perceived communicative effect                 0.750      0.416    0.077        After conﬁrming the ﬁtness of the proposed model, structural
+ Perceived quality of CI                        0.757      0.781    0.223     modeling was undertaken to examine the hypothesized relation-
+ AVE x R2                                       0.317                         ship. Path coefﬁcients (β) and the corresponding t-values were
+ GOF = √AVE x R2                                0.563                         assessed using a bootstrapping procedure with 5,000 resamples
+                                                                              (Hair et al., 2019). The results of the structural model paths are
+                                                                              depicted in Table 7 and Fig. 3, illustrating the causal relationships
+Goodness of Fit (GOF) index is widely used to assess PLS-SEM                  among the six listener variables and how they collectively
+model ﬁt (Henseler and Sarstedt, 2013). Additionally, the R2                  inﬂuence listeners’ perceptions of quality in CI.
+values of endogenous variables and the Stone-Geisser test (Q2)                   As displayed, seven out of the 11 signiﬁcant path coefﬁcients
+were incorporated to examine the predictive performance of the                support our hypotheses. As expected, domain knowledge
+measurement model (Raﬁee and Abbasian-Naghneh, 2021).                         signiﬁcantly and negatively affects listeners’ perceived quality of
+Table 6 presents model ﬁt results.                                            CI (conﬁrming H9). Signiﬁcant positive relations are observed
+   GOF values range from 0 to 1, with benchmarks of 0.10, 0.25,               between the perceived quality of CI and the remaining ﬁve
+and 0.36 representing small, moderate, and large effects (Wetzels             subjective factors (conﬁrming H4, H10, and H11). Among them,
+et al., 2009). In Table 6, the GOF index for this study is measured           quality expectations (β = 0.448, p = 0.000) and perceived char-
+at 0.563, indicating a good model ﬁt. R2 values in this prediction            acteristics of the interpreter (β = 0.320, p = 0.000) are the
+
+10                            HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                        ARTICLE
+
+ Table 7 Path coefﬁcients and hypotheses testing.
+
+ Causal path                    Path coefﬁcient               Standard deviation               t-values           p-values             Supported
+ H1: QE→PQC                      0.448                        0.081                            5.506              0.000                No
+ H2: QE→PCI                      0.482                        0.075                            6.396              0.000                No
+ H3: QE→PCE                      0.297                        0.133                            2.238              0.025                No
+ H4: PCI→PQC                     0.320                        0.090                            3.573              0.000                Yes
+ H5: PCI→PCE                     0.447                        0.167                            2.674              0.008                Yes
+ H6: EC→QE                       0.189                        0.074                            2.561              0.010                Yes
+ H7: EC→PQC                      0.109                        0.051                            2.152              0.031                No
+ H8: DK→QE                       0.391                        0.105                            3.713              0.000                Yes
+ H9: DK→PQC                     −0.232                        0.069                            3.350              0.001                Yes
+ H10: PDC→PQC                    0.207                        0.081                            2.564              0.010                Yes
+ H11: PCE→PQC                    0.247                        0.098                            2.519              0.012                Yes
+
+
+
+
+Fig. 3 PLS-SEM model for listeners’ perceptions of quality in CI.
+
+
+strongest predictors, followed by perceived communicative effect             signiﬁcantly and positively predict the perceived communicative
+(β = 0.247, p = 0.012) and perceived dependence on CI                        effect and perceived characteristics of the interpreter. These
+(β = 0.207, p = 0.010). Experiences with CI have a lower yet                 unexpected ﬁndings require reevaluating how quality expectations
+signiﬁcant impact (β = 0.109, p = 0.031). Furthermore, domain                and experiences interplay with perceived CI quality.
+knowledge (β = 0.391, p = 0.000) and experiences with CI
+(β = 0.189, p = 0.010) emerge as important determinants of
+quality expectations (conﬁrming H6 and H8). Perceived char-                  Discussion
+acteristics of the interpreter (β = 0.447, p = 0.008) are revealed as        This study explores how listeners’ perceptions of CI quality are
+a signiﬁcant driver of perceived communicative effect (conﬁrming             inﬂuenced by factors including quality expectations, perceived
+H5). The ﬁndings indicate the complex interactions among these               characteristics of the interpreter, experiences with CI, domain
+subjective factors and how they collaboratively shape listeners’             knowledge, perceived dependence on CI, and perceived com-
+perceptions of CI quality.                                                   municative effect, as well as their inter-plays. For this purpose, we
+   Surprisingly, we discovered positive correlations that challenge our      proposed and empirically tested a research model incorporating
+initial assumptions: quality expectations and experiences with CI,           six listener variables, ﬁnding support for seven out of the 11
+initially thought to be negatively correlated with perceived CI quality      hypotheses within this framework.
+(H1 and H7), show unexpected positive connections. Similarly,                   The ﬁndings observe a negative correlation between listeners’
+quality expectations, contrary to our hypotheses (H2 and H3),                domain knowledge and their perceived quality of CI. This result
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                      11
+ARTICLE                                 HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+comes as expected and conﬁrms the earlier observation by                   visible attributes, such as physical appearance, voice, and delivery
+Cheung (2013) and Setton and Motta (2007). Listeners with                  style, likely contributes to a favorable perception of overall
+greater domain knowledge hold stricter evaluation criteria and             quality. On the other hand, the positive link between perceived
+are less forgiving in judging CI quality. Although they may not            communicative effect and CI quality can be understood by
+understand the original discourse, their subject matter proﬁciency         examining the fundamental purpose of CI and listeners’ goals
+allows them to assess the interpreted output for terminology               during conferences. The essence of CI lies in facilitating effective
+appropriateness and coherence with subject logic. Their expertise          inter-lingual communication. Listeners attend conferences to
+acts as a critical lens through which they can gauge how accu-             understand the speaker’s message and acquire valuable infor-
+rately the interpretation conveys speciﬁc content details. Errors in       mation. In this context, when listeners feel they have successfully
+translating terms or conveying intricate details are notably               received information and experienced effective communication
+impactful for listeners with domain knowledge.                             through interpretation, their overall perception of CI quality is
+   The ﬁndings further indicate that the remaining ﬁve variables           positively inﬂuenced. These perceptions extend beyond linguistic
+positively inﬂuence listeners’ perceived quality of CI. Particularly,      aspects to the extent that the interpreted content meets their
+listeners’ quality expectations emerge as the strongest predictor          communicative goals.
+(β = 0.448, p = 0.000), exerting more inﬂuence than the other                 In contrast to our initial prediction, listeners’ perceived char-
+four. This outcome contradicts both our initial hypothesis and             acteristics of the interpreter and perceived communicative effect
+prior research assumptions (Cheung, 2020, 2022; Christensen,               are positively predicted by their quality expectations. One plau-
+2011), which suggested that higher expectations might result in            sible explanation is that as listeners’ expectations for CI rise, so do
+an increased likelihood of mismatch and, consequently, poorer              their interest and active engagement in the CI process. With
+perceptions. One possible explanation for this inconsistency is            heightened involvement, listeners are more likely to approach CI
+that the crucial factor shaping listeners’ perceived quality is not        attentively and appreciate the interpreter’s performance. In such
+higher expectations per se, but rather the gap between expecta-            scenarios, a proﬁcient interpreter, coupled with an outstanding
+tions and the interpreter’s actual performance. In this study, the         performance, leaves a positive impression and contributes to a
+consecutive interpreter performed exceptionally well in the                favorable communicative effect. Accordingly, we can infer that
+simulated conference, meeting or even surpassing participants’             quality expectations also have an indirect effect on listeners’
+high expectations. Market research has established that superior           perceived quality of CI through their signiﬁcant inﬂuences on the
+service performance in relation to users’ expectations leads to            perceived characteristics of the interpreter and perceived com-
+higher satisfaction (Kotler and Armstrong, 1994). In the context           municative effect. Additionally, as mentioned above, it remains
+of CI quality perceptions, this research contributes by demon-             the strongest predictor that positively impacts listeners’ quality
+strating that higher quality expectations can generate more                perceptions. Therefore, quality expectations exert both a direct
+favorable perceptions of CI quality, provided the interpreter              and indirect effect on the perceived CI quality. The ﬁndings
+delivers outstanding performances. When the gap between high-              corroborate the fundamental role of quality expectations in
+quality expectations and the actual CI performance is comparable           shaping listeners’ perceived CI quality. Moreover, the perceived
+to that between lower expectations and poorer CI performance,              characteristics of the interpreter are an essential predictor of the
+listeners are more likely to perceive higher quality in the former         perceived communicative effect. This connection is straightfor-
+scenario. In essence, listeners perceive the overall quality as better     ward: a positive impression of the interpreter enhances atten-
+when they hold higher expectations and witness better-than-                tiveness to their interpretation, leading to a more effective
+expected CI performance. Moreover, it is crucial to highlight that         communication outcome. Given the above analysis, we can
+quality expectations vary among different listener groups (Amini           conclude a mutually reinforcing circular causal relationship. In
+et al., 2013; Kurz, 2001; Moser, 1996). This study provides                simpler terms, listeners’ quality expectations, perceived char-
+empirical support by conﬁrming the positive effect of experiences          acteristics of the interpreter, perceived communicative effect and
+with CI and domain knowledge on quality expectations. As lis-              related variables are interconnected in a continuous cycle of
+teners gain more exposure to CI, their familiarity with this               inﬂuence, collectively shaping how listeners perceive the overall
+practice grows, leading to elevated expectations for its quality.          quality of CI.
+Similarly, listeners with more domain knowledge tend to set                   Finally, perceived dependence on CI (β = 0.207, p = 0.010) and
+higher expectations for CI content quality, particularly empha-            experiences with CI (β = 0.189, p = 0.010) also directly inﬂuence
+sizing terminologies and specialized content.                              listeners’ quality perceptions, although with a somewhat lesser
+   In addition to the pivotal role of quality expectations, listeners’     effect. These ﬁndings are partly in line with Cheung’s research
+perceived characteristics of the interpreter (β = 0.320, p = 0.000)        (2022), which discovered a positive link between SI quality per-
+and perceived communicative effect (β = 0.247, p = 0.012) are              ceptions and perceived dependence on SI. In this study, all par-
+also signiﬁcant determinants for their perceptions of CI quality.          ticipants had learned English, but their proﬁciency levels varied,
+These ﬁndings align with prior research that underscores the               resulting in diverse degrees of CI dependence. Those who felt they
+causal relationships between these variables in SI, whether                depended more on CI tended to hold more favorable opinions
+empirically established (García Becerra, 2015; Cheung,                     regarding its quality. However, the relatively smaller path coef-
+2013, 2020) or theoretically posited (Kurz, 2003; Wang and Mu,             ﬁcient suggests that if listeners rely on CI without maintaining
+2013). On the one hand, since most listeners have a high per-              high-quality expectations, lack a positive initial impression of the
+ceived dependence on CI (M = 5.782), they may ﬁnd it challen-              interpreter, and do not experience effective communication, their
+ging to follow the original discourse or make direct comparisons           perceived dependence alone cannot elevate the perceived CI
+with the source text. Consequently, their evaluation heavily relies        quality. In essence, its impact on quality perceptions is contingent
+on the initial impression formed by the interpreter. This effect is        upon the conjunction of the other key variables. Meanwhile,
+particularly pronounced in this study context, as the consecutive          contrary to our initial hypothesis of a negative correlation,
+interpreter sat just beside the speaker, directly facing the audience      experiences with CI positively inﬂuence perceived CI quality. Two
+during cross-linguistic communication (see section “Experi-                potential explanations arise: Firstly, as listeners accumulate more
+mental procedures and data collection”). This proximity to the             exposure to CI, their understanding and familiarity with CI grow.
+speaker and listeners enhances the impact of the perceived                 This increased familiarity can lead to higher quality expectations.
+characteristics on listeners. A positive impression derived from           When interpreters meet or exceed these heightened expectations,
+
+12                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                         ARTICLE
+
+listeners’ perceptions of CI quality improve. Secondly, increased                To begin with, let’s examine the implications for professional
+exposure to CI allows listeners to adapt to the pattern of                   interpreting practice. The ﬁndings shed light on four speciﬁc
+obtaining information through CI, making them more engaged                   aspects in which interpreters can improve their perceived CI
+and directly improving how they perceive CI quality.                         quality and effectiveness.
+                                                                                 Firstly, given the dominant effect of quality expectations,
+Implications                                                                 interpreters must consistently bridge the gap between actual
+Research on listeners’ perceptions of CI quality is still in its             performance and these expectations by meeting or surpassing
+infancy, lacking in-depth exploration of how subjective factors              anticipated standards. To achieve this, interpreters must excel in
+impact their perceived quality and the extent of these interactions.         various aspects of CI, including accurate rendition, technical
+To address this gap, this study introduces a research model based            language use, conﬁdent delivery, non-verbal communication,
+on existing literature, examining the predictive roles of six key            cultural sensitivity, and professionalism (Bühler, 1986; Kurz, 1989;
+listener variables and their inter-plays. The ﬁndings have both              Pöchhacker, 1994, 2001; Vuorikoski, 1998). By embracing this
+theoretical and practical signiﬁcance, and the following section             comprehensive approach, interpreters can adeptly adapt to the
+will elaborate on the implications derived from the study results.           diverse expectations of different audiences. To further elaborate,
+                                                                             interpreters should actively engage with and understand listeners’
+                                                                             expectations throughout the CI process. During the pre-interpreting
+Theoretical implications. This study provides theoretical insights           phase, interpreters should conduct comprehensive listener analysis
+into several key aspects of CI quality research. Firstly, it may add         alongside gathering speaker information and domain knowledge.
+to the literature on patterns governing listeners’ perceived CI              For instance, using surveys, questionnaires, or interviews can
+quality and the multifaceted factors inﬂuencing these perceptions.           provide valuable insights into listeners’ preferences. With this
+The study offers a holistic view by incorporating variables such as          understanding, interpreters can tailor their approach accordingly.
+quality expectations, perceived interpreter characteristics, CI              For audiences with extensive domain knowledge, interpreters
+experiences, domain knowledge, perceived dependence on CI,                   should anticipate higher terminology expectations and provide
+and perceived communicative effect. It goes beyond static view-              focused explanations in those areas. Conversely, if listeners
+points by exploring the dynamic interplay among these factors                prioritize non-verbal aspects, interpreters should enhance their
+during CI quality perceptions. Secondly, the research advances               non-verbal communication skills. During CI, interpreters must
+the understanding of inter-subjectivity in CI quality studies. By            remain attentive to listeners’ on-site reactions and adjust accord-
+integrating listener variables, the study underscores the impor-             ingly. For example, if listeners appear fatigued, interpreters can
+tance of listeners’ subjectivity and broadens the scope of inter-            employ language techniques to sustain engagement. They might use
+subjective analysis. It acknowledges the relevance of factors such           more expressive language or vary their tone or pace to re-energize
+as background knowledge, expectations, experiences, impressions,             the audience. Similarly, if listeners seem confused, interpreters can
+and communicative feelings, and probes into how these inter-                 clarify complex points by providing additional context or
+connected aspects shape listeners’ perceived CI quality. The                 explanations. While adhering to professional norms, interpreters
+examined prediction model can serve as a reference for future                should closely align their interpretation with listener expectations to
+research.                                                                    enhance satisfaction. In other words, interpreters need to
+   Overall, this research aligns with and enriches the interaction-line      continually balance professional standards and listener expectations
+approach, fostering broader discussions on CI quality and the                to achieve the optimal outcome for the interpreted product. After
+conceptualization of quality frameworks. By understanding the                providing CI services, interpreters may seek listener feedback and
+factors that inﬂuence listeners’ perceptions of CI quality, inter-           engage in self-evaluation to make improvements for future CI
+preters and training programs can tailor their approaches to address         services.
+these aspects more effectively. This, in turn, contributes to raising            Secondly, since the perceived characteristics of the interpreter
+standards in interpreting quality and effectiveness.                         also signiﬁcantly impact how listeners perceive CI quality,
+                                                                             interpreters must strategically cultivate a positive image during
+Practical implications. Given the positive correlation between               brief cross-linguistic interactions. The initial interpretation should
+higher quality expectations and enhanced perceived CI quality                be quick, accurate, and delivered smoothly to build immediate trust.
+when interpreters perform well, it is necessary to conduct listener          A well-groomed appearance and appropriate attire enhance the
+education in the realm of CI. One effective approach involves                interpreter’s credibility, fostering a positive ﬁrst impression. Clear
+professional associations like the International Association of              and controlled speech prevents comprehension barriers, while a
+Conference Interpreters (AIIC) developing informative materials,             native accent, if applicable, can establish a connection with the
+including guidelines elucidating interpretation standards. In                audience. Moreover, the interpreter’s posture, especially when
+addition, these associations can organize workshops, webinars,               seated next to the speaker, should convey conﬁdence and
+and training sessions to educate the general public about CI.                attentiveness. Precision in handling technical language and
+Media channels, such as TV programs, radio features, and online              maintaining a seamless ﬂow of ideas also contribute to projecting
+platforms, can be powerful tools in this educational endeavor.               professionalism. In summary, interpreters should be mindful of
+Through the production of documentaries, interviews, and                     various factors inﬂuencing listeners’ formation of ﬁrst impressions
+dedicated segments, valuable insights into the complexities of CI            and aim to convey a favorable and trustworthy image right from the
+can be disseminated. These resources would serve to enlighten                beginning of the CI process.
+listeners, enhance public awareness of CI norms, and contribute                  Thirdly, as perceived communicative effect emerges as another
+signiﬁcantly to forming high yet realistic expectations.                     key predictor, interpreters should consciously expand their focus
+   Besides, the empirical ﬁndings yield practical implications for           beyond linguistic accuracy to the broader communication realm.
+both professional interpreting practice and interpreter training.            They should leverage both verbal and non-verbal cues to enhance
+Interpreters, by gaining a deeper understanding of how various               the listeners’ perceived communication. Linguistically, content
+factors interact to shape CI quality, can adeptly adjust strategies          should be clear, well-connected, easy to follow, and suitable to the
+during interpretation sessions. Training programs can incorpo-               listeners’ comprehension level. Non-verbally, interpreters can
+rate modules focused on these factors, assisting interpreters in             employ techniques such as maintaining eye contact and modulating
+developing real-time adaptability.                                           their voice rhythm to engage the listeners more effectively.
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                        13
+ARTICLE                                 HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+   Fourthly, the study concludes that domain knowledge                     should not only focus on aspects like content accuracy, delivery,
+negatively affects perceived CI quality, while experiences with            and expression but also incorporate listener perspectives. For
+CI and perceived dependence on CI correlate positively. Although           instance, during simulated conferences organized at the end of
+interpreters cannot change listeners’ background knowledge or              the semester, teachers could include listener ratings, speciﬁcally
+prior experiences, they can proactively shape their CI perfor-             focusing on overall quality perceptions, perceived impressions,
+mance to ensure it is comprehensive and outstanding. In doing              and communicative effects. By considering listener factors in
+so, interpreters can meet listeners’ diverse needs and expectations,       assessments, students can better understand listeners’ important
+despite the inherent variability in these listener-related factors.        role and utilize listener expectations and feedback to inform their
+Furthermore, interpreters can use these factors to analyze                 CI practices, ultimately striving for an optimal interpreted
+listeners’ quality expectations, which helps them adjust how they          product.
+interpret to match those expectations.                                        Notably, certain listener-related factors, such as experiences
+   However, interpreter training programs currently fall short of          with CI and dependency on CI, are aspects beyond students’
+addressing the perspectives mentioned above. Even in structured            control. Thereby, teachers should guide students to excel not only
+activities like mock conferences, listeners’ or clients’ expectations      in linguistic proﬁciency but also in non-verbal communication,
+are often overlooked, and the intricate aspects of multifaceted            effective interaction, and domain knowledge. By excelling across
+interaction are rarely considered (Angelelli, 2004; Lee, 2008).            diverse dimensions, students can adeptly meet the varied needs of
+Thus, there is a pressing need to integrate speciﬁc modules that           listeners while maintaining consistently high standards.
+target these factors. The empirical results indicate the following
+pedagogical adjustments.
+   Firstly, there should be dedicated modules that reﬂect listener-        Conclusion
+oriented perspectives, fostering listener awareness among stu-             This research aims to explore the impact of listeners’ subjective
+dents. In these modules, teachers should emphasize that the                factors on their perceptions of CI quality, examining their inter-
+primary objective of CI is to meet the needs of listeners, who have        plays and drawing implications for professional interpreting
+distinct expectations regarding interpretation quality. They               practice and training. Based on existing literature, a research
+should guide students in analyzing these expectations by                   model is proposed, which includes listeners’ quality expectations,
+examining listeners’ backgrounds, using practical methods such             perceived characteristics of the interpreter, experiences with CI,
+as questionnaires, interviews, and on-site monitoring of listener          domain knowledge, perceived dependence on CI, and perceived
+reactions. Practically, teachers can organize live interpreting            communicative effect. The research ﬁndings reveal: (1) Domain
+observations or showcase real-life videos featuring professional           knowledge negatively affects listeners’ perceived CI quality, while
+interpreters in action. Through these activities, they can illustrate      the remaining ﬁve listener variables positively inﬂuence CI quality
+the interpreter-listener interaction in a systematic workﬂow,              perceptions. Quality expectations emerge as the strongest pre-
+highlighting the signiﬁcance while simultaneously imparting                dictor, followed by perceived characteristics of the interpreter and
+observation and analysis skills. Additionally, if feasible, schools        perceived communicative effect. (2) Listeners’ perceived char-
+or universities can provide internship opportunities for students          acteristics of the interpreter and perceived communicative effect
+to actively engage in authentic interpreting projects. These hands-        are positively predicted by their quality expectations, which
+on experiences serve to reﬁne their skills in listener interaction         underscores the fundamental impact of quality expectations. (3)
+and analysis within real-world contexts.                                   Domain knowledge and experiences with CI are proven as sig-
+   Secondly, corresponding modules should be designed to                   niﬁcant determinants of quality expectations, while perceived
+provide students with practical training on interpreter image              characteristics of the interpreter signiﬁcantly drive perceived
+projection and communicative effectiveness. This training should           communicative effect. Taken together, the ﬁndings unveil the
+cover content aspects, non-verbal aspects, and paralinguistic              intricate interactions among these subjective factors and how they
+elements. Content aspects involve guiding students in improving            collectively shape listeners’ perceptions of CI quality. Theoretical
+the internal logic and coherence of interpreted content through            implications and practical signiﬁcance for professional inter-
+techniques such as discourse analysis and transitivity analysis.           preting practice and training are also discussed.
+Non-verbal aspects concentrate on gestures and facial expres-                 Several limitations should be noted for future research. Firstly,
+sions. Paralinguistic elements, such as phonological awareness,            the study is constrained by its exclusive focus on CI mode within
+eye contact, prosody, voice control, posture, and physical                 a single technical conference, involving participants solely from
+appearance, are also crucial for effective communication and               the computer science domain. To advance the ﬁeld, future
+should be emphasized in the training.                                      research should broaden its scope to include various interpreting
+   Thirdly, modules should be implemented to enhance                       settings, such as community interpreting, and explore diverse
+students’ domain knowledge. Proﬁciency in conference topics                modes, such as SI. Furthermore, diversifying the participant pool
+requires more than just terminology memorization; it                       to include listeners with diverse backgrounds would signiﬁcantly
+demands mastery of technical language and the ability to                   enhance the depth and breadth of insights gained from this
+articulate ideas in a way that resonates with insiders. Several            research. Secondly, the study heavily relies on self-reported data
+measures can be adopted to achieve this. Encouraging self-                 from a questionnaire survey. A qualitative approach, such as
+directed learning is vital for students to accumulate encyclo-             interviewing or observing the listeners, should be combined to
+pedia knowledge. Implementing project-based teaching and                   validate future ﬁndings. Thirdly, the research is conducted within
+constructivist instruction helps them grasp diverse subjects.              a controlled and simulated experiment to limit the number of
+Additionally, collaborating with other schools offers oppor-               variables tested. Future research should survey quality percep-
+tunities. Teachers can invite instructors from relevant                    tions in natural conference settings for a more authentic per-
+disciplines to provide elective courses or thematic lectures               spective. Lastly, the study only considers six listeners’ subjective
+on speciﬁc topics. Furthermore, internships allow students to              factors. Future research should consider integrating more listener
+engage with professionals, gain thematic knowledge, and apply              variables to acquire a more complete view of this topic.
+it effectively in their CI practices.                                         This study adds to existing literature by examining the less-
+   Finally, these insights should be integrated into the assessment        explored inter-subjectivity in listeners’ perceived CI quality.
+process. When evaluating the CI quality of students, assessments           Overall, we hope the tentative ﬁndings will inform further
+
+14                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                                                  ARTICLE
+
+exploration of interpreting quality perceptions and shed light on                         Chiaro D, Nocella G (2005) Looking quality research in the eye: are we beholding
+key issues in professional interpreting practice and training.                                  the splinter and ignoring the beam? Interpreters’ Newsl 13:167–199
+                                                                                          Chin WW (1998) The partial least squares approach to structural equation mod-
+                                                                                                eling. In: Marcoulides GA (ed.). Modern methods for business research.
+                                                                                                Lawrence Erlbaum Associates, Mahwah, pp. 295–336
+Data availability                                                                         Choi EK, Wilson A, Fowler D (2013) Exploring customer experiential components
+The datasets generated and analyzed during the current study are                                and the conceptual framework of customer experience, customer satisfaction,
+available at https://doi.org/10.6084/m9.ﬁgshare.25346008                                        and actual behavior. JFBR 16(4):347–358. https://doi.org/10.1080/15378020.
+                                                                                                2013.824263
+                                                                                          Christensen T (2011) User expectation and evaluation: a case study of a court
+Received: 5 March 2024; Accepted: 22 July 2024;                                                 interpreting event. Perspect Stud Transl 3:1–24. https://doi.org/10.1080/
+                                                                                                09076761003728554
+                                                                                          Clifford A (2005) Putting the exam to the test: psychometric validation and
+                                                                                                interpreter certiﬁcation. Interpreting 7(1):97–131. https://doi.org/10.1075/
+                                                                                                intp.7.1.06cli
+Note                                                                                      Cokely D (1986) The effects of lag time on interpreter errors. Sign Lang Stud
+1 In addition to conference attendees, there are other listeners, such as conference            53:341–375. https://doi.org/10.1353/sls.1986.0025
+  organizers, speakers, or even interpreters who need to monitor their own output         Collados Aís Á (1998) La evaluación dela calidad en interpretación simultánea: La
+  (Cheung, 2013). This study focuses exclusively on conference attendees who listen to          importancia dela comunicación no verbal. Comares, Granada
+  interpreters to understand speakers.                                                    Collados Aís Á (2002) Quality assessment in simultaneous interpreting: the
+                                                                                                importance of nonverbal communication. In: Pochhacker F, Shlesinger M
+                                                                                                (eds.). The interpreting studies reader. Routledge, New York, pp. 327–336
+References                                                                                De Groot T, Gooty J (2009) Can nonverbal cues be used to make meaningful
+AIIC (1982) Practical guide for conference interpreters. AIIC, Geneva                           personality attributions in employment interviews. J Bus Psychol
+Amini M, Ibrahim-González N, Ayob L et al. (2013) Quality of interpreting from                  24(2):179–192. https://doi.org/10.1007/s10869-009-9098-0
+      users’ perspectives. IJLER 2(1):89–98. https://ijee.org/assets/docs/Mansour_        Déjean Le Féal K (1990) Some thoughts on the evaluation of simultaneous inter-
+      Amini.060012.pdf                                                                          pretation. In: Bowen D, Bowen M (eds.). Interpreting--yesterday, today, and
+Amini M, Ibrahim-González N, Ayob L et al. (2015) Users’ quality expectations in                tomorrow. SUNY, Binghamton, pp. 154–160
+      conference interpreting. IJMMU 2(5):1–17. https://doi.org/10.18415/ijmmu.           Devine DJ, Kozlowski SW (1995) Domain-speciﬁc knowledge and task char-
+      v2i5.26                                                                                   acteristics in decision making. Organ Behav Hum Dec 64(3):294–306. https://
+Andres D (2000) Konsekutivdolmetschen und Notizen. Empirische Untersuchung                      doi.org/10.1006/obhd.1995.1107
+      mentaler Prozesse bei Anfängern in der Dolmetscherausbildung und pro-               Diriker E (2008) Exploring conference interpreting as a social practice. In: Pym A,
+      fessionellen Dolmetschern. Dissertation, University of Vienna                             Shlesinger M, Simeoni D (eds.). Beyond descriptive translation studies: Investi-
+Angelelli CV (2004) Revisiting the interpreter’s role. A study of conference, court             gations in homage to Gideon Toury. John Benjamins, Philadelphia, pp. 209–221
+      and medical interpreters in Canada, Mexico and the United States. John              Feldweg E (1996) Der Konferenzdolmetscher im internationalen
+      Benjamins, Amsterdam/Philadelphia                                                         Kommunikationsprozeß. Julius Groos, Heidelberg
+Barik HC (1971) A description of various types of omissions, additions and errors         Feuerstein R, Klein PS, Tannenbaum AJ (eds) (1991) Mediated learning experience
+      of translation encountered in simultaneous interpretation. Meta                           (MLE): Theoretical, psychosocial and learning implications. Freund Pub-
+      16(4):199–210. https://doi.org/10.7202/001972ar                                           lishing House Ltd., Tel Aviv
+Bartłomiejczyk M (2014) Interpreting quality as perceived by trainee interpreters.        Fornell C, Larcker DF (1981) Evaluating structural equation models with unob-
+      Interpret Transl Train 1(2):247–267. https://doi.org/10.1080/1750399X.2007.               servable variables and measurement error. J Mark Res 18(1):39–47. https://
+      10798760                                                                                  doi.org/10.1177/002224378101800104
+Billieux J, Van der Linden M, d’Acremont M et al. (2007) Does impulsivity relate to       Fowler Y (2007) Formative assessment: Using peer and self-assessment in inter-
+      perceived dependence on and actual use of the mobile phone. Appl Cogn                     preter training. In: Wadensjö C, Dimitrova BE, Nilsson AL (eds.). The critical
+      Psych 21(4):527–537. https://doi.org/10.1002/acp.1289                                     link: Professionalisation of interpreting in the community. Amsterdam/Phi-
+Bühler H (1986) Language and translation: translating and interpreting as a pro-                ladelphia, John Benjamins, pp. 253–262
+      fession. Annu Rev Appl Linguist 7:105–119. https://doi.org/10.1017/                 García Becerra O (2015) Order effect, impression formation and their impact on
+      S0267190500001689                                                                         the evaluation of interpreting quality. In: Zwischenberger C, Behr M (eds.).
+Cattaruza L, Mack G (1995) User surveys in SI: A means of learning about quality and/           Interpreting quality: a look around and ahead. Frank & Timme, Berlin, pp.
+      or raising some reasonable doubt. In: Tommola J (ed.). Topics in interpreting             123–146
+      research. Center for Translation and Interpreting, University of Turku, pp. 37–49   García Becerra O (2016) Do ﬁrst impressions matter? The effect of ﬁrst impressions
+Certiﬁcation Commission for Healthcare Interpreters (2012) Technical report on                  on the assessment of the quality of simultaneous interpreting. Across Lang
+      the development and pilot testing of the Certiﬁed Healthcare Interpreter™                 Cult 17(1):77–98. https://doi.org/10.1556/084.2016.17.1.4
+      (CHI™) examination for Arabic and Mandarin. https://cchicertiﬁcation.org/           Garson GD (2016) Partial least squares: regression and structural equation models.
+      uploads/CCHI_Technical_Report-CHI-Arabic_Mandarin.pdf. Accessed 15                        Statistical Associates Publishers, Asheboro
+      Dec 2023                                                                            Garzone G (2003) Domain-speciﬁc English and language mediation in professional
+Cheung AK (2003) Does accent matter? The impact of accent in simultaneous                       and institutional settings. Arcipelago Edizioni, Milano
+      interpretation into Mandarin and Cantonese on perceived performance                 Gile D (1990) L’évaluation de la qualité de l’interprétation par les délégués: Une
+      quality and listener satisfaction level. In: Collados Aís A, Fernández Sánchez            étude de cas. Interpreters’ Newslett 3:66–71
+      M, Gile D (eds.). La evaluación de la calidad en interpretación: Investigación.     Gile D (1991) Methodological aspects of interpretation (and translation) research.
+      Editorial Comares, Granada, pp. 85–96                                                     Target-Neth 3(2):153–174. https://doi.org/10.1075/target.3.2.03gil
+Cheung AK (2013) Non-native accents and simultaneous interpreting quality                 Gile D (2003) Quality assessment in conference interpreting: Methodological
+      perceptions. Interpreting 15(1):25–47. https://doi.org/10.1075/intp.15.1.02che            issues. In: Collados Aís A, Fernández Sánchez MM, Gile D (eds.). La eva-
+Cheung AK (2014) The use of reported speech and the perceived neutrality of court               luación de la calidad en interpretación: Investigación. Interlingua, Colección,
+      interpreters. Interpreting 16(2):191–208. https://doi.org/10.1075/intp.16.2.03che         pp. 109–123
+Cheung AK (2015) Scapegoating the interpreter for listeners’ dissatisfaction with         Gonzalez C (2000) First impressions: the effect of physical attractiveness and
+      their level of understanding: an experimental study. Interpreting 17(1):46–63.            personality on relationships. http://clearinghouse.mwsc.edu/manuscripts/197.
+      https://doi.org/10.1075/intp.17.1.03che                                                   asp. Accessed 22 Nov 2023
+Cheung AK (2020) Interpreters’ perceived characteristics and perception of quality        Grbić N (2008) Constructing interpreting quality. Interpreting 10(2):232–257.
+      in interpreting. Interpreting 22(1):35–55. https://doi.org/10.1075/intp.00033.            https://doi.org/10.1075/intp.10.2.04grb
+      che                                                                                 Goulden NR (1992) Theory and vocabulary for communication assessments.
+Cheung AK (2022) Listeners’ perception of the quality of simultaneous interpreting              Commun Educ 41(3):258–269. https://doi.org/10.1080/03634529209378887
+      and perceived dependence on simultaneous interpreting. Interpreting                 Grischechko O (2013) Communicative effect achieved through speech acts of
+      24(1):38–58. https://doi.org/10.1075/intp.00070.che                                       manipulation. Int J Cogn Res 1(2):144–151
+Chiaro D (2002) Linguistic mediation on Italian television. When the interpreter is       Hair JF, Black B, Babin B et al. (2006) Multivariate data analysis. Pearson, London
+      not an interpreter: a case study. In: Garzone G, Viezzi M (eds.). Interpreting      Hair JF, Sarstedt M, Hopkins L et al. (2014) Partial least squares structural equation
+      in the 21st century: Challenges and opportunities. John Benjamins, Amster-                modeling (PLS-SEM): an emerging tool in business research. Eur Bus Rev
+      dam, pp. 215–225                                                                          26(2):106–121. https://doi.org/10.1108/EBR-10-2013-0128
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                                                    15
+ARTICLE                                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6
+
+
+Hair JF, Risher JJ, Sarstedt M et al. (2019) When to use and how to report the         Lenglet C, Michaux C (2020) The impact of simultaneous-interpreting prosody on
+     results of PLS-SEM. Eur Bus Rev 31(1):2–24. https://doi.org/10.1108/EBR-11-             comprehension: an experiment. Interpreting 22(1):1–34. https://doi.org/10.
+     2018-0203                                                                               1075/intp.00032.len
+Hale SB, Bond N, Sutton J (2011) Interpreting accent in the courtroom. Target-         Liu Y (2021) Exploring a corpus-based approach to assessing interpreting quality.
+     Neth 23(1):48–61. https://doi.org/10.1075/target.23.1.03hal                             In: Chen J, Han C (eds.). Testing and assessment of interpreting: recent
+Han C, Chen SJ, Fu RB et al. (2020) Modeling the relationship between utterance              developments in China. Springer, Singapore, pp. 159–178
+     ﬂuency and raters’ perceived ﬂuency of consecutive interpreting. Interpreting     Macías MP (2006) Probing quality criteria in simultaneous interpreting: the role of
+     22(2):211–237. https://doi.org/10.1075/intp.00040.han                                   silent pauses in ﬂuency. Interpreting 8(1):25–43. https://doi.org/10.1075/intp.
+Han C (2015) Investigating rater severity/leniency in interpreter performance                8.1.03pra
+     testing: A multi-faceted Rasch measurement approach. Interpreting                 Mesa AM (2000) The cultural interpreter: An appreciated professional. Results of a
+     17(2):255–283. https://doi.org/10.1075/intp.17.2.05han                                  study on interpreting services: Client, health care worker and interpreter
+Han C (2018) Using rating scales to assess interpretation: practices, problems and           points of view. In: Roberts RP, Carr SE, D. Abraham D, Dufour A (eds.). The
+     prospects. Interpreting 20(2):59–95. https://doi.org/10.1075/intp.00003.han             critical link 2: Interpreters in the community. John Benjamins, Amsterdam,
+Han C (2021) Analytic rubric scoring versus comparative judgment: a comparison               pp. 67–79
+     of two approaches to assessing spoken-language interpreting. Meta                 Monchaux S, Amadieu F, Chevalier A et al. (2015) Query strategies during
+     66(2):337–361. https://doi.org/10.7202/1083182ar                                        information searching: Effects of prior domain knowledge and complexity of
+Han C (2022a) Interpreting testing and assessment: a state-of-the-art review. Lang           the information problems to be solved. Inf Process Manag 51(5):557–569.
+     Test 39(1):30–55. https://doi.org/10.1177/02655322211036100                             https://doi.org/10.1016/j.ipm.2015.05.004
+Han C (2022b) Assessing spoken-language interpreting: the method of comparative        Moser P (1995) Survey: expectations of users of conference interpretation. http://
+     judgement. Interpreting 24(1):59–83. https://doi.org/10.1075/intp.00068.han             www.aiic.net. Accessed 14 Dec 2023
+Han C, Riazi M (2018) The accuracy of student self-assessments of English-             Moser P (1996) Expectations of users of conference interpretation. Interpreting
+     Chinese bidirectional interpretation: a longitudinal quantitative study. Assess         1(2):145–178. https://doi.org/10.1075/intp.1.2.01mos
+     Eval High Educ 43:386–398. https://doi.org/10.1080/02602938.2017.1353062          Ng BC (1992) End users’ subjective reaction to the performance of student
+Han C, Slatyer H (2016) Test validation in interpreter certiﬁcation performance              interpreters. Interpreters’ Newslett 1:35–41
+     testing: an argument-based approach. Interpreting 18(2):231–258. https://doi.     Onyshchak H, Liutko N, Yarova A et al. (2023) Pragmatic competence in political
+     org/10.1075/intp.18.2.04han                                                             discourse interpreting. Rev Romaneasca Pentru 15(3):376–399. https://doi.
+Hartley A, Mason I, Peng G, Perez I (2003) Peer- and self-assessment in conference           org/10.18662/rrem/15.3/772
+     interpreter centre for languages. Linguistics and Area Studies, Heriot Watt       Ouyang LW, Lv QX, Liang JY (2021) Coh-Metrix model-based automatic assess-
+     University                                                                              ment of interpreting quality. In: Chen J, Han C (eds.). Testing and assessment
+Hearn J (1981) The unrecognized professionals. Melbourne, Education Research                 of interpreting: Recent developments in China. Springer, Singapore, pp.
+     and Development Committee                                                               179–200
+Henseler J, Sarstedt M (2013) Goodness-of-ﬁt indices for partial least squares path    Park K (2014) The inﬂuence of hesitation and self-correction on the user’s per-
+     modeling. Comput Stat 28:565–580. https://doi.org/10.1007/s00180-012-                   ception of the interpreter and of the quality of interpretation. Leb Spranchen
+     0317-1                                                                                  59(2):276–330. https://doi.org/10.1515/les-2014-0010
+Henseler J, Ringle CM, Sarstedt M (2015) A new criterion for assessing dis-            Pöchhacker F (1994) Simultaneous interpretation: cultural transfer or voice-over
+     criminant validity in variance-based structural equation modeling. J Acad               text. In: Pöchhacker F, Kaindl K, Snell-Hornby M (eds.). Translation studies.
+     Mark Sci 43:115–135. https://doi.org/10.1007/s11747-014-0403-8                          An interdiscipline. John Benjamins, Amsterdam/Philadelphia, pp. 169–178
+Holub E (2010) Does intonation matter? The impact of monotony on listener              Pöchhacker F (2001) Quality assessment in conference and community inter-
+     comprehension. Interpreters’ Newslett 15:117–126                                        preting. Meta 46(2):410–425. https://doi.org/10.7202/003847ar
+Kadlubek M, Grabara J (2015) Customers’ expectations and experiences within            Pöchhacker F (2004) Introducing interpreting studies. Routledge, London and New
+     chosen aspects of logistic customer service quality. Int J Qual Res                     York
+     9(2):265–278                                                                      Pöchhacker F (2007) Coping with culture in media interpreting. Perspect Stud
+Kadric M (2000) Dolmetschen bei Gericht. Eine interdisziplinäre Untersuchung                 Transl 15(2):123–142. https://doi.org/10.1080/13670050802153798
+     unter besonderer Berücksichtigung der Lage in Österreic. Dissertation, Uni-       Postigo Pinazo E (2008) Self-assessment in teaching interpreting. TTR
+     versität Wien                                                                           21(1):173–209. https://doi.org/10.7202/029690ar
+Kalina S (2005) Quality assurance for interpreting processes. Meta 50(2):768–784.      Pradas Macías M (2006) Probing quality criteria in simultaneous interpreting.
+     https://doi.org/10.7202/011017ar                                                        Interpreting 8(1):25–43. https://doi.org/10.1075/intp.8.1.03pra
+Kline RB (2005) Principles and practice of structural equation modeling. The           Parasuraman AB, Zeithaml VA, Berry L (1988) SERVQUAL: a multiple-item scale
+     Guilford Press, New York                                                                for measuring consumer perceptions of service quality. J Retail 64:12–40
+Kopczyński A (1994) Quality in conference interpreting: Some pragmatic pro-            Raﬁee M, Abbasian-Naghneh S (2021) E-learning: development of a model to
+     blems. In: Snell-Hornby M, Pöchhacker F, Kaindl K (eds.). Translation stu-              assess the acceptance and readiness of technology among language learners.
+     dies. An interdiscipline. John Benjamins, Philadelphia, pp. 189–198                     Comput Assist Lang L 34(5-6):730–750. https://doi.org/10.1080/09588221.
+Kotler P, Armstrong G (1994) Principles of marketing. Prentice-Hall, Englewood               2019.1640255
+     Cliffs (NJ)                                                                       Rennert S (2010) The impact of ﬂuency on the subjective assessment of inter-
+Kurz I (1989) Conference interpreting: User expectations. In: Hammond DL                     preting quality. Interpreters’ Newslett 15:101–115
+     (ed.). Coming of age: Proceedings of the 30th annual conference of the            Riccardi A (1998) Evaluation in interpretation: Macrocriteria and microcriteria. In:
+     American Translators Association. Learned Information, Medford, pp.                     Huang E (ed) Teaching translation and interpreting: building bridges. John
+     143–148                                                                                 Benjamins, Amsterdam, pp. 115–127
+Kurz I (1993) Conference interpretation: Expectations of different user groups. The    Russo M (1995) Self-evaluation: The awareness of one’s own difﬁculties as a
+     Interpreters’ Newsletter 5:13–21. https://www.openstarts.units.it/server/api/           training tool for simultaneous interpretation. Interpreters’ Newslett 6:75–85
+     core/bitstreams/58a084cf-7860-4089-a51d-5c5ba1ad5a7b/content. Accessed            Schjoldager A (1996) Assessment of Simultaneous Interpreting. In: Dollerup C,
+     09 Nov 2023                                                                             Appel V (eds.). Teaching translation and interpreting: new horizons. John
+Kurz I (1998) Dolmetschleistungen. In: Snell-Hornby M, Hönig HG, Kussmaul P,                 Benjamins, Amsterdam/Philadelphia, pp. 187–195
+     Schmitt PA (eds.). Handbuch translation. Stauffenburg, Tübingen, pp.              Shanka T, Taylor R (2005) Assessment of university campus café service: the
+     391–393                                                                                 students’ perceptions. Asia Pac J Tour Res 10(3):329–340. https://doi.org/10.
+Kurz I (2001) Conference interpreting: quality in the ears of the user. Meta                 1080/10941660500309754
+     46(2):394–409. https://doi.org/10.7202/003364ar                                   Shlesinger M (1997) Quality in simultaneous interpreting. In: Gambier Y, Gile D,
+Kurz I (2003) Quality from the user perspective. In: ColladosAís A, Fernández                Taylor C (eds.). Conference interpreting: current trends in research. John
+     Sánchez M, Gile D (eds.). La evaluación de la calidad en interpretación.                Benjamins, Amsterdam/Philadelphia, pp. 123–131
+     Editorial Comares, Granada, pp. 3–22                                              Setton R, Dawrant A (2016) Conference interpreting: a trainer’s guide. John
+Lee J (2008) Rating scales for interpreting performance assessment. Interpret                Benjamins, Amsterdam/Philadelphia
+     Transl Train 2:165–184. https://doi.org/10.1080/1750399X.2008.10798772            Setton R, Motta M (2007) Syntacrobatics: quality and reformulation in
+Lee SB (2015) Developing an analytic scale for assessing undergraduate students’             simultaneous-with-text. Interpreting 9(2):199–230. https://doi.org/10.1075/
+     consecutive interpreting performances. Interpreting 17(2):226–254. https://             intp.9.2.04set
+     doi.org/10.1075/intp.17.2.04lee                                                   Stévaux E (2007) La incidencia del parámetro acento. In: Collados Aís A, Pradas
+Lee SB (2017) University students’ experience of scale-referenced peer assessment            Macías M, Stévaux E, García Becerra O (eds.). La evaluación de la calidad en
+     for a consecutive interpreting examination. Assess Eval High Educ                       interpretación simultánea: parámetros de incidencia. Editorial Comares,
+     42(7):1015–1029. https://doi.org/10.1080/02602938.2016.1223269                          Granada, pp. 17–35
+
+
+16                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03511-6                                                                  ARTICLE
+
+Su W (2019) Exploring native English teachers’ and native Chinese teachers’           Competing interests
+     assessment of interpreting. Lang Educ UK 33(6):577–594. https://doi.org/10.      The authors declare no competing interests.
+     1080/09500782.2019.1596121
+Tseng ML (2011) Using hybrid MCDM to evaluate the service quality expectation
+     in linguistic preference. Appl Soft Comput 11(8):4551–4562. https://doi.org/
+                                                                                      Ethical approval
+                                                                                      The studies involving human participants were reviewed and approved by the Ethics
+     10.1016/j.asoc.2011.08.011
+                                                                                      Committee of the School of Foreign Languages at Central South University (Ethics
+Vuorikoski AR (1995) Simultaneous interpretation as experienced by the audience.
+                                                                                      approval number: CSU-SFL-EC-2023-006). Ethical approval was requested by the cor-
+     In: Peter W (ed.). Proceedings of the 36th annual conference of the American
+                                                                                      responding author and the ﬁrst author in July 2023 and granted by the committee in
+     Translators Association, Medford, 1995
+                                                                                      August 2023. All procedures performed in this study were in accordance with the ethical
+Vuorikoski A (1998) User responses to simultaneous interpreting. In: Bowker L,
+                                                                                      standards of the university.
+     Cronin M, Kenny D, Pearson J (eds.). Unity in diversity? Current trends in
+     translation studies. Jerome Publishing, Manchester, St. pp. 184–197
+Wadensjö C, Skaaden H (2014) Some Considerations on the testing of interpreting       Informed consent
+     skills. In: Miguélez CGD (ed.). Assessing legal interpreter quality through      Verbal and signed consent to participate was sought from the participants. In November
+     testing and certiﬁcation: The qualitas project. Alicante, Universidad de Ali-    2023, participants were recruited through a campus-wide initiative at Central South
+     cante, pp. 17–26                                                                 University offering credits for research participation. Verbal consent was requested
+Wang JH, Napier J, Goswell D et al. (2015) The design and application of rubrics to   during recruitment. Written consent was obtained from all participants within one week
+     assess signed language interpreting performance. Interpret Transl Train          before the experiment began.
+     9(1):83–103. https://doi.org/10.1080/1750399X.2015.1009261
+Wang WW, Mu L (2013) Expected product: a model in interpreting product
+     studies. Foreign Lang Their Teach 5:73–77                                        Additional information
+Wang X, Yuan L (2023) Machine-learning based automatic assessment of com-             Correspondence and requests for materials should be addressed to Sha Tian.
+     munication in interpreting. Front Commun 8:1047753. https://doi.org/10.
+     3389/fcomm.2023.1047753                                                          Reprints and permission information is available at http://www.nature.com/reprints
+Wetzels M, Odekerken-Schröder G, Van Oppen C (2009) Using PLS path mod-
+     eling for assessing hierarchical construct models: guidelines and empirical      Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+     illustration. Mis Quart 177–195. https://doi.org/10.2307/20650284                published maps and institutional afﬁliations.
+Wu SC (2010) Assessing simultaneous interpreting: a study on test reliability and
+     examiners’ assessment behavior. https://theses.ncl.ac.uk/jspui/bitstream/
+     10443/1122/1/Wu%2011.pdf. Accessed 20 Dec 2023
+Zauberga I (2001) Variables in quality assessment in interpreting. In: Kelletat AF                      Open Access This article is licensed under a Creative Commons
+     (ed.). Dolmetschen: Beiträge aus Forschung, Lehre und Praxis. Frankfurt am                         Attribution-NonCommercial-NoDerivatives 4.0 International License,
+     Main, Peter Lang, pp. 279–28                                                     which permits any non-commercial use, sharing, distribution and reproduction in any
+Zillmann D, Brosius HB (2012) Exempliﬁcation in communication: the inﬂuence           medium or format, as long as you give appropriate credit to the original author(s) and
+     of case reports on the perception of issues. Routledge, London                   the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+Zeithaml VA, Parasuraman A, Berry LL (1990) Delivering quality service: Balan-        the licensed material. You do not have permission under this licence to share adapted
+     cing customer perceptions and expectations. Simon and Schuster, New York         material derived from this article or parts of it. The images or other third party material
+Zwischenberger C, Pöchhacker F (2010) Survey on quality and role: Conference          in this article are included in the article’s Creative Commons licence, unless indicated
+     interpreters’ expectations and self-perceptions. http://www.aiic.net/ViewPage.   otherwise in a credit line to the material. If material is not included in the article’s
+     cfm/article2510.htm. Accessed 12 Nov 2023                                        Creative Commons licence and your intended use is not permitted by statutory
+                                                                                      regulation or exceeds the permitted use, you will need to obtain permission directly from
+                                                                                      the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+Author contributions                                                                  licenses/by-nc-nd/4.0/.
+Sha Tian and Wei Guo contributed to the study’s conception and design. Material
+preparation, data collection, and analysis were performed by Xun Guo and Junkang
+Huang. The ﬁrst draft of the manuscript was written by Sha Tian and Wei Guo. All      © The Author(s) 2024
+authors read and approved the ﬁnal manuscript.
+
+
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:985 | https://doi.org/10.1057/s41599-024-03511-6                                                                    17
+

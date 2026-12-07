@@ -1,0 +1,825 @@
+                                                                                                                       TYPE Original Research
+                                                                                                                       PUBLISHED 23 May 2025
+                                                                                                                       DOI 10.3389/fpsyg.2025.1568341
+
+
+
+
+                                                    The impact of interpreting
+OPEN ACCESS                                         students’ gestures and speech
+                                                    content on speech fluency of
+EDITED BY
+Renia Lopez-Ozieblo,
+Hong Kong Polytechnic University,
+Hong Kong SAR, China
+
+REVIEWED BY
+                                                    consecutive interpreting
+Alan Cienki,
+VU Amsterdam, Netherlands
+Elena Zagar Galvão,
+                                                    Qiuya Zhang and Youping Jing *
+University of Porto, Portugal                       College of Foreign Languages and Cultures, Xiamen University, Xiamen, Fujian, China
+*CORRESPONDENCE
+Youping Jing
+  frieda644953533@163.com                           Gestures, as non-verbal cues, are found to overcome lexical limitations, address
+RECEIVED 29 January 2025                            grammatical challenges, and improve speech by helping maintain spatial imagery
+ACCEPTED 05 May 2025                                during the lexical search process. Speech content involving spatial imagery tends to
+PUBLISHED 23 May 2025
+                                                    elicit greater reliance on gestures. However, little attention was given to exploring the
+CITATION                                            role of interpreting students’ gestures in speech performance, particularly in terms
+Zhang Q and Jing Y (2025) The impact of
+interpreting students’ gestures and speech
+                                                    of fluency. This study examined the fluency performance of 17 interpreting students,
+content on speech fluency of consecutive            focusing on their speech rate, average pause length, disfluency rate, and disfluency
+interpreting.                                       duration. The interpreting students were asked to complete four consecutive interpreting
+Front. Psychol. 16:1568341.
+doi: 10.3389/fpsyg.2025.1568341
+                                                    tasks under two conditions: Free Gesture (F) and Restricted Gesture (R). This study
+                                                    employed an experimental design and conducted post - task interviews to investigate
+COPYRIGHT
+© 2025 Zhang and Jing. This is an                   the impact of gestures on the speech fluency performance of interpreting students.
+open-access article distributed under the           The findings indicated that restricting gestures leads to a significant increase in both
+terms of the Creative Commons Attribution           disfluency duration and disfluency rate among interpreting students. In contrast, there
+License (CC BY). The use, distribution or
+reproduction in other forums is permitted,          were no statistically significant differences in speech rate or average pause length
+provided the original author(s) and the             between conditions. Moreover, when interpreting spatial content, the absence of
+copyright owner(s) are credited and that the        gestures was associated with further significant increases in disfluency duration and
+original publication in this journal is cited, in
+accordance with accepted academic                   disfluency rate. This indicated that gestures partially facilitate speech fluency, particularly
+practice. No use, distribution or reproduction      when processing complex spatial information. Additionally, the overall fluency of
+is permitted which does not comply with             interpreting students appears to be closely linked to their proficiency in switching
+these terms.
+                                                    languages. These findings highlight the significant role of gestures in enhancing
+                                                    interpreting students’ performance and suggest avenues for further exploration of
+                                                    gestures’ impact on various aspects of interpreting.
+
+                                                    KEYWORDS
+
+                                                    interpreter, speech content, speech fluency, free gesture, restricted gesture
+
+
+
+                                                    1 Introduction
+                                                        Interpreters’ gestures are often regarded as auxiliary rather than primary communication
+                                                    tools. Their role as an essential component of the interpreter’s internal communication is often
+                                                    overlooked (Viaggio, 1997). For speakers, co-speech gestures serve not only as vehicles for
+                                                    communication but also embody a cognitive presence (McNeill, 2000). Co-speech gestures
+                                                    offer insight into the speaker’s mental representations and processes (Goldin-Meadow et al.,
+                                                    1993; Kendon, 2009; McNeill, 1992). Gesture studies identified the supportive role of gestures
+                                                    in speech production, which, according to Levelt (1999), involves three key stages:
+                                                    conceptualization, formulation, and articulation. Empirical evidence showed that gestures
+                                                    positively impacted speech articulation, enhancing content, fluency, length, and prosody (e.g.,
+                                                    Cravotta et al., 2019; Finlayson et al., 2003; Jenkins et al., 2017; Kirk and Lewis, 2016; Mol and
+                                                    Kita, 2012; Morsella and Krauss, 2004; Rauscher et al., 1996). Furthermore, gestures
+                                                    contributed to an increased speech rate, reduced disfluency rate, and shorter pauses among
+
+
+Frontiers in Psychology                                                   01                                                              frontiersin.org
+Zhang and Jing                                                                                                                10.3389/fpsyg.2025.1568341
+
+
+
+
+speakers, thereby enhancing speech fluency (Finlayson et al., 2003; Ma          Theoretically, this work provides a fresh perspective on the interplay
+et al., 2021; Rauscher et al., 1996; Satō, 2020). Research also showed          between gestures and interpreting fluency, further extending the IPH
+that gestures facilitated the breakdown of complex spatial concepts             to the context of consecutive interpreting, demonstrating that gestures
+into simpler, expressible components, enhancing overall speech                  not only facilitate spontaneous speech production but also play a
+performance (Finlayson et al., 2003; Rauscher et al., 1996). They were          crucial role in structuring and delivering information in high-
+particularly effective in communicating spatial information as they             cognitive-load bilingual tasks.
+supported the activation and retention of visuospatial images in
+working memory, reducing the cognitive burden during narrative
+tasks (Eielts et al., 2018; Kita, 2000; Kita et al., 2017; Morsella and         2 Literature review
+Krauss, 2004). These effects related to tasks also extended to bilingual
+individuals (Aziz and Nicoladis, 2018; Stam, 2016). The interplay               2.1 Gestures and speech fluency
+among gestures, spatial content, and speech performance was                     performance
+highlighted by the Information Packaging Hypothesis (IPH), which
+suggests that gestures help organize complex information like spatial                Numerous researchers have explored the relationship between
+content into manageable verbal units in speech production (Alibali              gestures and language-specific speech performance, considering the
+et al., 2000).                                                                  supportive role of gestures in speech production. These studies have
+     Interpreting studies have delved into the importance of                    investigated how variations in gesturing conditions affect speech
+interpreters’ speech production with gestures (De León and Santana,             measures like fluency (Cravotta et al., 2019; Finlayson et al., 2003;
+2021; Galvão, 2009, 2013, 2020; Stachowiak-Szymczak, 2019; Vranjes              Jenkins et al., 2017; Kirk and Lewis, 2016; Mol and Kita, 2012;
+and Brône, 2021). The gesturing process reflects not only individual            Morsella and Krauss, 2004; Rauscher et al., 1996). The results have
+style and inclination but also cognitive load in speech production (De          been inconsistent across studies. Finlayson et al. (2003) manipulated
+León and Santana, 2021; Stachowiak-Szymczak, 2019; Vranjes and                  various gesture conditions—both-hand gestures, single-hand gestures,
+Brône, 2021). Existing research concludes that interpreters’ gestures           and free gestures—to assess their impact on fluency. They found that
+serve two functions: promoting discussion in triad communication                speakers prohibited from gesturing with one or both hands
+(Vranjes and Brône, 2021), and facilitating interpreting speech                 experienced a significant increase in disfluency, including filled and
+production (De León and Santana, 2021; Galvão, 2013; Stachowiak-                silent pauses, repetitions, and reformulations. This highlighted the
+Szymczak, 2019). Interpreters’ gestures (e.g., pragmatic gestures) have         critical role of gestures in alleviating cognitive load, as reflected in the
+been found to support their lexical retrieval and reduce cognitive load,        higher word count observed when speakers were permitted to gesture
+thereby facilitating fluent speech production (Galvão, 2013;                    compared to situations in which gestures were restricted during
+Stachowiak-Szymczak, 2019). Gestures produced during simultaneous               narrative production. In contrast, Cravotta et al. (2019) found that
+interpreting also serve pragmatic functions or act as self-adaptors to          neither not encouraging nor encouraging gestures affected speech
+maintain self-focus (Cienki, 2024).                                             disfluency, including filled pauses, self-corrections, repetitions,
+     Unlike simultaneous interpreting—where interpreters work in                insertions, interruptions, or speech rate changes. These findings may
+booths and remain unseen—consecutive interpreting occurs after the              be attributed to the study’s design, which compared “not encouraging”
+source-language speech and relies heavily on visible gestural                   versus “encouraging gestures” rather than contrasting naturally
+communication (Pöchhacker, 2016). In practice, interpreters often               occurring gestures with restricted ones. In the “not encouraging
+contend with different types of operational constraints (e.g., managing         gestures” condition, participants could still use gestures naturally.
+a microphone or a microphone and laptop), which can restrict their              However, when gestures were restricted, participants often felt
+ability to gesture freely and, in turn, impair speech fluency.                  uncomfortable or struggled to articulate complex concepts, resulting
+Consequently, limited gesture use may undermine overall                         in increased speech disfluency.
+performance across various speech tasks.                                             Previous research has established a connection between gestures
+     Existing research has demonstrated that interpreters’ gestures play        and speech proficiency in the realm of second language acquisition
+multifaceted roles in reducing cognitive load and enhancing audience            (SLA). Bilingual individuals, when naturally using gestures, exhibited
+comprehension. However, relatively little attention has been devoted            a greater use of word tokens, word types, and scene descriptions in
+to investigating how gestures specifically affect interpreters’ speech          communication compared to situations in which their gesture use was
+fluency during consecutive interpreting—particularly in situations              restricted (Laurent and Nicoladis, 2014). Satō (2020) evaluated fluency
+where interpreters are unable to effectively employ gestures. Moreover,         in terms of speed through the analysis of the average number of
+the underlying mechanisms by which gestures influence speech                    syllables per utterance. The results indicated that L2 utterances
+fluency in interpreting remain largely unexplored. This study adopts            increased in complexity and fluency when accompanied by gestures.
+the IPH in explanation, which aims to explore the influence of                  Additionally, Ma et al. (2021) identified a positive correlation between
+interpreting students’ gestures on consecutive interpreting fluency             the rate of representational gestures and the number of word types and
+performance in relation to speech content with important practical              the speech rate of low and medium proficiency L2 speakers, while also
+and theoretical implications. Practically, it raises crucial awareness          highlighting a negative association with the mean length of pauses.
+among interpreting professionals about the challenges posed by                  This research explored the connection between gesture usage and L2
+limited gestural expression in their work environments. Current                 speech performance, with a specific emphasis on fluency, suggesting
+interpreting conditions often fail to prioritize creating spaces where          the crucial role of gestures in supporting L2 expression.
+interpreters can use gestures freely and emphasize the importance of                 Gestures can assist in overcoming fluency challenges during
+interpreters’ gesture usage on certain occasions with specific content.         speech production (Kirk and Lewis, 2016; Satō, 2020), highlighting
+
+
+Frontiers in Psychology                                                    02                                                                frontiersin.org
+Zhang and Jing                                                                                                                     10.3389/fpsyg.2025.1568341
+
+
+
+
+the significant link between speech production and gestures in                            Fluency has also considered significant for assessing interpreting
+bilingual contexts. Given that interpreters are unique bilingual                      quality by professional interpreters (Kurz, 2002; Pöchhacker and
+professionals who operate under high cognitive demands (Dong,                         Zwischenberger, 2010; Zwischenberger, 2010) and listeners (Amini
+2023), this correlation may extend to the interpreting context,                       et al., 2013; Rennert, 2010; Yu and Van Heuven, 2017). Moreover,
+specifically to the connection between an interpreter’s gestures and                  speech fluency serves as a more immediate indicator of changes in
+interpreting fluency, emphasizing the crucial role of gestures in                     interpreters’ cognitive load compared to other factors, enabling
+language production. Emerging research on non-verbal behaviors in                     interpreters to adjust their cognitive efforts to mitigate major errors
+interpreting (Nicodemus and Emmorey, 2013) further suggested that                     and omissions (Gieshoff, 2021).
+gestures play a crucial role in managing language production                              Mead’s (2005) influential work is one of the few studies that
+challenges during real-time tasks.                                                    have examined the temporal parameters affecting interpreting
+     General bilinguals have varying levels of proficiency in a second                fluency. His examination of five temporal parameters indicated
+language (L2) but lack extensive experience in translation or                         that speech rate, pause duration, and length of fluent sequences
+interpreting tasks (Dong, 2023). Despite the significance of gesture                  are essential elements in evaluating fluency. Lin et al. (2018), Yang
+usage, there is a dearth of pertinent research in the field of interpreting.          (2018), and Yu and Van Heuven (2017) have identified valid and
+Previous research has explored how speakers’ styles influence the                     reliable measures for interpreting fluency, including speech rate,
+gesture behavior of simultaneous interpreters (Galvão, 2020) and the                  pauses, repetitions, restarts, false starts, corrections, mean length
+relationship between interpreters’ gesture frequency and cognitive                    of run (MLR), speech time, and phonation time ratio. Our study
+stress (Stachowiak-Szymczak, 2019). These studies have elucidated key                 examines the impact of gestures on interpreters’ speech fluency by
+factors such as the speaking style of presenters and the cognitive load               comparing conditions in which gesturing is restricted—
+linked to interpreters’ gestures, quantified by gesture frequency and                 specifically when interpreters must hold a notebook—with
+type. Existing research has not yet examined the impact on                            conditions where gesturing remains unrestricted. Building on
+interpreters’ speech production when they are unable to employ                        previous findings that highlight the positive effects of gesturing
+gestures effectively. This issue warrants investigation, as interpreters              on speech production, particularly fluency (Alibali et al., 2000;
+frequently encounter restrictions on gestural expression in various                   Rauscher et al., 1996), we analyze fluency using multiple measures.
+settings. For example, they may be constrained by using handheld                      These include speech rate (the rate of fluent speech), mean pause
+microphones or by the simultaneous management of both                                 length (an indicator of fluency breakdown), disfluency rate and
+microphones and notebooks. Understanding the implications of these                    disfluency duration (encompassing self-corrections, repetitions,
+gestural restrictions could be crucial for enhancing the quality and                  and lengthening).
+efficiency of interpreting services.
+
+                                                                                      2.3 Gestures, interpreting fluency, and the
+2.2 Speech fluency in interpreting                                                    information packaging hypothesis
+
+     Fluency, as discussed by Lennon (1990), has both broad and                            The IPH, originally proposed by Kita (2000), suggests that gestures
+narrow definitions. In a broad context, it is often synonymous with                   are not just add-ons to speech in facilitating comprehension but
+“overall language proficiency” (Chambers, 1997; Lennon, 1990). In its                 deeply involved in the conceptual planning process that can benefit
+narrow scope, fluency specifically addresses the capacity of L2 learners              the speaker more directly. This hypothesis suggests that gestures aid
+to articulate their thoughts without unnecessary pauses or hesitations                speakers in structuring information into verbal units. They help
+(Skehan, 2009; Tavakoli and Skehan, 2005). This more specific                         speakers break down complex content into smaller, easier-to-express
+interpretation of fluency, centers on the smooth flow of speech                       parts (Alibali et al., 2000). This packaging procedure is especially
+production. Fluency can be assessed in various ways, e.g., in terms of                important when the information to be expressed is difficult
+the rate of speaking or the number of breakdowns or repairs                           to conceptualize.
+(Skehan, 2009).                                                                            In consecutive interpreting, the cognitive load is rather high
+     Speech fluency is crucial for the quality of interpreting. Although              (Stachowiak-Szymczak, 2019). Interpreters need to quickly and
+it is frequently overlooked in interpreter education and training                     accurately interpret the source language into the target counterpart.
+programs, many scholars have referenced concepts similar to speech                    Hence, in this procedure, gestures can serve as a useful cognitive tool
+fluency in the context of evaluating interpretation quality. For                      to reduce cognitive load (Galvão, 2013; Stachowiak-Szymczak, 2019).
+instance, Lee (2008) argued that the quality of interpreting should                   For instance, gestures can help to break down and structure complex
+be assessed based on three dimensions: accuracy and target language                   information like spatial details in the source language (Hostetter et al.,
+quality, and speech delivery. Speech delivery should consider whether                 2007) for verbal production in target language. Additionally, while
+interpreters exhibit excellent performance with few deviations, such                  some theories (e.g., Lexical Access Hypothesis) argue that gestures
+as inarticulate speech, pauses, hesitation, false starts, fillers, distracting        directly assist in word-finding (Chawla and Krauss, 1994; Krauss et al.,
+noises, repetition, excessive repairs or self-corrections, unconvincing               2001), the IPH extends their ideas and suggests that gestures also
+voice quality, monotonous intonation, and an irritatingly slow speech                 facilitate the retrieval of complicated information while assisting in
+rate. Han (2015) posited that the standards for evaluating interpreting               conceptualization (Baddeley, 1986) in target language before words
+quality should focus on three dimensions: information completeness                    are chosen in interpreting. This procedure can be beneficial for
+(InfoCom), fluency of delivery (FluDel), and target language quality                  interpreters who need to manage and recall large amounts of
+(TLQual).                                                                             information in real time. Thus, by offloading some of the conceptual
+
+
+Frontiers in Psychology                                                          03                                                              frontiersin.org
+Zhang and Jing                                                                                                                 10.3389/fpsyg.2025.1568341
+
+
+
+
+processing to gestures, interpreting with gestures helps lighten the               outsmart a roadrunner in animated narratives), speakers permitted to
+cognitive load.                                                                    gesture exhibit faster speech rates and fewer intra-clausal filled pauses
+     When interpreters are required to restrict their natural gestures—            compared to those under gesture restriction (Rauscher et al., 1996).
+for instance, by holding a notebook during interpretation—their                    Crucially, this advantage disappears in non-spatial discourse,
+ability to execute complete gesture units (including preparation,                  suggesting gesture’s specialized role in spatial conceptualization.
+stroke, and retraction as described by Kendon, 1980) is compromised.                    Notably, these effects extend to bilingual populations. Second
+Although some minimal hand movement may occur, this restriction                    language (L2) learners produce significantly more iconic gestures
+limits the production of complete gestures, especially representational,           during cognitively demanding tasks like cartoon retelling than in
+and iconic gestures, which have been shown to play a critical role in              structured interviews (Aziz and Nicoladis, 2018; Stam, 2016). For
+conceptualization from the perspective of the IPH (Hostetter and                   professional interpreters—a unique bilingual cohort requiring
+Alibali, 2004; Hostetter et al., 2007). Consequently, such gesture-                intensive linguistic and cultural mediation—the absence of gestural
+restricted conditions may adversely affect both speech production and              scaffolding may impose heightened cognitive strain. Unlike general
+overall interpreting quality—especially the interpreter’s ability to               bilinguals, interpreters must manage precise lexical retrieval,
+produce smooth and coherent speech. Few studies have specifically                  pragmatic adaptation, and rapid language switching under time
+examined the impact of restricting natural gesture use on interpreting             constraints, factors known to amplify processing demands and
+fluency, nor have they adequately addressed the underlying                         psychological stress (Ferreira and Schwieter, 2023). Despite gesture’s
+mechanisms. This gap emphasizes the need for further research to                   established role in mitigating cognitive load, critical gaps persist
+elucidate the cognitive and linguistic processes through which full-               regarding how gesture restriction differentially impacts interpreting
+range, natural gestures facilitate speech fluency in interpreting, as well         fluency across spatial versus non-spatial content, and whether
+as to develop strategies that counteract the adverse effects of restricted         interpreters’ specialized training enables compensatory strategies
+gestural expression.                                                               absent in typical L2 speakers. Resolving these questions holds
+     This study uses four fluency indicators from previous research                theoretical implications for the IPH in the underexplored field of
+(Alibali et al., 2000; Rauscher et al., 1996)—speech rate, mean pause              interpreting and practical significance for interpreter pedagogy.
+length, disfluency rate, and disfluency duration—to explore the role
+of gestures in speech production. These measures help capture
+different aspects of fluency in verbal communication (Segalowitz,                  3 Methodology
+2010). Research suggests that fluency indicators vary in how they
+relate to language proficiency. Speech rate and pause patterns tend to             3.1 Research questions
+have stronger links to language skills (Dörnyei and Kormos, 1998;
+Segalowitz, 2010), likely because more advanced speakers can control                    The research questions are: (1) When the interpreter students’
+speech rhythm more effectively using automatic language processes                  gestures are restricted, is their interpreting fluency—measured by
+(Dörnyei and Kormos, 1998). Bortfeld et al. (2001) found that                      speaking speed, average pause length, and the rate and duration of
+disfluency rates rise significantly when speakers describe abstract                disfluencies—affected compared with the situation when they can
+figures, and these disfluencies follow different timing patterns than              gesture naturally? (2) If yes, is the drop in fluency even greater when
+pauses. This suggests that disfluencies mainly reflect cognitive load              handling complex information (spatial details)? If no, why?.
+during speech planning, including real-time monitoring, word
+retrieval, and self-correction. Pauses, on the other hand, may act as
+planning buffers rather than direct signs of mental strain. From the               3.2 Participants
+perspective of the IPH, limiting gestures in interpreting may disrupt
+fluency in two ways. First, without gestures to support thought                         The study involved 17 postgraduate students who were enrolled
+organization, interpreters must rely more on verbal strategies to                  in the interpreting program at one of China’s First-Class Universities.
+restructure information, which increases cognitive strain. Second,                 These students had completed their first year of interpreting studies,
+while proficient second-language speakers can adjust speech rate and               which entailed nearly 9 months of intensive training. All participants
+pauses to maintain fluency (Dörnyei and Kormos, 1998), these                       had undergone 2 interpreting training courses during their
+strategies may not be enough to prevent disfluencies caused by                     undergraduate studies. They had acquired various interpreting skills,
+difficulties in conceptualization. This distinction highlights the                 such as retelling, note-taking, consecutive interpreting with note-
+different cognitive processes behind various fluency indicators.                   taking, and some had also received training in memorization and
+However, little research has explored how gesture restriction affects              consecutive interpreting without note-taking. They typically used
+these fluency measures and their relationships under high cognitive                notes for consecutive interpreting, translating moderate information
+load during interpreting.                                                          density speeches spoken at a normal pace, defined as a speaking rate
+     The IPH posits that multimodal communication—particularly the                 of 250–450 ms per syllable in Mandarin (Wu and Zhu, 2001), and
+coordination of speech and gestures—optimizes the transmission of                  shorter segments, especially in contexts like business negotiations and
+complex information, especially spatial content (Kita, 2000; Kita et al.,          training seminars. The sample size (N = 17) was constrained by
+2017). Empirical evidence demonstrates that gestures reduce cognitive              practical limitations in recruiting interpreting students. Seventeen
+load during narrative tasks by activating and sustaining visuospatial              participants randomly completed 4 interpreting tasks (2 with gestures,
+representations in working memory (Eielts et al., 2018; Morsella and               2 with restricted gestures). Consequently, the data quantity for both
+Krauss, 2004). This facilitative effect exhibits content-specific patterns:        the gesture and restricted-gesture conditions was 34 each (17
+When describing spatial scenarios (e.g., a coyote devising strategies to           participants × 2 tasks).
+
+
+Frontiers in Psychology                                                       04                                                             frontiersin.org
+Zhang and Jing                                                                                                                   10.3389/fpsyg.2025.1568341
+
+
+
+
+     The participants, all right-handed females, had an average age              standardization process aimed to enhance comparability among the
+of 23.18 years (Min = 22, Max = 29, SD = 1.63). Each student                     six texts and streamline subsequent analyses.
+designated Chinese as Language A and English as Language B                            Following selection, the six texts underwent evaluation using
+(namely, these students were asked to interpret Chinese into                     Chi-Editor to assess their lexical difficulty, text length and text difficulty,
+English). Before commencing the experiment, the participants                     grading, as outlined in Table 1. Chi-Editor is an online assessment tool
+underwent assessments to ensure uniformity in their interpreting                 created to evaluate Chinese reading texts and align them with the
+proficiency levels. Two interpreter trainers, each with at least                 proficiency levels specified in the International Curriculum for Chinese
+2 years of experience in interpreting and teaching, assessed the                 Language Education (Hanban, 2014). This evaluation process involves
+interpreting skills of the 17 participants. The assessment adhered               annotating texts based on various lexical and syntactic attributes,
+to the scoring standards and methodology of the China                            providing valuable insights to assess text complexity, and assisting in
+Accreditation Test for Translators and Interpreters (CATTI).                     lexical and syntactic annotation during text adaptation.
+CATTI, administered by the National Translation Test and                              Subsequently, the six texts underwent evaluation using CRIE 3.0
+Appraisal Center, is the sole language examination integrated into               (Chinese Readability Index Explorer), a tool developed by the
+China’s national vocational qualification system (CATTI Center,                  Readability Research Group (Fu-Yuan et al., 2018; Lin et al., 2019;
+2023). Each participant’s interpreting performance was                           Tseng et al., 2019). This step complemented the capabilities of
+independently evaluated by two assessors who were provided with                  Chi-Editor, as Chi-Editor does not analyze density of proposition
+a recording of identical content from a randomly selected                        words (see Table 1).
+participant. The final score for each participant was determined as                   Two experts were assigned the task of evaluating the difficulty of
+the average of the ratings given by the two assessors. The assessment            interpreting the six texts from various perspectives, aiming to select four
+utilized a five-point rating scale (1–5) with categories including               texts with similar difficulty levels. The experts assessed the interpreting
+Excellent, Good, Average, Pass, and Fail. The inter-rater agreement              challenges posed by the six texts to students who had completed their
+exhibited a high level of consistency, with a Cohen’s Kappa                      first year of postgraduate study with a nine-month interpreting course.
+coefficient of 0.81 and a p-value below 0.01. The results indicated              The evaluation process was based on nine criteria, including the
+that all 17 participants demonstrated proficiency in autonomously                following: (1) overall difficulty; (2) word difficulty; (3) syntactic
+engaging in moderately demanding interpreting tasks (M = 3.59,                   difficulty; (4) information density; (5) abstraction; (6) logic; (7) clarity;
+SD = 0.54).                                                                      (8) coherence; and (9) difficulty with knowledge (Liu and Chiu, 2009).
+                                                                                 Two experts independently evaluated six interpreting tasks,
+                                                                                 demonstrating strong inter-rater reliability with a Spearman’s rho
+3.3 Materials                                                                    coefficient of 0.65 (p < 0.01). Based on this consistent assessment, four
+                                                                                 texts of comparable difficulty were selected as experimental materials.
+     The study utilized four Chinese texts chosen through a rigorous                  Following the text selection process, a native Chinese speaker
+process to ensure diversity. Initially, six texts were sourced from the          recorded videos of the four experimental texts and two practice texts.
+internet, with three focusing on travel introductions and the                    The speaker delivered the content naturally at a moderate pace of
+remaining three on scientific experiments. Subsequently, a native                240–280 words per minute (Wu and Zhu, 2001), demonstrating standard
+Chinese researcher with expertise in linguistics was enlisted to edit the        pronunciation, accurate vocabulary, and natural intonation, with only
+texts, ensuring consistency in Chinese expression. To ensure                     occasional minor errors in tone or articulation. Gestures were allowed
+consistency in the use of Chinese, two independent researchers                   freely during recording without restrictions. To ensure consistency across
+followed these steps. First, specialized terms—technical, academic, or           conditions, a Kruskal–Wallis test—a non-parametric statistical analysis
+field-specific—were eliminated to maintain clarity. Second, the tone,            was conducted and revealed no significant differences in gesture
+voice, and language style were standardized to ensure uniform use of             frequency [entire gesture units were counted (Kendon, 1980)] among the
+formal and informal language as appropriate. Third, the materials                videos (p > 0.05), confirming uniformity in experimental settings and
+were reviewed for grammatical accuracy and adherence to standard                 reducing potential research bias.
+Chinese typographical conventions. Finally, the edited materials were                 Lastly, the recorded videos were imported into Audacity for post-
+refined to ensure they were error-free and easily comprehensible.                processing, including activities like noise reduction and video
+     Subsequently, two authors cross-reviewed each other’s work and              segmentation. The video has a total duration of 3 min, split into three
+engaged in discussions. If any conflicting opinions arose, an                    roughly equal segments of 1 min each. This arrangement enables
+interpreting expert was invited to review the material and join the              interpreters and interpreter trainees to establish the duration they can
+discussion until consensus was reached among all three parties. This             manage without note-taking (Stachowiak-Szymczak, 2019).
+
+
+TABLE 1 Text analysis results using Chi-Editor and CRIE 3.0.
+
+ Number of text           Lexical difficulty       Text length          Text difficulty               Grading                   Density of
+                                                                                                                                propositional words
+ Text 1                   0.26                     586                  2.93                          Medium level 4            0.77
+
+ Text 2                   0.28                     575                  2.91                          Medium level 4            0.79
+
+ Text 3                   0.28                     574                  2.95                          Medium level 4            0.77
+
+ Text 4                   0.27                     577                  2.99                          Medium level 4            0.79
+
+
+
+
+Frontiers in Psychology                                                     05                                                                  frontiersin.org
+Zhang and Jing                                                                                                                  10.3389/fpsyg.2025.1568341
+
+
+
+
+3.4 Procedure                                                                      audience seating was intentionally arranged to allow the interpreter to
+                                                                                   naturally see both the speaker and the experimenter, as restricted
+     All study participants had to complete an informed consent form               visibility could distort performance. To minimize artificial effects,
+before entering individual testing rooms in sequence. The                          interpreters were not told the experimenter would act as the audience,
+experimental protocol was clearly explained to each participant.                   avoiding potential bias from knowing their dual role. Using only one
+Participants were required to complete four consecutive interpreting               audience member maintained experimental consistency while reflecting
+tasks from language A (Chinese) to language B (English).                           common real-world scenarios where interpreters engage with
+     In professional interpreting environments, interpreters usually               unfamiliar listeners lacking shared background knowledge. After the
+receive conference materials from the organizer. To replicate this real-           experiment, we conducted a brief semi-structured interview with each
+world scenario, participants in the study were briefed on the text                 participant to gather additional qualitative insights. The interview
+topics and provided with a list of relevant vocabulary the day before              included two questions: (1) Does holding an object in your hand affect
+the experiment started.                                                            your interpreting performance? If so, what specific effects does it have
+     The tasks were arranged using a Latin square design, which created            on your performance? and (2) Which of the four translation pieces do
+an 4*4 Latin square matrix. This design ensures that each treatment                you find most challenging, or which ones do you find difficult, and what
+combination appears uniquely in every row and column, effectively                  are the specific challenges you encounter? After completing the
+eliminating confounding factors by pairing each treatment level equally            interview, each participant received a monetary compensation of 60
+with others. Before the task they completed two brief video trials to              RMB for their time and effort.
+become familiar with the experimental procedures.                                       Each sound segment was captured and recorded using a PHILIPS
+     Seventeen participants were randomly assigned to one of two                   Voice Tracer. To improve audio quality and minimize environmental
+conditions in experiments: Free Gesture (F) and Restricted Gesture (R).            interference, the Voice Tracer device was securely attached to the
+In the Restricted Gesture condition, participants were asked to hold a             participant’s collar, ensuring it stayed within the lips’ reception range.
+microphone in one hand and a notebook in the other. This setup ensured
+ecological validity by closely mirroring the constraints interpreters often
+face in professional settings. In the Free Gesture condition, participants’        3.5 Data collection and analysis
+natural gestural behavior was neither encouraged nor discouraged. Our
+observations through direct observation and video recordings indicated                  Following automated transcription of all 68 recordings (17
+that the majority of interpreters permitted to use gestures did utilize            participants * 4 texts) using PHILIPS Voice Tracer’s speech-to-text
+them. All participants were instructed to stand within a designated area,          software, the first author thoroughly checked each transcript against the
+ensuring their feet remained within a specified zone to stay within the            original audio to ensure accuracy. The second author reviewed and
+camera’s view. Participants were informed that any foot movement could             corrected any inaccuracies or omissions in the machine-generated text,
+compromise the quality of the recording, thereby ensuring that any                 ensuring that filled pauses and speech disfluencies were preserved
+observed disfluency was attributed to restricted gesturing rather than             for precision.
+limited motor movement.                                                                 Each of the 68 audio files was divided into two sections, creating two
+     To prevent fatigue, interpreters were provided with adequate rest             files per text for easier annotation. The files were organized into folders
+periods after each task. After completing all four interpreting tasks,             based on the experimental conditions: Free Gesture or Restricted Gesture.
+each participant would participate in a post-test interview to                     This organization facilitated more efficient annotation and data analysis.
+investigate their subjective perceptions of gestural communication.                     Tavakoli and Skehan (2005), assessed through speed rate (the rate
+Thematic analysis centered on participants’ perceptions of two critical            of fluent speech), the breakdown of fluent speech (mean length of
+factors influencing interpreting fluency: (1) the role of co-speech                pauses), and disfluency rate and duration. The chosen fluency metrics
+gestures and (2) the impact of source speech content.                              for this study included:
+     In the experiment’s speaker videos, interpreters had access to the
+speaker’s upper body and gestures. A Latin Square design was employed                • Speech rate (syllables/s): calculated as the total number of
+to balance experimental conditions and minimize bias, ensuring equal                   syllables divided by the overall speech duration (Rauscher et al.,
+representation of each condition and preventing any single variable                    1996; Satō, 2020; Yang, 2018; Yu and Van Heuven, 2017);
+from disproportionately influencing the results. This design allowed for             • Mean length of pauses (in seconds): determined by dividing the
+a more reliable attribution of differences in interpreters’ performances               total pause duration (in seconds) by the number of pauses (Ma
+to the experimental conditions rather than individual speaker                          et al., 2021; Yu and Van Heuven, 2017);
+characteristics. During the experiment, interpreters engaged in                      • Disfluency rate (disfluent words/min): calculated as the number
+consecutive interpreting without using written scripts or taking notes.                of repair disfluent words (covering self-corrections, repetitions,
+This type of consecutive interpreting, which does not involve note-                    and lengthening) divided by the overall speech duration (in
+taking, is sometimes called “brief ” consecutive interpreting, as opposed              minutes) (Ma et al., 2021; Rauscher et al., 1996);
+to “traditional” counterpart that includes note-taking, often used in                • Disfluency duration: total duration (in seconds) of disfluent
+liaison settings with a bidirectional approach (Pöchhacker, 2016).                     speech. The sentence was transcribed as “…you know the
+     To ensure ecological validity, the experiment replicated real-world               transparent uhm transportation and absorption of water in a
+consecutive interpreting conditions. Interpreters performed in the same                plant…” While interpreting, the interpreter substituted
+physical space as both the speaker and a single audience member (the                   “transparent” with “transportation,” identifying it as a self-
+experimenter), mirroring typical settings where all participants can                   correction of a disfluency. The duration taken for this correction
+observe each other’s gestures and expressions (Bühler, 1985). The                      will be regarded as the disfluency duration.
+
+
+Frontiers in Psychology                                                       06                                                               frontiersin.org
+Zhang and Jing                                                                                                                          10.3389/fpsyg.2025.1568341
+
+
+
+
+     The Syllable Counter – WordCalc tool was utilized to determine              different conditions, this measure reduced the impact of the text
+the syllable count for each interpreter in the transcription. The PRAAT          content itself on interpreting fluency, ensuring that differences under
+software was used to automatically mark silent pauses by executing               gesture conditions primarily stemmed from the use of gestures.
+the mark-pauses script, developed by Lennes (2002). This script                       In terms of speech rate, participants using the Free Gesture exhibited
+detected silent pauses in the extended audio segments exceeding 0.25             an average of 3.20 (SD = 2.25, IQR = 2.66), while the average speech rate
+s, integrated them into the Text Grid interval, and indicated the                under the Restricted Gesture was 3.26 (SD = 2.68, IQR = 2.05). These
+duration of each pause that surpassed the specified threshold. Silent            data did not reach statistical significance (F = 0.013, p = 0.910).
+pauses were measured in milliseconds, with a sampling threshold set                   Regarding mean length of pauses, the average for the Free Gesture
+at 59 dB as the maximum intensity. A typical threshold of 0.25 s for             condition was 0.58 (SD = 0.14, IQR = 0.18), whereas the average for
+silent pauses was commonly utilized to differentiate between speech              the Restricted Gesture condition was 0.64 (SD = 0.26, IQR = 0.21).
+hesitations and pauses inherent in the normal articulation process, or           Similarly, this measure did not achieve significance (F = 1.352,
+those that may be considered as micro-pauses (Pinget et al., 2014; Yu            p = 0.249), but the shorter pauses associated with the Free Gesture
+and Van Heuven, 2017). The first author subsequently conducted a                 might indicate that gestures help participants express themselves more
+secondary verification of the silent pauses identified by the algorithm          fluently and reduce unnecessary pauses.
+to ensure the accuracy of the annotations. Concurrently, an                           The comparison of disfluency rate revealed that the disfluency rate
+interpreting instructor with 3 years of experience in interpreting               under the Free Gesture was 3.92 (SD = 1.77, IQR = 2.25), while under
+education meticulously annotated filled pauses and other disfluencies.           the Restricted Gesture it was 5.22 (SD = 2.03, IQR = 3.04). This
+Repair disfluencies, including repetitions, self-corrections,                    difference was statistically significant (F = 8.030, p = 0.006), with a
+lengthening, and irrelevant words related to the speech tasks, were              partial η2 value of 0.108, indicating a medium effect of gesture use on
+annotated in the transcription for analysis.                                     disfluency rate [0.01 is considered a small effect, 0.06 a moderate
+     Moreover, words with spatial concepts in four experimental texts            effect, and 0.14 a large effect (Cohen, 1988)]. This suggested that the
+were recognized and counted in each sentence. In Chinese locative                Free Gesture might effectively reduce participants’ disfluency,
+expressions, spatial relationships between figure and ground were                enhancing their overall language fluency.
+depicted not only through prepositions but also through localizers                    In terms of disfluency duration, the average for the Free Gesture
+(Hsiung, 2024). We identified all phrases in the texts containing spatial        was 12.31 (SD = 6.03, IQR = 9.17), while under the Restricted Gesture
+prepositions and localizers. This article used Weiciyun’s Chinese                it was 16.9 (SD = 7.45, IQR = 9.67). This difference also reached
+analysis feature to statistically analyze localizers and prepositions in         statistical significance (F = 7.779, p = 0.007), with a partial η2 value of
+the text. It employed the Jieba algorithm, a leading Python module for           0.105, indicating that variations in gesture conditions significantly
+Chinese text segmentation. Jieba segments text using dictionary                  impacted disfluency duration. The shorter disfluency duration further
+matching and a maximum matching method, enhanced by the Hidden                   corroborated the positive effect of the Free Gesture on fluency,
+Markov Model (HMM) for greater accuracy. The Chinese lexicon used                suggesting that gestures might alleviate cognitive load, allowing
+for segmentation was based on the People Daily corpus, Peking                    participants to express themselves more confidently.
+University’s Institute of Computational Linguistics, Baidu, and private
+lexicons, as well as a stop-word lexicon from sources including the              TABLE 2 Descriptive statistics of fluency measures for Free and Restricted
+Harbin Institute of Technology and Baidu.                                        Gestures.
+
+                                                                                  Fluency                       Free gesture               Restricted gesture
+                                                                                  measures
+4 Results                                                                                               M               SD     IQR        M           SD        IQR
+                                                                                  Speech rate           3.20            2.25   2.66       3.26        2.68      2.05
+     The study included both quantitative and qualitative data. The first
+                                                                                  Mean length of
+section assessed interpreting fluency, including speech rate, average                                   0.58            0.14   0.18       0.64        0.26      0.21
+                                                                                  pauses
+pause length, disfluency rate, and disfluency duration across different
+                                                                                  Disfluency rate       3.92            1.77   2.25       5.22        2.03      3.04
+gesture conditions. The second section of the study looked at post-task
+questionnaires to understand interpreters’ views on factors causing               Disfluency
+                                                                                                        12.31           6.03   9.17       16.90       7.45      9.67
+difficulty of interpreting fluency.                                               duration
+                                                                                 Mean (M), standard deviation (SD), and interquartile range (IQR) for fluency measure
+                                                                                 calculations.
+
+4.1 Statistical analysis
+                                                                                 TABLE 3 Variance analysis of the impact of gesture usage on interpreting
+                                                                                 fluency performance.
+4.1.1 Interpreters’ speech fluency in free gesture
+and restricted gesture conditions                                                 Fluency                       F               P-value             Partial eta
+    This study investigated the impact of gestures on language fluency            measures                                                          squared
+by comparing fluency measures under the Free Gesture and the                                                                                        (partial η2)
+Restricted Gesture conditions. According to the data presented in                 Speech rate                   0.013           0.910               0.000
+Tables 2, 3, the primary fluency indicators include speech rate, mean             Mean length of pauses         1.352           0.249               0.020
+length of pauses, disfluency rate, and disfluency duration. Additionally,         Disfluency rate               8.030           0.006               0.108
+since all text contents were balanced in the experiment to ensure that
+                                                                                  Disfluency duration           7.779           0.007               0.105
+the difficulty and complexity of the texts remained consistent across
+
+
+Frontiers in Psychology                                                     07                                                                            frontiersin.org
+Zhang and Jing                                                                                                                 10.3389/fpsyg.2025.1568341
+
+
+
+
+     Due to multiple comparisons, it was necessary to adjust the                  support memory consolidation and improve comprehension,
+significance level. The original significance level was set at 0.05, while        ultimately benefiting fluency (Participant 9).
+the Bonferroni-adjusted significance level needed to be adjusted based                Several participants emphasized that the Free Gesture condition
+on the number of comparisons. In this study, the p-values for                     positively influenced interpreting fluency by reducing distractions,
+disfluency rate and disfluency duration were 0.006 and 0.007,                     lowering cognitive stress (Participants 7, 9, 10, 16). Gesture freely
+respectively. According to Bonferroni’s correction, results were                  aided comprehension of speech content through reducing distractions
+considered statistically significant only if the p-value was less than            (Participant 15), enhancing memory retention (Participants 9, 11, 14),
+0.0125. Since the p-values for disfluency rate (p = 0.006) and                    and facilitating effective message delivery (Participant 4).
+disfluency duration (p = 0.007) were both less than the adjusted
+significance level, these two indicators were still deemed significant,           4.2.2 Participants’ perception of the effect of
+indicating that gesture conditions had a significant impact on fluency.           spatial content on interpreting speech fluency
+     In summary, the study’s findings indicated that the Free Gesture                 Participants emphasized that high spatial content that they
+condition significantly enhanced participants’ interpreting fluency—              regarded as “most challenging” interpreting pieces, benefited from the
+most notably through reductions in disfluency rate and disfluency                 use of gestures, which enhanced the fluency of interpreting. For
+duration—while gestures did not have a significant effect on speech               content with high spatial demands, they believed that interpreting
+rate or mean pause length.                                                        fluency depended on proactive strategies: anticipating comprehension
+                                                                                  challenges, using mental imagery to process spatial information, and
+4.1.2 Correlation between disfluency rate,                                        guiding listeners’ understanding before potential misunderstandings
+disfluency duration, and spatial content                                          emerge, with gestures enhancing the communication of complex
+    Table 4 presents Pearson correlation results examining                        spatial details (Participants 11 and 10). Moreover, gestures were
+associations between disfluency measures and spatial content in                   particularly beneficial in interpreting tasks involving spatial or specific
+discourse. Analysis revealed a weak but statistically significant positive        information, aiding in the retention of event sequences, relationships,
+correlation between disfluency rate and spatial content (r = 0.206,               and geographical details (Participant 14). Therefore, gestures were
+p < 0.001), indicating that increased discussion of spatial content               deemed essential for clarifying spatial information, which directly
+tended to co-occur with higher disfluency rates. Similarly, disfluency            impacted interpreting fluency by reducing repeated information and
+duration showed a significant positive association with spatial content           comprehension difficulties (Participant 11).
+(r = 0.179, p < 0.001), suggesting longer disfluencies occurred more
+frequently during spatial content elaboration.
+                                                                                  5 Discussion
+4.2 Interview results                                                                  This study aimed to explore how gestures impact fluency during
+                                                                                  consecutive interpreting. It also examined whether the influence of
+4.2.1 Participants’ perception of the effect of                                   gestures on fluency changes depending on spatial content.
+gestures on interpreting speech fluency                                                This study used four fluency indicators —speech rate, mean pause
+    From the semi-structured interviews with the 17 participants, it              length, disfluency rate, and disfluency duration—to explore the role
+emerged that 13 participants believed gestures could influence their              of gestures in speech production. The findings partially revealed that
+interpreting performance. Four participants believed that there were              gesture use could have a significant impact on fluency. Specifically, in
+some benefits to the restricted gesture condition. They noted that the            the Free Gesture condition, there was a lower rate of disfluencies
+restricted use of gestures could reduce interpreter anxiety and provide           (speech errors) and shorter durations of these disfluencies compared
+reassurance (Participants 1 and 5), thereby enhancing comfort levels              to the Restricted Gesture condition. However, there was no significant
+and potentially improving translation fluency (Participants 8 and 13).            difference in the average pause length and speech rate between the
+    However, most participants pointed out the negative effects of the            Free Gesture and Restricted Gesture conditions.
+restricted gesture condition. They observed that restricted gestures                   Consistent with existing literature, the present study corroborates
+might hinder fluency by limiting expression, obstructing the                      the crucial role of gestures in enhancing speech fluency (e.g.,
+conveyance of speaker emotions, and increasing pressure on the                    Finlayson et al., 2003; Ma et al., 2021; Rauscher et al., 1996; Satō,
+interpreter (Participant 4). Additionally, restricted gestures could              2020). Finlayson et al. (2003) posited that gestures supported verbal
+divide attention and elevate cognitive stress, while free gestures                expression, particularly when memory or spatial conceptualization
+                                                                                  was involved. Ma et al. (2021) and Satō (2020), focusing specifically
+                                                                                  on second language (L2) learners, highlighted the importance of
+TABLE 4 Pearson correlation analysis between disfluency rate, disfluency          gestures in improving L2 speakers’ fluency and speech rate, suggesting
+duration and spatial content.
+                                                                                  that gestures benefited not only native speakers but also significantly
+ Metric           Statistic     Disfluency            Disfluency                  aid language learners in verbal production. However, in contrast to
+                                rate                  duration                    previous findings, Finlayson et al. (2003) and Rauscher et al. (1996)
+                  Pearson                                                         noted that restricting gesture use led to increased pauses and
+                                0.206                 0.180
+ Spatial          correlation                                                     repetitions in speech. Our study captured different facets of fluency
+ content          p-value       0.000                 0.000
+                                                                                  in verbal communication: the results indicated that when interpreters’
+                                                                                  gestures were restricted, both the duration and rate of disfluencies
+                  N             634.000               634.000
+                                                                                  increased. Bortfeld et al. (2001) found increased disfluency rates
+
+
+Frontiers in Psychology                                                      08                                                               frontiersin.org
+Zhang and Jing                                                                                                               10.3389/fpsyg.2025.1568341
+
+
+
+
+when speakers described abstract figures, with timing patterns                  condition negatively impacted fluency. Participants indicated that
+distinct from simple pauses. This suggests disfluencies reflect                 limited gestures hindered expression, obstructed emotional
+cognitive effort during speech planning, including real-time                    conveyance, and increased pressure on interpreters whereas free
+monitoring, lexical access, and self-correction. This increased                 gestures enhanced memory consolidation. Additionally, free
+cognitive load during speech planning likely contributes to the                 gestures facilitated thinking and organizing information, allowing
+elevated disfluency rate and extended disfluency duration observed              for better planning of how to express one’s ideas. These findings
+in gesture-restricted conditions. These observations could align with           further substantiate the detrimental effects of gesture constraints on
+the Information Packaging Hypothesis (Kita, 2000), which argues                 interpreters’ linguistic fluency.
+that gestures play a critical role in the speaker’s internal                         Conversely, our study indicated that the use of gestures did not
+conceptualization, going beyond mere comprehension facilitation.                necessarily lead to shorter pauses or a higher syllable production rate for
+The hypothesis posits that gestures assist speakers in organizing               interpreters. Our finding contrasted with those of Morsella and Krauss
+information into coherent verbal units, simplifying complex content             (2004), who reported that speech rate, measured in syllables per second,
+into more expressible segments (Alibali et al., 2000). This packaging           significantly decreased when participants’ hand movements were
+mechanism is particularly vital when expressing conceptually                    restricted compared to when they were free to gesture. Additionally,
+challenging information. These functions of gesture may explain why             Rauscher et al. (1996) found that gestures enhanced fluency. Restricting
+a gesture-restricted condition leads to a higher disfluency rate and            gestures led to an increase in filled pauses, as limiting hand movements
+longer disfluency duration.                                                     made it harder for speakers to retrieve words. This effect was attributed
+    To further investigate the significant influence of restricted              to the association of certain gestures with specific concepts, such as
+gestures on fluency, specifically whether they contributed to                   spatial ones. The results also differed from findings in second language
+increased disfluency in relation to the speaker’s spatial content, the          (L2) learning research. Satō (2020) demonstrated that L2 utterances were
+study conducted Pearson correlation analyses to assess the                      more fluent when gestures were used. The rate of fluent speech, measured
+relationships among disfluency rate, disfluency duration, and spatial           by the average number of syllables per utterance, was notably enhanced
+content. The results indicated a statistically significant positive             by gestures across various task types. Ma et al. (2021) further examined
+correlation between disfluency rate, duration and spatial content.              the relationship between gesture usage and linguistic performance across
+The IPH suggests that the integration of speech and gestures in                 various tasks. They found a significant correlation between
+multimodal communication plays a crucial role in enhancing the                  representational gestures and fluency metrics, such as speech rate and
+clarity and effectiveness of conveying complex information,                     pause duration. Several factors may explain these discrepancies. First,
+particularly spatial content (Kita, 2000; Kita et al., 2017). Research          speech rate and pause patterns tend to have stronger links to language
+has shown that gestures can reduce cognitive load during storytelling           skills (Dörnyei and Kormos, 1998; Segalowitz, 2010), likely because more
+tasks by engaging and maintaining visual–spatial representations in             advanced speakers can control speech rhythm more effectively using
+working memory (Eielts et al., 2018; Morsella and Krauss, 2004).                automatic language processes (Dörnyei and Kormos, 1998). Second,
+From the perspective of the IPH, restricting gestures during                    while interpreters utilize gestures to emphasize meaning and serve
+interpreting may interfere with fluency in two primary ways. Firstly,           communicative or pragmatic purposes (Cienki, 2024; Robinson and
+without the support of gestures for organizing thoughts, interpreters           Ellis, 2008), interpreting tasks are often time-constrained. To maintain
+may need to depend more heavily on verbal techniques to                         fluency under such conditions, interpreters may prioritize clarity and
+restructure information, which can heighten cognitive demands.                  brevity, even when gestures are restricted. For instance, they might avoid
+Secondly, although skilled second-language speakers are capable of              detailed descriptions or adopt more abstract language to ensure smooth
+modifying their speaking pace and pauses to maintain fluency                    delivery (Seeber, 2011). Consequently, restricted gestures condition may
+(Dörnyei and Kormos, 1998), such strategies may still fall short of             have little impact on interpreters’ speech rate or pauses.
+addressing the disfluencies that arise from challenges in
+conceptualization. As Viaggio (1997) highlighted, gestures help
+interpreters maintain coherence with intonation and thought                     6 Conclusion
+processes, ensuring a smooth flow of communication. Gestures are
+considered integral to fluent interpreting, aiding in the clear                     This study employed a mixed-methods approach, integrating
+expression of communicative intent. In our study, interpreters were             both quantitative and qualitative methodologies. The findings reveal
+required to constrain their natural gesturing, such as by holding a             that gestures significantly influence consecutive interpreting
+notebook during interpretation, which impeded their capacity to                 fluency, particularly in terms of disfluency rate and duration.
+perform complete gesture units (comprising preparation, stroke, and             Moreover, these fluency indicators were markedly elevated when
+retraction, as defined by Kendon, 1980). While minor hand                       interpreter students processed spatial content compared to
+movements were still possible, this restriction significantly hindered          non-spatial content.
+the production of full gesture units, particularly representational                 These results contribute to the field of interpreting education,
+and iconic gestures, which, from the perspective of the IPH, have               training, and research by examining how gestures and speech
+been demonstrated to play a crucial role in conceptualization                   content influence interpreting fluency especially offering valuable
+(Hostetter and Alibali, 2004; Hostetter et al., 2007). As a result, such        insights into how non-verbal elements influence interpreting
+gesture-restricted conditions had a detrimental impact on                       performance. The study highlighted how restricting gestures can
+interpreting quality, specifically undermining the interpreters’                significantly impact interpreters’ fluency. Therefore, future
+ability to deliver smooth and coherent speech. As noted by most                 interpreting training should include scenarios where students face
+interpreters in post-experiment interviews, the restricted gesture              limitations on gesture use. Moreover, this finding has implications
+
+
+Frontiers in Psychology                                                    09                                                               frontiersin.org
+Zhang and Jing                                                                                                                    10.3389/fpsyg.2025.1568341
+
+
+
+
+for conference organizers and interpreting professionals, who should                  Data availability statement
+recognize the importance of allowing unrestricted gesture use in
+interpreting settings.                                                                    The raw data supporting the conclusions of this article will
+     Theoretically, our findings indicate that interpreter students’                  be made available by the authors, without undue reservation.
+gestures embodied this cognitive repackaging process, thereby
+validating the IPH within professional interpreting contexts and
+broadening the hypothesis’s applicability to challenges in                            Ethics statement
+bilingual communication.
+     One limitation of this study is its small sample size. A priori power                The studies involving humans were approved by College of
+analysis was conducted using G*Power (Faul et al., 2007). Based on the                Foreign Languages and Cultures, Xiamen University. The studies were
+design for moderate effect sizes (f = 0.25), with α = 0.05, power = 0.80,             conducted in accordance with the local legislation and institutional
+the analysis indicated a required sample size of N = 34. A key limitation             requirements. The participants provided their written informed
+stems from having only female participants in this study. Since no male               consent to participate in this study.
+interpreters were included, we cannot confirm whether these findings
+apply equally to men in similar training programs. Although we have
+mitigated the limitations of the small sample size through carefully                  Author contributions
+designed experimental tasks and rigorous experimental controls,
+we recognize that the relatively small sample size may have increased the                 QZ: Data curation, Formal analysis, Investigation, Methodology,
+risk of Type II errors (i.e., failing to detect an actual existing effect) and        Resources, Software, Validation, Visualization, Writing – original
+may have affected the generalizability of the results. Future studies can             draft, Writing – review & editing. YJ: Conceptualization, Formal
+validate and extend the current findings by increasing the sample size.               analysis, Funding acquisition, Investigation, Methodology, Resources,
+Additionally, our research design did not control for potential                       Supervision, Validation, Visualization, Writing – original draft,
+confounding factors, namely, participants’ pre-existing gestural                      Writing – review & editing.
+experience (e.g., habitual gesture use in daily communication) and
+individual differences in baseline cognitive load capacity. Future research
+should implement systematic controls for participants’ gestural                       Funding
+experience through pre-experiment screening and incorporate cognitive
+load measurements (e.g., dual-task paradigms or physiological                             The author(s) declare that financial support was received for
+monitoring) to strengthen the validity of conclusions about gesture                   the research and/or publication of this article. This study was
+restriction effects on speech production. Moreover, although participants             supported by the Fundamental Research Funds for the Central
+held a microphone in one hand and a notebook in the other, this                       Universities in Southeast University [No. 2242024S20005], the
+arrangement did not eliminate all hand movements. Pragmatic gestures                  Philosophy and Social Sciences Research in Higher Education
+(e.g., beats) or minor self-adjustment actions (e.g., adjusting the                   Institutions grant funded by Jiangsu Education Department [No.
+microphone or eyeglasses) might still occur. While our focus was on the               2024SJYB0011].
+impact of restricted versus unrestricted hand gestures on fluency, these
+residual movements could have partially influenced speech fluency.
+Future research should address this issue by further refining the                     Conflict of interest
+experimental setup. In addition, the direction of interpretation (from A
+to B) may have affected the results, as interpreters’ fluency and processing              The authors declare that the research was conducted in the
+strategies can vary with interpretation direction (Su and Li, 2019).                  absence of any commercial or financial relationships that could
+Therefore, replicating the experiments in the reverse direction (from B               be construed as a potential conflict of interest.
+to A) is recommended to further validate the present findings. While the
+observed correlations between spatial content and both disfluency rate
+(r = 0.187) and duration (r = 0.151) reached statistical significance                 Generative AI statement
+(p < 0.001), their modest magnitudes suggest limited explanatory power.
+The weak effect sizes imply that spatial content accounts for only a small                 The authors declare that no Gen AI was used in the creation of
+proportion of variance in disfluency measures, highlighting the likely                this manuscript.
+influence of unexamined factors—such as individual cognitive strategies,
+task complexity, or linguistic proficiency—that may mediate this
+relationship. Although the consistent positive directionality of these                Publisher’s note
+associations aligns with cognitive load theories, the practical significance
+of such weak correlations remains uncertain. These findings underscore                    All claims expressed in this article are solely those of the authors
+the need for caution in interpreting the functional link between spatial              and do not necessarily represent those of their affiliated organizations,
+content processing and disfluency patterns, as well as the importance                 or those of the publisher, the editors and the reviewers. Any
+of incorporating multimodal measures (e.g., gaze behavior,                            product that may be evaluated in this article, or claim that may
+working memory) in future investigations to disentangle the                           be made by its manufacturer, is not guaranteed or endorsed by
+underlying mechanisms.                                                                the publisher.
+
+
+
+
+Frontiers in Psychology                                                          10                                                             frontiersin.org
+Zhang and Jing                                                                                                                                                   10.3389/fpsyg.2025.1568341
+
+
+
+
+References
+  Alibali, M. W., Kita, S., and Young, A. J. (2000). Gesture and the process of speech                   Hostetter, A. B., and Alibali, M. W. (2004). “On the tip of the mind: gesture as a key
+production: we think, therefore we gesture. Lang. Cogn. Proc. 15, 593–613. doi:                        to conceptualization” in Proceedings of the 26th annual conference of the cognitive
+10.1080/016909600750040571                                                                             science society. eds. K. Forbus, D. Gentner and T. Regier (Mahwah, NJ: Erlbaum),
+                                                                                                       589–594.
+  Amini, M., Ibrahim-González, N., and Ayob, L. A. D. (2013). Quality of interpreting
+from users’ perspectives. Int. J. Lang. Educ. 2:1. doi: 10.18415/ijmmu.v2i5.26                           Hostetter, A. B., Alibali, M. W., and Kita, S. (2007). I see it in my hands’ eye:
+                                                                                                       representational gestures reflect conceptual demands. Lang. Cognit. Proc. 22, 313–336.
+  Aziz, J. R., and Nicoladis, E. (2018). “My French is rusty”: proficiency and bilingual
+                                                                                                       doi: 10.1080/01690960600632812
+gesture use in a majority English community. Biling. Lang. Congn. 22, 826–835. doi:
+10.1017/s1366728918000639                                                                                Hsiung, H. (2024). “Chinese locative expressions: prepositions and
+                                                                                                       localizers” in Chinese language resources: data collection, linguistic analysis, annotation
+  Baddeley, A. D. (1986). Working memory. Oxford: Oxford University Press.
+                                                                                                       and language processing. eds. C. Huang, S. Hsieh and P. Jin. (Singapore: Springer
+  Bortfeld, H., Leon, S. D., Bloom, J. E., Schober, M. F., and Brennan, S. E. (2001).                  Nature), 357–382.
+Disfluency rates in conversation: effects of age, relationship, topic, role, and gender.
+                                                                                                         Jenkins, T., Coppola, M., and Coelho, C. (2017). Effects of gesture
+Lang. Speech 44, 123–147. doi: 10.1177/00238309010440020101
+                                                                                                       restriction on quality of narrative production. Gesture 16, 416–431. doi: 10.1075/gest.
+  Bühler, H. (1985). Conference interpreting: a multichannel communication                             00003.jen
+phenomenon. Meta 30, 49–54. doi: 10.7202/002176ar
+                                                                                                         Kendon, A. (1980). “Gesticulation and speech: Two aspects of the process of
+  CATTI Center. (2023). CATTI international version (Chinese-English) examination                      utterance,” The relationship of verbal and nonverbal communication. ed. M. R. Key
+syllabus. Available online at: http://www.catticenter.com/tnptkslc/2238 (Retrieved                     (The Hague: Mouton), 207–227.
+December 25, 2023).
+                                                                                                         Kendon, A. (2009). “Composite utterances” in The anatomy of meaning: speech,
+  Chambers, F. (1997). What do we mean by fluency? System 25, 535–544. doi:                            gesture, and composite utterances. ed. N. J. Enfield (Cambridge: Cambridge University
+10.1016/s0346-251x(97)00046-8                                                                          Press), 1–22.
+  Chawla, P., and Krauss, R. M. (1994). Gesture and speech in spontaneous and                            Kirk, E., and Lewis, C. (2016). Gesture facilitates children’s creative thinking. Psychol.
+rehearsed narratives. J. Exp. Soc. Psychol. 30, 580–601. doi: 10.1006/jesp.1994.1027                   Sci. 28, 225–232. doi: 10.1177/0956797616679183
+  Cienki, A. (2024). Self-focused versus dialogic features of gesturing during                           Kita, S. (2000). “How representational gestures help speaking” in Language and
+simultaneous interpreting. Russ. J. Linguist. 28, 227–242. doi: 10.22363/2687-0088-34572               gesture. ed. D. McNeill (Cambridge: Cambridge University Press), 162–185.
+  Cohen, J. (1988). Statistical power analysis for the behavioral sciences. 2nd Edn. Hillsdale:          Kita, S., Alibali, M. W., and Chu, M. (2017). How do gestures influence thinking and
+Lawrence Erlbaum Associates.                                                                           speaking? The gesture-for-conceptualization hypothesis. Psychol. Rev. 124, 245–266. doi:
+                                                                                                       10.1037/rev0000059
+  Cravotta, A., Busà, M. G., and Prieto, P. B. (2019). Effects of encouraging the use of
+gestures on speech. J. Speech Lang. Hear. Res. 62, 3204–3219. doi:                                       Krauss, R. M., Chen, Y., and Gottesman, R. F. (2001). “Lexical gestures and lexical
+10.1044/2019_jslhr-s-18-0493                                                                           access: a process model” in Language and gesture. ed. D. McNeill (Cambridge, UK:
+                                                                                                       Cambridge University Press), 261–283.
+  De León, C. M., and Santana, A. F. (2021). Embodied cognition in the booth. Cognit.
+Linguist. Stud. 8, 277–306. doi: 10.1075/cogls.00079.mar                                                 Kurz, I. (2002). Conference interpreting: quality in the ears of the user. Meta 46,
+                                                                                                       394–409. doi: 10.7202/003364ar
+   Dong, Y. (2023). “The unique bilingual profile of translators and interpreters” in The
+Routledge handbook of translation, interpreting and bilingualism. eds. A. Ferreira and                   Laurent, A., and Nicoladis, E. (2014). Gesture restriction affects French–English bilinguals’
+J. W. Schwieter (Milton Park, Abingdon, Oxfordshire: Routledge), 11–26.                                speech only in French. Biling. Lang. Congn. 18, 340–349. doi: 10.1017/s1366728914000042
+  Dörnyei, Z., and Kormos, J. (1998). Problem-solving mechanisms in L2                                   Lee, J. (2008). Rating scales for interpreting performance assessment. Interpret. Transl.
+communication: a psycholinguistic perspective. Stud. Second. Lang. Acquis. 20, 349–385.                Trainer 2, 165–184. doi: 10.1080/1750399x.2008.10798772
+doi: 10.1017/S0272263198003039                                                                          Lennes, M. (2002). mark_pauses.praat [Praat script]. Helsinki, Finland: University of
+  Eielts, C., Pouw, W., Ouwehand, K., Van Gog, T., Zwaan, R. A., and Paas, F. (2018).                  Helsinki. Available at: http://www.helsinki.fi/~lennes/praat-scripts/ (Retrieved
+Co-thought gesturing supports more complex problem solving in subjects with lower                      November 20, 2023).
+visual working-memory capacity. Psychol. Res. 84, 502–513. doi:                                          Lennon, P. (1990). Investigating fluency in EFL: a quantitative approach. Lang. Learn.
+10.1007/s00426-018-1065-9                                                                              40, 387–417. doi: 10.1111/j.1467-1770.1990.tb00669.x
+  Faul, F., Erdfelder, E., Lang, A. G., and Buchner, A. (2007). G*power 3: a flexible                   Levelt, W. (1999). “Producing spoken language: a blueprint of the speaker” in The
+statistical power analysis program for the social, behavioral, and biomedical sciences.                Neurocognition of language. eds. C. M. Brown and P. Hagoort (Oxford: Oxford
+Behav. Res. Methods 39, 175–191. doi: 10.3758/bf03193146                                               University Press), 83–122.
+  Ferreira, A. A., and Schwieter, J. W. (2023). The Routledge handbook of translation.                   Lin, S. Y., Chen, H. C., Chang, T. H., Lee, W. E., and Sung, Y. T. (2019). CLAD: a
+Interpreting and Bilingualism: Routledge.                                                              corpus-derived Chinese lexical association database. Behav. Res. Methods 51, 2310–2336.
+                                                                                                       doi: 10.3758/s13428-019-01208-2
+  Finlayson, S., Forrest, V., Lickley, R., and Beck, J. M. (2003). Effects of the restriction
+of hand gestures on disfluency. Proceedings of Diss, Gothenburg Papers in Theoretical                    Lin, Y., Lv, Q., and Liang, J. (2018). Predicting fluency with language proficiency,
+Linguistics.                                                                                           working memory, and directionality in simultaneous interpreting. Front. Psychol. 9:1543.
+                                                                                                       doi: 10.3389/fpsyg.2018.01543
+  Fu-Yuan, H., Hahn-Ming, L., Tao-Hsing, C., and Yao-Ting, S. (2018). Automated
+estimation of item difficulty for multiple-choice tests:an application of word                           Liu, M., and Chiu, Y. H. (2009). Assessing source material difficulty for consecutive
+embedding      techniques.   Inf.  Process.   Manag.     54,    969–984.   doi:                        interpreting: quantifiable measures and holistic judgment. Interpreting 29, 244–266. doi:
+10.1016/j.ipm.2018.06.007                                                                              10.1075/bct.29.08liu
+
+  Galvão, E. Z. (2009). “Speech and gesture in the booth: A descriptive approach to                      Ma, S., Jin, G., and Barlow, M. G. (2021). Representational gestures correlated with
+multimodality in simultaneous interpreting,” in Selected papers of the CETRA Research                  meaning-associated aspects of L2 speech performance. Gesture 20, 376–416. doi:
+Seminar in Translation Studies 2008. ed. D. de Crom. Leuven: CETRA 39–63.                              10.1075/gest.19017.ma
+
+  Galvão, E. Z. (2013). “Hand gestures and speech production in the booth: do                           McNeill, D. (1992). Hand and mind: what gestures reveal about thought, vol. 27
+simultaneous interpreters imitate the speaker?” in Estudos de linguística. eds. C.                     Chicago, IL: University of Chicago press, 358.
+Carapinha and I. A. Santos (Coimbra: Imprensa da Universidade de Coimbra), 115–130.                      McNeill, D. (2000). Language and gesture. Cambridge: Cambridge University Press.
+  Galvão, E. Z. (2020). “Gesture functions and gestural style in simultaneous interpreting”             Mead, P. (2005). Methodological issues in the study of interpreters’ fluency. Interpret.
+in Linking up with video: Perspectives on interpreting practice and research. eds. H.                  Newsletter 13, 39–63. Available at: http://hdl.handle.net/10077/2469 (Retrieved
+Salaets and G. Brône, vol. 149 (Amsterdam/Philadelphia: John Benjamins Publishing                      November 29, 2023).
+Company), 151–179.
+                                                                                                         Mol, L., and Kita, S. (2012). “Gesture structure affects syntactic structure in speech” in
+  Gieshoff, A. C. (2021). The impact of visible lip movements on silent pauses in                      Proceedings of the 34th annual conference of the cognitive science society. eds. N. Miyake, D.
+simultaneous interpreting. Interpreting 23, 168–191. doi: 10.1075/intp.00061.gie                       Peebles and R. P. Cooper (Austin: Cognitive Science Society), 761–766.
+  Goldin-Meadow, S., Alibali, M. W., and Church, R. B. (1993). Transitions in concept                    Morsella, E., and Krauss, R. M. (2004). The role of gestures in spatial working memory
+acquisition: using the hand to read the mind. Psychol. Rev. 100, 279–297. doi:                         and speech. Am. J. Psychol. 117, 411–424. doi: 10.2307/4149008
+10.1037/0033-295x.100.2.279
+                                                                                                         Nicodemus, B., and Emmorey, K. (2013). Direction asymmetries in spoken and signed
+  Han, C. (2015). Investigating rater severity/leniency in interpreter performance                     language interpreting. Biling. Lang. Congn. 16, 624–636. doi: 10.1017/S1366728912000521
+testing. Interpreting 17, 255–283. doi: 10.1075/intp.17.2.05han
+                                                                                                         Pinget, A., Bosker, H. R., Quené, H., and De Jong, N. H. (2014). Native speakers’
+  Hanban (2014). International curriculum for Chinese language education. Beijing:                     perceptions of fluency and accent in L2 speech. Lang. Test. 31, 349–365. doi:
+Beijing Language and Culture University Press.                                                         10.1177/0265532214526177
+
+
+Frontiers in Psychology                                                                           11                                                                               frontiersin.org
+Zhang and Jing                                                                                                                                               10.3389/fpsyg.2025.1568341
+
+
+
+
+  Pöchhacker, F. (2016). Introducing interpreting studies. London: Routledge.                          Su, W., and Li, D. (2019). Identifying translation problems in English-Chinese sight
+  Pöchhacker, F., and Zwischenberger, C. (2010). Survey on quality and role: conference              translation. Transl. Interpret. Stud. 14, 110–134. doi: 10.1075/tis.00033.su
+interpreters’ expectations and self-perceptions. Communicate!, Spring 2010. Available                  Tavakoli, P., and Skehan, P. (2005). “Strategic planning, task structure and performance
+online at: https://aiic.org/document/9646 (Retrieved October 6, 2023).                               testing” in Planning and task performance in a second language. ed. R. Ellis
+  Rauscher, F. H., Krauss, R. M., and Chen, Y. (1996). Gesture, speech, and lexical access:          (Amsterdam/Philadelphia: John Benjamins Publishing), 239–273.
+the role of lexical movements in speech production. Psychol. Sci. 7, 226–231. doi:                     Tseng, H. C., Chen, B., Chang, T. H., and Sung, Y. T. (2019). Integrating LSA-based
+10.1111/j.1467-9280.1996.tb00364.x                                                                   hierarchical conceptual space and machine learning methods for leveling the readability
+  Rennert, S. (2010). The impact of fluency on the subjective assessment of interpreting             of domain-specific texts. Nat. Lang. Eng. 25, 331–361. doi: 10.1017/S1351324919000093
+quality. Available online at: https://www.openstarts.units.it/handle/10077/4752                         Viaggio, S. (1997). “Kinesics and the simultaneous interpreter: the advantages of
+(Retrieved December 25, 2023).                                                                       listening with one’s eyes and speaking with one’s body” in Non-verbal communication
+  Robinson, P., and Ellis, N. C. (2008). Handbook of cognitive linguistics and second                and translation: New perspectives and challenges in literature, interpretation and the
+language acquisition. New York: Routledge.                                                           media. ed. F. Poyatos, vol. 17 (Amsterdam/Philadelphia: John Benjamins Publishing),
+   Satō, R. (2020). Gestures in EFL classroom: their relations with complexity, accuracy, and        283–293.
+fluency in EFL teachers’ L2 utterances. System 89:102215. doi: 10.1016/j.system.2020.102215            Vranjes, J., and Brône, G. (2021). Interpreters as laminated speakers: gaze and gesture
+  Seeber, K. (2011). Cognitive load in simultaneous interpreting. Interpreting 13,                   as interpersonal deixis in consecutive dialogue interpreting. J. Pragmat. 181, 83–99. doi:
+176–204. doi: 10.1075/intp.13.2.02see                                                                10.1016/j.pragma.2021.05.008
+
+  Segalowitz, N. (2010). Cognitive bases of second language fluency. New York and                      Wu, J., and Zhu, H. (2001). Chinese Rhythmology. Beijing: Language
+London: Routledge.                                                                                   Publishing House.
+  Skehan, P. B. (2009). Modelling second language performance: integrating complexity,                 Yang, L. (2018). Effects of three tasks on interpreting fluency. Interpret. Transl. Train.
+accuracy, fluency, and lexis. Appl. Linguis. 30, 510–532. doi: 10.1093/applin/amp047                 12, 423–443. doi: 10.1080/1750399X.2018.1540211
+  Stachowiak-Szymczak, K. (2019). Eye movements and gestures in simultaneous and                       Yu, W., and Van Heuven, V. J. (2017). Predicting judged fluency of consecutive
+consecutive interpreting. New York: Springer.                                                        interpreting from acoustic measures. Interpreting 19, 47–68. doi: 10.1075/intp.19.1.03yu
+   Stam, G. (2016). Gesture as a window onto conceptualization in multiple tasks:                      Zwischenberger, C. (2010). Quality criteria in simultaneous interpreting: an
+implications for second language teaching. Yearbook German Cognit. Linguist. Associat.               international vs. a national view. Available online at: https://www.openstarts.units.it/
+4, 289–314. doi: 10.1515/gcla-2016-0017                                                              handle/10077/4754 (Retrieved December 29, 2023).
+
+
+
+
+Frontiers in Psychology                                                                         12                                                                             frontiersin.org
+

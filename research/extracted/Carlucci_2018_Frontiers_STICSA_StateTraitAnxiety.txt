@@ -1,0 +1,834 @@
+                                                                                                                                              ORIGINAL RESEARCH
+                                                                                                                                        published: 27 November 2018
+                                                                                                                                       doi: 10.3389/fpsyg.2018.02345
+
+
+
+
+                                            Dimensions of Anxiety, Age, and
+                                            Gender: Assessing Dimensionality
+                                            and Measurement Invariance of the
+                                            State-Trait for Cognitive and Somatic
+                                            Anxiety (STICSA) in an Italian Sample
+                                            Leonardo Carlucci 1* , Marley W. Watkins 2 , Maria Rita Sergi 1 , Fedele Cataldi 1 ,
+                                            Aristide Saggino 1 and Michela Balsamo 1
+                                            1
+                                             School of Medicine and Health Sciences, G. d’Annunzio University of Chieti–Pescara, Chieti, Italy, 2 Department
+                                            of Educational Psychology, Baylor University, Waco, TX, United States
+
+
+                                            The State–Trait Inventory for Cognitive and Somatic Anxiety (STICSA) is a widely used
+                                            measure of state and trait anxiety that permits a specific assessment of cognitive
+                                            and somatic anxiety. Previous research provided inconsistent findings about its factor
+                                            structure in non-clinical samples (e.g., hierarchical or bi-factor structure). To date, no
+                                            psychometric validation of the Italian version of the STICSA has been conducted.
+                             Edited by:
+                           Elisa Pedroli,   Our study aimed to determine the psychometric functioning of the Italian version of
+  Istituto Auxologico Italiano (IRCCS),     the STICSA, including its dimensionality, gender and age measurement equivalence,
+                                    Italy
+                                            and convergent/divergent validity in a large sample of community-dwelling participants
+                       Reviewed by:
+                                            (N = 2,938; 55.9% female). Through confirmatory factor analysis, the multidimensional
+                         Melissa Ree,
+         The Marian Centre, Australia       structure of both State and Trait STICSA scales, with each including Cognitive and
+                    María C. Fuentes,       Somatic dimensions, was supported. Factor structure invariance was tested and
+         University of Valencia, Spain
+                                            established at configural, metric, and scalar levels for males and females. Additionally,
+                  *Correspondence:
+                   Leonardo Carlucci        full factorial measurement invariance was supported for the State scale across young,
+                    l.carlucci@unich.it     middle age, and old adult groups whereas the Trait scale was partially invariant across
+                                            age groups. The STICSA also showed good convergent validity with concurrent anxiety
+                   Specialty section:
+         This article was submitted to      measures (State-Trait Anxiety Inventory and Beck Anxiety Inventory), and satisfactory
+              Quantitative Psychology       internal discriminant validity with two depression measures (Teate Depression Inventory
+                    and Measurement,
+               a section of the journal
+                                            and Beck Depression Inventory-II). Results provided support for the multidimensionality
+               Frontiers in Psychology      of the STICSA, as well as the generalizability of the State and Trait scales as independent
+            Received: 27 April 2018         measures of Cognitive and Somatic symptomatology across gender in the general
+      Accepted: 08 November 2018            population. Implications for research and personality and clinical assessment are
+      Published: 27 November 2018
+                                            discussed.
+                              Citation:
+               Carlucci L, Watkins MW,      Keywords: anxiety, depression, trait, state, invariance, multigroup confirmatory factor analysis
+  Sergi MR, Cataldi F, Saggino A and
+       Balsamo M (2018) Dimensions
+         of Anxiety, Age, and Gender:
+              Assessing Dimensionality
+                                            INTRODUCTION
+  and Measurement Invariance of the
+ State-Trait for Cognitive and Somatic
+                                            Anxiety is an emotional state defined by cognitive as well as somatic symptomatology such
+Anxiety (STICSA) in an Italian Sample.      as feelings of tension, worried thoughts, increased blood pressure, sweating, derealization, and
+                Front. Psychol. 9:2345.     the anticipation of a future danger or threat (American Psychiatric Association, 2013). Anxiety
+      doi: 10.3389/fpsyg.2018.02345         symptoms are the most common of mental disorders and affect nearly 33% of adults at some point
+
+
+Frontiers in Psychology | www.frontiersin.org                                      1                                          November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                      Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+in their lives (Bandelow and Michaelis, 2015). In Italy, the               For example, anxiety was seen to involve somatic symptoms
+prevalence in life of anxiety disorders is close to 11% (de                such as hyperventilation, sweating, and trembling as well as
+Girolamo et al., 2006; Kessler et al., 2007).                              cognitive symptoms such as worry, intrusive thoughts, and
+    The most widely documented results from psychiatric                    lack of concentration (Ree et al., 2008). This cognitive/somatic
+epidemiology are that anxiety symptoms develop from childhood              distinction might better encompass all aspects included in
+and persist into adulthood if not detected and treated (Regier             the construct of anxiety and might allow treatment to be
+et al., 1990; Wittchen and Jacobi, 2005; Kessler et al., 2012;             tailored for the predominant modality of anxiety experienced
+Bandelow and Michaelis, 2015), and that females are significantly          (e.g., cognitively orientated meditation versus self-instructional
+more likely than males to develop anxiety disorders throughout             training with physiologically orientated relaxation) (Steptoe and
+the lifespan (ratio 1:2) (McLean and Anderson, 2009; McLean                Kearsley, 1990). Another controversial issue regarding anxiety
+et al., 2011).                                                             is the overlap between anxiety and depression (Flint, 2005;
+    Historically, there has been considerable debate regarding             Wetherell and Gatz, 2005; Bryant et al., 2008).
+the dimensionality of anxiety: it was considered unidimensional                A considerable amount of research has emphasized that
+by Freud (1920) but characterized with both trait and state                anxiety and depression share a common component of general
+dimensions by contemporary researchers (Spielberger, 1985;                 distress in addition to components specific to each disorder
+Endler, 1997). The modern differentiation between trait and                (Clark and Watson, 1991; Watson et al., 1995a,b; Smoller
+state anxiety has a long and controversial history (Allport and            and Tsuang, 1998; Costello et al., 2003; Hasler et al., 2004;
+Odbert, 1936; Carr and Kingsbury, 1938; Zuckerman, 1960,                   Godfrey et al., 2005; Shafer, 2006; Ree et al., 2008). This
+1983; Fridhandler, 1986; Endler and Kocovski, 2001; Heeren                 finding was not surprising given the high comorbidity between
+et al., 2018). A notable amount of research differentiates, for            anxiety and depression mood disorders (Watson et al., 1995a,b;
+anxiety as well as other psychological states, between transitory          Costello et al., 2003; Godfrey et al., 2005). In line with the
+emotion that varies in duration and is characterized by observable         tripartite model (Clark and Watson, 1991), aversive emotional
+symptoms (i.e., state anxiety), and an individual’s unobservable           states (fear, anger, guilt) are associated with both anxiety and
+disposition to experience elevated anxiety in response to threat           depression; the lack of positive affect (feeling tired) is associated
+(i.e., trait anxiety) (Spielberger, 1983, 1985; Endler and Kocovski,       with depression whereas physiological hyperarousal (trembling,
+2001; Pacheco-Unguetti et al., 2010; Heeren et al., 2018).                 dizziness, shaking) with anxiety (Beck et al., 1988; Clark and
+    Trait anxiety has been extensively conceptualized as a                 Watson, 1991; Watson et al., 1995a,b).
+fundamental dimension along which people differ (Allport and
+Odbert, 1936; Cattell, 1946; Eysenck, 1953). According to several          Assessment of Anxiety
+personality trait taxonomies, trait anxiety has been variously             Given the hypothetical multidimensional nature of anxiety and
+theorized as negative emotionality (Tellegen, 1985), neuroticism           its manifold symptomatic manifestations, the assessment of
+(Costa and MacCrae, 1992; Ashton et al., 2004), low emotional              anxiety represents a challenge for clinicians and researchers.
+stability (Goldberg, 1992), a risk factor for the development of
+anxious symptomatology (Weems et al., 2007), and comparable                STAI
+to anxiety sensitivity (Lilienfeld et al., 1993). On the other hand,       The most widely used self-rating measure for measuring anxiety
+state anxiety has been viewed as an emotional state that varies in         in its trait and state components is Spielberger (1983) State-Trait
+duration depending of the presence of the provocative stimulus.            Anxiety Inventory (STAI), but recent studies have raised doubts
+According to this distinction, individuals high on trait anxiety           about the anxiety construct as measured by the STAI (Bieling
+are more likely to experience episodes of state anxiety (in terms          et al., 1998; Caci et al., 2003; Bados et al., 2010; Balsamo et al.,
+of intensity, frequency, duration) than those low on trait anxiety         2013c; Hill et al., 2013). According to these authors, the STAI can
+(Heeren et al., 2018).                                                     best be conceptualized as assessing negative affect, rather than
+    Nevertheless, the state-trait distinction has been labeled as          a pure measure of anxiety. Indeed, the STAI has exhibited poor
+arbitrary and based on weak assumptions, such as the minor                 discriminatory power between anxiety and depression (Kabacoff
+difference in instructions included in anxiety measures divided            et al., 1997; Bieling et al., 1998; Kennedy et al., 2001; Balsamo
+into state and trait scales (e.g., “last week” versus “generally”)         et al., 2013c; Bergua et al., 2016) and its scores have been
+by several authors (Allen and Potkay, 1981; Zuckerman, 1983;               more strongly correlated with a measure of depression than
+Luthans et al., 2007). Therefore, state and trait anxiety could            a measure of anxiety (Grös et al., 2007). In addition, its use
+be considered as only interchangeable labels, representing two             appears to be particularly problematic among older adults, due
+interconnected components. Ultimately, a trait index can be                to its length and format (McDonald and Spielberger, 1983;
+inferred from a state measurement (Allen and Potkay, 1981).                Dennis et al., 2007; Therrien and Hunsley, 2012; Balsamo et al.,
+    More recently, the distinction between cognitive and somatic           2018).
+anxiety symptoms has been explored (Steptoe and Kearsley,
+1990; Ree et al., 2008; Waechter and Stolz, 2015). Clinical                STICSA
+investigators have long considered the symptoms of anxiety                 To overcome some of the issues associated with the use
+to be phenomenologically heterogeneous and involving a wide                of the STAI, Ree et al. (2008) developed a new measure
+array of physical, emotional, and cognitive components (Buss,              based on Spielberger’s (1966) conceptualization of state and
+1962; Schalling et al., 1975; Steptoe and Kearsley, 1990).                 trait anxiety, named the State–Trait Inventory for Cognitive
+
+
+Frontiers in Psychology | www.frontiersin.org                          2                                       November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                        Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+and Somatic Anxiety (STICSA). The STICSA also contains                           Given these possible scoring schemes, the structure of the
+subscales measuring somatic and cognitive symptom clusters.                  STICSA can be conceptualized in several different ways. Not all of
+For example, the cognitive cluster aims to capture aspects of                these conceptualizations have been considered in extant research.
+anxiety related to thoughts (e.g., difficulty concentrating, worry,          Ree et al. (2008) performed confirmatory factor analyses (CFA)
+intrusive thoughts), whereas the somatic cluster aims to capture             on the trait and state scales separately among Australian students
+features that directly relate to physical experiences (e.g., sweating,       and adults, finding two correlated factors within each scale (i.e.,
+muscle tension, palpitations). Additionally, the use of balanced             cognitive and somatic). Grös et al. (2010) only examined the
+scales composed by separate groupings of cognitive and somatic               trait scale among American students and also found correlated
+anxiety items potentially facilitates the differentiation of anxiety         cognitive and somatic factors. Grös et al. (2007) included both
+from anxiety-like symptoms (i.e., symptoms caused by a medical               state and trait STICA items in their analysis of responses from
+condition). Therefore, the STICSA differs from most extant                   Canadian psychiatric patients and U.S. college students. Given
+measures of anxiety which contain an overrepresentation of                   that trait and state items are identical (response instructions
+cognitive (like the State-Trait Anxiety Inventory) or somatic                differentiate trait items as experienced “in general” and state
+symptoms (like the Beck Anxiety Inventory), which makes it                   items as experienced “right now”), Grös et al. (2007) allowed
+difficult to distinguish between anxiety, mood, and medical                  item error terms to correlate and found that four correlated
+symptoms (Ree et al., 2008; Elwood et al., 2012; Deacy                       factors [Somatic State (SS), Somatic Trait (ST), Cognitive State
+et al., 2016). The inclusion of both trait-state and somatic-                (CS), and Cognitive Trait (CT)] best fit their data. However,
+cognitive clusters might allow the STICSA to better capture                  neither higher-order nor bifactor models were tested. Balsamo
+the heterogeneity of symptoms associated with anxiety disorders              et al. (2015b) found a similar oblique four-factor structure among
+(Watson et al., 2005).                                                       older Italian adults but did not allow correlated item errors and
+    Previous research has demonstrated that the STICSA                       did not include higher-order or bifactor models. Roberts et al.
+exhibited strong psychometric properties in both clinical and                (2016) also analyzed both trait and state STICSA items (among
+non-clinical samples of adults (Grös et al., 2007, 2010; Ree et al.,         Canadian college students) and found support for a correlated
+2008; Van Dam et al., 2013; Balsamo et al., 2015b; Roberts et al.,           four-factor model as well as a higher-order model with a global
+2016) and children (Deacy et al., 2016), as well as across African           anxiety factor and four first-order factors. However, their models
+and European American samples (Lancaster et al., 2015).                      did not include correlated error terms across the state-trait items
+    Specifically, the STICSA has demonstrated sufficient to                  and they did not consider bifactor models. In contrast, Lancaster
+excellent values of internal consistency for both the State                  et al. (2015) did not find support for the oblique four-factor model
+(α = 0.74–0.95) and Trait (α = 0.75–0.95) scales and test–retest             among African American and European American university
+reliability for the Trait scale (r = 0.60–0.66) among young and              students. Unfortunately, Lancaster et al. (2015) failed to test other
+older adults, students, and clinical groups (Grös et al., 2007,              potential structural models.
+2010; Ree et al., 2008; Van Dam et al., 2013; Balsamo et al.,                    Given the lack of clarity about the factor structure of the
+2015b; Deacy et al., 2016; Roberts et al., 2016). Concerning                 STICSA, the current study aimed to address evidence for the
+convergent and divergent validity, several studies revealed that             dimensionality of the STICSA on a large cross-age sample.
+STICSA, both at scale and dimension level, correlated at medium              Through a confirmatory methodology, we tested all the STICSA
+to high levels with other anxiety measures (i.e., Mood and                   factor structure models found in the literature (hierarchical,
+Anxiety Symptom Questionnaire, Cognitive−Somatic Anxiety                     bifactor, four-factor, and two factors models), to evaluate which
+Questionnaire, avoidance measure, worry, and social anxiety)                 model best represent the anxiety construct as conceptualized by
+and at medium levels with depression self-report measures (i.e.,             this instrument.
+Depression Anxiety Stress Scales, Beck Depression Inventory-II)                  Another unaddressed issue associated with the psychometric
+(Grös et al., 2007; Ree et al., 2008). These studies highlighted the         functioning of the STICSA is its measurement invariance across
+discriminant power of the STICSA, which allowed differentiation              gender and age. Although studies of gender differences in anxiety
+of anxiety from depression better than other anxiety measures,               have provided support for the higher prevalence rates of anxiety
+avoiding misdiagnosis, a fairly frequent problem in clinical                 symptomatology and disorders among females across the life
+practice (Therrien and Hunsley, 2012).                                       span, in both community and clinical samples (Lewinsohn et al.,
+    The STICSA was designed to tap two correlated subscales                  1998; Egger et al., 2003; Bruce et al., 2005; McLean and Anderson,
+(State and Trait), each composed of two interrelated dimensions              2009; McLean et al., 2011), no studies have investigated the
+(Cognitive and Somatic). Accordingly, it produces four scores:               impact of gender differences on the measurement of anxiety with
+State Cognitive, State Somatic, Trait Cognitive, and Trait                   the STICSA. Additionally, studies on age differences in anxiety
+Somatic. Additionally, all four scores might be combined                     have provided support for quantitative and qualitative differences
+to produce a total anxiety score, the two state scores                       of presentation of anxiety symptomatology in younger and older
+could be combined to produce a state anxiety score, the                      adults (Blazer et al., 1991; Christensen et al., 1999; Balsamo
+two trait scores could be combined to produce a trait                        et al., 2018), but no studies had investigated the impact of
+anxiety score, the two cognitive scores could be combined                    age differences on the measurement of anxiety by the STICSA.
+to produce a cognitive anxiety score, and the two somatic                    Accordingly, the second aim of this study was to provide evidence
+scores could be combined to produce a somatic anxiety                        of measurement invariance of the STICSA across age and gender.
+score.                                                                       Lastly, convergent and divergent validity of the STICSA was
+
+
+Frontiers in Psychology | www.frontiersin.org                            3                                       November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                       Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+addressed to provide further evidence for the ability of STICSA             Measures
+scores to differentiate anxious from depressive symptoms.                   State–Trait Inventory for Cognitive and Somatic
+                                                                            Anxiety (STICSA)
+                                                                            The STICSA (Ree et al., 2008; for the Italian version see Balsamo
+MATERIALS AND METHODS                                                       et al., 2015b, 2016b) is a 21-item measure designed to assess
+                                                                            cognitive (e.g., “I feel agonized over my problems,” “I think that
+Participants                                                                others won’t approve of me”) and somatic (e.g., “My heart beats
+Participants were 2,983 Italian adults, including 1,667 females             fast,” “My muscles are tense”) symptoms, both on Trait and State
+(55.9%) and 1,316 males (44.1%), of whom 1,780 (59.7%) were                 variations. In the Trait Anxiety subscale, the individual rates how
+undergraduate students. The sample’s mean age was 36.26 years               often a statement is true in general (on a four-point Likert-type
+(SD = 20.25 years). The mean age for men was 37.94 years                    scale from 1 = almost never at all to 4 = almost always), whereas in
+(SD = 20.55 years), and 34.94 years (SD = 19.93 years) for                  the State Anxiety subscale, the examinee rates how she or he feels
+women. The mean level of education was 11.87 (SD = 3.67) years.             at the moment of assessment (on a four-point Likert-type scale
+In order to address measurement invariance across age of the                from 1 = not at all to 4 = very much). In total, the overall scale
+STICSA State and Trait scales, the sample was split into three              is made up of four subscales: State–Somatic (SS), Trait–Somatic
+age groups: 18–25 (N total = 1,556; N male = 624, N female = 932),          (TS), State–Cognitive (SC), and Trait–Cognitive (TC).
+26–50 (N total = 675; N male = 319, N female = 356), and 51–99
+(N tota l = 743; N male = 366, N female = 377) years. A statistically       State-Trait Anxiety Inventory-Form Y (STAI-Y)
+significant association between Gender and Age groups was                   The STAI-Y (Spielberger and Gorsuch, 1983) is a self-report
+found [χ(2) = 20.84, p < 0.001], suggesting how differences                 anxiety behavioral instrument composed of two separate 20-
+between groups potentially could be influenced by the proportion            item subscales that measure trait (baseline) and state (situational)
+of males and females across the age groups, rather than chance.             anxiety, resulting from a revision of the original Form X
+                                                                            (Spielberger et al., 1970). The STAI trait subscale measures
+Procedure                                                                   relatively stable individual differences in anxiety proneness;
+The sample was recruited through advertisements (flyers,                    i.e., differences in the tendency to experience anxiety; and the
+newspapers, and online ads) posted for established community                STAI state subscale measures the transitory anxiety state; i.e.,
+groups (e.g., youth centers, church groups, university student              subjective feelings of apprehension, tension, and worry that vary
+associations) in Italian cities located in northern, central, and           in intensity and fluctuate based on the situation. Respondents are
+southern sections of the country. Part of the sample used here,             asked to rate each item on a 4-point Likert-type scale, ranging
+took part in a study of anxiety, co-rumination, shame, young                from 1 = almost never to 4 = almost always. The total score
+schema theory, personality, and eating disorders, described                 ranges from 20 to 80, with higher scores indicating greater
+elsewhere (Saggino et al., 2017a; Picconi et al., 2018).                    anxiety. Internal consistencies of scores on the STAI-Y ranged
+   A battery of tests, randomly sequenced, was administered                 from good to excellent in non-clinical and clinical samples
+by a team of psychologists and researchers. Socio-demographic               (Stanley et al., 1996; Roberts et al., 2016; Balsamo et al., 2018).
+variables including age, gender, and education were also collected          Adequate test-retest reliabilities (Stanley et al., 1996; Dennis
+in the present study to provide a comprehensive framework                   et al., 2007), and construct validity have emerged in several
+of the participants’ characteristics. Given the high prevalence             studies in older adult outpatients with a variety of psychiatric
+of individual differences in anxiety disorders, we considered               disorders (Kabacoff et al., 1997; Dennis et al., 2007). In this
+gender and age variables in the following analyses (e.g., McLean            study, coefficient alphas were 0.94 (95% CI 0.932–0.948) and
+et al., 2011). Participants who did not complete any of the                 0.91 (95% CI 0.896–0.921), respectively for the State and Trait
+STICSA items were excluded a-priori from all analyses. Inclusion            subscales.
+criteria were: ages from 18 to 99 years and the ability to
+complete self-administered questionnaires. Exclusion criteria               Beck Anxiety Inventory (BAI)
+included marked cognitive impairment, a drug abuse disorder,                The BAI (Beck et al., 1988) is a self-report inventory of 21 items
+diagnoses of psychotic disorders, and major disorders of the                with a focus on somatic symptoms of anxiety (i.e., nervousness,
+central nervous system (e.g., Alzheimer’s disease, Parkinson’s              inability to relax) that was developed as a measure adept at
+disease, epilepsy). For invariance analyses, pairwise deletion was          discriminating between anxiety and depression. Respondents are
+used to deal with the missing data in the age or gender variables.          asked to assess the degree of distress caused by these symptoms
+For all other analyses, only complete questionnaire data were               over the previous 7 days on a 4-point Likert-type scale, ranging
+used.                                                                       from 0 = not at all to 3 = severely. The total score ranges
+   Study participants contributed voluntarily and anonymously,              from 0 to 63, with higher scores indicating greater anxiety.
+and no honorarium was given for completing the assessments.                 The BAI showed good internal and test–retest reliability as
+Written informed consent was obtained from all participants                 well as acceptable discriminative validity in samples of anxiety
+before starting the administration, according to the Declaration            patients and non-clinical older adults (Beck et al., 1988; de
+of Helsinki. The ethics committee of the Department of                      Beurs et al., 1997; Diefenbach et al., 2009; Balsamo et al.,
+Psychological Sciences, Health and Territory, University of                 2018). Coefficient alpha for this study was 0.95 (95% CI 0.952–
+Chieti, Italy, approved the study.                                          0.957).
+
+
+Frontiers in Psychology | www.frontiersin.org                           4                                       November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                   Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+
+Teate Depression Inventory (TDI)                                                              Model 6 – a four factor oblique model, in which the CT, ST,
+The TDI is a 21-item self-report instrument designed to assess                                CS, SS subscales were directly modeled (Grös et al., 2007;
+depressive symptoms (Balsamo and Saggino, 2013, 2014; Balsamo                                 Roberts et al., 2016);
+et al., 2014), as specified for major depressive disorder by                                  Model 7 – a bifactor model, in which all STICSA items
+the latest editions of the Diagnostic and Statistical Manual of                               were forced to load both on a global anxiety factor and
+Mental Disorders (DSM-IV-TR, DSM-5; American Psychiatric                                      on 4 specific factors (CT, ST, CS, SS), corresponding to the
+Association). It was developed via Rasch logistic analysis                                    STICSA subscales (Roberts et al., 2016);
+of responses in order to overcome inherent psychometric                                       Model 8 – a hierarchical model, with one higher order factor
+weaknesses of existing measures of depression (Balsamo and                                    and four first-order factors, the CT, ST, CS, SS.
+Saggino, 2007). Each item is rated on a five-point Likert-
+type scale, ranging from 0 = always to 4 = never. The                                       The robust weighted least squares (WLSMV) method using
+TDI has exhibited strong psychometric properties in both                                a diagonal weight matrix and robust standard errors and a
+clinical and non-clinical samples (Balsamo et al., 2013a,c, 2014,                       mean- and variance adjusted χ2 test statistic (Muthén, 1998;
+2015a,c, 2016a; Innamorati et al., 2013; Saggino et al., 2017b,                         Muthén and Asparouhov, 2002; Muthén and Muthén, 2012b)
+2018; Carlucci et al., 2018; Contardi et al., 2018). In the                             was used to estimate parameters. The WLSMV is a robust
+present sample, Cronbach’s alpha was 0.91 (95% CI 0.907–                                estimator which does not assume normally distributed data
+0.917).                                                                                 (Brown, 2014) and seems to work well under a variety of
+                                                                                        conditions if sample size is 200 or better (Flora and Curran, 2004;
+Beck Depression Inventory–II (BDI–II)                                                   Rhemtulla et al., 2012). Following Grös et al. (2007), in models 1
+The BDI–II is a 21-item self-report inventory designed to                               and 5, the error terms associated with corresponding items in the
+assess the presence and severity of depressive symptoms,                                STICSA State and Trait were correlated. In these measurement
+according to DSM-IV criteria (Beck et al., 1996). Each item                             models, the correlated error terms reflected a method effect
+is rated on a 4-point Likert-type scale ranging from 0 to 3,                            (e.g., reversed/similarly worded items, acquiescence, or social
+based on the severity of depressive symptoms over the last                              desirability) (Marsh, 1996; Brown, 2014).
+2 weeks. Each item is a list of four statements arranged in                                 Model fit was assessed with the: (a) robust WLSMV chi-
+increasing severity about a particular symptom of depression.                           square (χ2) statistic and its degrees of freedom; (b) Tucker Lewis
+The total score ranges from 0 to 63, with higher scores                                 Index (TLI); (c) comparative fit index (CFI); and (d) root mean
+indicating more severe depressive symptoms. Several studies                             square error of approximation (RMSEA) and its 90% confidence
+revealed high overall internal and test-retest reliability and                          interval (90% CI). Due to the large sample size, interpretation of
+validity for the BDI-II in undergraduates, psychiatric, and                             the robust WLSMV chi-square square as a measure of fit was
+normal older adults (Gallagher et al., 1983; Beck et al., 1996;                         eschewed. An adequate fit between the target model and the
+Dozois et al., 1998; Sprinkle et al., 2002; Titov et al., 2011).                        observed data would produce TLI and CFI values of 0.90 and
+Coefficient alpha for this study was 0.83 (95% CI 0.817–                                above, while values of 0.95 and above were considered to indicate
+0.873).                                                                                 excellent fit. RMSEA values of 0.08 or less were considered to
+                                                                                        reflect an adequate fit, while values of 0.05 or less were considered
+Data Analysis                                                                           to reflect good fit (Schermelleh-Engel et al., 2003; Brown, 2014).
+We conducted CFAs in our sample to test the eight structural                                To examine factor structure invariance (measurement
+models underlying items of the STICSA that have been employed                           invariance) across gender and age, multigroup CFAs were
+in prior studies (see Models 1–8 in Supplementary Materials)1 .                         performed according to Muthén and Muthén (2012b), using
+                                                                                        the WLSMV method and theta parameterization. Configural
+       Model 1 – a one-factor model, in which all items were forced                     invariance is established when factor loadings and thresholds
+       to load on a single higher order factor (Grös et al., 2007);                     are free across groups, residual variances fixed at one in all
+       Model 2 – a two factor oblique model (CS-SS), in which                           groups, and factor means fixed at zero in all groups. In the
+       items in the State scale loaded on either Cognitive and                          metric invariance model, factor loadings are constrained to be
+       Somatic factors (Ree et al., 2008);                                              equal across groups, residual variances fixed at one in one group
+       Model 3 – a two factor oblique model (CT-ST), in which                           and free in the other groups, and factor means fixed at zero
+       items in the Trait scale loaded on either Cognitive and                          in one group and free in the other groups. Scalar invariance
+       Somatic factors (Ree et al., 2008);                                              models had factor loadings and thresholds constrained to be
+       Model 4 – a two factor oblique model (S-T), in which items                       equal across groups, residual variances fixed at one in one
+       loaded on either State or Trait factors (Grös et al., 2007);                     group and free in the other groups, and factor means fixed
+       Model 5 – a two factor oblique model (C-S), in which items                       at one in one group and free in the other groups. Given the
+       loaded on Cognitive or Somatic factors (Grös et al., 2007);                      large sample size, chi-square difference tests would be overly
+                                                                                        sensitive to even trivial differences (Little et al., 2007). Therefore,
+1
+ A series of additional models were also tested (i.e., Orthogonal two factor:           evaluation of invariance was based on the difference (1) of CFI
+State-Trait model; higher-order and bi-factor versions of the two-factor models).
+                                                                                        and RMSEA indexes (Chen, 2007). A change of CFI ≥ -0.010
+These additional models were under-identified or did not reached convergence.
+Therefore, they were considered unreliable and not informative, so they were not        between consecutive models and a change of RMSEA ≥ 0.015
+included in the present study.                                                          was considered as non-invariance (Chen, 2007). To investigate
+
+
+Frontiers in Psychology | www.frontiersin.org                                       5                                       November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                       Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+concurrent validity of test score interpretations, Pearson                               an average SMC of 0.46 indicating that, on average, 21% of the
+correlations were calculated between scores on the STICSA and                            variance in observed variables was accounted for by latent factors.
+scores on the STAI-Y, BAI (for the convergent validity), TDI,                            The latent factor correlations were high (75). In terms of local
+and BDI-II (for the discriminant validity). We also compared                             misfit, a careful inspection of the modification index did not
+the STICSA and STAI pairs of correlation coefficients in the                             suggested a respecification of either Model 2 or Model 3.
+analysis of discriminant validity following Meng et al. (1992).
+This procedure involves performing a Fisher Z transformation                             Multigroup CFA
+on the correlation coefficients so that they can be compared via a                       Tests of measurement invariance across gender and age were
+t-test.                                                                                  examined through a multiple-group confirmatory factor analysis.
+   MPLUS v7 (Muthén and Muthén, 2012a) was used for the                                  Based on the previous findings, Models 2 and 3 were used as
+confirmatory factor analyses, SPSS V.22 (Corp, 2013) was used                            baseline models and tested for the data fit across: (a) male versus
+for all descriptives, correlations, and alpha reliability coefficients.                  female groups for the first comparison and (b) age groups (18–
+Also, R Statistic for hierarchical McDonald omega (hω) was                               25; 26–50; 51–99 years) for the second comparison. Following
+used to estimate the reliability of the state and trait STICSA                           the (Muthén and Muthén, 2012b, p. 545) sequential procedures
+scales, since it is more accurate than coefficient alpha in                              in each comparison, the fit of Models 2 and 3 were first tested
+multidimensional measures (Zinbarg et al., 2006; McDonald,                               separately in groups. Then, restrictive models were used to test for
+2013).                                                                                   equal form (configural invariance), equal factor loadings (metric
+                                                                                         invariance), and equal indicator thresholds and residual variances
+                                                                                         (scalar invariance). Results of these measurement invariance
+RESULTS                                                                                  analyses are presented in Table 2.
+                                                                                             Configural, metric, and scalar invariance was demonstrated
+Confirmatory Factor Analysis                                                             across male and female groups. As seen in Table 2, the 1CFI
+As expected, due to the large sample size, the chi-squared index                         were lower than |0.010| and RMSEA were lower than |0.015| for
+was found to be significant for all models. However, only models 2                       all the comparisons, therefore the assumption of equal factor
+and 3 exhibited acceptable fit to the data, suggesting that the State                    loadings and indicator thresholds in males and females group
+and Trait scale of the STICSA, with each including Cognitive                             were confirmed for Models 2 and 3. However, the χ2 difference
+and Somatic dimensions well represented our STICSA Italian                               between all models tested was found to be significant (p < 0.001),
+adaptation structure (see Table 1). The degree of relationship                           both at State (Model 2) and at Trait (Model 3) scale of STICSA.
+(standardized λ weights) for each item with its correspondent                                For age groups, measurement invariance was found for
+first-order factors were all significant (p < 0.001) in these two                        Models 2 and 3 in each of the three groups, separately.
+models (see Supplementary Table 1).                                                      Subsequently, the adequacy of the same models was examined
+    In Model 2, the STICSA State scale item loadings on the SS-CS                        through the amount of configural, metric, and scalar invariance
+factors ranged from 0.55 to 0.88, with an average standardized                           simultaneously in the three age groups (18–25; 26–50; 51–
+factor loading of 0.73. Squared multiple correlations ranged                             99 years old). Fit indices in general supported an adequate
+from 0.30 to 0.78, with an average SMC of 0.54 indicating                                model fit for configural, metric, and scalar invariance across
+that, on average, 29% of the variance in observed variables was                          age for Model 2 (State scale of STICSA, with Cognitive and
+accounted for by latent factors. The latent factor correlations                          Somatic subscales). Configural invariance was also established
+were high (0.73). In Model 3, the standardized factor loadings                           for Model 3 across the three age groups. Fit indices showed
+of the STICSA Trait items ranged from 0.49 to 0.79 for the CT-                           that significant differences across the age groups were found
+ST factors, with an average standardized factor loading of 0.67.                         on factor loadings, item thresholds, and residual levels for
+Squared multiple correlations ranged from 0.25 to 0.64, with                             Model 3. All 1CFI were greater than |0.01| cut-off criteria;
+
+
+TABLE 1 | Fit indices for the structural models tested (N = 2,983).
+
+Model                                                                                        χ2             df       TLI       CFI       RMSEA           90% CI
+
+Model 1: One factor with correlated error                                                17461.732∗        799       0.81      0.82       0.084        0.083–0.085
+Model 2: Two state factors: SS and CS                                                     2419.063∗        188       0.95      0.95       0.063        0.061–0.065
+Model 3: Two trait factors: ST and CT                                                     2589.648∗        188       0.94      0.94       0.065        0.063–0.068
+Model 4: Two factors: State and trait                                                    28848.444∗        818       0.69      0.71       0.107        0.106–0.108
+Model 5: Two factors: Somatic and cognitive with correlated error                        10112.356∗        797       0.89      0.90       0.063        0.062–0.064
+Model 6: Four factors (ST, CT, SS, CS)                                                   18244.376∗        813       0.81      0.82       0.085        0.084–0.085
+Model 7: Bifactor with four group factors (ST, CT, SS, CS) and one general factor        25349.554∗        778       0.71      0.74       0.103        0.102–0.104
+Model 8: Hierarchical structure                                                          24872.698∗        815       0.74      0.75       0.099        0.098–0.101
+∗ p < 0.001. Model 7-8: (Roberts et al., 2016); Model 2-3: (Ree et al., 2008); Model 4-5-1: (Grös et al., 2007).
+
+ST, STICSA somatic trait; CT, STICSA cognitive trait; SS, STICSA somatic state; CS, STICSA cognitive state; df, degrees of freedom; TLI, tucker lewis index; CFI,
+comparative fit index; RMSEA, root-mean-square error of approximation; 90% CI, 90% confidence interval of RMSEA.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                        6                                          November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                  Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+TABLE 2 | Tests of measurement invariance across gender and age.
+
+Model                                  χ2          df         1df          TLI            CFI           1CFI         RMSEA             90% CI           1RMSEA
+
+GENDER†
+STATE
+Single-group solutions
+    Male (n = 1,316)               1011.724∗      188                     0.957          0.962                        0.058         0.054–0.061
+    Female (n = 1,667)             1468.362∗      188                     0.941          0.947                        0.064         0.061–0.067
+Configural                         2497.532∗      376                     0.948          0.953                        0.062         0.059–0.064
+Metric                             2560.230∗      394          18         0.949          0.953          0.000         0.061         0.058–0.063         −0.001
+Scalar                             2380.610∗      439          45         0.959          0.957        −0.004          0.054         0.052–0.057         −0.007
+TRAIT
+Single-group solutions
+    Male (n = 1,316)               1133.253∗      188                     0.943          0.949                        0.062         0.058–0.065
+    Female (n = 1,667)             1573.278∗      188                     0.927          0.934                        0.067         0.064–0.070
+Configural                         2719.534∗      376                     0.933          0.940                        0.065         0.062–0.067
+Metric                             2841.328∗      394          18         0.934          0.938        −0.002          0.065         0.062–0.067           0.000
+Scalar                             2789.981∗      439          45         0.943          0.940          0.002         0.060         0.058–0.062           0.005
+AGE‡
+STATE
+Single-group solutions
+    Age 18–25 (n = 1,556)          1306.368∗      188                     0.949          0.954                        0.062         0.059–0.065
+    Age 26–50 (n = 675)            600.368∗       188                     0.956          0.961                        0.057         0.052–0.062
+    Age 51–99 (n = 742)            713.986∗       188                     0.951          0.956                        0.061         0.057–0.066
+Configural                         2606.486∗      564                     0.949          0.954                        0.060         0.058–0.063
+Metric                             2904.808∗      664         100         0.952          0.950          0.004         0.058         0.056–0.061           0.002
+Scalar                             2674.628∗      711          47         0.961          0.956        −0.006          0.053         0.051–0.055         −0.005
+TRAIT
+Single-group solutions
+    Age 18–25 (n = 1,556)          1557.729∗      188                     0.924          0.932                        0.068         0.065–0.072
+    Age 26–50 (n = 675)            589.854∗       188                     0.949          0.954                        0.056         0.051–0.061
+    Age 51–99 (n = 742)            604.609∗       188                     0.958          0.962                        0.055         0.050–0.060
+Configural                         2745.246∗      564                     0.937          0.944                        0.062         0.060–0.065
+Metric                             3377.579∗      664         100         0.934          0.930          0.014         0.064         0.062–0.066           0.002
+Scalar                             4015.815∗      711          47         0.925          0.915          0.015         0.068         0.066–0.071           0.004
+
+df, degrees of freedom; TLI, tucker lewis index; CFI, comparative fit index; RMSEA, root-mean-square error of approximation; 90% CI = 90% confidence interval of
+RMSEA.
+∗ p < 0.001.
+† N = 2,983.
+‡ N = 2,974, from the total sample we excluded nine cases with missing values in age variable.
+
+
+
+
+therefore, metric and scalar invariance between the age groups                       Convergent Validity
+was not confirmed for model 3. A careful inspection of                               As expected, all the STICSA scales were highly inter-correlated
+modification index (MI) revealed that the factor loadings of                         (ranged from r = 0.916 to r = 0.465, p < 0.001, respectively,
+items 10–11 and 20, respectively, for the first (18–25 years)                        for STICSA Trait Somatic and STICSA Trait Cognitive).
+and third age group (51–99 years), differed significantly between                    Additionally, STICSA Trait and State scale dimensions were
+groups.                                                                              medium to highly correlated with the STAI-Y scales (from
+                                                                                     r = 0.502 to r = 0.699, p < 0.001, and from r = 0.483 to r = 0.735,
+Descriptives and Concurrent Validity                                                 p < 0.001, respectively, for STAI-State and STAI-Trait), but
+                                                                                     moderately correlated with BAI total scores (from r = 0.386, to
+Means, standard deviations, correlations, and internal
+                                                                                     r = 0.417, p < 0.001, respectively, for STICSA State Cognitive and
+consistency are reported in Table 3. The reliability estimates
+                                                                                     STICSA Trait Cognitive).
+for the STICSA subscale were high, with ω coefficients of 0.96
+and 0.94, respectively, for State and Trait total scores. In order
+to investigate the concurrent and discriminant validity of the                       Discriminant Validity
+STICSA, one-tailed correlations among the STICSA dimensions                          All anxiety dimensions used in this study correlated moderately
+with other measure of anxiety and measures of depression were                        with depression measures. Notably, the Somatic subscale of
+computed (Table 3).                                                                  the Trait STICSA was correlated with depression measures
+
+
+Frontiers in Psychology | www.frontiersin.org                                    7                                         November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                       Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+TABLE 3 | Descriptives, correlations and reliabilities.
+
+                                 Mean         SD          α (ω)    1       2              3           4            5             6             7           8             9
+
+1. STICSA-Trait, somatic         18.62       5.69         (0.89)        0.644∗∗      0.715∗∗       0.554∗∗      0.451∗∗      0.502∗∗        0.571∗∗     0.422∗∗      0.354∗∗
+2. STICSA-Trait, cognitive       19.10       6.08         (0.90)                     0.465∗∗       0.780∗∗      0.417∗∗      0.598∗∗        0.735∗∗     0.577∗∗      0.603∗∗
+3. STICSA-State, somatic         16.21       5.61         (0.92)                                   0.626∗∗      0.421∗∗      0.542∗∗        0.483∗∗     0.354∗∗      0.248∗∗
+4. STICSA-State, cognitive       17.17       6.28         (0.91)                                                0.386∗∗      0.699∗∗        0.634∗∗     0.538∗∗      0.592∗∗
+5. BAI†                          12.65       12.64        0.95                                                               0.489∗∗        0.583∗∗     0.442∗∗      0.387∗∗
+6. STAI-Y State‡                 37.38       11.51        0.94                                                                              0.751∗∗     0.548∗∗         .b
+7. STAI-Y Trait‡                 39.95       10.73        0.91                                                                                          0.706∗∗         .b
+8. TDI                           27.95       13.09        0.91                                                                                                       0.670∗∗
+9. BDI-II§                       11.29       8.57         0.83
+† N = 722.
+‡ N = 444.
+§ N = 278.
+
+.b Cannot be computed because there are not enough subjects who completed the BDI-II scale.
+∗∗ p < 0.001 (one-tailed).
+
+STICSA, state-trait inventory for cognitive and somatic anxiety; BAI, beck anxiety inventory; STAI-Y, state-trait anxiety inventory – form Y; TDI, teate depression inventory;
+BDI-II, beck depression inventory-II.
+
+
+(rTDI = 0.422, rBDI−II = 0.354; p < 0.001); as well as the                                anxiety in a non-clinical population. Consistent with some
+Somatic subscale of the State scale (rTDI = 0.354, rBDI−II = 0.248;                       previous research, the confirmatory factor analysis confirmed the
+p < 0.001). No correlations were computed between the STAI-                               STICSA factor structure of the Trait and State scales as separate
+Y and the BDI-II, given the low number of participants who                                measures of anxiety (Ree et al., 2000, 2008; Deacy et al., 2016).
+completed the BDI-II.                                                                     Each of the State and Trait forms was composed of two latent
+    Subsequently, correlation coefficients between the STICSA                             and correlated factors, thereby lending support to the distinction
+State and Trait dimensions and STAI Trait and State anxiety                               between cognitive and somatic aspects of anxiety. No support
+and the TDI depression were statistically compared (Meng et al.,                          was found for the hierarchical and bifactor model of the STICSA
+1992). Comparisons revealed that the STAI Trait correlated more                           scores with a global anxiety factor and four specific factors
+highly with TDI scores than with STICSA Trait somatic, and                                corresponding to the four subscales of the STICSA (trait/state;
+cognitive subscales [t (441) = 9.09, p < 0.01, Z = 8.38; t (441) = 5.29,                  cognitive/somatic) (Roberts et al., 2016), nor for an oblique
+p < 0.01, Z = 5.12, respectively]. Similarly, the STAI State scale                        four-factor model of STICSA scores with factors corresponding
+correlated more highly with TDI scores than with STICSA-State                             to the somatic and cognitive subscales of the state and trait
+somatic subscale scores [t (441) = 5.10, p < 0.01, Z = 4.93]. No                          versions of the STICSA previously found in an elderly population
+differences were found between the STAI State and STICSA                                  (Balsamo et al., 2015b). This result was not in accordance with
+State cognitive with the TDI [t (441) = 0.33, p =0 .37, Z = 0.33,                         the increasing number of studies which have supported a bifactor
+respectively]. These results, in line with previous research (Grös                        structure for psychopathological scales (Al-Turkait and Ohaeri,
+et al., 2007), indicated that the STICSA State somatic, Trait scale,                      2010; Kriston et al., 2012; Saggino et al., 2018; Wang et al.,
+and cognitive and somatic subscales were better measures of                               2018).
+anxiety than depression.                                                                     The second aim of the study was to assess the measurement
+                                                                                          equivalence of the STICSA scores across males and females,
+                                                                                          and across young, middle age, and older adult samples in
+DISCUSSION                                                                                order to determine whether scores between these groups
+                                                                                          could be interpreted with confidence. For gender comparisons,
+The STICSA was developed to overcome the psychometric                                     results indicated that the STICSA State and Trait scale items
+weakness of existing instruments of anxiety based on the                                  showed the same consistency in factor structure across male
+distinction between trait and state anxiety (i.e., the STAI), such as                     and female respondents. Given the empirical evidence that
+their extensive overlap with depression (Caci et al., 2003; Balsamo                       females have demonstrated greater negative affectivity (such
+et al., 2013c; Roberts et al., 2016). Even though the STICSA                              as trait anxiety) and higher rates of anxiety disorders and
+State and Trait scale and subscales have exhibited high internal                          symptomatology (Kessler et al., 1994; Breslau et al., 2000) than
+consistency reliability, as well as construct consistent correlations                     men across the life span (Lewinsohn et al., 1998; McLean
+in patients, controls, and community groups (Grös et al., 2007;                           et al., 2011), this finding appears to be interesting since
+Ree et al., 2008; Van Dam et al., 2013), no consensus was found in                        the STICSA factor structure it was found invariant across
+the literature about the factor structure of the STICSA (Ree et al.,                      gender in this study. Full measurement invariance across
+2008; Lancaster et al., 2015; Roberts et al., 2016).                                      gender suggested that the proposed factor structure, pattern
+   The present study, firstly, provided further evidence that                             of factor loadings, and thresholds of STICSA State and Trait
+scores from the Italian adaptation of the STICSA were reliable                            scales were similar for males and female respondents in
+and valid measures of multidimensional (cognitive and somatic)                            this study. Therefore, STICSA State and Trait scores appear
+
+
+Frontiers in Psychology | www.frontiersin.org                                         8                                              November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                       Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+to reflect true gender differences in anxiety constructs and can be                       validity analyses. The use of a convenience sample, composed
+used interchangeably in males and females (Brown, 2014).                                  of non-clinical participants (mostly undergraduate students),
+   Concerning age, only the STICSA State scale was found                                  potentially limits the generalizability of this study (Peterson
+to be invariant at the configural, metric, and scalar levels.                             and Merunka, 2014). Additionally, the inclusion of student
+Metric and scalar measurement equivalence was not found                                   data in research might have introduced uncontrolled systematic
+across age groups for the STICSA Trait scale. There is a                                  variance components (Balsamo, 2010, 2013; Balsamo et al.,
+general consensus in the literature on the impact of age in                               2013b; Innamorati et al., 2014). As the specific measures
+developing anxious symptomatology (Christensen et al., 1999;                              selected for the validity analyses the STICSA was investigated
+Balsamo et al., 2018). The nature of the anxiety experienced                              exclusively in relation to a measure of general anxiety (i.e.,
+by older individuals may differ qualitatively from younger                                BAI), neglecting measures of specific anxiety disorder (i.e., Panic
+ones. For instance, older people reported greater ability to                              Attack and Anticipatory Anxiety Scale; the Anxiety Sensitivity
+control their emotions (Lawton et al., 1993) and greater level of                         Index). Another limitation was reliance on unbalance samples
+worry about health; whereas younger adults experienced worry                              to perform the correlation analyses between the measures. This
+about finances and family and tended to report more negative                              is, partially, due to the sample recruitment strategy. Further
+affect.                                                                                   studies could address the issue of comorbidity in clinical samples,
+   In our sample, younger, middle-aged, and older adult groups                            controlling the STICSA State and Trait scale scores for depression
+interpreted and responded to the Trait scale of the STICSA with                           (i.e., MIMIC models) or including depression as a covariate in
+significant variability between them. They differed significantly                         regression models.
+about how much of the latent trait was required to endorse                                    Regardless of these limitations, the current study
+an item. Great age-variability was found across items that                                demonstrated that STICSA scores are psychometrically reliable
+assess somatic conditions (“Butterflies in the stomach”), and                             and valid measures that discriminated anxiety from depression
+cognitive process (“Can’t get thoughts out of mind” and “Trouble                          in a non-clinical Italian population. The ability of STICSA to
+remembering things”). Given these age differences, clinicians                             distinguish State and Trait dimensions of Cognitive and Somatic
+might misrepresent cognitive and somatic symptomatology or                                anxiety could provide a helpful opportunity for clinicians to: (a)
+over/underestimate the magnitude of state anxiety reactions                               perform an accurate differential diagnosis (e.g., discriminating
+under stressful circumstances across gender groups (Ree et al.,                           anxiety from somatic symptomatology in oncology and geriatrics
+2008). Therefore, future research should examine in detail                                as well as in medical conditions); (b) promote recognition
+the capacity of these items in discriminating trait anxiety                               and effective treatment of anxiety disorders and comorbid
+across age.                                                                               disorders; (c) prove the efficacy of certain treatments in reducing
+   In line with previous research, all the STICSA Trait                                   specific anxiety symptoms. Future research should examine this
+and State scores of the Cognitive and Somatic scales were                                 discriminant power in association with specific symptoms of
+highly inter-correlated (Ree et al., 2000, 2008; Grös et al.,                             anxiety.
+2007; Balsamo et al., 2015b; Roberts et al., 2016). The
+STICSA showed good convergent validity with the STAI,
+moderate convergent validity with the BAI, and satisfactory                               AUTHOR CONTRIBUTIONS
+discriminant validity with the TDI and the BDI-II. In line
+with the Clark and Watson (1991) tripartite model, our                                    LC and MB designed the study and conducted the statistical
+results suggested that anxiety and depression shared a non-                               analyses. LC, MW, AS, and MB interpreted the data. LC, MB, and
+specific component of generalized distress (negative affect).                             MW drafted the manuscript. MS and FC recruited the sample
+In addition, STICSA State and Trait measures of Cognitive                                 and collaborated in editing the final manuscript. All authors
+and Somatic symptoms were more specific to anxiety (i.e.,                                 contributed toward data analysis, drafting and revising the paper,
+physiological hyperarousal) than depression compared to the                               and agreed to be accountable for all aspects of the work.
+STAI. Similarly, the moderate to strong correlations between
+STICSA (and its subscale) scores and concurrent measures of
+anxiety in this study provided further evidence of STICSA                                 SUPPLEMENTARY MATERIAL
+scales as a pure measure of anxiety (Innamorati et al.,
+2013).                                                                                    The Supplementary Material for this article can be found
+   Limitations of the present study included the characteristics                          online at: https://www.frontiersin.org/articles/10.3389/fpsyg.
+of our sample and the specific measures selected for the                                  2018.02345/full#supplementary-material
+
+
+REFERENCES                                                                                Al-Turkait, F. A., and Ohaeri, J. U. (2010). Dimensional and hierarchical models of
+                                                                                             depression using the Beck Depression Inventory-II in an Arab college student
+Allen, B. P., and Potkay, C. R. (1981). On the arbitrary distinction between states          sample. BMC Psychiatry 10:60. doi: 10.1186/1471-244X-10-60
+   and traits. J. Pers. Soc. Psychol. 41, 916–928. doi: 10.1037/0022-3514.41.5.916        American Psychiatric Association (2013). Diagnostic and Statistical Manual of
+Allport, G. W., and Odbert, H. S. (1936). Trait-names: a psycho-lexical study.               Mental Disorders (DSM-5). Washington, DC: American Psychiatric Pub.
+   Psychol. Monogr. 47:i-171. doi: 10.1037/h0093360                                          doi: 10.1176/appi.books.9780890425596
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                         9                                            November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                             Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+Ashton, M. C., Lee, K., Perugini, M., Szarota, P., De Vries, R. E., Di Blas, L., et al.        Bieling, P. J., Antony, M. M., and Swinson, R. P. (1998). The state-trait anxiety
+   (2004). A six-factor structure of personality-descriptive adjectives: solutions                inventory, trait version: structure and content re-examined. Behav. Res. Ther.
+   from psycholexical studies in seven languages. J. Pers. Soc. Psychol. 86, 356–366.             36, 777–788. doi: 10.1016/S0005-7967(98)00023-0
+   doi: 10.1037/0022-3514.86.2.356                                                             Blazer, D., George, L.K., and Hughes, D. (1991). “The epidemiology of anxiety
+Bados, A., Gómez-Benito, J., and Balaguer, G. (2010). The state-trait anxiety                     disorders: an age comparison,” in Anxiety in the Elderly: Treatment and
+   inventory, trait version: does it really measure anxiety? J. Pers. Assess. 92,                 Research, eds C. Salzman and B. D. Lebowitz (New York, NY: Pringer Publishing
+   560–567. doi: 10.1080/00223891.2010.513295                                                     Co.), 17–30.
+Balsamo, M. (2010). Anger and depression: evidence of a possible mediating role                Breslau, N., Chilcoat, H. D., Peterson, E. L., and Schultz, L. R. (2000). “Gender
+   for rumination. Psychol. Rep. 106, 3–12. doi: 10.2466/PR0.106.1.3-12                           differences in major depression,” in Gender and Its Effects on Psychopathology,
+Balsamo, M. (2013). Personality and depression: evidence of a possible mediating                  ed. E. Frank (Washington, DC: American Psychiatric Pub).
+   role for anger trait in the relationship between cooperativeness and depression.            Brown, T. A. (2014). Confirmatory Factor Analysis for Applied Research. New York,
+   Compr. Psychiatry 54, 46–52. doi: 10.1016/j.comppsych.2012.05.007                              NY: Guilford Publications.
+Balsamo, M., Carlucci, L., Sergi, M., and Saggino, A. (2016a). Validazione della               Bruce, S. E., Yonkers, K. A., Otto, M. W., Eisen, J. L., Weisberg, R. B., Pagano, M.,
+   versione italiana del Co-Rumination Questionnaire [Validation of the Italian                   et al. (2005). Influence of psychiatric comorbidity on recovery and recurrence
+   version of the Co-Rumination Questionnaire]. Psicoter. Cognit. Comport. Ital.                  in generalized anxiety disorder, social phobia, and panic disorder: a 12-year
+   J. Cogn. Behav. Psychot. 22, 13–34.                                                            prospective study. Am. J. Psychiatry 162, 1179–1187. doi: 10.1176/appi.ajp.162.
+Balsamo, M., Carlucci, L., Sergi, M. R., Romanelli, R., D’Ambrosio, I., Fairfield, B.,            6.1179
+   et al. (2016b). A new measure for trait and state anxiety: the state trait                  Bryant, C., Jackson, H., and Ames, D. (2008). The prevalence of anxiety in older
+   inventory of cognitive and somatic anxiety (STICSA). standardization in an                     adults: methodological issues and a review of the literature. J. Affect. Disord.
+   Italian population. Psicot. Cognit. Comport. Ital. J. Cogn. Behav. Psychot. 22,                109, 233–250. doi: 10.1016/j.jad.2007.11.008
+   229–232.                                                                                    Buss, A. H. (1962). Two anxiety factors in psychiatric patients. J. Abnorm. Soc.
+Balsamo, M., Carlucci, L., Sergi, M. R., Murdock, K. K., and Saggino, A. (2015a).                 Psychol. 65, 426–427. doi: 10.1037/h0040152
+   The mediating role of early maladaptive schemas in the relation between co-                 Caci, H., Baylé, F. J., Dossios, C., Robert, P., and Boyer, P. (2003). The Spielberger
+   rumination and depression in young adults. PLoS One 10:e0140177. doi: 10.                      trait anxiety inventory measures more than anxiety. Eur. Psychiatry 18,
+   1371/journal.pone.0140177                                                                      394–400. doi: 10.1016/j.eurpsy.2003.05.003
+Balsamo, M., Innamorati, M., Van Dam, N. T., Carlucci, L., and Saggino, A.                     Carlucci, L., D’Ambrosio, I., Innamorati, M., Saggino, A., and Balsamo, M. (2018).
+   (2015b). Measuring anxiety in the elderly: psychometric properties of the                      Co-rumination, anxiety, and maladaptive cognitive schemas: when friendship
+   state trait inventory of cognitive and somatic anxiety (STICSA) in an elderly                  can hurt. Psychol. Res. Behav. Manage. 2018, 133–144. doi: 10.2147/PRBM.
+   Italian sample. Int. Psychogeriatr. 27, 999–1008. doi: 10.1017/S1041610214                     S144907
+   002634                                                                                      Carr, H., and Kingsbury, F. (1938). The concept of traits. Psychol. Rev. 45, 497–524.
+Balsamo, M., Macchia, A., Carlucci, L., Picconi, L., Tommasi, M., Gilbert, P., et al.             doi: 10.1037/h0063048
+   (2015c). Measurement of external shame: an inside view. J. Pers. Assess. 97,                Cattell, R. B. (1946). Description and Measurement of Personality. Oxford: World
+   81–89. doi: 10.1080/00223891.2014.947650                                                       Book.
+Balsamo, M., Cataldi, F., Carlucci, L., and Fairfield, B. (2018). Assessment of anxiety        Chen, F. F. (2007). Sensitivity of goodness of fit indexes to lack of measurement
+   in older adults: a review of self-report measures. Clin. Interv. Aging 2018,                   invariance. Struct. Equat. Model. 14, 464–504. doi: 10.1080/107055107013
+   573–593. doi: 10.2147/CIA.S114100                                                              01834
+Balsamo, M., Giampaglia, G., and Saggino, A. (2014). Building a new rasch-based                Christensen, H., Jorm, A., Mackinnon, A., Korten, A., Jacomb, P., Henderson, A.,
+   self-report inventory of depression. Neuropsychiatr. Dis. Treat. 10, 153–165.                  et al. (1999). Age differences in depression and anxiety symptoms: a structural
+   doi: 10.2147/NDT.S53425                                                                        equation modelling analysis of data from a general population sample. Psychol.
+Balsamo, M., Imperatori, C., Sergi, M. R., Belvederi Murri, M., Continisio, M.,                   Med. 29, 325–339. doi: 10.1017/S0033291798008150
+   Tamburello, A., et al. (2013a). Cognitive vulnerabilities and depression in young           Clark, L. A., and Watson, D. (1991). Tripartite model of anxiety and depression:
+   adults: an ROC curves analysis. Depress Res. Treat. 2013, 1–8. doi: 10.1155/2013/              psychometric evidence and taxonomic implications. J. Abnorm. Psychol. 100,
+   407602                                                                                         316–336. doi: 10.1037/0021-843X.100.3.316
+Balsamo, M., Lauriola, M., and Saggino, A. (2013b). Work values and college                    Contardi, A., Imperatori, C., Amati, I., Balsamo, M., and Innamorati, M. (2018).
+   major choice. Learn. Individ. Differ. 24, 110–116. doi: 10.1016/j.lindif.2012.                 Assessment of affect lability: psychometric properties of the ALS-18. Front.
+   12.022                                                                                         Psychol. 9:427. doi: 10.3389/fpsyg.2018.00427
+Balsamo, M., Romanelli, R., Innamorati, M., Ciccarese, G., Carlucci, L., and                   Corp, I. (2013). IBM SPSS Statistics for Windows, Version 22.0. Armonk, NY: IBM
+   Saggino, A. (2013c). The state-trait anxiety inventory: shadows and lights on its              Corp.
+   construct validity. J. Psychopat. Behav. 35, 475–486. doi: 10.1007/s10862-013-              Costa, P. T., and MacCrae, R. R. (1992). Revised NEO Personality Inventory
+   9354-5                                                                                         (NEO PI-R) and NEO Five-Factor Inventory (NEO-FFI): Professional Manual.
+Balsamo, M., and Saggino, A. (2007). Test per l’assessment della depressione nel                  Psychological Assessment Resources, Incorporated. Odessa, FL: Psychological
+   contesto italiano: un’analisi critica. Psicoter. Cognit. Comport. Ital. J. Cogn.               Assessment Resources.
+   Behav. Psychot. 13, 167–199.                                                                Costello, E. J., Mustillo, S., Erkanli, A., Keeler, G., and Angold, A. (2003).
+Balsamo, M., and Saggino, A. (2013). Teate Depression Inventory: Manuale.                         Prevalence and development of psychiatric disorders in childhood and
+   Göttingen: Hogrefe.                                                                            adolescence. AMA Arch. Gen. Psychiatry 60, 837–844. doi: 10.1001/archpsyc.
+Balsamo, M., and Saggino, A. (2014). Determining a diagnostic cut-off on the teate                60.8.837
+   depression inventory. Neuropsychiatr. Dis. Treat. 10, 987–995. doi: 10.2147/                de Beurs, E., Wilson, K. A., Chambless, D. L., Goldstein, A. J., and Feske, U.
+   NDT.S55706                                                                                     (1997). Convergent and divergent validity of the Beck Anxiety Inventory for
+Bandelow, B., and Michaelis, S. (2015). Epidemiology of anxiety disorders in the                  patients with panic disorder and agoraphobia. Depress. Anxiety 6, 140–146.
+   21st century. Dialog. Clin. Neurosci. 17, 327–335.                                             doi: 10.1002/(SICI)1520-6394(1997)6:4<140::AID-DA2>3.0.CO;2-G
+Beck, A., Steer, R., and Brown, G. (1996). Beck Depression Inventory-II (BDI-II). San          de Girolamo, G., Polidori, G., Morosini, P., Scarpino, V., Reda, V., Serra, G.,
+   Antonio, TX: Psychological Corporation.                                                        et al. (2006). Prevalence of common mental disorders in Italy. Soc.
+Beck, A. T., Epstein, N., Brown, G., and Steer, R. A. (1988). An inventory for                    Psychiatry Psychiatry Epidemiol. 41, 853–861. doi: 10.1007/s00127-006-
+   measuring clinical anxiety: psychometric properties. J. Consult. Clin. Psychol.                0097-4
+   56, 893–897. doi: 10.1037/0022-006X.56.6.893                                                Deacy, A. D., Gayes, L. A., De Lurgio, S., and Wallace, D. P. (2016). Adaptation of
+Bergua, V., Meillon, C., Potvin, O., Ritchie, K., Tzourio, C., Bouisson, J., et al.               the state-trait inventory for cognitive and somatic anxiety for use in children:
+   (2016). Short stai-y anxiety scales: validation and normative data for elderly                 a preliminary analysis. J. Pediatr. Psychol. 41, 1033–1043. doi: 10.1093/jpepsy/
+   subjects. Aging Ment. Health 20, 987–995. doi: 10.1080/13607863.2015.1051511                   jsw030
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                             10                                             November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                              Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+Dennis, R., Boddington, S., and Funnell, N. (2007). Self-report measures of anxiety:            Kennedy, B. L., Schwab, J. J., Morris, R. L., and Beldia, G. (2001). Assessment
+    are they suitable for older adults? Aging Ment Health 11, 668–677. doi: 10.1080/                of state and trait anxiety in subjects with anxiety and depressive disorders.
+    13607860701529916                                                                               Psychiatry Q. 72, 263–276. doi: 10.1023/A:1010305200087
+Diefenbach, G. J., Tolin, D. F., Meunier, S. A., and Gilliam, C. M. (2009).                     Kessler, R. C., Angermeyer, M., Anthony, J. C., De Graaf, R., Demyttenaere, K.,
+    Assessment of anxiety in older home care recipients. Gerontologist 49, 141–153.                 Gasquet, I., et al. (2007). Lifetime prevalence and age-of-onset distributions
+    doi: 10.1093/geront/gnp019                                                                      of mental disorders in the World Health Organization’s World Mental Health
+Dozois, D. J., Dobson, K. S., and Ahnberg, J. L. (1998). A psychometric evaluation                  Survey Initiative. World Psychiatry 6, 168–176.
+    of the beck depression inventory–II. Psychol. Assess. 10, 83–89. doi: 10.1037/              Kessler, R. C., McGonagle, K. A., Zhao, S., Nelson, C. B., Hughes, M.,
+    1040-3590.10.2.83                                                                               Eshleman, S., et al. (1994). Lifetime and 12-month prevalence of DSM-III-R
+Egger, H. L., Costello, J. E., and Angold, A. (2003). School refusal and psychiatric                psychiatric disorders in the United States: results from the national comorbidity
+    disorders: a community study. J. Am. Acad. Child Adolesc. Psychiatry 42,                        survey. Arch. Gen. Psychiatry 51, 8–19. doi: 10.1001/archpsyc.1994.039500100
+    797–807. doi: 10.1097/01.CHI.0000046865.56865.79                                                08002
+Elwood, L. S., Wolitzky-Taylor, K., and Olatunji, B. O. (2012). Measurement of                  Kessler, R. C., Petukhova, M., Sampson, N. A., Zaslavsky, A. M., and Wittchen,
+    anxious traits: a contemporary review and synthesis. Anxiety Stress Copin 25,                   H. U. (2012). Twelve-month and lifetime prevalence and lifetime morbid risk
+    647–666. doi: 10.1080/10615806.2011.582949                                                      of anxiety and mood disorders in the United States. Int. J. Methods Psychiatr.
+Endler, N. S. (1997). Stress, Anxiety and coping: the multidimensional interaction                  Res. 21, 169–184. doi: 10.1002/mpr.1359
+    model. Can. Psychol. 38, 136–153. doi: 10.1037/0708-5591.38.3.136                           Kriston, L., Schäfer, J., von Wolff, A., Härter, M., and Hölzel, L. P. (2012). The
+Endler, N. S., and Kocovski, N. L. (2001). State and trait anxiety revisited. J. Anxiety            latent factor structure of Young’s early maladaptive schemas: are schemas
+    Disord. 15, 231–245. doi: 10.1016/S0887-6185(01)00060-3                                         organized into domains? J. Clin. Psychol. 68, 684–698. doi: 10.1002/jclp.
+Eysenck, H. (1953). The scientific study of personality. Br. J. Math. Stat. Psychol. 6,             21846
+    44–52. doi: 10.1111/j.2044-8317.1953.tb00132.x                                              Lancaster, S. L., Melka, S. E., Klein, K. P., and Rodriguez, B. F. (2015). Ethnicity and
+Flint, A. J. (2005). Anxiety and its disorders in late life: moving the field forward.              anxiety: a psychometric evaluation of the STICSA. Measur. Eval. Counsel. Dev.
+    Am. J. Geriatr. Psychiatry 13, 3–6. doi: 10.1097/00019442-200501000-00002                       48, 163–176. doi: 10.1177/0748175615578757
+Flora, D. B., and Curran, P. J. (2004). An empirical evaluation of alternative                  Lawton, M. P., Kleban, M. H., and Dean, J. (1993). Affect and age: cross-sectional
+    methods of estimation for confirmatory factor analysis with ordinal data.                       comparisons of structure and prevalence. Psychol. Aging 8, 165–175. doi: 10.
+    Psychol. Methods 9, 466–491. doi: 10.1037/1082-989X.9.4.466                                     1037/0882-7974.8.2.165
+Freud, S. (1920). A General Introduction to Psychoanalysis. New York, NY: Boni                  Lewinsohn, P. M., Gotlib, I. H., Lewinsohn, M., Seeley, J. R., and Allen, N. B. (1998).
+    and Liveright. doi: 10.1037/10667-000                                                           Gender differences in anxiety disorders and anxiety symptoms in adolescents.
+Fridhandler, B. M. (1986). Conceptual note on state, trait, and the state–trait                     J. Abnorm. Psychol. 107, 109–117. doi: 10.1037/0021-843X.107.1.109
+    distinction. J. Pers. Soc. Psychol. 50, 169–174. doi: 10.1037/0022-3514.50.1.169            Lilienfeld, S. O., Turner, S. M., and Jacob, R. G. (1993). Anxiety sensitivity: an
+Gallagher, D., Breckenridge, J., Steinmetz, J., and Thompson, L. (1983). The beck                   examination of theoretical and methodological issues. Adv. Behav. Res. Ther.
+    depression inventory and research diagnostic criteria: congruence in an older                   15, 147–183. doi: 10.1016/0146-6402(93)90019-X
+    population. J. Consult. Clin. Psychol. 51, 945–946. doi: 10.1037/0022-006X.                 Little, T. D., Card, N. A., Slegers, D. W., and Ledford, E. C. (2007). “Representing
+    51.6.945                                                                                        contextual effects in multiple-group MACS models,” in Modeling Contextual
+Godfrey, K., Yung, A., Killackey, E., Cosgrave, E., Pan Yuen, H., Stanford, C., et al.              Effects in Longitudinal Studies, eds T. D. Little, J. A. Bovaird, and N. A. Card
+    (2005). Patterns of current comorbidity in young help-seekers: implications for                 (Mahwah, NJ, US: Lawrence Erlbaum Associates Publishers), 121–147.
+    service planning and delivery. Australas Psychiatry 13, 379–383. doi: 10.1080/j.            Luthans, F., Avolio, B. J., Avey, J. B., and Norman, S. M. (2007). Positive
+    1440-1665.2005.02217.x                                                                          psychological capital: measurement and relationship with performance and
+Goldberg, L. R. (1992). The development of markers for the big-five factor                          satisfaction. Pers. Psychol. 60, 541–572. doi: 10.1111/j.1744-6570.2007.00083.x
+    structure. Psychol. Assess. 4, 26–42. doi: 10.1037/1040-3590.4.1.26                         Marsh, H. W. (1996). Positive and negative global self-esteem: a substantively
+Grös, D. F., Antony, M. M., Simms, L. J., and McCabe, R. E. (2007). Psychometric                    meaningful distinction or artifactors? J. Pers. Soc. Psychol. 70, 810–819.
+    properties of the state-trait inventory for cognitive and somatic anxiety                       doi: 10.1037/0022-3514.70.4.810
+    (STICSA): comparison to the state-trait anxiety inventory (STAI). Psychol.                  McDonald, R. J., and Spielberger, C. D. (1983). Measuring anxiety in hospitalized
+    Assess. 19, 369–381. doi: 10.1037/1040-3590.19.4.369                                            geriatric patients. Ser. Clin. Commun. Psychol. Stress Anxiety 2, 135–143.
+Grös, D. F., Simms, L. J., and Antony, M. M. (2010). Psychometric properties of the             McDonald, R. P. (2013). Test Theory: A Unified Treatment. London: Psychology
+    state-trait inventory for cognitive and somatic anxiety (STICSA) in friendship                  Press. doi: 10.4324/9781410601087
+    dyads. Behav. Ther. 41, 277–284. doi: 10.1016/j.beth.2009.07.001                            McLean, C. P., and Anderson, E. R. (2009). Brave men and timid women? A review
+Hasler, G., Drevets, W. C., Manji, H. K., and Charney, D. S. (2004). Discovering                    of the gender differences in fear and anxiety. Clin. Psychol. Rev. 29, 496–505.
+    endophenotypes for major depression. Neuropsychopharmacoloy 29,                                 doi: 10.1016/j.cpr.2009.05.003
+    1765–1781. doi: 10.1038/sj.npp.1300506                                                      McLean, C. P., Asnaani, A., Litz, B. T., and Hofmann, S. G. (2011). Gender
+Heeren, A., Bernstein, E. E., and McNally, R. J. (2018). Deconstructing trait anxiety:              differences in anxiety disorders: prevalence, course of illness, comorbidity and
+    a network perspective. Anxiety Stress Copin 31, 262–276. doi: 10.1080/10615806.                 burden of illness. J. Psychiatr. Res. 45, 1027–1035. doi: 10.1016/j.jpsychires.2011.
+    2018.1439263                                                                                    03.006
+Hill, B. D., Musso, M., Jones, G. N., Pella, R. D., and Gouvier, W. D. (2013).                  Meng, X.-L., Rosenthal, R., and Rubin, D. B. (1992). Comparing correlated
+    A psychometric evaluation of the STAI-Y, BDI-II, and PAI using single and                       correlation coefficients. Psychol. Bull. 111, 172–175. doi: 10.1037/0033-2909.
+    multifactorial models in young adults seeking psychoeducational evaluation.                     111.1.172
+    J. Psychoeduc. Assess. 31, 300–312. doi: 10.1177/0734282912462670                           Muthén, B., and Asparouhov, T. (2002). Latent variable analysis with categorical
+Innamorati, M., Lester, D., Balsamo, M., Erbuto, D., Ricci, F., Amore, M., et al.                   outcomes: Multiple-group and growth modeling in Mplus. Mplus Web Notes 4,
+    (2014). Factor validity of the beck hopelessness scale in Italian medical patients.             1–22.
+    J. Psychopat. Behav. 36, 300–307. doi: 10.1007/s10862-013-9380-3                            Muthén, B. O. (1998). Mplus Technical Appendices. Los Angeles, CA: Muthén &
+Innamorati, M., Tamburello, S., Contardi, A., Imperatori, C., Tamburello, A.,                       Muthén 2004.
+    Saggino, A., et al. (2013). Psychometric properties of the attitudes toward self-           Muthén, L., and Muthén, B. (2012a). Mplus Statistical Modeling Software (Version
+    revised in Italian young adults. Depress Res. Treat. 2013, 1–6. doi: 10.1155/2013/              7). Los Angeles, CA: Muthén & Muthén.
+    209216                                                                                      Muthén, L. K., and Muthén, B. O. (2012b). Mplus Version 7 User’s Guide. Los
+Kabacoff, R. I., Segal, D. L., Hersen, M., and Van Hasselt, V. B. (1997). Psychometric              Angeles, CA: Muthén & Muthén.
+    properties and diagnostic utility of the beck anxiety inventory and the state-trait         Pacheco-Unguetti, A. P., Acosta, A., Callejas, A., and Lupiáñez, J. (2010). Attention
+    anxiety inventory with older adult psychiatric outpatients. J. Anxiety Disord. 11,              and anxiety: different attentional functioning under state and trait anxiety.
+    33–47. doi: 10.1016/S0887-6185(96)00033-3                                                       Psychol. Sci. 21, 298–304. doi: 10.1177/0956797609359624
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                              11                                              November 2018 | Volume 9 | Article 2345
+Carlucci et al.                                                                                             Assessing Dimensionality and Measurement Invariance of the STICSA
+
+
+
+Peterson, R. A., and Merunka, D. R. (2014). Convenience samples of college                     Steptoe, A., and Kearsley, N. (1990). Cognitive and somatic anxiety. Behav. Res.
+   students and research reproducibility. J. Bus. Res. 67, 1035–1041. doi: 10.1016/               Ther. 28, 75–81. doi: 10.1016/0005-7967(90)90057-P
+   j.jbusres.2013.08.010                                                                       Tellegen, A. (1985). “Structures of mood and personality and their relevance to
+Picconi, L., Jackson, C. J., Balsamo, M., Tommasi, M., and Saggino, A. (2018).                    assessing anxiety, with an emphasis on self-report,” in Anxiety and the Anxiety
+   Factor structure and measurement invariance across groups of the Italian                       Disorders, eds A. H. Tuma and J. D. Maser. (Hillsdale, NJ: Lawrence Erlbaum
+   Eysenck Personality Questionnaire-Short form (EPP-S). Pers. Individ. Differ.                   Associates, Inc.), 681–706.
+   123, 76–80. doi: 10.1016/j.paid.2017.11.013                                                 Therrien, Z., and Hunsley, J. (2012). Assessment of anxiety in older adults: a
+Ree, M., MacLeod, C., French, D., and Locke, V. (2000). The state-trait inventory                 systematic review of commonly used measures. Aging Ment. Health 16, 1–16.
+   for cognitive and somatic anxiety: development and validation. Poster session                  doi: 10.1080/13607863.2011.602960
+   presented at the annual meeting of the Association for the Advancement of                   Titov, N., Dear, B. F., McMillan, D., Anderson, T., Zou, J., and Sunderland, M.
+   Behavior Therapy, New Orleans, LA.                                                             (2011). Psychometric comparison of the PHQ-9 and BDI-II for measuring
+Ree, M. J., French, D., MacLeod, C., and Locke, V. (2008). Distinguishing cognitive               response during treatment of depression. Cogn. Behav. Ther. 40, 126–136.
+   and somatic dimensions of state and trait anxiety: development and validation                  doi: 10.1080/16506073.2010.550059
+   of the State-Trait Inventory for Cognitive and Somatic Anxiety (STICSA).                    Van Dam, N. T., Gros, D. F., Earleywine, M., and Antony, M. M. (2013).
+   Behav. Cogn. Psychother. 36, 313–332. doi: 10.1017/S1352465808004232                           Establishing a trait anxiety threshold that signals likelihood of anxiety disorders.
+Regier, D. A., Narrow, W. E., and Rae, D. S. (1990). The epidemiology of anxiety                  Anxiety Stress Copin 26, 70–86. doi: 10.1080/10615806.2011.631525
+   disorders: the epidemiologic catchment area (ECA) experience. J. Psychiatr. Res.            Waechter, S., and Stolz, J. A. (2015). Trait anxiety, state anxiety, and attentional
+   24, 3–14. doi: 10.1016/0022-3956(90)90031-K                                                    bias to threat: assessing the psychometric properties of response time measures.
+Rhemtulla, M., Brosseau-Liard, P. É., and Savalei, V. (2012). When can categorical                Cognit. Behav. Ther. 39, 441–458. doi: 10.1007/s10608-015-9670-z
+   variables be treated as continuous? A comparison of robust continuous and                   Wang, M., Shou, Y., and Wendeng, Y. (2018). Psychometric properties
+   categorical SEM estimation methods under suboptimal conditions. Psychol.                       and measurement invariance of the brief symptom inventory-18 among
+   Methods 17, 354–373. doi: 10.1037/a0029315                                                     chinese insurance employees. Front. Psychol. 9:519. doi: 10.3389/fpsyg.2018.
+Roberts, K. E., Hart, T. A., and Eastwood, J. D. (2016). Factor structure and validity            00519
+   of the state-trait inventory for cognitive and somatic anxiety. Psychol. Assess. 28,        Watson, D., Clark, L. A., Weber, K., Assenheimer, J. S., Strauss, M. E.,
+   134–146. doi: 10.1037/pas0000155                                                               and McCormick, R. A. (1995a). Testing a tripartite model: II. Exploring
+Saggino, A., Balsamo, M., Carlucci, L., Cavalletti, V., Sergi, M. R., da Fermo, G.,               the symptom structure of anxiety and depression in student, adult,
+   et al. (2018). Psychometric properties of the Italian version of the young schema              and patient samples. J. Abnorm. Psychol. 104:15. doi: 10.1037/0021-843X.
+   questionnaire l-3: preliminary results. Front. Psychol. 9:312. doi: 10.3389/fpsyg.             104.1.15
+   2018.00312                                                                                  Watson, D., Weber, K., Assenheimer, J. S., Clark, L. A., Strauss, M. E., and
+Saggino, A., Balsamo, M., Carlucci, L., Sergi, M. R., Da Fermo, G., Déttore, D.,                  McCormick, R. A. (1995b). Testing a tripartite model: I. Evaluating the
+   et al. (2017a). Analysis of the factor structure of the Italian version of the                 convergent and discriminant validity of anxiety and depression symptom scales.
+   Young Schema Questionnaire L-3 in an Italian clinical and nonclinical sample:                  J. Abnorm. Psychol. 104, 3–14. doi: 10.1037/0021-843X.104.1.3
+   preliminary results of a multicenter study. Giornale Ital. Psicol. 44, 445–466.             Watson, D., Gamez, W., and Simms, L. J. (2005). Basic dimensions of temperament
+Saggino, A., Carlucci, L., Sergi, M. R., D’Ambrosio, I., Fairfield, B., Cera, N.,                 and their relation to anxiety and depression: a symptom-based perspective.
+   et al. (2017b). A validation study of the psychometric properties of the                       J. Res. Pers. 39, 46–66. doi: 10.1016/j.jrp.2004.09.006
+   other as shamer scale–2. SAGE Open 7:2158244017704241. doi: 10.1177/                        Weems, C. F., Pina, A. A., Costa, N. M., Watts, S. E., Taylor, L. K., and Cannon,
+   2158244017704241                                                                               M. F. (2007). Predisaster trait anxiety and negative affect predict posttraumatic
+Schalling, D., Cronholm, B., and Asberg, M. (1975). “Components of state and trait                stress in youths after Hurricane Katrina. J. Consult. Clin. Psychol. 75, 154–159.
+   anxiety as related to personality and arousal,” in Emotions: Their Parameters and              doi: 10.1037/0022-006X.75.1.154
+   Measurement, ed. L. Levi (New York, NY: Raven Press), 603–617.                              Wetherell, J. L., and Gatz, M. (2005). The beck anxiety inventory in older adults
+Schermelleh-Engel, K., Moosbrugger, H., and Müller, H. (2003). Evaluating the fit                 with generalized anxiety disorder. J. Psychopathol. Behav. 27, 17–24. doi: 10.
+   of structural equation models: tests of significance and descriptive goodness-of-              1007/s10862-005-3261-3
+   fit measures. Methods Psychol. Res. Online 8, 23–74.                                        Wittchen, H.-U., and Jacobi, F. (2005). Size and burden of mental
+Shafer, A. B. (2006). Meta-analysis of the factor structures of four depression                   disorders in Europe—a critical review and appraisal of 27 studies. Eur.
+   questionnaires: beck, CES-D, Hamilton, and Zung. J. Clin. Psychol. 62, 123–146.                Neuropsychopharmacol. 15, 357–376. doi: 10.1016/j.euroneuro.2005.
+   doi: 10.1002/jclp.20213                                                                        04.012
+Smoller, J. W., and Tsuang, M. T. (1998). Panic and phobic anxiety: defining                   Zinbarg, R. E., Yovel, I., Revelle, W., and McDonald, R. P. (2006). Estimating
+   phenotypes for genetic studies. Am. J. Psychiatry 155, 1152–1162. doi: 10.1176/                generalizability to a latent variable common to all of a scale’s indicators:
+   ajp.155.9.1152                                                                                 a comparison of estimators for ωh. Appl. Psychol. Measur. 30, 121–144.
+Spielberger, C. D. (1966). “Theory and research on anxiety,” in Anxiety and                       doi: 10.1177/0146621605278814
+   Behavior, ed. C. D. Spielberger (New York, NY: Academic Press), 3–19. doi:                  Zuckerman, M. (1960). The development of an affect adjective check list for the
+   10.1016/B978-1-4832-3131-0.50006-8                                                             measurement of anxiety. J. Consult Psychol. 24, 457–462. doi: 10.1037/h0042713
+Spielberger, C. D. (1983). Manual for the State-Trait Anxiety Inventory STAI                   Zuckerman, M. (1983). Biological Bases of Sensation Seeking, Impulsivity, and
+   (form Y) ("Self-Evaluation Questionnaire"). Available at: https://ubir.buffalo.                Anxiety. Lawrence: Erlbaum Assoc Inc.
+   edu/xmlui/handle/10477/1873?show=full
+Spielberger, C. D. (1985). Assessment of state and trait anxiety: conceptual and               Conflict of Interest Statement: The authors declare that the research was
+   methodological issues. Southern Psychol. 2, 6–16.                                           conducted in the absence of any commercial or financial relationships that could
+Spielberger, C. D., and Gorsuch, R. L. (1983). Manual for the State-Trait                      be construed as a potential conflict of interest.
+   Anxiety Inventory (form Y):("Self-Evaluation Questionnaire"). Sunnyvale, CA:
+   Consulting Psychologists Press, Incorporated.                                               The MR declared a past co-authorship with several of the authors LC, MS, AS, MB
+Spielberger, C. D., Gorsuch, R. L., and Lushene, R. E. (1970). Manual for the                  to the handling Editor.
+   State-Trait Anxiety Inventory. Palo Alto, CA: Consulting Psychologists Press.
+Sprinkle, S. D., Lurie, D., Insko, S. L., Atkinson, G., Jones, G. L., Logan, A. R.,            Copyright © 2018 Carlucci, Watkins, Sergi, Cataldi, Saggino and Balsamo. This is an
+   et al. (2002). Criterion validity, severity cut scores, and test-retest reliability         open-access article distributed under the terms of the Creative Commons Attribution
+   of the Beck Depression Inventory-II in a university counseling center sample.               License (CC BY). The use, distribution or reproduction in other forums is permitted,
+   J. Couns. Psychol. 49, 381–385. doi: 10.1037/0022-0167.49.3.381                             provided the original author(s) and the copyright owner(s) are credited and that the
+Stanley, M. A., Beck, J. G., and Zebb, B. J. (1996). Psychometric properties of four           original publication in this journal is cited, in accordance with accepted academic
+   anxiety measures in older adults. Behav. Res. Ther. 34, 827–838. doi: 10.1016/              practice. No use, distribution or reproduction is permitted which does not comply
+   0005-7967(96)00064-2                                                                        with these terms.
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                             12                                              November 2018 | Volume 9 | Article 2345
+

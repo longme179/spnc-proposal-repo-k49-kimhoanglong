@@ -1,0 +1,358 @@
+Psychonomic Bulletin & Review
+2009, 16 (6), 1112-1117
+doi:10.3758/PBR.16.6.1112
+
+
+
+
+                  Effects of state anxiety on performance using a
+                    task-switching paradigm: An investigation
+                            of attentional control theory
+                                                        NAZANIN DERAKSHAN
+                                           Birkbeck, University of London, London, England
+
+                                                            SINÉAD SMYTH
+                                            University of Ulster, Coleraine, Northern Ireland
+                                                                  AND
+
+                                                        MICHAEL W. EYSENCK
+                                        Royal Holloway, University of London, London, England
+
+                Low- and high-anxious participants performed arithmetical tasks under task-switching or nontask-switching
+             conditions. These tasks were low or high in complexity. The task on each trial was either explicitly cued or not
+             cued. We assumed that demands on attentional control would be greater in the task-switching condition than in
+             the nontask-switching condition, and would be greater with high-complexity tasks than with low-complexity
+             ones. We also assumed that demands on attentional control would be greater when cues were absent rather than
+             present. According to attentional control theory (Eysenck, Derakshan, Santos, & Calvo, 2007), anxiety im-
+             pairs attentional control processes required to shift attention optimally within and between tasks. We predicted
+             that there would be greater negative effects of high state anxiety in the task-switching condition than in the
+             nontask-switching condition. Our theoretical predictions were supported, suggesting that state anxiety reduces
+             attentional control.
+
+
+
+   The processing efficiency theory (PET; Eysenck &                   of the central executive, suggesting that anxiety reduces
+Calvo, 1992) was developed to explain the frequent ad-                its available capacity.
+verse effects of anxiety on the performance of complex                   In spite of much empirical support for PET, Eysenck,
+cognitive tasks. According to PET, high levels of state               Derakshan, Santos, and Calvo (2007) highlighted various
+anxiety reduce the efficiency of cognitive processing and             limitations in that theory. Importantly, PET failed to spec-
+often lead to impaired performance. Specifically, anxiety             ify the executive function(s) affected by anxiety. There
+affects the functioning of the working memory system                  is ongoing debate concerning the number and nature of
+which, according to Baddeley’s (1986) original concep-                such functions. However, in a systematic investigation,
+tion, consisted of the central executive (a limited capac-            Miyake et al. (2000) used latent variable analysis to iden-
+ity, attention-like system), the phonological loop (used for          tify three major control functions of the central executive:
+verbal rehearsal), and the visuospatial sketchpad (used for           inhibition, shifting, and updating. The inhibition function
+processing visual and spatial information). According to              often involves using attentional control in a negative way
+PET, the component of working memory most affected by                 to prevent attentional resources being allocated to task-
+anxiety is the central executive.                                     irrelevant stimuli and responses (Friedman & Miyake,
+   Support for PET comes from research showing that                   2004). The shifting function involves using attentional
+anxiety impairs performance when two concurrent tasks                 control in a positive way to shift the allocation of atten-
+both use the central executive. Eysenck, Payne, and                   tion to maintain focus on task-relevant stimuli. According
+Derakshan (2005) conducted a systematic investigation                 to attentional control theory (ACT; Eysenck et al., 2007),
+of the effects of anxiety on the different components of              anxiety impairs the efficiency of the inhibition and shift-
+working memory using the Corsi Blocks Test. This task                 ing functions. There is direct support for the prediction
+was performed concurrently with different secondary                   that anxiety impairs the inhibition function (Derakshan,
+tasks, each utilizing a different component of working                Ansari, Hansard, Shoker, & Eysenck, 2009).
+memory. Adverse effects of anxiety on the Corsi task                     Miyake et al. (2000) reported that performance on task-
+were obtained only when the secondary task required use               switching paradigms loads highly on the shifting func-
+
+
+                                                 N. Derakshan, n.derakhshan@bbk.ac.uk
+
+
+© 2009 The Psychonomic Society, Inc.                              1112
+                                                                                    ANXIETY AND TASK SWITCHING                   1113
+
+tion. Task-switching paradigms involve comparing per-                                       METHOD
+formance on blocks of trials involving one task (A or B)
+with performance on blocks of trials with 50% of trials         Participants
+involving Task A and 50% Task B. Participants exposed              Fifty-nine undergraduate students at Royal Holloway University
+                                                                of London volunteered for the experiment (further information about
+to a task-switching procedure generally demonstrate a           the high- and low-anxiety groups is in the Results section). Before
+switching cost (Monsell, 2003). There is hardly any pub-        the experiment, participants completed the trait form of the State–
+lished research on the effects of anxiety on the shifting       Trait Anxiety Inventory (STAI–TA; Spielberger, Gorsuch, Lushene,
+function. However, Ansari, Derakshan, and Richards              Vagg, & Jacobs, 1983). The short form of the STAI state scale (Mar-
+(2008), using a mixed antisaccade task, found that high-        teau & Bekker, 1992) was used to measure state anxiety.
+anxious individuals did not show the commonly found
+                                                                Experimental Conditions
+switch benefit that results from alternating between anti-         Rule-complexity conditions. As with Rubenstein et al. (2001),
+and prosaccade trials, suggesting that anxiety impaired         there were two rule-complexity conditions: The low-complexity
+the shifting function.                                          one required solving addition and subtraction problems; the high-
+   In order to test the effects of anxiety on task switching,   complexity one required solving multiplication and division prob-
+we were motivated by the principles underlying the para-        lems. In keeping with Rubenstein et al., multiplication and division
+digm developed by Rubinstein, Meyer, and Evans (2001;           were deemed to have greater complexity because methods of multi-
+                                                                plication and division often involve the rules of addition and subtrac-
+Experiment 2) to form the basis for the present experi-
+                                                                tion as well as other rules. Participants were exposed to blocks of
+ment. Rubinstein et al. presented mathematical problems         high-complexity trials 50% of the time and low-complexity blocks
+to their participants. There were eight repetitive blocks       the remaining 50%.
+of trials, during which participants performed repeated            Task-cuing conditions. For the cues-present condition, an arith-
+trials of one of four tasks (addition, subtraction, multipli-   metic operation sign (, , , or ) was inserted between the left
+cation, and division). There were four alternating blocks       two-digit and right one-digit numbers, which appeared on the screen
+in which participants switched between two tasks: two           on each trial (e.g., 56  7). The operation sign indicated the problem
+                                                                type. For the cues-absent condition, there were no operation signs,
+addition and subtraction blocks and two multiplication          and participants had to remember their task based on the instructions
+and division blocks. On half of all blocks, mathematical        presented at the start of each block. On half of the trials, the cue was
+symbols reminded participants which mathematical pro-           present; on half, it was absent.
+cedure needed to be enacted. On the remaining blocks, no           Repetitive versus switching conditions. In eight experimental
+cues were presented. Thus, the type of task (switching or       blocks, participants repeated the same mathematical task. In the re-
+repetitive), the complexity of the tasks (high or low), and     maining four blocks, participants were required to alternate (switch)
+                                                                between mathematical tasks. Before commencing uncued switch-
+the availability of cues were manipulated. Task alterna-        ing tasks, participants were given explicit instructions that informed
+tion yielded switching-time costs that increased with rule      them of the tasks they were to switch between, and which task to
+complexity but decreased with task cuing. It was argued         begin with.
+that task switching (goal shifting) is facilitated when ex-
+plicit cues are made available to indicate the nature of the    Apparatus and Design
+next task.                                                         The task was designed and programmed using the experimen-
+   We used a computerized version of the above paradigm         tal programming language Presentation Control Language (PCL;
+                                                                www.neurobs.com). There were 12 experimental blocks: 2 blocks of
+to permit a more fine-grained analysis of performance           each of the 6 trial types (addition, subtraction, alternating addition/
+than was possible in Rubinstein et al. (2001). There were       subtraction, multiplication, division, and alternating multiplication/
+various reasons for using this paradigm. First, it is an es-    division). There were 8 repetitive (2 each of addition, subtraction,
+tablished paradigm for investigating task switching. Sec-       multiplication, division) and 4 task-switching blocks (2 alternating
+ond, it permitted investigation of the effects of individual    between addition and subtraction, and 2 alternating between multi-
+differences in anxiety on several relevant factors, includ-     plication and division; cf. Rubenstein et al., 2001). Cuing was pres-
+                                                                ent on half the blocks, absent on the remaining half. The serial order
+ing task switching, task complexity, and cuing (present
+                                                                of the different block types was counterbalanced in accordance with
+vs. absent); Rubinstein et al. did not consider individual      Rubenstein et al. (2001).
+differences at all. Third, since we were interested in the         The stimuli consisted of 144 mathematical problems (12 blocks of
+effects of anxiety on working memory functioning, it was        12 trials). In the low-complexity conditions, the two-digit numbers
+important to include tasks that would involve consider-         ranged from 12 to 68 and were never integral multiples of 10. In the
+able use of the resources of the working memory system.         high-complexity conditions, the two-digit numbers ranged from 36
+This is not the case with many of the other task-switching      to 98 and were never integral multiples of 10. The one-digit numbers
+                                                                for both conditions ranged from 2 to 9. Instructions in every block
+paradigms.                                                      informed participants of the type of mathematical problem to be
+   Our central aim was to test one of the main assumptions      completed, and whether or not cues would be provided. Each trial
+of ACT: that state anxiety impairs the shifting function.       began with a two-digit number presented to the left of the center of
+We predicted that state anxiety would impair task switch-       the computer screen and a one-digit number presented to the right
+ing, and this effect would be greater in high-complexity        of the center, appearing simultaneously with the cue on cued tri-
+than in low-complexity tasks, because overall demands           als. The stimuli remained on the screen until participants responded
+                                                                by pressing the response button while simultaneously stating aloud
+on attentional control are higher in high- than in low-         the solution to the problem. The answer was recorded by the ex-
+complexity tasks. We also predicted that the effects of         perimenter. Intertrial interval was 400 msec. Speed and accuracy
+state anxiety would be greater in the absence of cues than      were emphasized. Reaction times (RT) and errors were recorded and
+in their presence.                                              saved by the experimental software.
+1114       DERAKSHAN, SMYTH, AND EYSENCK
+
+Procedure                                                                A 2  2  2  2 mixed ANOVA was performed with
+   Participants completed the STAI–TA upon arrival in the labo-       group (low-anxious, high-anxious) as the between-subjects
+ratory. Instructions on the computer screen told participants they    factor and level of complexity (low, high), cuing (present,
+would be asked to solve a series of mathematical problems; they
+                                                                      absent), and task type (repetitive, switching) as within-
+were asked to respond to each problem as quickly and accurately
+as possible. Following the instructions, participants completed the   subjects factors. As with Rubinstein et al. (2001), there
+short form of the STAI state, which was also administered midway      was a significant main effect of complexity [F(1,45) 
+and at the end of the experiment. Participants completed some prac-   114.20, p      .001] with faster RTs on low-complexity
+tice trials that preceded the main experiment. The entire session     problems (M  3,625.80 msec, SD  1,172.46) than on
+lasted 30–45 min. The experimenter remained in the room, seated       high-complexity problems (M  7,985.20 msec, SD 
+behind the participant throughout the session.                        3,420.2).
+                                                                         There was a nonsignificant trend for a main effect of task
+                          RESULTS                                     type [F(1,45)  3.32, p  .07], with participants respond-
+                                                                      ing faster on repetitive tasks (M  5,678.83 msec, SD 
+State Anxiety                                                         2,137.2) than on switching tasks (M  5,932.26 msec,
+   On the basis of state anxiety scores at the beginning of           SD  2,267.17). Participants responded slightly faster in
+the session, individuals were divided into low- (13) and             the presence (M  5,788.47 msec, SD  2,147.51) than
+high- (16) anxious groups. There were 24 low-anxious                 in the absence (M  5,822.62 msec, SD  2,218.80) of
+(M  19.71, SD  5.1) and 23 high-anxious participants                cues, but this was not significant [F(1,45) 1, n.s.; cf.
+(M  18.74, SD  1.7).                                                Rubenstein et al., 2001]. The main effect of group was not
+   A 2  3 mixed ANOVA with group (low-anxious, high-                 significant [F(1,45)  1.29, p  .27].
+anxious) as between-subjects factor and time (before, dur-               There was a significant interaction of cuing  task
+ing, end) as within-subjects factor revealed a significant            type [F(1,45)  41.86, p .001], which was qualified
+main effect of time [F(2,90) = 26.62, p .001], which was              by a three-way interaction of cuing  task type  com-
+qualified by a linear [F(1,45)  14.75, p .001] and a qua-            plexity [F(1,45)  39.47, p .001]. The interaction of
+dratic trend [F(1,45)  42.78, p .001], indicating that               cuing  task type was considered for each of the low- and
+anxiety increased from beginning (M  14.55, SD  3.98)               high-complexity tasks separately. No significant effects
+to midway (M  17.8, SD  3.57) and decreased toward the              emerged on low-complexity tasks; participants performed
+end (M  16.4, SD  3.71). The interaction of time  group            similarly on uncued (repetitive, M  3,541.79 msec, SD 
+[F(2,90)  8.97, p .001] showed that this pattern was                 1,158.04; switching, M  3,677.42 msec, SD  1,660.64)
+greater in the low-anxious (M  11.12 vs. 16.08 vs. 14.41)            and cued (repetitive, M  3,573.82 msec, SD  1,166.16;
+than in the high-anxious (M  18.13 vs. 19.60 vs. 18.47)              switching, M  3,713.68 msec, SD  1,173.49) tasks.
+group. Importantly, independent t tests at each time point            However, on high-complexity tasks a significant interac-
+suggested that high-anxious individuals had higher anxiety            tion between cuing and task type was found [F(1,45) 
+across the experiment (all ps .01, Bonferroni corrected).             41.92, p .001]. Although cuing facilitated performance
+                                                                      on switching tasks (cued, M  7,145.48 msec, SD 
+RT Data                                                               3,097.28; uncued, M  9,195.62 msec, SD  4,609.23)
+   Table 1 presents RTs, error rates, and switching-time              [t(46)  4.76, p .001], it had the opposite effect on re-
+cost as a function of trial-block type, rule complexity, and          petitive tasks (cued, M  8,857.50 msec, SD  4,545.94;
+task cuing for each type of arithmetic problem, for the               uncued, M  6,742.20 msec, SD  2,522.32) [t(46) 
+low- and high-anxious groups, respectively.                           5.66, p .001].
+
+
+                                                                 Table 1
+                            Descriptive Statistics for Reaction Time (RT, in Milliseconds) and Error Rates
+                              As a Function of Task Type, Task Complexity, Cuing, and Anxiety Group
+                                  Rule                    Arithmetic      Mean RT    % Error   Mean RT       % Error
+                   Task Type    Complexity     Cuing     Problem Type       LA         LA        HA            HA
+                   Repetitive     Low         Present    Addition           3,207      4.51      3,260         5.79
+                                  Low         Present    Subtraction        3,826      7.29      4,006         2.89
+                                  Low         Absent     Addition           2,996      7.64      3,230         5.79
+                                  Low         Absent     Subtraction        3,740      8.68      4,215         8.69
+                                  High        Present    Multiplication    11,912     16.67     11,818        20.28
+                                  High        Present    Division           5,438      7.99      6,276        11.59
+                                  High        Absent     Multiplication     8,807     11.80      9,311        17.02
+                                  High        Absent     Division           4,207      5.56      4,607         9.42
+                   Switching       Low        Present    Add/sub           3,593       4.51      3,839        5.07
+                                   Low        Absent     Add/sub           3,404       6.60      3,956        6.15
+                                   High       Present    Mult/div          6,803      13.89      7,503       11.60
+                                   High       Absent     Mult/div          7,868      18.40     10,580       19.00
+                   Note—HA, high-anxious; LA, low-anxious.
+                                                                                      ANXIETY AND TASK SWITCHING           1115
+
+   There was an interaction between cuing and state anxi-            (M  7,335.46 msec, SD  3,003.65) tasks [t(23) 1,
+ety [F(1,45)  7.77, p  .008]. The high-anxious showed              n.s.], the high-anxious were slower on switch (M 
+a nonsignificant trend to speed up in the presence of cues           9,041.94 msec, SD  4,088.19) compared to repetitive
+(M  6,006.10 msec, SD  2,259.46) as compared with                  tasks (M  8,003.54 msec, SD  3,043.32) [t(22)  2.49,
+in their absence (M  6,305.02 msec, SD  2,475.81)                  p  .02]. These findings show that task complexity, which
+[t(22)  1.86, p  .07], but the low-anxious performed               influences the demands on attentional control, is an im-
+worse in the presence of cues (M  5,646.79 msec, SD                portant factor in determining the effects of anxiety on task
+2,213.07) than in their absence (M  5,293.43 msec,                  switching.
+SD  1,684.70) [t(23)  2.08, p  .049]. This was ev-
+ident on repetitive tasks (uncued, M  49,509.6; cued,               Error Rates
+M  60,957.8), but not on switching tasks (uncued, M                  The average error rate across conditions for the low-
+56,359.1; cued, M  51,978.0), where cuing facilitated               anxious group was 9.46% and for the high-anxious group
+performance.                                                         was 10.29% [t(45) 1, n.s.]. There was a weak relation-
+   Of theoretical importance was the significant interac-            ship between error rate and RT (r  .29, p  .042), in-
+tion between state anxiety and task type [F(1,45)  6.58,            dicating that there was no general problem with speed–
+p  .01]. Low-anxious participants showed similar per-               accuracy trade-off.
+formance on switch (M  5,416.85 msec, SD  1,702.99)
+and repetitive (M  5,523.37 msec, SD  2,197.05)                    Switch Cost
+[t(23) 1, n.s.] trials. In contrast, high-anxious partici-             In keeping with the method employed by Allport,
+pants responded significantly more rapidly on repetitive             Styles, and Hsieh (1994) and Rubenstein et al. (2001),
+(M  5,841.05 msec, SD  2,109.62) compared to switch                switch costs (Ts ) were calculated as follows:
+trials (M  6,470.08 msec, SD  2,668.9) [t(22)  2.68,
+                                                                                Ts  [T12  .5 (T1T2)] / (n1).
+p  .01]. This result was precisely in line with the predic-
+tion from attentional control theory.                                T1 and T2 are the overall mean RTs for repetitive blocks of
+   There was a three-way interaction of complexity, task             trials for the high- and low-complexity tasks, respectively;
+type, and state anxiety [F(1,45)  4.11, p  .04]. There-            T12 is the overall mean RT for alternating task blocks; and
+fore, the two-way interaction of task type and anxiety was           n1 is the number of task switches in an alternating task
+investigated for the low- and high-complexity tasks sepa-            block of n trials.
+rately (Figure 1). For low-complexity tasks, no main effect             A 2  2  2 mixed ANOVA with complexity and cuing
+or interaction reached significance. For high-complexity             as within-subjects factors and group as between-subjects
+tasks, analysis revealed a significant interaction of task           factor found a main effect of group [F(1,45)  6.58, p 
+type  anxiety [F(1,45)  4.91, p .04]. Whereas low-                 .014]. Low-anxious participants demonstrated a small
+anxious individuals showed similar performance on re-                switch gain overall (9.68 msec), and high-anxious par-
+petitive (M  7,604.65 msec, SD  3,848.41) and switch               ticipants demonstrated a switch cost (57.17 msec). There
+                                                                     was a main effect of cuing [F(1,45)  41.89, p .0005].
+                                                                     In the presence of cues, participants demonstrated a switch
+            10,000                                                   gain (71.24 msec), but in the absence of cues they dem-
+                        Low-anxious                                  onstrated a switch cost (118.74 msec).
+             9,000      High-anxious                                    There was a significant interaction between task com-
+                                                                     plexity and state anxiety [F(1,45)  4.11, p  .048].
+             8,000                                                   On low-complexity tasks, both groups equally demon-
+                                                                     strated a small switch cost (low-anxious, 5.11 msec;
+             7,000                                                   high-anxious, 19.97 msec) [t(45)         1, n.s.]. On high-
+
+RT (msec)
+                                                                     complexity tasks, the low-anxious group demonstrated
+             6,000                                                   a switch gain (low-anxious, 24.47 msec), whereas the
+                                                                     high-anxious group demonstrated a substantial switch
+             5,000
+                                                                     cost (94.40 msec) [t(45)  2.55, p  .014].
+             4,000
+                                                                                          DISCUSSION
+             3,000
+                                                                        According to ACT (Eysenck et al., 2007), anxiety im-
+             2,000                                                   pairs two major functions of the central executive: nega-
+                     Repeat    Switch         Repeat     Switch      tive attentional control (inhibition function) and positive
+                     Blocks    Blocks         Blocks     Blocks      attentional control (shifting function). There is much pre-
+                                                                     vious empirical support for the predicted adverse effects
+                         Low Complexity       High Complexity
+                                                                     of anxiety on negative attentional control (see Derakshan
+  Figure 1. Effects of state anxiety and task switching in each of
+                                                                     et al., 2009). However, with the exception of Ansari et al.
+the low- and high-complexity conditions (bars indicate standard      (2008), no published studies have considered the predicted
+error).                                                              effects of anxiety on positive attentional control. Using
+1116       DERAKSHAN, SMYTH, AND EYSENCK
+
+a robust and reliable paradigm developed by Rubinstein            anxious individuals on explicit cues to facilitate atten-
+et al. (2001) to assess the factors influencing task switch-      tional control, and that as a consequence there would be
+ing, the present study investigated in an innovative way the      a significant interaction between anxiety and cuing. As
+effects of state anxiety on the shifting function of working      predicted, high-anxious individuals performed slower in
+memory, as assessed by task switching. The major find-            the absence of cues than in their presence, but the differ-
+ings of this study will be considered within this context.        ence just missed significance. The low-anxious individu-
+   The single most important theoretical finding was the          als responded significantly faster in the absence of cues,
+significant interaction between state anxiety and task            indicating that explicit cues had an adverse effect on their
+type (switching vs. nonswitching). Since task switching           performance. A closer look at the data, however, showed
+involves the shifting function (Miyake et al., 2000), it was      that cues facilitated their performance on switching tasks,
+predicted from attentional control theory that the demands        as expected, but hindered their performance on repetitive
+of task switching would impair the performance of high-           trials. It is possible that, in the absence of cuing, the effi-
+anxious participants more than that of low-anxious par-           ciency of the shifting function in low-anxious individuals
+ticipants. As predicted, task switching had a nonsignifi-         may have been sufficient for the presentation of explicit
+cant effect on low-anxious participants but significantly         cues to distract rather than assist, when tasks were of a
+slowed the performance of high-anxious participants. Note         repetitive nature.
+that the same tasks were used in the switching and non-              Several implications should be considered. First, the
+switching conditions, so the intrinsic task demands were          present findings encourage further research into the ef-
+equated. Thus, the major difference between the switching         fects of anxiety on the shifting function. In particular, the
+and nonswitching conditions was presumably in terms of            finding that anxiety interacted with shifting with high-
+demands on the shifting function, although other factors          complexity but not with low-complexity tasks deserves
+may also have been involved (Monsell, 2003).                      to be explored in more detail, across a range of low- and
+   The further significant interaction between anxiety, task      high-complexity tasks.
+type, and complexity specified more closely the effects              Second, task-switching paradigms are somewhat com-
+of anxiety on task switching. Specifically, this three-way        plex, in that there are various differences between the
+interaction indicated that the adverse effects of anxiety on      task-switching and nonswitching conditions (see Mon-
+task-switching performance centered on high-complexity            sell, 2003). Accordingly, it will be important in future to
+tasks. This is an important finding, because it indicates that    specify more precisely the processes associated with task
+anxiety affects task-switching performance only under cer-        switching that are affected by anxiety.
+tain conditions. It is a matter for further research to clarify      Third, in the present study, performance was predicted
+the appropriate interpretation of this finding. However, the      by state anxiety at the outset of the experiment but not
+high-complexity tasks probably imposed greater demands            by trait anxiety alone or in conjunction with state anxi-
+on attentional control than the low-complexity tasks did          ety. Clarification of the respective roles of state and trait
+(see Derakshan & Eysenck, 2009). As a consequence,                anxiety could be achieved using a design in which groups
+high-anxious individuals may have found it harder to exert        low and high in trait anxiety were exposed to low- and
+positive attentional control with the high-complexity tasks       high-stress conditions designed to manipulate state anxi-
+than with the low-complexity ones.                                ety levels.
+   It is important to note, however, that task complexity            Fourth, although Miyake et al. (2000) identified three
+was not manipulated to induce different levels of anxiety         major functions of the central executive, it is entirely pos-
+in low- and high-anxious participants. Our results indi-          sible that additional functions should be identified. For
+cated that task complexity influenced switching perfor-           example, Collette and van der Linden (2002) identified
+mance as a function of participants’ state anxiety level at       what is potentially an important fourth function: dual-task
+the outset of the experimental trials, with high-anxious          coordination. It is of theoretical interest to see whether
+participants showing a switch cost. No direct manipulation        dual-task coordination involves attentional control. If it
+of complexity, in the context of the present investigation,       does, it would then be predicted from ACT that anxiety
+was intended on anxiety levels. Although low-anxious in-          should impair performance, if such coordination were
+dividuals showed a marked increase in reported anxiety            required.
+from beginning to midway through the experiment, high-               In sum, the central finding that anxiety impaired the
+anxious individuals reported consistently higher anxiety          shifting function supports a major assumption of ACT that
+than did the low-anxious, at all time points. As high- and        has very rarely been tested. In addition, we have identified
+low-complexity tasks were interleaved throughout the ex-          some of the factors determining when anxiety impairs the
+periment, it was not possible to determine the precise ef-        shifting function and when it does not. This provides a
+fects of task complexity on state anxiety. Future research        solid foundation for future research. It is important for
+should explore the interaction between task complexity            such research to consider paradigms other than the one we
+and state anxiety systematically by ensuring that the ef-         used in order to assess the generality of our findings.
+fects of complexity and anxiety are unconfounded.
+   The third theoretically important finding was the in-                                   AUTHOR NOTE
+teraction between anxiety and cuing. According to ACT,               The research reported here was supported by an ESRC grant awarded
+the impaired shifting function of high-anxious individu-          to N.D. and M.W.E. The authors are grateful for the council’s generous
+als would mean they would be more reliant than low-               support. Correspondence concerning this article should be addressed
+                                                                                               ANXIETY AND TASK SWITCHING                    1117
+
+to N. Derakshan, Affective and Cognitive Neuroscience Lab, School         Eysenck, M. W., Derakshan, N., Santos, R., & Calvo, M. G. (2007).
+of Psychology, Birkbeck University of London, Malet Street, London          Anxiety and cognitive performance: Attentional control theory. Emo-
+WC1E 7HX, England (e-mail: n.derakhshan@bbk.ac.uk).                         tion, 7, 336-353.
+                                                                          Eysenck, M. W., Payne, S., & Derakshan, N. (2005). Trait anxiety,
+                          REFERENCES                                        visuospatial processing, and working memory. Cognition & Emotion,
+                                                                            19, 1214-1228.
+Allport, A., Styles, E., & Hsieh, S. (1994). Shifting intentional set:    Friedman, N. P., & Miyake, A. (2004). The relations among inhibition
+  Exploring the dynamic control of tasks. In C. Umiltà & M. Moscovitch      and interference control functions: A latent-variable analysis. Journal
+  (Eds.), Attention and performance XV: Conscious and nonconscious          of Experimental Psychology: General, 133, 101-135.
+  information processing (pp. 421-452). Cambridge, MA: MIT Press.         Marteau, T. M., & Bekker, H. (1992). The development of a six-item
+Ansari, T. L., Derakshan, N., & Richards, A. (2008). Effects of anxi-       short-form of the state scale of the Spielberger State–Trait Anxiety In-
+  ety on task switching: Evidence from the mixed antisaccade task. Cog-     ventory (STAI). British Journal of Clinical Psychology, 31, 301-306.
+  nitive, Affective, & Behavioral Neuroscience, 8, 229-238.               Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., How-
+Baddeley, A. D. (1986). Working memory. Oxford: Oxford University           erter, A., & Wager, T. D. (2000). The unity and diversity of execu-
+  Press, Clarendon Press.                                                   tive functions and their contributions to complex “frontal lobe” tasks:
+Collette, F., & van der Linden, M. (2002). Brain imaging of the             A latent variable analysis. Cognitive Psychology, 41, 49-100.
+  central executive component of working memory. Neuroscience &           Monsell, S. (2003). Task switching. Trends in Cognitive Sciences, 7,
+  Biobehavioral Reviews, 26, 105-125.                                       134-140.
+Derakshan, N., Ansari, T. L., Hansard, M., Shoker, L., & Eysenck,         Rubinstein, J. S., Meyer, D. E., & Evans, J. E. (2001). Executive con-
+  M. W. (2009). Anxiety, inhibition, efficiency, and effectiveness: An      trol of cognitive processes in task switching. Journal of Experimental
+  investigation using the antisaccade task. Experimental Psychology,        Psychology: Human Perception & Performance, 27, 763-797.
+  56, 48-55.                                                              Spielberger, C. D., Gorsuch, R. L., Lushene, R., Vagg, P. R., & Ja-
+Derakshan, N., & Eysenck, M. W. (2009). Anxiety, processing ef-             cobs, G. A. (1983). Manual for the State–Trait Anxiety Inventory. Palo
+  ficiency, and cognitive performance: New developments from atten-         Alto, CA: Consulting Psychologists Press.
+  tional control theory. European Psychologist, 14, 168-176.
+Eysenck, M. W., & Calvo, M. G. (1992). Anxiety and performance:                           (Manuscript received February 2, 2009;
+  The processing efficiency theory. Cognition & Emotion, 6, 409-434.                  revision accepted for publication July 14, 2009.)
+

@@ -1,12 +1,15 @@
 #!/usr/bin/env python3
 """Audit word counts, in-text vs reference parity, APA 7th basics, and anti-drift focus."""
 import argparse
+import json
 import os
 import re
 import sys
 
 ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 MANUSCRIPT_DIR = os.path.join(ROOT, "manuscript")
+RESEARCH_DIR = os.path.join(ROOT, "research")
+LOCAL_MAP_PATH = os.path.join(RESEARCH_DIR, "LOCAL_PAPER_MAP.json")
 
 PLACEHOLDER_RE = re.compile(r"(\[TODO|\[insert|\?\?\?|\[TBD|\[placeholder)", re.IGNORECASE)
 YEAR_RE = r"(?:19|20)\d{2}[a-z]?"
@@ -145,7 +148,46 @@ def main() -> int:
     non_alpha = [refs[i][0] for i in range(1, len(surnames_lower)) if surnames_lower[i] < surnames_lower[i - 1]]
     print(f"Alphabetical order violations in 06-references.md: {non_alpha}")
 
-    if args.strict and (orphans or uncited or placeholders or non_alpha):
+    # Strict 100% local-file-backed citation check
+    non_local: list[tuple[str, str]] = []
+    broken_local: list[str] = []
+    if os.path.exists(LOCAL_MAP_PATH):
+        lmap = json.load(open(LOCAL_MAP_PATH, encoding="utf-8"))
+        entries_by_key: dict[tuple[str, str], list[dict]] = {}
+        for item in lmap.get("sources", []):
+            k = (item["first_surname"], str(item["year"]))
+            entries_by_key.setdefault(k, []).append(item)
+        used_keys = cited | ref_keys
+        non_local = sorted(used_keys - set(entries_by_key.keys()))
+        for k in sorted(used_keys & set(entries_by_key.keys())):
+            for item in entries_by_key[k]:
+                fp = os.path.join(RESEARCH_DIR, "papers", item["file"])
+                ep = os.path.join(RESEARCH_DIR, "extracted", item["extracted"])
+                if not os.path.exists(fp) or os.path.getsize(fp) < 3000:
+                    broken_local.append(f"MISSING_OR_TINY_PAPER:{item['file']}")
+                elif fp.lower().endswith(".pdf"):
+                    with open(fp, "rb") as f:
+                        if not f.read(5).startswith(b"%PDF-"):
+                            broken_local.append(f"INVALID_PDF:{item['file']}")
+                if not os.path.exists(ep) or os.path.getsize(ep) < 3000:
+                    broken_local.append(f"MISSING_OR_TINY_EXTRACT:{item['extracted']}")
+    else:
+        broken_local.append("MISSING_LOCAL_PAPER_MAP.json")
+
+    print(f"Non-local citations (NO file in research/papers/): {len(non_local)} -> {non_local}")
+    print(f"Broken/missing local files: {len(broken_local)} -> {broken_local}")
+
+    if args.strict and (
+        orphans
+        or uncited
+        or placeholders
+        or non_alpha
+        or non_local
+        or broken_local
+        or em_dashes > 0
+        or len(ai_words) > 0
+        or len(not_x_but_y) > 0
+    ):
         return 1
     return 0
 

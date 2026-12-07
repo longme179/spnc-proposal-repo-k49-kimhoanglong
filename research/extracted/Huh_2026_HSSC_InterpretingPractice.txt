@@ -1,0 +1,823 @@
+                  ARTICLE
+                  https://doi.org/10.1057/s41599-026-07028-y              OPEN
+
+                  Exploring a framework for gamiﬁed self-directed
+                  practice for interpreting students
+                  Jiun Huh1 ✉
+
+
+
+                  Self-directed interpreting practice is a key component of interpreter training programs. While
+                  self-directed practice, predominantly conducted in groups, helps interpreting learners acquire
+
+1234567890():,;
+                  expertise, it requires student motivation for sustained implementation. Given the importance
+                  of self-directed practice and the need for motivation, this study explored the potential of
+                  adopting gamiﬁed learning in self-directed interpreting practice. A questionnaire survey was
+                  administered with interpreting learners to investigate what learners found to be effective or
+                  lacking in their self-directed group practices; explore the preferences of learners for gamiﬁed
+                  virtual self-directed group practice based on their gameplay and metaverse experience; and
+                  propose a gamiﬁed self-directed interpreting practice framework based on the results. Based
+                  on the ﬁndings of the survey, this study proposed a framework that utilises gamiﬁcation
+                  elements in self-directed group interpreting practices to enhance the sense of achievement
+                  and affective engagement, intended for implementation on a metaverse platform.
+
+
+
+
+                  1 Ewha Womans University, Seoul, Republic of Korea.   ✉email: huhjiun@ewha.ac.kr
+
+                  HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y   1
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+
+
+S
+Introduction
+       ustained efforts to improve teaching and learning effec-           enhance their adoption. Thus, this study focuses on how to apply
+       tiveness have led to signiﬁcant advancements in interpreter        gamiﬁcation and the metaverse to self-directed interpreting
+       training, which has shifted from relying on an                     practice, an essential element in interpreter training and learner
+apprenticeship-based approach to embracing a learner-centred              motivation. In this paper, I will propose a framework for
+model (Pöchhacker, 2010; Wang, 2015). One of the most                     implementing a gamiﬁed self-directed interpreting practice
+important aspects of learner-centred interpreter training is out-         deployed on a metaverse platform. A questionnaire-based survey
+of-class, self-directed, group interpreting practice. This is because     was conducted on graduate students in interpreter training pro-
+building interpreting expertise requires extensive interpreting           grammes in South Korea to investigate the following research
+practice, which often needs to be conducted out of class among            questions: (i) What elements do interpreting learners ﬁnd effec-
+peers (Wang, 2015). Aligned with this understanding, there has            tive or lacking in their self-directed group practices? (ii) What are
+been a surge in research on self-directed learning beyond inter-          learners’ preferences for gamiﬁed virtual self-directed group
+preting classrooms, occasionally incorporating the use of tech-           practice based on their gameplay and metaverse experience? (iii)
+nology (cf. Braun et al., 2013; Lee et al., 2017; Sandrelli, 2005).       Based on the ﬁndings of the previous two research questions,
+   In the broader realm of pedagogical studies, the advancement           what kind of framework can be designed to integrate gamiﬁcation
+of technology has facilitated the integration of technological tools      to support learners’ self-directed interpreting practice?
+in pedagogy, thereby enabling new ideas that were previously
+constrained by technological limitations. One such new approach
+is gamiﬁed learning. Gamiﬁcation, in education and learning in            Literature Review
+particular, involves a series of activities and processes designed to     Self-directed practice in interpreter training. Interpreting
+address educational challenges by implementing game mechanics             competence is built through sustained skills-building efforts by
+(Kim et al., 2018). While gamiﬁed learning includes both tech-            both instructors and students (Wang, 2015). While instructors
+nology and non-technology-based approaches, the former has                offer guidance on proper interpreting techniques in class, the
+recently gained momentum, largely due to advancements in                  development of actual skills primarily occurs through students’
+technology. Digital applications, Artiﬁcial Intelligence (AI),            deliberate group practices out of class (Gile, 2005, p. 141; Gillies,
+metaverse, and big data are increasingly adopted in education in          2013; Horváth, 2007; Wang, 2015).
+the form of educational technologies, exempliﬁed by platforms                Group interpreting practices were traditionally conducted
+like Rosetta Stone, Duolingo, and Babbel. These self-directed             through face-to-face practice sessions. However, the COVID-19
+learning services also feature gamiﬁed properties, such as gami-          pandemic transformed the way interpreting practices were
+ﬁed exercises, challenges, points, badges, and leaderboards               conducted, leading to the widespread utilisation of remote
+(Bilham, 2021; Rosetta Stone, n.d.).                                      conferencing platforms, such as Zoom, Google Meet, and WebEx.
+   Another aspect of technological advancements in education              In addition, virtual platforms, such as web platforms, digital
+involves platform technologies, which interpreter training pro-           applications, and the metaverse, were explored by interpreting
+grams have also adopted to varying degrees. Initially, Virtual            researchers in order to leverage various features offered by new
+Learning Environments (VLEs) or Learning Management Sys-                  technologies. Virtual platforms, indeed, offer distinct advantages.
+tems (LMS) were celebrated as emerging educational platforms              Apart from enabling group meetings and practices regardless of
+facilitating remote asynchronous learning and the sharing of              distance, virtual platforms can offer self-learning tools such as
+educational materials (Chua and Montalbo, 2014). However,                 interpreting corpus, transcription feature, or even immersive
+there has been a recent surge in educational platforms, such as the       environments (Braun et al., 2013; Lee et al., 2017; Şahin, 2013;
+metaverse, which enable real-time, synchronous interaction                Sandrelli, 2005). They also foster student motivation for
+among students and teachers, even providing virtual, 3D                   interpreting practice and alleviate stress in learning interpreting
+experiences (Braun et al., 2013; Şahin, 2013; Zhang et al., 2022).        (Hansen andShlesinger, 2007; Hui, 2019; Șahin, 2013).
+The metaverse offers participants a palpable sense of spatial                The interpreter trainer community’s interest in embracing new
+presence, facilitating more immersive and interactive experiences,        technologies did not develop overnight. Even before the wide-
+even from remote locations. The advantage of the metaverse is             spread adoption of remote conferencing platforms, researchers
+that it incorporates gaming features such as avatars and other            had shown interest in utilising or developing applications and
+game mechanics, making it an accessible platform for imple-               platforms for self-directed learning and interpreting practice. The
+menting gamiﬁed education. However, while a few studies have              research efforts can be classiﬁed into three categories. First is
+adopted this new technology in interpreter training (e.g., Braun          blended learning, which is characterised by the combination of
+et al., 2013; Şahin, 2013), this type of training has yet to achieve      traditional ofﬂine classes and online learning components. This
+widespread adoption. Moreover, the initial hype around the                mainly involves utilising Learning Management System (LMS),
+metaverse has weakened as the world emerged from the pan-                 an online platform for administering, documenting, and deliver-
+demic and resumed in-person classes.                                      ing educational content and enabling online interactions among
+   Despite the attempts to embrace new methods, interpreter               students and instructors (Wang, 2015). The second line of
+training programmes are still predominantly based on traditional          research aimed to create Computer Assisted Interpreter Training
+curricula, except for a handful of programmes adopting Com-               (CAIT) tools or platforms tailored to interpreting practice,
+puter Assisted Translation (CAT) courses.1 With the recent                focusing on providing source texts for practice and features for
+advancement of artiﬁcial intelligence, most discussions seem to           analysing students’ target texts (Hui, 2019; Sandrelli, 2005; Lee
+centre around technologies used in professional interpretation or         et al., 2017). The third line of research aimed at implementing a
+translation environments, such as post-editing and Computer               quasi-authentic virtual environment for immersive interpreting
+Augmented Interpretation (CAI), rather than emerging pedagogy             practice, where Şahin (2013) explored the possibility of integrat-
+or technologies for training, such as gamiﬁcation or the meta-            ing Second Life (SL), an online virtual world, into interpreter
+verse, which seem particularly well suited for self-directed              training and Braun et al. (2013) designed a customised 3D virtual
+learning.                                                                 world for interpreter training as part of their collaborative project,
+   The dearth of research on these pedagogical approaches merits          Interpreting in Virtual Reality (IVY). While interest in emerging
+attention, highlighting the necessity for further research to             technologies is growing gradually, they are yet to be featured
+
+2                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y                                         ARTICLE
+
+mainly in real-world classroom environments. Furthermore, few                of this study, as it attempts to create a framework for gamiﬁed
+interpreting studies have attempted to explore gamiﬁed inter-                interpreting practice based on learner needs.
+preter training, rendering this area of research underexplored.                 At the same time, the description of each framework category
+Before reviewing these studies, it would be worthwhile to have an            remains rather abstract, open to interpretation when it comes to
+overview of gamiﬁcation and its application in educational                   speciﬁc elements associated with each category. While Hunicke
+contexts in the following section.                                           et al. (2004) list speciﬁc elements for ‘aesthetics,’ they only
+                                                                             provide case examples for the other categories. Matallaoui et al.
+                                                                             (2017) provide an interpretation for the other two categories
+Gamiﬁcation in education. Gamiﬁcation, a strategy of integrat-               suggesting rewards, status, attention, recognition, achievement,
+ing game mechanics into non-gaming contexts (Deterding et al.,               self-expression, competition, and altruism for ‘dynamics,’ and
+2011; Plass et al., 2019), could be highly effective in digital edu-         points, leaderboards, levels, achievement systems, identiﬁers,
+cation. Gamiﬁcation in an educational context seeks to motivate              triggers, trigger conditions, count, and pre-requirements for
+students and boost engagement in both classrooms and out-of-                 ‘mechanics.’ However, as Kim et al. (2018) suggest, the game
+class self-directed learning sessions by introducing game                    elements can be easily subsumed under a single category of ‘game
+mechanics (Kim et al., 2018). According to a comprehensive                   mechanics,’ covering points, levels, badges, disincentives, leader-
+analysis of relevant papers by Dicheva et al. (2015), integrating            board, avatar, competition, social graph, lottery, discovery, etc.
+gamiﬁcation with education offers numerous advantages,                       Thus, while this study builds on the MDA framework, it is
+including higher student participation in learning activities,               adapted in a way that enhances clarity and aligns with the present
+increased attendance and quantity of contributions, higher pas-              study’s objective: Aesthetics encompasses learners’ expectations,
+sing rate and participation in challenging tasks, minimised gap              affective needs, and the kinds of experiences they anticipate or
+between top and bottom graders, stronger motivation, and easier              desire during the learning process; mechanics refer to all the game
+learning. Game mechanics, such as badges, can be used to affect              elements used for eliciting aesthetics; and dynamics is the system
+student behaviour in a positive way (Hakulinen and Auvinen,                  or layout adopted for enabling gamiﬁed learning.
+2014). The favourable reactions to gamiﬁcation stem from the                    While utilising various game elements according to the
+intrinsic characteristics of games. Games are effective because              learning context and objectives may be essential, the framework
+they place players in environments where the fear of failure is              would be incomplete without considering player and gameplay
+mitigated (Osheim, 2016). In gaming, even death is just a minor              types. Considering that learners are not all the same and each has
+setback, which allows players to adjust their strategies and learn           unique characteristics, there is a need to customise to the learner’s
+from their mistakes (Osheim, 2016). Such an environment pro-                 —i.e., the player’s—style to some extent. First, interpreting
+motes self-directed learning that is not merely focused on                   students possess unique characteristics that set them apart from
+immediate scores but on achieving long-term mastery (Osheim,                 other groups of learners. Moreover, there are diverse individual
+2016).                                                                       differences within the group of interpreting students. In this
+   Certainly, gamiﬁcation has its drawbacks. While mechanics                 regard, it would be worthwhile to consider Bartle’s (1996)
+like rewards, badges, and leaderboards can motivate students who             classiﬁcation of player types in gamiﬁcation: killers, achievers,
+are disengaged or not actively participating in class, imposing              socialisers, and explorers. Killers are competitive users who are
+these mechanics on students who already possess strong intrinsic             ready to take on challenges and defeat other users in order to win
+motivation to learn can actually diminish their enthusiasm for               the game; achievers represent users who focus on building
+learning (Hanus and Fox, 2015). It is crucial in gamiﬁcation not             performance and outcomes, such as levelling up and gaining
+to enforce these elements mandatorily but to offer them as                   higher rankings; socialisers are interested in interacting with other
+optional, thus giving learners the choice to engage with them as             users and building communities; explorers are driven mainly by
+they see ﬁt (Hanus and Fox, 2015).                                           discovering boundaries and applications (Bartle, 1996). While this
+   In this context, it is essential to establish an appropriate              study does not aim to develop a serious game but rather a
+framework when implementing gamiﬁcation in education and to                  gamiﬁed framework for interpreting learners, Bartle’s (1996)
+organise game elements accordingly. Various gamiﬁcation frame-               classiﬁcation may still offer useful insight, as its four types reﬂect
+works have been proposed based on elements such as dynamics,                 tendencies often seen in gamiﬁed settings and continues to serve
+aesthetics, mechanics, components, story, technology, and                    as a foundational model in many studies (Hamari and Tuunanen,
+mechanisms (Kim et al., 2018). Notably, Hunicke et al. (2004)                2014; Atanasova and Molnar, 2024). It may therefore be
+developed a framework that meticulously organises game                       worthwhile to explore the player types of interpreting students
+elements using the MDA framework as its foundation. The                      in shaping an appropriate framework.
+MDA framework organises game design by categorising its                         Additionally, the preferred gameplay types may vary depend-
+elements into three speciﬁc components: mechanics, dynamics,                 ing on the user. Kapp (2012) introduces three types of gameplay:
+and aesthetics. Mechanics relate to the game’s rules, consisting of          competitive play in individual achievements; cooperative play,
+the different actions, behaviours, and control mechanisms                    where players work with and help each other to achieve common
+available to the player in a game setting; dynamics connects to              goals; and self-expression, where players focus on exercising their
+the systems and functions to generate aesthetic experiences;                 creativity and building the environment. In gamiﬁed learning and
+aesthetics is the desirable emotional response games evoke in                education, it is crucial to systematically and comprehensively
+players, such as sensation, fantasy, narrative, challenge, fellow-           address the aforementioned elements to construct an effective
+ship, discovery, expression, and submission (Hunicke et al.,                 educational environment. Thus far, gamiﬁcation has been
+2004).                                                                       discussed in the context of education in general. The following
+   The MDA framework is helpful in designing games as it offers              section examines its application within interpreter training.
+an organised framework that considers both user perspectives and
+game design fundamentals. The framework helps game devel-
+opers understand user preferences and desires and connects them              Gamiﬁcation in interpreter training. Interpreting studies are
+with the necessary building blocks, ensuring a systematic game               also exploring the integration of gamiﬁcation into training,
+design process instead of applying ideas and elements in an ad-              though the body of research in this area remains limited. Wang
+hoc manner. The framework is a useful reference for the purpose              (2022) designed a consecutive and simultaneous interpreting
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y                                        3
+ARTICLE                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+game for developing interpreting skills, subject knowledge, and          practice. Their responses may offer insight into speciﬁc gamiﬁed
+interpersonal skills by adopting fun elements such as quests,            features they value in an interpreting practice setting, such as
+leader board, and special missions. The game also aimed at               preferred mechanics, interaction structures, gameplay style and
+motivating students to spend more time practising interpreting           player types. Table 1 presents a comprehensive overview of the
+(Wang, 2022). Alcaide-Martínez and Pastor (2024) created                 questionnaire’s structure. The questionnaire primarily consisted
+gamiﬁed terminology activities using an ad-hoc corpus built via          of open-ended questions designed to encourage participants to
+commercial tools like Sketch Engine. The gamiﬁed activities,             provide comprehensive and detailed responses, allowing an in-
+presented through open-access platforms, achieved a high parti-          depth understanding of their experiences and views. Closed-
+cipation rate, highlighting the positive impacts of gamiﬁcation in       ended questions were added to gain straightforward insights into
+domain-speciﬁc training environments (Alcaide-Martínez and               participants’ preferences for game elements and gameplay style.
+Pastor, 2024). Huh (2022) laid out the building blocks for
+designing a conceptual framework for gamiﬁed interpreter
+                                                                         Participants. Participants were recruited using snowball sam-
+training, adapting Hunicke et al. (2004)’s MDA framework, and
+                                                                         pling. The survey primarily targeted Korean students enroled in
+proposed speciﬁc mechanics appropriate for the interpreter
+                                                                         graduate interpreting programmes in Seoul, South Korea, as well
+training context.
+                                                                         as recent graduates within one year of graduation. The survey
+   However, gamiﬁcation is yet to feature strongly in interpreter
+                                                                         timing coincided with the beginning of the new semester in
+training research, with most studies focused primarily on case
+                                                                         March at South Korean universities. As a result, it included
+studies that directly apply limited sets of gamiﬁcation elements.
+                                                                         individuals who were students as of February but had transitioned
+Thus, the gamiﬁcation framework and elements discussed in this
+                                                                         to recent graduates by the time they completed the questionnaire
+literature review deserve attention and further research. A
+                                                                         in March. While the initial survey design was intended for a
+systematically structured gamiﬁcation framework can serve as a
+                                                                         broader group including undergraduates and instructors, the
+reliable checklist for planning well-designed gamiﬁed activities
+                                                                         analysis was purposefully limited to participants at the graduate
+and environments for interpreter training. Considering the dearth
+                                                                         level. From this group of graduate students and recent graduates,
+of fundamental research on frameworks and necessary gamiﬁed
+                                                                         94 individuals initially responded to the study invitation. Of
+elements that are customised for interpreting students, this study
+                                                                         these, three were excluded as they did not meet the eligibility
+seeks to investigate and delineate speciﬁc user requirements via a
+                                                                         criteria or did not provide informed consent. Consequently, 91
+questionnaire-based survey covering learners’ experience and
+                                                                         Korean participants completed the survey through the weblink
+needs in group interpreting practice and game design constructs
+                                                                         sent via email. All participants provided informed consent, and
+—including learners’ preferences and expectations (aesthetics),
+                                                                         the study obtained the Institutional Review Board (IRB) approval.
+associated elements (mechanics), the enabling layout or platform
+                                                                         The details of the participant data are presented in Table 2.
+(dynamics), player types and gameplay types—and propose a
+gamiﬁed self-directed practice framework for interpreter training
+based on the ﬁndings.                                                    Data analysis. The survey comprised both open-ended and
+                                                                         closed-ended questions. Open-ended questions were analysed
+                                                                         qualitatively using a thematic analysis approach. Following the
+Study method
+                                                                         guidelines of Braun and Clarke (2006), the author went through
+A questionnaire-based survey was conducted on graduate stu-
+                                                                         six phases of thematic analysis: familiarising with the given data,
+dents in interpreter training programmes in South Korea to (i)
+                                                                         generating preliminary codes, looking for potential themes and
+investigate what learners found to be effective or lacking in their
+                                                                         subthemes, reviewing themes and subthemes, establishing themes
+self-directed group interpreting practices; (ii) explore the pre-
+                                                                         and subthemes, and producing a report. As the survey ques-
+ferences of learners for virtual learning based on their gameplay
+                                                                         tionnaire was semi-structured, the main themes were primarily
+and metaverse experience; and (iii) propose a gamiﬁed self-
+                                                                         delineated based on the questions themselves and are reﬂected in
+directed practice framework based on the results. The survey was
+                                                                         the subheadings. Thus, the thematic analysis in this study focused
+conducted between February 18 and March 23, 2023, via the web-
+                                                                         on generating subthemes. Due to the large number of subthemes
+based SurveyMonkey platform.
+                                                                         identiﬁed under each theme, it was not feasible to provide a
+                                                                         detailed discussion for every subtheme. Instead, a descriptive
+Questionnaire design. The questionnaire items were developed             overview is presented, listing the subthemes under each theme
+based on the research questions of the present study and referring       along with the percentage of respondents associated with each,
+to the literature on gamiﬁcation discussed in Chapter 2, asking          where applicable. In the context of this study, the diversity and
+their needs (aesthetics), the associated game elements (mechan-          relative proportion of these subthemes themselves appear to offer
+ics), the enabling environment and competitive structure                 insight into the broader patterns emerging from the data. The
+(dynamics), player types, and gameplay style (Bartle, 1996;              author also sought the advice of an experienced researcher in the
+Hunicke et al., 2004; Huh, 2022; Kapp, 2012; Kim et al., 2018;           ﬁeld of interpreting to check whether the subthemes represented
+Matallaoui et al., 2017). The questionnaire of the present study         the experiences and needs of interpreting students. The qualita-
+consists of three main parts aside from demographics. The ﬁrst           tive data of this study were initially coded using NVivo 1.7.2.,
+part of the questionnaire focuses on how participants currently          followed by manual reﬁnement to develop more sophisticated
+conduct self-directed interpreting practice, including their per-        sub-thematic categories. Participants responded in Korean, and
+ceived needs and challenges. These responses offer insight into          the researcher translated the quotes into English when describing
+participants’ learning needs and their general characteristics, as       them in the Results section.
+well as the gaps that gamiﬁcation could address. The second part            Closed-ended questions were analysed using descriptive
+explores participants’ experiences with games and the metaverse,         statistics. For each question, response frequencies and percentages
+as well as their related preferences. Their responses may provide a      were calculated. For the single-response multiple-choice and
+better understanding of their speciﬁc preferences in games, player       binary choice questions, respondents were allowed to select only
+types, gameplay tendencies, and favoured mechanics. In the third         one option, and percentages sum to 100%. For the multiple-
+part of the questionnaire, participants were asked about their           response multiple-choice question, respondents could select more
+preferences for a gamiﬁed approach to self-directed interpreting         than one option, and the sum of percentages may exceed 100%.
+
+4                        HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y                                                 ARTICLE
+
+ Table 1 Questionnaire structure.
+
+ Category                               Question items                                                                     Response type
+ Current methods of self-directed       General description of current methods of self-directed interpreting practice      Open-ended question
+ interpreting practice                  Beneﬁts and challenges of self-directed group interpreting practice sessions
+                                        Feedback preferences in group practice sessions
+                                        Advantages and disadvantages of online and ofﬂine interpreting practices
+ Experience with gaming and the         Gaming experience:                                                                 Open-ended question
+ metaverse                              - Reasons for enjoying games (e.g., points, graphics, narrative, leaderboard,
+                                          etc.), gameplay frequency, gameplay style
+                                        - Reasons for not enjoying games
+                                        Metaverse experience: general experience, preferences, concerns, and other
+                                        advantages and disadvantages.
+ Preferences for gamiﬁed interpreting   Preferred modes and environments when using online platforms such as social        Binary choice
+ practice                               media, the internet, metaverse, and games:
+                                        - Competitive vs Non-competitive
+                                        - One-on-one vs Team-versus-team competition
+                                        - Proceeding as planned vs Chances and surprises
+                                        Additional comments                                                                Open-ended question
+                                        Preferences for partners in gamiﬁed self-directed interpreting practice on a       Single-response multiple-
+                                        metaverse platform:                                                                choice question
+                                        - Practice alone
+                                        - Practice with current partners and colleagues
+                                        - Practice with any students majoring in interpreting who matches one’s skill
+                                        level
+                                        - Practice with anyone after checking the user proﬁle provided by the platform
+                                        Additional comments                                                                Open-ended question
+                                        Preferred game mechanics for gamiﬁed interpreting self-directed practice:          Multiple-response multiple-
+                                        challenge, fantasy, narrative, competition, avatar, self-expression, fellowship,   choice question
+                                        game stats & levels, reward, leaderboard, penalty, none of the above
+                                        Additional comments                                                                Open-ended question
+                                        Final comments                                                                     Open-ended question
+ Demographics                           Age, gender, language combination, student status                                  Single-response multiple-
+                                                                                                                           choice question
+
+
+                                                                             interpreting and two and six persons for simultaneous interpret-
+ Table 2 Participant data.                                                   ing. The frequency of group practices varied from two to sixteen
+                                                                             sessions per week, and the duration of each session was between
+                               Breakdown                 N          %        one and two hours. The students took turns playing the roles of
+ Age                           20–29                     68         74.7     speaker and interpreter. Source text materials included written
+                               30–39                     23         25.3     texts, audio clips and video clips. Practice sessions were
+ Gender                        Female                    86         94.5     conducted both online and ofﬂine.
+                               Male                      5          5.5
+ Language Combination          Korean/English            74         81.3     Beneﬁts and challenges of self-directed interpreting practice. The
+                               Korean/French             5          5.5      participants identiﬁed numerous beneﬁts associated with self-
+                               Korean/Chinese            8          8.8      directed group practice. A substantial number of participants
+                               Korean/Japanese           4          4.4
+                                                                             (63.7%)2 indicated that they appreciated being able to hear var-
+ Status                        Students                  81         89.0
+                               Recent graduates          10         11.0
+                                                                             ious feedback on and alternatives to their interpreting perfor-
+ Total                                                   91         100      mance from their partners. The variety of practice materials
+                                                                             brought by various practice partners was cited as another beneﬁt
+                                                                             (25.3%). A considerable number of participants (31.9%) reported
+Descriptive statistics were conducted using Microsoft Excel for              that group practice was highly motivational and served as a
+Microsoft 365.                                                               pacemaker, compelling them to study due to the commitment
+                                                                             made to their partners. Some participants (7.7%) also highlighted
+                                                                             the educational beneﬁts gained from researching materials and
+Results                                                                      developing their terminology databases in preparation for group
+Current approaches and core needs of self-directed practice.                 practice sessions. Group practice sessions were also found to be
+This section seeks to understand the current self-directed inter-            beneﬁcial for having hands-on interpreting experience (17.6%),
+preting practice methods among learners and analyse their per-               managing anxiety, practising mind control (7.7%), and fostering
+ceived advantages and disadvantages. The goal is to identify                 close relationships with colleagues (14.3%).
+strengths that can be incorporated into gamiﬁed self-directed                   Despite the aforementioned beneﬁts, participants also reported
+interpreting practice and to explore ways to address the short-              various challenges. Many of the challenges were related to
+comings of existing learning methods through gamiﬁcation.                    emotional issues and reliability. Many participants (20.9%) did
+   Participants mainly conducted self-directed interpreting prac-            not favour critiques that were emotionally distressing. Some
+tices within a group setting. The number of group practice                   participants (13.2%) reported feeling devastated when they were
+members ranged between two and four persons for consecutive                  disappointed with their performance during the practice sessions,
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y                                                5
+ARTICLE                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+particularly when comparing their performance to that of                 aligning closely with the trend of increasing remote interpreting
+seemingly more competent colleagues. Finding the right practice          in real practice (4.4%). The disadvantages frequently mentioned
+partner and building relationships were also challenging for some        encompassed issues inherent to online communication, such as
+(13.2%). Another source of distress was when practice partners           internet connectivity interruptions (33.0%), reduced attention
+did not exhibit diligent attitudes, such as missing scheduled            spans and tension (30.8%), audio degradation (14.3%), and
+practice sessions, arriving unprepared, or providing superﬁcial          decreased interaction (5.5%).
+feedback (14.3%). For some (9.9%), the feedback from partners
+was not helpful because it lacked accuracy and objectivity. Others       Experience with gaming and the metaverse
+(6.6%) blamed themselves for their inability to provide con-             What drives learners to enjoy or avoid gaming?. A substantial
+structive feedback. These drawbacks led some participants to view        number of the participants (53.9%) indicated that they did not
+group practice sessions as a waste of time (6.6%).                       enjoy playing games, whereas a modest proportion (31.9%) stated
+                                                                         that they did. Some (14.3%) held mixed feelings, having enjoyed
+Preferred feedback style. Participants had a clear understanding of      gaming in the past but no longer, or liking only certain types of
+the distinctions between constructive and unconstructive feed-           games while not enjoying gaming in general. Although it appears
+back. Constructive feedback was distinguished by its provision of        that many participants do not enjoy playing games, the reasons
+extensive alternatives (59.3%). More speciﬁcally, participants           they provide for their lack of enjoyment reveal a more nuanced
+valued feedback that was in-depth and tailored to their speciﬁc          picture. The two main reasons for not enjoying gaming are a
+performance, but they also expected to receive objective feedback        fundamental lack of interest in games (33.0%) and the perception
+on basic checkpoint items, including mistranslation, context,            that gaming activities are both time-consuming and unproductive
+logic, nuance, expressions, and aspects of delivery. A few (5.5%)        (27.5%). In the words of the participants:
+indicated that they took care to provide feedback in a manner that
+did not hurt feelings.
+   On the other hand, unconstructive feedback was characterised             I don’t play games. I have never really been interested in
+by the following patterns: focusing only on minor points or                 them since I was a kid. Besides, I already have a lot on my
+omissions (35.2%); providing comments that lacked speciﬁcity                plate with school and other responsibilities, so there’s a
+and not aligned with the partner’s needs—for example,                       psychological barrier for me to starting a new hobby. Plus, I
+mechanically reading off prepared alternatives regardless of the            don’t think gaming is very productive, and it seems like it
+colleague’s actual performance (31.9%); hurting feelings with               takes up a lot of time. (Participant 1)
+condescending, aggressive, or obstinate comments (22.0%); and              Some participants (11.0%) avoided gaming due to its perceived
+pointing out mistakes without giving any alternatives (13.2%).           complexity and their lack of skill. Others (9.9%) expressed fears of
+                                                                         potentially developing a gaming addiction themselves.
+Preferred mode of practice: online vs ofﬂine. As participants
+became increasingly familiar with video conferencing platforms
+like Zoom after the pandemic, they engaged in both online and               I’ve tried downloading and playing games multiple times,
+ofﬂine practices. However, each mode presented distinct advan-              but I always had trouble understanding the rules. Because
+tages and disadvantages.                                                    of that, I never really found them enjoyable, and I ended up
+   Ofﬂine practice was valued for its immersive experience,                 deleting the apps repeatedly. (Participant 78)
+interactive presence, and authentic tension, which helped                   I don’t like playing games. The reason is that once I get into
+improve concentration (58.2%). Additionally, participants indi-             a game, I can’t focus on anything else for a while, and it
+cated that having a colleague present facilitated more effective            distracts me from my studies. (Participant 4)
+practice and allowed for more thorough feedback, including                  Based on their statements, it seems that participants are not
+comments on non-verbal habits (24.2%). It also enabled feedback          inherently opposed to gaming itself; rather, their concerns stem
+to be given based on observing the partner’s note-taking methods         from the potential side effects of gaming, which they fear could
+(6.6%). Furthermore, the ofﬂine environment allowed students to          interfere with their study commitments.
+engage in casual conversation, socialise and build rapport                  The reasons participants enjoy games provide valuable insights
+(13.2%). The disadvantages of ofﬂine group practice included             into the elements that could enhance student motivation. The
+the difﬁculty of securing a suitable quiet space for practice            most prominent reasons given by participants for their enjoyment
+(38.5%) and the necessity for students to physically commute             of gaming were impressive graphics (13.2%), fancy characters
+between home and school, which could be exhausting and                   (11.0%), captivating narrative (9.9%), simple and intuitive
+energy-draining (25.3%). Interestingly, features previously cited        interface (7.7%), easy and convenient access (7.7%), immersion
+as advantages were also perceived as disadvantages by some               (6.6%), and team collaboration (6.6%). Other reasons include
+participants. They found the casual conversations often time-            healing, achievement, and brain exercise. Based on participants’
+consuming (7.7%), and the effort to build rapport was an                 descriptions of how and why they enjoy games, it appears that
+additional source of stress (4.4%).                                      while participants are initially attracted to games for their
+   The disadvantages of ofﬂine group practice were perceived as          stunning graphics, compelling narratives, and interesting char-
+the advantages of online group practice. Online group practice           acters, what keeps them engaged over time is team collaboration,
+was considered convenient and less time-consuming as it                  quests, achievements, immersion, stress relief, and healing
+eliminated the need for participants to commute to school and            elements. In the words of the participants:
+offered access from any location at any time (74.7%). The fact
+that online practice decreased emotional engagement and casual
+conversation was welcomed by some (9.9%). The advantages                    I like this game because I can team up with friends and play
+extended to the practical aspects of learning. Participants                 together. Plus, I can customise various characters with
+appreciated the ﬁle and screen-sharing features, which made it              different skins and enjoy the stunning graphics in the game.
+easy to share ﬁles, websites, and audio and video materials                 (Participant 89)
+(16.5%). Additionally, participants found that online practice              I enjoy communicating with other players through voice
+effectively mirrors the real-world interpreting environment,                chat, strategising, and playing together. Even though it’s
+
+6                        HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y                                       ARTICLE
+
+ Table 3 Preferred game mechanics.                                              Instagram works just ﬁne. (Participant 76)
+                                                                                I understand it is a new playground for the younger gen-
+                                                                                eration, but I also worry that unexpected risks, like privacy
+ Rank              Game mechanics                  N               %
+                                                                                violations or criminal activities, could emerge in the pro-
+ 1                 Reward                          61              67.0         cess. (Participant 59)
+ 2                 Self-expression                 53              58.2
+ 3                 Fellowship                      51              56.0         However, even among those who reported either having no
+ 4                 Avatar                          43              47.3      experience or negative experiences with the metaverse, some
+ 5                 Challenge                       40              44.0      (9.9%) expressed a willingness to try it again if their experience
+ 6                 Penalty                         37              40.7      improved, indicating that the key lies in addressing its drawbacks
+ 7                 Game stats/level                36              39.6      and enhancing its beneﬁts.
+ 8                 Narrative                       24              26.4
+ 9                 Fantasy                         14              15.4
+                                                                             Preferences for gamiﬁed interpreting practice
+ 10                Leaderboard                     14              15.4
+ 11                Competition                     9               9.9
+                                                                             Preferred game mechanics applicable to gamiﬁed interpreting
+ 12                None of the above               3               3.3       practice. In this section, we aim to identify the game mechanics
+                                                                             preferred by interpreting learners both quantitatively and quali-
+                                                                             tatively in order to determine the most appropriate gamiﬁed
+   just a game, when everyone takes it seriously, it feels like              elements for interpreting practice. Table 3 illustrates the quanti-
+   there’s a real sense of fellowship, which I ﬁnd really great.             tative results identiﬁed through descriptive statistical analysis of
+   (Participant 42)                                                          the survey.3
+
+What drives learners to use or avoid the metaverse?. This section               The ﬁndings suggest that participants preferred the inclusion of
+will explore the drivers for and against using the metaverse to assess       game mechanics related to both achievements (reward, challenge,
+its potential as a platform for gamiﬁed interpreting practice. In fact,      game stats) and affective (self-expression, fellowship) elements in
+participants had little experience with the metaverse. Around a third        a gamiﬁed interpreting practice platform.
+(34.1%) had no prior experience, and the majority of the remaining              Participants were generally very interested in improving their
+participants had only a little experience. Regardless of prior               interpreting skills, preferring to tackle challenging interpreting
+experience with the metaverse, participants expressed positive and/          tasks, for example, in the form of quests. They wished to assess
+or negative opinions toward the emerging platform. Key drivers for           their progress, set practice and learning plans based on their
+using the metaverse identiﬁed by participants were cute character            progress, and receive rewards for their efforts, thereby gaining a
+design and character customisation features that help express unique         sense of achievement and motivation. This desire was not solely
+user characteristics (19.8%), immersion and presence (11.0%), fea-           for the purpose of ‘learning’ but also for ‘fun,’ with the
+tures allowing exchange among participants (9.9%), space custo-              expectation that ﬁnding enjoyment would further enhance their
+misation features (9.9%), affective features such as emoticons and           motivation to practice and study. However, participants were
+‘like’ buttons (5.5%), and easy access and intuitive interface (5.5%).       cautious about elements that encouraged excessive competition.
+
+   Avatars helped express thoughts and emotions that iPhone                     When studying interpreting, it’s hard to see how much I’ve
+   emojis, emoticons, or texts couldn’t quite capture. (…) And                  improved. However, if my skill levels and game stats could
+   seeing two avatars together visually gave me a sense of                      be increased as I interpret more, reaching certain mile-
+   being in the same room and talking with the other person,                    stones, it would serve as a great motivation. (Participant 17)
+   making it feel more lifelike than traditional chat apps.                     Adding challenge elements could help improve interpreting
+   (Participant 65)                                                             skills. For example, tasks like capturing every detail or
+   It gave me a sense of actually being there, making the                       minimising the use of ﬁllers would make it more fun.
+   experience livelier and more immersive. (Participant 5)                      (Participant 33)
+   On the other hand, the factors that discouraged engagement                   The ‘fun’ factor can certainly be attained through means other
+with the metaverse were as follows: the features were overly                 than achievement features. Many learners favoured affective
+complex and inconvenient (17.6%); there were too many                        elements as essential components of gamiﬁcation. They expressed
+technical glitches and drawbacks (13.2%); the metaverse was                  a need for self-expression features, such as gestures and facial
+deemed redundant, failing to differentiate itself from other social          expressions, to communicate with their study partners. They also
+media or video conferencing platforms (15.4%); there were                    noted that expressing their personality and communicating with
+concerns over crimes such as privacy breach, fraud and online                others through avatars would improve the study atmosphere and
+harassment (13.2%); the platform lacked presence and immersive               increase the fun factor. Furthermore, they expressed a need for
+experience when compared to reality (8.8%); participants did not             tools that facilitate good relationships and bonding among
+ﬁnd the platform interesting (8.8%); and most of the metaverse               colleagues, as they rely on each other for support while studying
+services had a limited userbase (5.5%).                                      together. However, participants insisted on strict penalties for bad
+                                                                             behaviour. Penalties for tardiness, no-shows, and disrespectful
+                                                                             behaviour were deemed necessary to create a fair and healthy
+   Cons: It often lags. While it offers screen sharing and                   community, as the anonymity of a virtual environment could
+   various features, they are not easy to use, and the quality               exacerbate these issues.
+   isn’t great. (Participant 55)
+
+                                                                                Given the importance of the relationship with an
+   I’m still unfamiliar with the metaverse, and I don’t see a real              interpreting practice partner, having mechanics that help
+   need to use it. For studying, I can use Zoom or Google                       build a stronger bond would be very beneﬁcial. (Partici-
+   Meet, and for keeping in touch with friends, KakaoTalk or                    pant 79)
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y                                        7
+ARTICLE                                 HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+    If there were mechanics to express my emotions, it would                  As a professional interpreter, you often need to adapt
+    add a bit of fun to the platform, ﬁtting well with the gaming             quickly to unexpected situations and variables. In that
+    experience. (Participant 26)                                              regard, practising with strangers could help me prepare for
+    I deﬁnitely think penalties are necessary. Critical habits like           that. (Participant 28)
+    being late or skipping sessions without notice should come
+    with consequences. (Participant 25)                                       I would be hesitant to study with strangers because giving
+                                                                              and receiving critiques can be sensitive and require caution.
+Learner characteristics and preferences. This section aims to                 (Participant 9)
+identify learner preferences for gamiﬁed interpreting practice by
+analysing their preferred gameplay methods and usual online                Other preferences: The responses regarding participants’ pre-
+behaviour. This will help establish which learner preferences              ferred modes and environments were consistent with the earlier
+should be incorporated into the potential platform for gamiﬁed             low preference for competitive game mechanics. While a large
+interpreting practice.                                                     majority (71.4%) preferred a non-competitive environment
+                                                                           focusing on exchange, activities, and creation, only 28.6% of the
+Team match vs One-on-one match: When asked which option                    participants preferred a competitive environment. Additionally,
+they usually prefer between a team match and a one-on-one                  concerning surprise elements in games, while a majority (61.5%)
+match in gameplay, 55.0% of the participants preferred a team              preferred structured and planned processes, only 38.5% of the
+match, while 45.1% preferred a one-on-one match. The results               participants favoured chance and unpredictability.
+were fairly evenly distributed rather than skewed towards one
+side, suggesting that it would be appropriate to offer both options
+based on individual preference.                                            Discussion
+   The reasons given for preferring team matches included a                The survey ﬁndings revealed that interpreting learners displayed
+preference for collaboration with other participants, a sense of           signiﬁcant academic motivation, particularly demonstrating a
+belonging, the belief that working together yields better results and      strong need for self-directed group interpreting practice as it
+the opportunity for social bonding. In contrast, the reasons for           provided opportunities for hands-on practice and peer feedback.
+preferring one-on-one matches included a desire for individual             Interpreting learners regarded group interpreting practice not as a
+recognition, a preference for maintaining control over one’s plans,        mere formality but as a crucial opportunity for enhancing their
+discomfort with constant compromise within a team, fear of                 own skills, expecting the practice sessions to be productive and
+hindering team performance, and trust issues with team members.            informative. Thus, they valued constructive feedback and pre-
+                                                                           ferred to practice with various partners to gain diverse perspec-
+Partner preferences: Learners were asked about their preferred             tives. Bonding and building rapport with practice partners were
+types of partners for practising on a gamiﬁed interpreting practice        also considered important. While participants were generally
+platform to determine how willing they are to accept various               motivated to practice interpreting, they also expressed concern
+practice partners on this potential platform. Unlike face-to-face          about unmotivated peers and reported emotional stress related to
+practice sessions, the online setting allows for anonymity and the         their performance and peer feedback.
+possibility of being matched with unfamiliar individuals beyond               Previous studies on gamiﬁcation and its beneﬁts for learner
+their usual practice partners, which could affect partner pre-             achievement and motivation suggest that gamiﬁcation has the
+ferences. The majority of the participants (65.9%) indicated that          potential to support self-directed group interpreting practice in a
+they would be willing to practice with unfamiliar individuals if           positive way, offering an alternative approach complementing
+their skills matched and they were veriﬁed graduate students in            conventional ofﬂine practice sessions. Gamiﬁcation helps boost
+the ﬁeld. Some participants (24.2%) stated they would only                 students’ mastery of skills and academic performance and fosters
+practice with existing partners or known individuals, while a few          motivation and enthusiasm for learning (Chen and Liang, 2022).
+participants (3.3%) chose individual self-study over group prac-           In fact, the fundamental objective of gamiﬁcation is to motivate
+tice. Practising together solely based on participant information          players, and it involves more than simply applying technology
+available on the platform—the most proactive and open option—              (Burke, 2014; AlMarshedi et al., 2017). This motivational goal is
+was chosen by only a few (6.6%). Here, it is interesting that the          closely linked to skill development, challenge, engagement,
+majority responded that they would be willing to study with                learning, behavioural change, socialisation, and collaboration (de
+unfamiliar individuals if their skills were veriﬁed. This willingness      Sousa Borges et al., 2014; Kapp, 2012; Kim et al., 2018). Fur-
+is noteworthy because engaging in a practice session exposes               thermore, gamiﬁcation facilitates feedback and scaffolding
+one’s interpreting skills transparently, which can be a cautious           through various game mechanics, which in turn supports learners
+endeavour. The fact that two-thirds of the responses reﬂected this         in achieving both academic and motivational goals (Kapp, 2012).
+willingness indicates that learners are highly interested in                  Given the needs of interpreting learners identiﬁed through the
+improving their skills and shows that most are quite proactive in          survey and the beneﬁts of gamiﬁcation outlined in previous stu-
+their partner selection. This perspective was supported by open-           dies, gamiﬁcation appears to have the potential for improving the
+ended responses, where participants mentioned that practising              efﬁciency of group interpreting practice, developing feedback
+with a diverse group of people would help enhance their skills.            skills, providing various learning environments, and promoting a
+Additionally, they expressed a desire to practice with students            collaborative learning culture. Additionally, gamiﬁed practice
+from other schools, at least from the online platform, as they             sessions can foster emotional engagement and social interaction,
+would eventually work with interpreters from various back-                 providing the necessary motivation and sustaining learners’
+grounds upon graduation.                                                   commitment to their studies.
+                                                                              To effectively implement gamiﬁcation, it would be important
+                                                                           to incorporate elements that interpreting learners, while not fre-
+    While I can meet my regular practice partners in person or             quent gamers, ﬁnd appealing when they do play games. Based on
+    on Zoom, sometimes I need new practice partners. If I                  the ﬁndings, the primary reasons interpreting learners are cap-
+    could interact with new partners on a platform like the                tivated by games include their graphics, characters, narratives,
+    metaverse, I would use it frequently. (Participant 87)                 and convenience. These elements serve as a gateway for them to
+
+8                          HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y                                       ARTICLE
+
+immerse themselves in the game. Furthermore, other elements                  platforms could be a good starting point, as they provide excellent
+participants ﬁnd appealing are those that fulﬁl deeper intrinsic             accessibility from both mobile and PC environments and do not
+needs, such as collaboration, quests, a sense of accomplishment,             require extensive resources.
+and stress relief, which help sustain their continued engagement                Mutual trust is also important. Unlike face-to-face interactions,
+in games.                                                                    the online environment conceals much of one’s personal infor-
+   In line with their preferences in gaming, participants identiﬁed          mation, creating a near-anonymous space. Therefore, building an
+several gamiﬁcation mechanics they would like to enjoy during                environment that fosters mutual trust among learners and
+actual practice sessions. These can be broadly categorised into              establishing basic rules are crucial. Most learners expressed their
+achievement-related and affect-related elements. Achievement-                willingness to practice with others, even if they were unfamiliar
+related elements reﬂect learners’ desire for skills mastery and their        individuals, as long as they were also interpreting majors with
+need for in-depth, personalised feedback. Speciﬁcally, among the             similar proﬁciency levels. Considering this need for diversity in
+elements chosen by participants, the implementation of                       practice partners, a metaverse platform designed to build trust
+mechanics such as rewards, challenges, and game statistics                   could serve as a space for learners to broaden their network of
+appears to align well with their expressed needs. Affect-related             practice partners.
+elements help make learning fun and enjoyable through affective                 Based on the above discussion, I propose the following fra-
+engagement and self-expression while also fostering stronger                 mework for gamiﬁed self-directed practice for interpreting stu-
+bonds among learners. Participant choices, such as avatars, self-            dents (Fig. 1).
+expression and fellowship features, may contribute to these
+affective outcomes. Additionally, reﬂecting participant complaints
+on diligence issues, penalties for uncommitted behaviour can be              Conclusion
+applied to encourage diligent participation and attitudes in                 This study aimed to explore and propose a framework for
+practice sessions.                                                           gamiﬁed self-directed practice for interpreting students. To this
+   Regarding practice formats, the survey results indicate that,             end, the study investigated interpreting learners’ needs for self-
+instead of creating a solely competitive format, it would be more            directed group practice and examined their preferences for
+effective to design sessions where participants can practice toge-           gamiﬁed virtual practice sessions based on their experiences with
+ther, either in pairs or in small groups of three or more, similar to        gaming and the metaverse.
+the current practice format. This approach aligns with inter-                   The ﬁndings of this study suggest that interpreting learners
+preting learners’ gameplay tendencies, as they generally prioritize          perceive self-directed group practice as a core activity for
+interaction and cooperation over competition. This preference for            improving their interpreting skills. These learners are highly
+collaboration is further supported by previous research on                   motivated, high achievers, and socially engaged individuals who
+cooperative learning, which has shown positive effects on aca-               hold high expectations for their skill improvement and seek
+demic achievement and self-efﬁcacy (Ames and Felker, 1979;                   supportive environments to meet these expectations. Productive
+Slavin, 1980). Additionally, in a gamiﬁed group practice, evalu-             and informative practice sessions are critical for enhancing their
+ating interpreting performance might be inappropriate, as it could           skills, and the role of practice partners, who can provide diverse
+provoke excessive competition and stress. While a moderate level             perspectives, is also essential. However, beyond the skills aspect,
+of competition can serve as a motivational factor and enhance                emotional support is equally signiﬁcant since they are part of a
+learners’ academic performance, an overemphasis on grades and                learning community. This makes bond-building and engagement
+performance-based rankings may foster excessive competition,                 with practice partners important, as interpreting practice is
+which may negatively impact learners’ self-esteem and self-                  inherently collaborative, and interpreting learners do not desire
+efﬁcacy (Banﬁeld and Wilkerson, 2014; Chan and Lam, 2008;                    excessive competition.
+Reeve and Deci, 1996).                                                          Nonetheless, as these aspects are not always fulﬁlled in
+   In terms of player type, interpreting learners demonstrated a             practice sessions, this study proposed gamiﬁcation as an alter-
+strong group characteristic of being ‘practical, methodical, rela-           native practice method to comprehensively meet learners’ study
+tionship-oriented, cautious, and diligent learners,’ favouring               needs. Effective gamiﬁcation requires both achievement and
+planned progress rather than exhibiting bold adventurer ten-                 affective elements, speciﬁcally game elements like rewards,
+dencies. According to Bartle’s (1996) player-type classiﬁcation,             challenges, game stats, avatars, self-expression and fellowship
+interpreting learners tend to align more with achievers and                  features. These elements not only foster engaging practice ses-
+socialisers than with killers or explorers. Therefore, it seems              sions but also serve as scaffolding, guiding learners toward
+appropriate to structure the content more in line with these                 desirable self-directed practice sessions. In addition, this study
+tendencies.                                                                  suggested the metaverse as a promising medium for imple-
+   To effectively implement these elements in an online environ-             menting the various elements of gamiﬁcation. Building on these
+ment, an appropriate platform is essential. The metaverse appears to         ﬁndings, it proposes a framework for gamiﬁed self-directed
+be an ideal platform for seamlessly incorporating these features, as         practice for interpreting students, intended to be implemented
+several commercial platforms with easy access are already available,         within a metaverse environment.
+unless there are plans to develop a proprietary gamiﬁed platform                Given the recent rapid advancements in artiﬁcial intelligence,
+from scratch. Given the prevalence of online learning environments,          Virtual Reality (VR), Augmented Reality (AR), the metaverse,
+the metaverse may be a natural extension—easily adaptable for                gamiﬁcation and educational technology and the scarcity of
+interpreting practice. Most importantly, the elements that learners          relevant research in interpreting studies, this study is timely and
+ﬁnd positive in the metaverse—such as immersion and realism, self-           is believed to make a signiﬁcant contribution to the future
+expression, interaction among learners, space customisation, and             development of interpreter training. However, since the results of
+emotional expression—align with the mechanics they expect from               this study are limited to understanding interpreting learners’
+gamiﬁcation. Nevertheless, participants’ concerns over technologi-           needs and building a basic framework, further research should be
+cal glitches, privacy, and online crimes should be addressed to              conducted to implement the ﬁndings in the actual metaverse.
+facilitate broader acceptance. According to Bitrián et al. (2024),           Repeated experimental studies should be conducted to identify
+when a learning system is technically reliable and easy to use, it is        speciﬁc requirements and necessary improvements for applying
+more likely to be perceived as useful by learners. 2D metaverse              gamiﬁcation methods. Furthermore, while this study focuses on
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y                                      9
+ARTICLE                                   HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+
+
+Fig. 1 Framework for gamiﬁed self-directed practice for interpreting students.
+
+graduate-level learners, expanding research to include diverse                   ﬁndings of this study are available from the author upon rea-
+learners across various educational levels is necessary. Extensive               sonable request.
+research is anticipated to develop gamiﬁcation and metaverse-
+based study platforms that enhance in-person interactions, guide
+learner progress, and facilitate engagement with reliable and                    Received: 19 December 2024; Accepted: 9 March 2026;
+diverse partners.
+
+
+Data availability
+The survey instrument and the variable deﬁnitions are available                  Notes
+in the supplementary ﬁles of this article. The datasets generated                1 Apart from a few programmes, such as the Middlebury Institute of International
+                                                                                   Studies (MIIS) Translation and Localization Management program and the University
+and analysed during the current study are not publicly available                   of Geneva’s Master of Arts in Communication and Translation Technology program,
+due to the qualitative nature of the data and the potential risk of                most Translation & Interpretation (T&I) programs continue to follow traditional
+participant identiﬁcation within the specialized and small-scale                   interpretation and translation focused curricula, offering only a few additional courses
+community involved. However, the data that support the                             related to technology literacy or computer-assisted translation (CAT).
+
+
+
+10                          HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y                                                                      ARTICLE
+
+2 Percentages represent the proportion of total sample size associated with each point,   Huh J (2022) 게임화 기반 통역교육 프레임워크 설계에 관한 탐색적 연구
+  rounded to one decimal place.                                                                 [Exploratory study on designing a gamiﬁcation based interpreting education
+3 Participants provided multiple answers from the given options.                                framework]. 인문사회21[J Humanit Soc Sci 21] 13(5):1185–1200
+                                                                                          Hunicke R, LeBlanc M, Zubek R (2004) MDA: a formal approach to game design
+                                                                                                and game research. In: Challenges in game AI: AAAI workshop paper 2004,
+References                                                                                      AAAI, San Jose
+Alcaide-Martínez M, Pastor, GC (2024) Interpreting for the agri-food sector: a
+                                                                                          Kapp KM (2012) The gamiﬁcation of learning and instruction: game-based
+      gamiﬁed approach. In: Gil IP, Antón MO (eds) Interpreting and translation
+                                                                                                methods and strategies for training and education. Pfeiffer, San Jose
+      for agri-food professionals in the global marketplace. De Gruyter Brill, Berlin/
+                                                                                          Kim S, Song K, Lockee B, Burton J (2018) Gamiﬁcation in learning and education:
+      Boston, pp 143–165
+                                                                                                enjoy learning like gaming. Springer International Publishing, Cham
+AlMarshedi A, Wanick V, Wills GB, Ranchhod A (2017) Gamiﬁcation and
+                                                                                          Lee J, Park H, Park S (2017) 逐次通訳授業のス英ートラーニング活用案構想-
+      behaviour. In: Stieglitz S, Lattemann C, Robra-Bissantz S, Zarnekow R,
+                                                                                                日本語逐次通訳授業の例を中心に [Using smart learning technology in
+      Brockmann T (eds) Gamiﬁcation: using game elements in serious contexts.
+                                                                                                consecutive interpreting class: focusing on the Korean-Japanese language
+      Springer, Cham, pp 19–29
+                                                                                                pair]. J Jpn Lang Cult 41:227–251
+Ames C, Felker DW (1979) An examination of children’s attributions and
+                                                                                          Matallaoui A, Hanner N, Zarnekow R (2017) Introduction to gamiﬁcation: foun-
+      achievement-related evaluations in competitive, cooperative, and individua-
+                                                                                                dation and underlying theories. In: Stieglitz S, Lattemann C, Robra-Bissantz
+      listic reward structures. J Educ Psychol 71(4):413–420
+                                                                                                S, Zarnekow R, Brockmann T (eds) Gamiﬁcation: using game elements in
+Atanasova D, Molnar V (2024) Identifying player types in the classroom for
+                                                                                                serious contexts. Springer, Cham, pp 3–18
+      effective gamiﬁcation. Strateg Policy Sci Educ 32(5s):207–217
+                                                                                          Osheim D (2016) Gamiﬁcation of the classroom: potential, pitfalls, and practices.
+Banﬁeld J, Wilkerson B (2014) Increasing student intrinsic motivation and self-
+                                                                                                In: Gangadharbatla H, Davis DZ (eds) Emerging research and trends in
+      efﬁcacy through gamiﬁcation pedagogy. Contemp Issues Educ Res
+                                                                                                gamiﬁcation. IGI Global, Hershey, pp 224–248
+      7(4):291–298
+                                                                                          Plass JL, Homer BD, Mayer RE, Kinzer CK (2019) Theoretical foundation of game-
+Bartle R (1996) Hearts, clubs, diamonds, spades: players who suit MUDs. J MUD
+                                                                                                based and playful learning. In: Plass JL, Mayer RE, Homer BD (eds) Hand-
+      Res 1(1). https://www.researchgate.net/publication/247190693_Hearts_
+                                                                                                book of game-based learning. MIT Press, Cambridge, pp 3–24
+      clubs_diamonds_spades_Players_who_suit_MUDs. Accessed 1 October 2024
+                                                                                          Pöchhacker F (2010) The role of research in interpreter education. Transl Interpret
+Bilham J (2021, July 2) Case study: How Duolingo utilises gamiﬁcation to increase
+                                                                                                Int J Transl Interpret Res 2(1):1–10
+      user interest. Raw Studio Resour. https://raw.studio/blog/how-duolingo-
+                                                                                          Reeve J, Deci EL (1996) Elements of the competitive situation that affect intrinsic
+      utilises-gamiﬁcation/. Accessed 3 August 2024
+                                                                                                motivation. Personal Soc Psychol Bull 22(1):24–33
+Bitrián P, Buil I, Catalán S, Merli D (2024) Gamiﬁcation in workforce training:
+                                                                                          Rosetta Stone (n.d.) Rosetta Stone foundations: Games and activities. https://www.
+      Improving employees’ self-efﬁcacy and information security and data pro-
+                                                                                                rosettastone.com/k12/resources/content/feature-preview-foundations-games-
+      tection behaviours. J Bus Res 179: 114685
+                                                                                                and-activities/. Accessed 1 May 2024
+Braun V, Clarke V (2006) Using thematic analysis in psychology. Qual Res Psychol
+                                                                                          Şahin M (2013) Virtual worlds in interpreter training. Interpret Transl Train
+      3(2):77–101
+                                                                                                7(1):91–106
+Braun S, Slater C, Gittins R, Ritsos PD, Roberts JC (2013) Interpreting in virtual
+                                                                                          Sandrelli A (2005) Designing CAIT (Computer-assisted interpreter training) tools:
+      reality: designing and developing a 3D virtual world to prepare inter-
+                                                                                                Black box. In: Proc. Marie Curie Euroconferences MuTra 2005: challenges of
+      preters and their clients for professional practice. In: Kiraly DC, Mak-
+                                                                                                multidimensional translation. MuTra, Saarbrücken, pp 2–6
+      symski K, Hansen-Schirra S (eds) New prospects and perspectives for
+                                                                                          Slavin RE (1980) Cooperative learning. Rev Educ Res 50(2):315–342
+      educating language mediators. Narr Francke Attempto Verlag, Tübingen,
+                                                                                          Wang B (2015) Bridging the gap between interpreting classrooms and real-world
+      pp 93–120
+                                                                                                interpreting. Int J Interpret Educ 7(1):65–73
+Burke B (2014) Gamify: How gamiﬁcation motivates people to do extraordinary
+                                                                                          Wang H (2022) Gamiﬁcation of interpreter training: a future perspective. Transl Q
+      things. Bibliomotion, Brookline
+                                                                                                105:47–63
+Chan JCY, Lam SF (2008) Effects of competition on students’ self-efﬁcacy in
+                                                                                          Zhang X, Chen Y, Hu L, Wang Y (2022) The metaverse in education: deﬁnition,
+      vicarious learning. Br J Educ Psychol 78:95–108
+                                                                                                framework, features, potentialapplications, challenges, and future research
+Chen J, Liang M (2022) Play hard, study hard? The inﬂuence of gamiﬁcation on
+                                                                                                topics. Front Psychol 13:1016300
+      students’ study engagement. Front Psychol 13: 994700
+Chua C, Montalbo J (2014) Assessing students’ satisfaction on the use of virtual
+      learning environment (VLE): An input to a campus-wide e-learning design
+      and implementation. Inf Knowl Manag 3(4):108–116
+                                                                                          Acknowledgements
+                                                                                          The author wishes to thank all survey respondents for their time and valuable con-
+de Sousa Borges S, Durelli VHS, Reis HM, Isotani S (2014) A systematic mapping
+                                                                                          tributions to this study. This work was supported by the Ministry of Education of the
+      on gamiﬁcation applied to education. In: Proc. 29th annual ACM symposium
+                                                                                          Republic of Korea and the National Research Foundation ofKorea (NRF-
+      on applied computing (SAC’14), ACM, Gyeongju, p 216–222
+                                                                                          2022S1A5A2A01038817).
+Deterding S, Dixon D, Khaled R, Nacke L (2011) From game design elements to
+      gamefulness: deﬁning “gamiﬁcation”. In: Lugmayr A, Franssila H, Safran C,
+      Hammouda I (eds) Envisioning future media environments—Proc. 15th                   Author contributions
+      international academic MindTrek conference, Association for Computing               Jiun Huh was responsible for the conceptualization and design of the study, data
+      Machinery, Tempere, p 9–15                                                          acquisition, analysis and interpretation, as well as the drafting and revision of the
+Dicheva D, Dichev C, Agre G, Angelova G (2015) Gamiﬁcation in education: a                manuscript. All contributions were made solely by the author.
+      systematic mapping study. Educ Technol Soc 18(3):75–88
+Gile D (2005) Teaching conference interpreting: a contribution. In: Tennet M (ed)
+      Training for the new millennium. John Benjamins, Amsterdam, pp 127–151              Competing interests
+Gillies A (2013) Conference interpreting: a student’s practice book. Routledge,           The author declares no competing interests.
+      New York
+Hakulinen L, Auvinen T (2014) The effect of gamiﬁcation on students with dif-
+      ferent achievement goal orientations. In: Proc. International conference on
+                                                                                          Ethical approval
+                                                                                          Approval for this study was obtained from the Institutional Review Board of Ewha
+      learning and teaching in computing and engineering (LaTiCE 2014). IEEE,
+                                                                                          Womans University (Date: January 26, 2023; IRB Approval No. ewha-202302-0002-01).
+      Kuching, pp 9–16
+                                                                                          All procedures involving human participants were performed in line with the relevant
+Hamari J, Tuunanen J (2014) Player types: a meta-synthesis. Trans Digital Games
+                                                                                          institutional research ethics guidelines and the principles of the Declaration of Helsinki.
+      Res Assoc 1(2):29–53
+                                                                                          The scope of the approval covered all aspects of the study including participant
+Hansen IG, Shlesinger M (2007) The silver lining: technology and self-study in the
+                                                                                          recruitment, informed consent, data collection, data analysis, and conﬁdentiality
+      interpreting classroom. Interpreting 9(1):95–118
+                                                                                          measures.
+Hanus MD, Fox J (2015) Assessing the effects of gamiﬁcation in the classroom: a
+      longitudinal study on intrinsic motivation, social comparison, satisfaction,
+      effort, and academic performance. Comput Educ 80:152–161                            Informed consent
+Horváth I (2007) Autonomous learning: What makes it work in postgraduate                  Informed consent was obtained electronically from all participants by the author between
+      interpreter training?. Across Lang Cult 8(1):103–123                                February 18 and March 22, 2023, prior to the survey administration. The scope of the
+Hui M (2019) Deployment of an e-platform for interpreting novices’ self-directed          consent covered voluntary participation, the use of de-identiﬁed data for analysis, and the
+      learning. trans-kom 12(4):52–75                                                     publication of the research ﬁndings. Participants were fully informed of the research
+
+
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y                                                                         11
+ARTICLE                                           HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-026-07028-y
+
+
+objectives, the assurance of anonymity, and that their data would be utilised for research                     Open Access This article is licensed under a Creative Commons
+purposes to contribute to the advancement of the ﬁeld. They were also notiﬁed of their                         Attribution-NonCommercial-NoDerivatives 4.0 International License,
+right to withdraw at any time without disadvantage and that no foreseeable risks were        which permits any non-commercial use, sharing, distribution and reproduction in any
+associated with their participation beyond the time and effort required for the survey.      medium or format, as long as you give appropriate credit to the original author(s) and
+The study did not involve any vulnerable individuals.                                        the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+                                                                                             the licensed material. You do not have permission under this licence to share adapted
+                                                                                             material derived from this article or parts of it. The images or other third party material
+Additional information
+Supplementary information The online version contains supplementary material                 in this article are included in the article’s Creative Commons licence, unless indicated
+available at https://doi.org/10.1057/s41599-026-07028-y.                                     otherwise in a credit line to the material. If material is not included in the article’s
+                                                                                             Creative Commons licence and your intended use is not permitted by statutory
+Correspondence and requests for materials should be addressed to Jiun Huh.                   regulation or exceeds the permitted use, you will need to obtain permission directly from
+                                                                                             the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+Reprints and permission information is available at http://www.nature.com/reprints           licenses/by-nc-nd/4.0/.
+
+Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+published maps and institutional afﬁliations.                                                © The Author(s) 2026
+
+
+
+
+12                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2026)13:690 | https://doi.org/10.1057/s41599-026-07028-y
+

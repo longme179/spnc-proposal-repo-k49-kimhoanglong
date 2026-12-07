@@ -1,0 +1,1012 @@
+                                                                                                                           TYPE Original Research
+                                                                                                                           PUBLISHED 31 August 2023
+                                                                                                                           DOI 10.3389/fpsyg.2023.1236649
+
+
+
+
+                                                    Effects of executive functions on
+OPEN ACCESS                                         consecutive interpreting for
+                                                    Chinese-Japanese unbalanced
+EDITED BY
+Andrew K. F. Cheung,
+Hong Kong Polytechnic University, Hong
+Kong SAR, China
+
+REVIEWED BY
+                                                    bilinguals
+Alper Kumcu,
+Hacettepe University, Türkiye
+Qianxi Lv,
+                                                    Qichao Song 1, Ting Song 2 and Xiaodong Fei 3*
+Shanghai Jiao Tong University, China                1
+                                                     Graduate School of Humanities and Social Sciences, Hiroshima University, Hiroshima, Japan, 2 School
+Yuhua Liu,                                          of Foreign Studies, Jilin University, Changchun, China, 3 Beijing Center for Japanese Studies, Beijing
+South China Agricultural University, China          Foreign Studies University, Beijing, China
+*CORRESPONDENCE
+Xiaodong Fei
+  feixiaodonghi@bfsu.edu.cn
+
+RECEIVED 08 June 2023                               Introduction: Previous research on performance in interpreting has focused
+ACCEPTED 14 August 2023
+                                                    primarily on the influence of interpreting experience on executive functions,
+PUBLISHED 31 August 2023
+                                                    such as shifting, updating, and inhibition. However, limited research has explored
+CITATION
+                                                    the effects of executive functions on performance. Understanding how different
+Song Q, Song T and Fei X (2023) Effects of
+executive functions on consecutive interpreting     executive functions affect interpreting performance can provide valuable insights
+for Chinese-Japanese unbalanced bilinguals.         for teaching methods. Therefore, the present study aims to examine the effects
+Front. Psychol. 14:1236649.
+                                                    of executive functions on comprehension and output performance during
+doi: 10.3389/fpsyg.2023.1236649
+                                                    bidirectional consecutive interpreting between Chinese and Japanese.
+COPYRIGHT
+© 2023 Song, Song and Fei. This is an open-         Methods: This study involved 48 Chinese advanced Japanese language learners.
+access article distributed under the terms of       Self-assessment results indicated that all participants were unbalanced bilingual
+the Creative Commons Attribution License
+(CC BY). The use, distribution or reproduction
+                                                    individuals. All participants took part in consecutive interpreting, completed
+in other forums is permitted, provided the          comprehension tests, and underwent executive function tests. Executive
+original author(s) and the copyright owner(s)       functions were assessed using the color–shape switching task, 1–back task, and
+are credited and that the original publication in
+this journal is cited, in accordance with
+                                                    Stroop task.
+accepted academic practice. No use,                 Results: Analysis using Bayesian linear regression revealed the following. (1)
+distribution or reproduction is permitted which
+does not comply with these terms.
+                                                    Updating exhibited a significant impact on both Japanese-to-Chinese and
+                                                    Chinese-to-Japanese interpreting, indicating that higher updating ability was
+                                                    associated with better interpreting performance. (2) Inhibition showed a significant
+                                                    effect on Japanese-to-Chinese interpreting performance, whereas the effect was
+                                                    not significant in Chinese-to-Japanese interpreting. (3) No significant effects of
+                                                    shifting were observed in either Japanese-to-Chinese or Chinese-to-Japanese
+                                                    interpreting.
+                                                    Discussion: The results indicate that executive functions have different effects
+                                                    on the interpreting performance of unbalanced bilinguals, while these effects
+                                                    are also influenced by the direction of the source language. Based on these
+                                                    findings, it is recommended that executive function training should be included in
+                                                    interpreter teaching and training programs, with a specific focus on the updating
+                                                    and inhibition functions.
+
+                                                    KEYWORDS
+
+                                                    Chinese-Japanese unbalanced bilinguals, consecutive interpreting, inhibition, updating,
+                                                    shifting
+
+
+
+
+Frontiers in Psychology                                                     01                                                               frontiersin.org
+Song et al.                                                                                                                      10.3389/fpsyg.2023.1236649
+
+
+
+
+1. Introduction                                                                    task performance. It plays a pivotal role in various executive function
+                                                                                   tasks by inhibiting interference from irrelevant information. For
+     Interpreting is a complex bilingual activity closely linked to the            instance, during shifting, inhibition is indispensable in suppressing
+interpreter’s linguistic proficiency and cognitive abilities (Rinne et al.,        automatically processed but irrelevant information, whereas during
+2000; Henrard and Van Daele, 2017; Song and Li, 2020; Li et al., 2023).            updating it aids in inhibiting outdated and no longer relevant
+Among these cognitive abilities, working memory plays a crucial role               information (St Clair-Thompson and Gathercole, 2006; Zhao and
+in the interpreting process because it has a significant influence on              Zhou, 2011; Theodoraki et al., 2020).
+bilingual processing efficiency. Previous research has investigated the                 As interpreting is a cognitively demanding activity in bilingual
+relationship between working memory capacity and the quality of                    contexts, executive functions play a crucial role in ensuring the
+interpreting performance (e.g., Tzou et al., 2012; Lin et al., 2018; Bae           smooth completion of interpreting tasks (MacNamara et al., 2011;
+and Jeong, 2021). However, it has been observed that the later recall              Dong and Li, 2020). Previous research has focused primarily on
+in the working memory span test is not an accurate reflection of the               investigating the impact of interpreting experience or training on
+actual process of interpreting (Mizuno, 2005). It has been suggested               executive functions (Nour et al., 2020). The majority of studies have
+that a more comprehensive exploration of executive functions is                    demonstrated that interpreters exhibit superior shifting ability
+necessary to unravel the underlying cognitive mechanisms involved                  compared to regular bilingual individuals and monolinguals (e.g.,
+in interpreting (Ma, 2017). Consequently, studying executive                       Yudes et al., 2011). Interpreter training has been found to improve the
+functions becomes crucial for gaining a deeper understanding of the                shifting ability of student interpreters, as evidenced by reduced
+cognitive mechanisms underlying the interpreting process.                          switching costs in tasks such as the color–shape switching task (e.g.,
+     In recent years, there has been a predominant emphasis on                     Dong and Liu, 2016; Zhao and Dong, 2020). Additionally, professional
+studying the impact of interpreting experience or training on the                  interpreters have shown better updating ability than bilinguals in tasks
+developmental changes in executive functions (e.g., Yudes et al., 2011;            like the N-back task (Morales et al., 2015), and have demonstrated
+Woumans et al., 2015; van der Linden et al., 2018; Rosiers et al., 2019).          superior inhibition ability compared to unbalanced bilinguals in tasks
+In contrast, fewer studies have delved into an understanding of how                such as the Simon task and Attention Network Test (Woumans et al.,
+executive functions specifically influence interpreting performance,               2015). Dong et al. (2018) also revealed that interpreter training
+particularly in the context of consecutive interpreting (e.g., Dong                significantly enhances the development of updating ability in bilingual
+et al., 2018; Liu and Dong, 2020; Song and Matsumi, 2022). Acquiring               individuals compared to general second language (L2) training.
+a thorough comprehension of the impact of executive functions on                        Nevertheless, it is important to note that some studies have
+interpreting can yield valuable insights into the interplay between                reported no significant improvement in executive functioning after a
+individual executive functions and interpreting performance. Such                  period of interpreter training or experience (inhibition: e.g., Morales
+insights would have direct implications for interpreter training,                  et al., 2015; shifting: e.g., Babcock and Vallesi, 2017; updating: e.g., Liu
+providing valuable guidance for enhancing teaching methodologies.                  and Dong, 2020). These findings suggest that the enhancement of
+In this light, the present study employs Bayesian linear regression                executive functions may be influenced by factors such as the duration
+analysis to examine the effects of executive functions on Chinese-                 and intensity of the training. It is possible that a longer or more
+Japanese bidirectional consecutive interpreting.                                   intensive training program may be necessary to elicit significant
+                                                                                   improvements in executive functions related to interpreting.
+                                                                                        In comparison to the extensive research exploring the executive
+2. Literature review                                                               function advantages of professional or student interpreters, there have
+                                                                                   been fewer studies investigating the influence of executive functions
+2.1. Executive functions in interpreting                                           on interpreting performance. Moreover, most studies have focused
+                                                                                   primarily on the impact of updating ability on interpreting
+    “Executive function” refers to a cognitive control mechanism that              performance. Dong et al. (2018) analyzed the impact of executive
+coordinates diverse cognitive processes to enhance optimal and                     functions on interpreting performance while also examining the effect
+adaptable performance in complex tasks (Diamond, 2013). Miyake                     of interpreter training on executive functions. Their findings revealed
+et al. (2000) conducted a study that focused specifically on three                 that updating ability significantly predicted interpreting performance.
+commonly postulated executive functions; namely, shifting, updating,               Furthermore, Song and Matsumi (2022) suggested that due to the
+and inhibition. They concluded that these functions exhibit moderate               shared use of ideographic characters (i.e., Chinese characters) between
+correlations with each other while maintaining their distinctiveness.              Chinese and Japanese languages, there is a higher probability of
+Miyake et al.’s model has served as a framework for exploring the                  non-selective activation of their first language (native language, L1) in
+association between executive functions and the comprehension of                   bilingual individuals. Therefore, the ability to inhibit non-selective
+scientific concepts (Abdullah et al., 2021).                                       activation would affect interpreting performance. The results of their
+    Among the three executive functions, shifting involves the ability             experiments on Chinese-Japanese interpreting performance using the
+to redirect attention flexibly between different tasks or cognitive sets           Stroop task showed that inhibition ability had a significant effect on
+that compete for the same cognitive resources. Updating refers to the              interpreting performance, particularly in the context of Japanese-to-
+ongoing process of actively refreshing and integrating new information             Chinese interpreting.
+into working memory, allowing individuals to adapt to evolving task                     In summary, current research on executive functions in
+demands. It involves the ability to replace outdated information with              interpreting reveals three key points that require further investigation.
+new relevant information. Inhibition, on the other hand, entails the               Firstly, as existing studies have focused primarily on examining the
+capacity to suppress irrelevant or prepotent responses that may disrupt            influence of interpreting experience on executive functions, there is a
+
+
+Frontiers in Psychology                                                       02                                                                frontiersin.org
+Song et al.                                                                                                                  10.3389/fpsyg.2023.1236649
+
+
+
+
+need to explore the impact of executive functions on interpreting                  where the likelihood of omissions and even mistranslations is
+performance itself. Understanding how executive functions contribute               heightened (e.g., Li R. et al., 2022; Song and Matsumi, 2022; Zhang and
+to interpreting performance would provide valuable insights into the               Cheung, 2022). Consequently, the target language output during
+cognitive processes involved. Secondly, whether investigating the                  consecutive interpreting may not fully reflect a comprehensive
+impact of interpreting experience on executive functions or examining              understanding of the source language. Following the target language
+the influence of executive functions on interpreting performance, the              output, comprehension testing can be employed to further explore the
+majority of studies have focused predominantly on interpreting                     depth of source language comprehension.
+between phonographic languages, such as English. There is a notable                     In contrast to simultaneous interpreting, consecutive interpreting
+gap in research on interpreting pairs that involve ideographic                     involves a time lag between source language comprehension and
+characters, such as Chinese and Japanese. Further exploration of                   target language output. During the source language input stage,
+executive functions in the context of interpreting between                         interpreters need to allocate their cognitive resources effectively to
+homographic scripts is warranted to gain a more comprehensive                      comprehend the source language and memorize relevant information.
+understanding of their impact. Thirdly, the majority of studies have               During the target language output stage, interpreters must retrieve and
+focused on individual executive functions, such as shifting, updating,             reformulate the target language based on the stored source language
+or inhibition, without examining and comparing all three executive                 information. The efficiency of cognitive resource allocation has a
+functions simultaneously.                                                          significant effect on the performance of comprehension and output in
+                                                                                   a series of cognitive activities. For example, interpreters with high
+                                                                                   inhibition ability actively suppress information that may hinder source
+2.2. Information processing in interpreting                                        language comprehension and target language output (Timarová et al.,
+                                                                                   2014; Song and Matsumi, 2022), while those with high updating
+     The interpreting process can be divided into three primary stages:            ability can quickly remove completed language information from
+source language comprehension, code-switching, and target language                 working memory, thus accelerating information processing (Dong
+output (Gile, 2009; Pöchhacker, 2016). The status of code-switching as             et al., 2018; Liu and Dong, 2020). Additionally, interpreters with high
+an independent stage is a topic of debate, with two opposing                       shifting ability can complete the transition between the source
+perspectives: the serial view and the parallel view. According to the              language and the target language more swiftly, demonstrating better
+serial view, the retrieval and output of the target language occur only            performance (MacNamara et al., 2011; Dong and Li, 2020).
+after a complete understanding of the source language. Conversely, the                  Dong and Lin (2013) pointed out that the interpreting direction
+parallel view suggests that lexical units in the target language are               has an influence on language processing patterns during interpreting.
+accessed and activated prior to a complete comprehension of the                    For unbalanced bilingual interpreters, when the source language is
+source language. These units are subsequently integrated into a                    their L1, the overall comprehension of the source language may not
+coherent discourse representation (Macizo and Bajo, 2004, 2006; Ruiz               be affected by the level of executive functions as the L1 is highly
+et al., 2008; Ruiz and Macizo, 2019).                                              automatized. However, outputting in L2 may impose a significant
+     The majority of studies support the parallel view, which suggests             cognitive load (e.g., Dawrant and Setton, 2016), and the level of
+that code-switching occurs continuously throughout the process of                  executive functions may have a significant impact. Conversely, when
+source language comprehension and target language output, rather                   the source language is L2, the impact of executive functions may
+than being a distinct stage (Dong and Wang, 2013). However,                        change. This means that the influence of executive functions on source
+regardless of when code-switching takes place, the interpreting                    language comprehension and target language output will be closely
+process can be broadly divided into two main stages: source language               related to the direction of the source language.
+comprehension and target language output. Comprehension of the                          In summary, current research on information processing during
+source language serves as the foundation for the target language                   interpreting highlights three key points that also require further
+output (e.g., Lin et al., 2015). It is important to recognize that, unlike         investigation. Firstly, existing studies of Chinese and Japanese
+general listening comprehension, comprehension of the source                       interpreting have focused primarily on sentence-level interpreting.
+language in interpreting, particularly in consecutive interpreting,                There is a need to explore the information processing mechanisms
+involves not only a listening stage but also a portion that is integrated          involved in chapter-level interpreting. Secondly, existing research
+into the reformulation and the target language output stages.                      tends to focus on a single stage of the interpreting process, often
+Comprehension of the source language during the target language                    emphasizing target language output. There is a lack of comprehensive
+reformulation stage is based on the listening stage of the                         examination that considers both source language comprehension and
+source language.                                                                   target language output as interconnected processes. Thirdly, studies
+     Regarding the measurement of source language comprehension,                   exploring cognitive abilities during the interpreting process have
+sentence interpreting provides a method that involves using the target             focused predominantly on a single direction, with limited research on
+language output as an indication of the level of source language                   the simultaneous consideration of interpreting in different source
+comprehension (e.g., Fei and Li, 2022; Wang and Fei, 2022). In real-life           language directions.
+consecutive interpreting scenarios, especially in consecutive interpreting
+without note-taking, interpreters rely on contextual cues to understand
+and memorize the source language before generating the target                      2.3. Objectives of this study
+language output. However, due to limitations in cognitive resources and
+time constraints in target language output, omissions may occur. This                  Building upon the six key points for exploration mentioned above,
+is particularly evident in the alternating interpreting of longer passages,        the present study aims to investigate the effects of three executive
+
+
+Frontiers in Psychology                                                       03                                                            frontiersin.org
+Song et al.                                                                                                                                                    10.3389/fpsyg.2023.1236649
+
+
+
+
+functions on Chinese and Japanese consecutive interpreting based on                                   of the participants had received professional interpreter training.
+Miyake et al. (2000)’s “unity and diversity” model. The study                                         Upon completion of the experiment, participants received a
+specifically targets Chinese-Japanese unbalanced bilinguals and                                       specified compensation.
+focuses on bidirectional Chinese-Japanese consecutive interpreting
+within chapter-level contexts. The study aims to address two primary
+research questions:                                                                                   3.2. Design
+
+     RQ1: How do updating, inhibition, and shifting affect scores of                                      Liu et al. (2021) have highlighted the issue of small sample sizes
+     source language comprehension and target language output                                         in current studies on interpreting, which hampers the ability to draw
+     during Japanese-to-Chinese consecutive interpreting?                                             definitive conclusions. In this study, given the emphasis on cognitive
+                                                                                                      factors, controlling for variables such as participants’ language
+     RQ2: How do updating, inhibition, and shifting affect scores of                                  learning background and proficiency made it relatively challenging to
+     source language comprehension and target language output                                         obtain a large sample size. Using structural equation modeling (SEM)
+     during Chinese-to-Japanese consecutive interpreting?                                             analysis under these circumstances may lead to decreased model fit
+                                                                                                      and reduced reliability of the study (Kline, 2005). To address this
+    By addressing these research questions, this study aims to enhance                                limitation, we utilized commonly used methods for assessing
+our comprehension of how executive functions influence interpreting                                   executive functions from previous studies (e.g., Timarová et al., 2014;
+performance, thus providing valuable theoretical insights for                                         Dong and Liu, 2016) and treated them as observed variables in our
+interpreter training.                                                                                 analysis. Additionally, Bayesian statistics offer a solution to the issue
+                                                                                                      of small sample sizes by effectively utilizing sample information
+                                                                                                      through random sampling and obtaining robust parameter estimates,
+3. Materials and methods                                                                              even with limited samples (e.g., McNeish, 2016; Zhong et al., 2017).
+                                                                                                          Therefore, in this study, we employed Bayesian linear regression
+3.1. Participants                                                                                     analysis to examine the influence of executive functions on Chinese-
+                                                                                                      Japanese bidirectional consecutive interpreting. The study considered
+    The participants totaled 48 Japanese language learners from                                       the scores of source language comprehension and target language
+China, including 36 females. They had an average age of                                               output as dependent variables, while shifting, updating, and inhibition
+22.69 years (SD = 1.76) and had studied Japanese for an average                                       were treated as independent variables. By utilizing Bayesian statistics,
+of 5.94 years (SD  = 1.75). At the time of the experiment, all                                        our study aims to provide more reliable and informative insights into
+participants had attained the highest level in the Japanese                                           the relationship between executive functions and Chinese-Japanese
+Language Proficiency Test (JLPT N1), with an average score of                                         bidirectional consecutive interpreting.
+146.58 (SD  = 22.03) out of a total possible score of 180. All
+participants have been studying Japanese since their time as
+undergraduates or high school students. No participant had                                            3.3. Materials
+experienced living in Japan for an extended period before
+reaching adulthood. Table 1 presents the participants’ self-                                          3.3.1. Source language and comprehension test
+assessment scores for their bilingual ability and usage frequency                                     items
+(as proposed by Li et al., 2020). The self-assessment results                                            To ensure consistent levels of difficulty, a double-verification
+indicated that all participants were unbalanced bilinguals. None                                      process was implemented for the materials used in this experiment.
+
+
+TABLE 1 Self-assessment and comparison of participants’ bilingual ability and usage frequency in Chinese and Japanese.
+
+                                                                                    Chinese (L1)                         Japanese (L2)                        Comparison (t-test)
+                                     Listening                                          8.92 (0.96)                            7.00 (0.95)                           t (47) = 14.46***
+
+                                     Speaking                                           8.04 (1.25)                            6.44 (1.17)                            t (47) = 9.28***
+ Bilingual ability
+                                     Reading                                            9.10 (0.83)                            7.88 (1.30)                            t (47) = 7.77***
+
+                                     Writing                                            8.00 (1.07)                            6.44 (1.20)                            t (47) = 8.76***
+
+                                     Time of usage                                      11.14(4.22)                            5.58(2.06)                             t (47) = 9.46***
+
+                                     Thinking                                           6.31(0.75)                             3.31(1.21)                            t (47) = 14.39***
+
+                                     Talking to yourself                                5.71(1.09)                             3.29(1.25)                             t (47) = 8.97***
+
+ Usage frequency                     Expressing emotion                                 5.92(1.18)                             3.69(1.67)                             t (47) = 6.64***
+
+                                     Dreaming                                           6.46(0.92)                             1.85(1.30)                            t (47) = 18.79***
+
+                                     Arithmetic                                         6.67(0.69)                             1.50(0.90)                            t (47) = 24.96***
+
+                                     Remembering numbers                                6.75(0.60)                             1.19(0.45)                            t (47) = 45.44***
+***p < 0.001. Results are expressed as mean (SD). Bilingual ability: 1, very poor ~ 10, excellent. Time of Usage: hours/per day. Usage frequency: 1, never ~ 7, always.
+
+
+
+
+Frontiers in Psychology                                                                         04                                                                               frontiersin.org
+Song et al.                                                                                                                                                 10.3389/fpsyg.2023.1236649
+
+
+
+
+TABLE 2 Summary of characteristics of the source language.
+
+                                                                                                                       J-C                                            C-J
+ Duration                                                                                                              5′01”                                          4′38”
+
+ Segment count                                                                                                           6                                              5
+
+ Meaningful unit count/per segment                                                                                  5.17 (1.17)                                    5.00 (0.71)
+
+                                                     Pretest (N = 28)                                               2.18 (1.19)                                    1.96 (0.88)
+ Difficulty rating
+                                                     Posttest (N = 48)                                              3.45 (0.90)                                    3.56 (0.94)
+
+                                                     Character count                                                    323                                            319
+
+                                                     Word count                                                         175                                            173
+
+ Summary of Chinese text analysis results            Sentence count                                                     19                                             18
+
+                                                     Average word count/per sentence                                    9.21                                          9.61
+
+                                                     Lexical Density                                                    0.79                                          0.79
+
+                                                     Character count                                                    547                                            528
+
+                                                     Word count                                                         336                                            309
+
+ Summary of Japanese text analysis results           Sentence count                                                     15                                             13
+
+                                                     Average word count/per sentence                                   22.40                                          23.77
+
+                                                     Difficulty                                                 Intermediate level                             Intermediate level
+Results are expressed as mean (SD). J-C, Japanese-to-Chinese consecutive interpreting. C-J, Chinese-to-Japanese consecutive interpreting. The summary of the Chinese text analysis results is
+based on CRIE 3.0. For J-C materials, its Chinese reference translations were used. The summary of the Japanese text analysis results is based on jReadability. For C-J materials, its Japanese
+reference translations were used. The criteria for determining readability level are based on the assessment of difficulty level for Japanese learners, taking into account sentence length and
+lexical density.
+
+
+Since all participants were advanced learners without professional                                 a simple sentence, see Supplementary material). The segmentation
+interpreter training, source language materials relevant to their daily                            process took into consideration Lin (2019)’s principles of segmentation
+life and learning were selected from Lin (2019). The Chinese                                       and the use of conjunctions in the article.
+Readability Index Explorer (CRIE 3.0)1 was used to confirm the text                                    In addition, to assess participants’ comprehension, a cued recall
+difficulty of the Chinese-to-Japanese materials and the Japanese-to-                               task was administered after the interpreting test to measure their
+Chinese reference translations. Additionally, the Japanese-to-Chinese                              understanding of the source language. The decision to use a cued
+materials and the Chinese-to-Japanese reference translations were                                  recall task was driven primarily by the objective of minimizing
+assessed for difficulty using the jReadability Portal.2 This double-                               forgetting during free recall and maximizing participants’ ability to
+verification process ensured that the materials used in the experiment                             recall the comprehended content. The cues for the questionnaire
+had consistent levels of difficulty.                                                               items were developed through collaboration between a native
+     To further validate the selection of materials, a group of 28                                 Japanese teacher and a native Chinese teacher. They identified the
+advanced Japanese learners, who had a similar level of Japanese                                    essential content in the two sets of materials, which served as the
+proficiency as the participants in this study, were asked to assess the                            foundation for designing the comprehension test items. To further
+difficulty and familiarity of the materials. The assessment was                                    refine the comprehension questions, a pretest was conducted with
+conducted using a 7-point rating scale. A t-test was performed on the                              three advanced learners and their feedback was taken into account.
+rating values, and the results indicated no significant difference in                              The evaluation criteria for the comprehension test were established
+difficulty and familiarity between the two sets of materials [t(27) = 1.44,                        based on the essential content selected by the two teachers. For
+p = 0.161, d = 0.27]. Furthermore, the 48 participants evaluated the                               Japanese-to-Chinese interpreting, there were 11 key content items,
+familiarity and difficulty of the materials after the experiment had                               while for Chinese-to-Japanese interpreting there were 8 key content
+concluded. The results showed no significant differences between the                               items. An example of the experimental materials can be found in
+two sets of materials [t(47) = 0.73, p = 0.472, d = 0.10]. The evaluation                          Table 3.
+results and readability indices can be found in Table 2. The Japanese
+materials were recorded by a Japanese native speaker specializing in                               3.3.2. Assessment of executive functions
+Japanese language education, while the Chinese materials were                                           The executive function tests were programmed using the open-
+recorded by a Chinese native speaker with broadcasting experience.                                 source package PsychoPy (version 2021.2.3, Peirce, 2007). Shifting was
+To ensure semantic coherence, the recordings were segmented into                                   assessed using the color–shape switching task (e.g., Babcock and
+meaningful units using audio-visual processing software. On average,                               Vallesi, 2017). Updating was evaluated using the digital 1–back task
+each segment contained approximately 5 meaningful units (similar to                                (e.g., Harvey et al., 2004), and inhibition was tested using the classical
+                                                                                                   color–word Stroop task (e.g., Stroop, 1935). Before beginning each
+                                                                                                   task, participants underwent practice exercises specifically designed
+                                                                                                   for each task to ensure that they were familiar with the experimental
+1 http://www.chinesereadability.net/CRIE/?LANG=ENG                                                 procedure. Response keys were labeled to facilitate quick responses
+2 https://jreadability.net/en-portal.html                                                          during the testing phase.
+
+
+Frontiers in Psychology                                                                       05                                                                                 frontiersin.org
+Song et al.                                                                                                                                        10.3389/fpsyg.2023.1236649
+
+
+
+
+TABLE 3 Examples of experimental materials.
+
+                                                        Source language                                                           Comprehension test item
+                     では，これから講座をお聞きいただくにあたって，いかに学習をしていくとよい
+                     か，気をつけていただきたいことなどをお話ししましょう。次の三点をお願いし
+ J-C                 たいと考えております。(Now, let me talk about how you can approach your learning                             What is the main content of the lecture?
+                     and highlight some important points to consider before attending the lecture. I would like
+                     to emphasize the following three points.)
+
+                     现在，年轻人都玩手机，还用它买衣服，吃的，用的啊等等，干什么都喜欢使用手
+                     机。只要自己选好想要的东西，轻轻一点，交易就算完成了，你说这手机方便不方
+                     便?(Nowadays, young people are all using their mobile phones for everything, from buying           What do young people do with mobile phones these days?
+ C-J
+                     clothes to ordering food and making various other transactions. They prefer using their           How do mobile phones demonstrate their convenience?
+                     mobile phones for everything. With just a gentle touch after selecting the desired item, the
+                     transaction is completed. Can you imagine how convenient these phones are?)
+J-C, Japanese-to-Chinese consecutive interpreting. C-J, Chinese-to-Japanese consecutive interpreting.
+
+
+
+3.3.2.1. Shifting                                                                                 colors in inconsistent and consistent conditions. A smaller difference
+     The color–shape switching task was divided into three blocks: a color                        indicated higher inhibition ability.
+task block with 30 trials, a shape task block with 30 trials, and a mixed task
+block with 40 trials. The stimuli possessed both color (blue or red) and
+shape (triangle or circle) attributes. In the color task, participants were                       3.4. Procedure
+required to ignore the shape and judge the color (blue: “←” key; red: “→”
+key). In the shape task, participants were told to ignore the color and judge                          The experiment consisted of three main components: consecutive
+the shape (triangle: “←” key; circle: “→” key). In the mixed task,                                interpreting and comprehension tests, executive function tests, and post-
+participants were required to follow instructions on the computer screen                          experiment questionnaires. The consecutive interpreting tests were based
+(“please sort by shape”; “please sort by color”) before making each                               on the format of the China Accreditation Test for Translators and
+judgment. In mixed tasks, the difference in average response times                                Interpreters (CATTI). The process of consecutive interpreting is illustrated
+between consistent conditions (20 trials, where both the former and latter                        in Figure 1. Initially, participants listened to a cue tone through
+judgment rules are shapes or colors) and inconsistent conditions (20 trials,                      headphones, followed by the auditory presentation of a segment in the
+where the former judgment rule is “shape” and the latter is “color,” or vice                      source language. Subsequently, another cue tone signaled the start of the
+versa) served as an indicator of participants’ shifting abilities. A smaller                      interpreting process. Participants were then required to generate the
+difference indicates higher shifting ability.                                                     corresponding target language until another cue tone was played. The
+                                                                                                  participant’s output was recorded for further analysis.
+3.3.2.2. Updating                                                                                      Following the completion of one consecutive interpreting session
+    The digital 1–back task consisted of a total of 80 trials. Random                             (either from Chinese to Japanese or from Japanese to Chinese),
+numbers were displayed at the center of the computer screen, and                                  participants were instructed to complete a comprehension test
+participants were required to determine whether the current number                                accordingly. In this test, participants were required to provide to the
+matched the previously presented number. Participants were                                        best of their ability detailed answers to each question in Chinese. The
+instructed to press the “L” key when the numbers matched and the “K”                              order of the two consecutive interpreting tests was counterbalanced
+key when they did not. The measurement index for this task was the                                to minimize any potential order effects.
+average response time for accurately identifying the match, with                                       After completing the two consecutive interpreting tests, participants
+shorter response times indicating a higher updating ability.                                      proceeded to the executive function tests. The order of the three executive
+                                                                                                  function tests was counterbalanced to avoid any potential order effects
+3.3.2.3. Inhibition                                                                               that might influence a participant’s performance. Subsequently,
+     The stimuli used in the color–word Stroop task included the                                  participants were given questionnaires to collect information about their
+Chinese characters “红” (red), “黄” (yellow), “蓝” (blue), and “绿”                                   background in Japanese language learning and prior exposure to or
+(green). The task consisted of a total of 80 trials, with 40 trials in the                        practice with interpreting test materials. Additionally, a questionnaire was
+color–word consistent condition and 40 trials in the inconsistent                                 administered to assess the participant’s perception of the level of difficulty
+condition. In the consistent condition, the color of the Chinese                                  of the experimental materials.
+character matched its semantic meaning (e.g., the word “黄” written
+in yellow font color). In the color–word inconsistent condition, the
+color of the Chinese character was inconsistent with its semantic                                 4. Results
+meaning (e.g., the word “红” written in yellow font color). Participants
+were instructed to ignore the meaning of the Chinese characters and                               4.1. Data processing
+focus on judging their color. The keys “J,” “K,” “F,” and “D” on the
+computer keyboard corresponded to the colors “red,” “yellow,” “blue,”                             4.1.1. Source language comprehension score
+and “green,” respectively. The measurement index for this task was the                                To score their source language comprehension, participants’
+difference between the average response time for accurately judging                               written answers were evaluated using predetermined criteria.
+
+
+Frontiers in Psychology                                                                      06                                                                   frontiersin.org
+Song et al.                                                                                                                     10.3389/fpsyg.2023.1236649
+
+
+
+
+    FIGURE 1
+    The procedure of one consecutive interpreting test.
+
+
+
+
+Participants’ answers were checked against the predetermined answers                 4.1.3. Data curation of executive function tests
+to each question, and a point was awarded if their answer matched the                     Incorrect response times were excluded from the analysis for all
+predetermined answer. The scores for each material were calculated                   three tasks: shifting task (exclusion rate: 5.12%); updating task
+by dividing the correct number of participants’ written answers by the               (exclusion rate: 3.05%); and inhibition task (exclusion rate: 3.54%).
+total number of key contents. These scores represented the                           Additionally, data points that deviated from the mean by more than
+comprehension scores for the respective materials and were utilized                  ±2.5SDs were also excluded: shifting task (exclusion rate: 3.85%);
+in the final analysis.                                                               updating task (exclusion rate: 1.90%); and inhibition task (exclusion
+                                                                                     rate: 2.68%).
+4.1.2. Target language output score                                                       As mentioned earlier (Section 3.2.2), the evaluation index for
+     Following the evaluation criteria established by Yang (2005), two               shifting ability was determined from the color–shape task and by
+Chinese Japanese language teachers with expertise in Japanese                        calculating the difference in response times between the inconsistent
+language education assessed source language output on a 100-point                    conditions (Mean = 888.60 ms; SD = 194.49) and the consistent
+scale. We utilized Yang (2005)’s evaluation sheet as it is widely used for           conditions (Mean = 770.38 ms; SD  = 191.36). The evaluation index for
+evaluating interpreting performance and has undergone multiple                       updating ability was obtained as the mean response time in the digital
+reliability and validity checks (e.g., Han and Fei, 2021; Li J. et al., 2022;        1–back task (Mean = 567.64 ms; SD  = 66.97). The evaluation index for
+Zhang and Liu, 2023). The participants’ outputs were evaluated based                 inhibition ability was determined from the color–word task and by
+on a scoring system that allocated 50 points for fidelity (presence of               calculating the difference in response times between the inconsistent
+mistranslations and omissions), 30 points for delivery (clarity and                  conditions (Mean = 1128.14 ms; SD = 182.28) and the consistent
+fluency), and 20 points for language use (grammar and                                conditions (Mean = 972.96 ms; SD  = 152.13). Table 5 presents
+vocabulary selection).                                                               descriptive statistics and the correlation matrix displaying the scores
+     Before the scoring process, the two evaluators were provided with               for source language comprehension, target language output, and the
+explanations of the three micro-level evaluation items, following Yang               results of each executive function test.
+(2005)’s guidelines. Each evaluation item was assigned a scoring range,
+consisting of “poor (completely below criteria),” “limited (only
+partially meets the criteria),” “average (meets more than half of the                4.2. Correlation between fidelity score and
+criteria),” “good (basically meets the criteria),” and “excellent (almost            source language comprehension score
+fully meets the criteria).” For example, in the case of fidelity, the
+scoring intervals were defined as follows: “poor (0–10), limited                         In the light of previous research which suggests that target
+(11–20), average (21–30), good (31–40), and excellent (41–50).” The                  language output alone may not be an accurate reflection of the level of
+evaluators initially determined the level for each item and then                     source language comprehension in consecutive interpreting (Song,
+provided scores within that range.                                                   2022), this study included tests to assess overall comprehension levels.
+     After the scoring was completed, we performed a reliability                     Specifically, we employed source language comprehension tests
+analysis and a correlation analysis. An explanation of Yang (2005)’s                 conducted after the target language output, which, from a temporal
+evaluation criteria and the results of the correlation and reliability               perspective, encompassed both the source language input and the
+analyses are presented in Table 4. The reliability analysis revealed high            target language output stages. Thus, it was essential to explore whether
+Cronbach’s alpha coefficients, indicating that the evaluation criteria               the comprehension scores could effectively reflect participants’
+were effective. Furthermore, the correlation analysis showed a strong                comprehension during the source language input stage. In this section,
+positive correlation for both source languages, indicating a high level              we began by examining the relationship between scores on the source
+of agreement between the two evaluators’ ratings. The final scores for               language comprehension test and fidelity scores (averaged scores from
+the participants’ interpreting output were determined by calculating                 two evaluators) in the evaluation of target language output. This
+the average of the scores provided by the two evaluators.                            analysis allowed us to verify the existence of instances where
+
+
+Frontiers in Psychology                                                         07                                                             frontiersin.org
+Song et al.                                                                                                                                                   10.3389/fpsyg.2023.1236649
+
+
+
+
+TABLE 4 Explanation of evaluation criteria, summary of correlation analysis and reliability analysis results.
+
+    Check point                                                           Mean score and Pearson’s correlation                                                                Cronbach’s
+                                                                                                                                                                                alpha
+                                                                                              J-C                                              C-J
+                                                                               E1               E2                r             E1                E2              r
+    Fidelity
+    1) Are there any mistakes in understanding the content
+       (including specific nouns)?
+                                                                          37.10 (4.70)      35.23 (4.05)      0.86***       36.27 (4.98)      35.15 (4.17)     0.75***            0.864
+    2) Are there any omissions in the translation?
+    3) Is the translation an over-translation (i.e., more than the
+       original content)?
+
+    Delivery
+    1) Clarity:
+       a) Are the divisions and connections between sentences
+          and paragraphs clear?
+                                                                          22.25 (2.11)      21.67 (2.34)      0.74***       21.50 (2.25)      21.40 (1.61)     0.73***            0.766
+       b) Is the pronunciation (accent, intonation) clear?
+    2) Fluency:
+       a) Are there any hesitations or pauses longer than 2 s?
+       b) Are there many repetitions of the same phrases?
+
+    Language use
+    1) J-C:
+       Is the selection of expressions appropriate?                       12.79 (1.82)      12.23 (1.89)      0.76***       11.83 (1.64)      11.81 (1.39)     0.72***            0.777
+    2) C-J:
+       Are the vocabulary choices and grammar usage
+***p < 0.001. J-C, Japanese-to-Chinese consecutive interpreting. C-J, Chinese-to-Japanese consecutive interpreting. E1, Evaluator 1. E2, Evaluator 2. Results are expressed as mean (SD).
+
+
+TABLE 5 Descriptive statistics and correlation matrix between the interpreting tasks and the indicators of the three executive functions.
+
+                                         Mean                 SD                1                2                 3                 4                  5              6               7
+    1. J-C comprehension score             62.12             14.57             1.00
+
+    2. C-J comprehension score             79.43             12.23             0.22             1.00
+
+    3. J-C output score                    70.64              7.81           0.50***            0.19              1.00
+
+    4. C-J output score                    68.98              7.06             0.22            0.37**           0.55***            1.00
+
+    5. Shifting                           118.22             100.07          −0.24†            −0.17           −0.53***          −0.42**               1.00
+
+    6. Updating                           567.64             66.97            −0.06            −0.19           −0.45**          −0.54***               0.34*          1.00
+
+    7. Inhibition                         155.18             158.15          −0.34*            −0.26   †
+                                                                                                               −0.67***          −0.43**           0.47***            0.24†          1.00
+
+p < 0.10, *p < 0.05, **p < 0.01, ***p < 0.001. J-C, Japanese-to-Chinese consecutive interpreting. C-J, Chinese-to-Japanese consecutive interpreting.
+†
+
+
+
+
+participants accurately comprehended the source language but                                         comprehension and output stages, the likelihood of further
+encountered challenges in effectively reproducing it in their target                                 comprehension during the reformulation and output stages was
+language output.                                                                                     relatively low. In other words, we can infer that these scores primarily
+     We hypothesized that if participants continued to comprehend the                                reflected participants’ understanding of the source language input
+source language during the reformulation and target language output                                  stage rather than their reformulation and target language output stages.
+stages, the memory trace of the content would deepen. Given that our                                      The results of the correlation analysis indicate a significant
+study employed consecutive interpreting without note-taking, it was                                  moderate positive correlation in both Japanese-to-Chinese
+highly probable that content with stronger memory traces would                                       interpreting (r = 0.52, p < 0.001) and Chinese-to-Japanese interpreting
+be more accurately produced. By assessing the strength of the                                        (r = 0.36, p = 0.012), with a lower correlation coefficient observed in
+correlation between fidelity scores and comprehension scores and                                     the latter case. Additionally, separate simple linear regression analyses
+examining the results of the regression analysis, we could determine                                 were conducted using fidelity scores as the independent variable and
+to what extent the comprehended content had been accurately                                          comprehension scores as the dependent variable. The findings
+produced. If a significant correlation and a strong predictive                                       demonstrate that fidelity scores significantly predict comprehension
+relationship were found between these measures, we could conclude                                    scores in both Japanese-to-Chinese interpreting (adj. R2 = 0.25) and
+that the comprehended content had indeed been faithfully outputted.                                  Chinese-to-Japanese interpreting (adj. R2 = 0.11), although the
+Conversely, if there was no strong correlation between fidelity scores                               explanatory power of the models is relatively modest. These findings
+and comprehension scores, it would suggest that although the offline                                 suggest that in chapter-level interpreting, using the interpreting output
+comprehension scores represented a combined score of both                                            to infer the comprehension of the source language may result in
+
+
+Frontiers in Psychology                                                                        08                                                                              frontiersin.org
+Song et al.                                                                                                                                               10.3389/fpsyg.2023.1236649
+
+
+
+
+TABLE 6 Results of Bayesian linear regression analysis of Japanese-to-Chinese consecutive interpreting.
+
+                                                    Comprehension score                                                                       Output score
+ Parameter                                                      95%[]CI                                                                              95%[]CI
+                                   EAP                                                            Rhat                EAP                                                  Rhat
+                                                      Lower                 Upper                                                        Lower             Upper
+ Intercept                         61.77                26.91                 98.18                 1.00              93.42                79.42               107.59        1.00
+
+ Shifting                         −17.52               −64.04                 30.73                 1.00             −15.34               −34.55                3.04         1.00
+
+ Updating                          11.85               −54.34                 76.49                 1.00             −29.97               −55.62               −4.53         1.00
+
+ Inhibition                       −27.17               −55.98                  1.29                 1.00             −25.55               −36.77               −14.26        1.00
+
+Response times of three executive functions were shifted to “s” for analysis. EAP, expected a posteriori. 95%[]CI, 95% Bayesian credible interval.
+
+
+certain biases. In contrast, comprehension scores may provide a more                                scores, the executive functions demonstrated a substantial explanatory
+accurate reflection of participants’ understanding, and it can be argued                            power (R2 = 0.56, 95% CI [0.42, 0.67], adj. R2 = 0.49).
+that these scores primarily indicate the level of comprehension during                                   Table 6 provides a summary of the analysis results. Regarding the
+the source language input stage.                                                                    source language comprehension scores, none of the three executive
+                                                                                                    functions showed a significant effect. Specifically, shifting (β = −17.52
+                                                                                                    [−64.04, 30.73]), updating (β = 11.85 [−54.34, 76.49]), and inhibition
+4.3. Results for the effect of executive                                                            (β = −27.17 [−55.98, 1.29]) did not reach statistical significance
+functions on consecutive interpreting                                                               concerning the comprehension scores. However, when examining the
+                                                                                                    target language output scores, the results revealed a significant effect of
+4.3.1. Analysis methods                                                                             updating (β = −29.97 [−55.62, −4.53]). Higher updating ability was
+     In this study, Bayesian linear regression analysis was conducted                               associated with higher output scores. Inhibition (β = −25.55 [−36.77,
+on the collected data using R (version 4.2.1, R Core Team, 2022) and                                −14.26]) also had a significant effect, indicating that lower inhibitory cost
+the brms package developed by Bürkner (2017). Priors over parameters                                was associated with higher output scores. Shifting (β = −15.34 [−34.55,
+were set as student t-distributions. The Markov Chain Monte Carlo                                   3.04]) did not reach statistical significance in relation to the output scores.
+(MCMC) method was employed for sampling simulations.
+     The MCMC sampling process involved running 4 chains. Each                                      4.3.3. Analysis results of Chinese-to-Japanese
+chain consisted of a total of 2000 sampling iterations, including a                                 consecutive interpreting
+warmup period of 1,000 iterations. A thinning interval of 1 was used.                                    The results of the Bayesian linear regression analysis indicated that
+The convergence of the sampling process was assessed using the Rhat                                 the executive functions had a weak explanatory power for the source
+statistic, which measures the potential scale reduction factor. A value                             language comprehension scores in Chinese-to-Japanese interpreting
+of 1.00 for Rhat indicates convergence of the 4 chains, suggesting that                             (R2 = 0.12, 95% CI [0.00, 0.25], adj. R2 = −0.09). However, they
+the sampling process has stabilized. The regression model used in this                              exhibited a substantial explanatory power for the target language
+study can be summarized as follows:                                                                 output scores (R2 = 0.41, 95% CI [0.23, 0.54], adj. R2 = 0.31).
+                                                                                                         Table 7 provides a summary of the analysis results. In terms of
+ yi = β 0i + β1i ∗ shifting + β 2i ∗ updating + β3i ∗ inhibition + µi                               source language comprehension scores, the regression analysis results
+                                                                                                    revealed no significant effect of the three executive functions.
+                                                                                                    Specifically, shifting (β = −2.96 [−44.04, 40.20]), updating (β = −23.54
+     The dependent variable, represented as yi, refers to the comprehension                         [−79.96, 31.89]), and inhibition (β = −16.62 [−42.68, 9.09]) did not
+or output scores of participant i. The regression model includes an                                 show a significant impact on the comprehension scores. Conversely,
+intercept β 0 that represents the baseline. The coefficients β1, β 2, and β3                        for target language output scores, the analysis indicated that updating
+describe the effects of the shifting, updating, and inhibition functions,                           (β = −45.42 [−71.87, −18.10]) had a significant effect. However, the
+respectively. The term μ represents the error term.                                                 effects of shifting (β = −11.02 [−29.68, 8.14]) and inhibition
+     Following the methodology of previous studies, if the 95%                                      (β = −11.01 [−23.40, 0.90]) were not significant.
+Bayesian credible interval of a parameter excludes the value 0, it
+indicates a significant effect of the factor. The methodology is similar
+to the conventional hypothesis testing employed in frequentist                                      5. Discussion
+statistics (e.g., Namba et al., 2018).
+                                                                                                    5.1. Effects of executive functions on
+4.3.2. Analysis results of Japanese-to-Chinese                                                      Japanese-to-Chinese consecutive
+consecutive interpreting                                                                            interpreting
+    The results of the Bayesian linear regression analysis indicated that
+executive functions had different levels of explanatory power for the                                    As mentioned earlier, “executive function” refers to the
+source language comprehension scores and target language output                                     coordination and integration of various cognitive processes to
+scores in Japanese-to-Chinese interpreting. For the comprehension                                   facilitate effective and flexible performance in complex tasks
+scores, the executive functions showed a weak explanatory power                                     (Diamond, 2013). In this study, we focused on measuring three
+(R2 = 0.15, 95% CI [0.02, 0.30], adj. R2 = 0.02). However, for the output                           executive functions that were predicted to be associated with
+
+
+Frontiers in Psychology                                                                        09                                                                       frontiersin.org
+Song et al.                                                                                                                                               10.3389/fpsyg.2023.1236649
+
+
+
+
+TABLE 7 Results of Bayesian linear regression analysis of Chinese-to-Japanese consecutive interpreting.
+
+                                                    Comprehension score                                                                       Output score
+ Parameter                                                      95%[]CI                                                                              95%[]CI
+                                   EAP                                                            Rhat                EAP                                                  Rhat
+                                                      Lower                 Upper                                                        Lower             Upper
+ Intercept                         95.71                65.26                126.13                 1.00              97.74                82.72               112.32        1.00
+
+ Shifting                          −2.96               −44.04                 40.20                 1.00             −11.02               −29.68                8.14         1.00
+
+ Updating                         −23.54               −79.96                 31.89                 1.00             −45.42               −71.87               −18.10        1.00
+
+ Inhibition                       −16.62               −42.68                  9.09                 1.00             −11.01               −23.40                0.90         1.00
+
+Response times of three executive functions were shifted to “s” for analysis. EAP, expected a posteriori. 95%[]CI, 95% Bayesian credible interval.
+
+
+performance in interpreting, based on Miyake et al. (2000)’s “unity                                 executive function implies that participants prioritize the allocation of
+and diversity” model. Higher levels of executive function indicate                                  their limited cognitive resources to L2 source language comprehension
+stronger abilities in cognitive control, including attention control and                            (e.g., Lin et al., 2015). This prioritization leads to a decreased allocation of
+the efficient allocation of cognitive resources. Correlation analysis                               attentional resources toward monitoring the target language output.
+revealed a weak correlation between the indicators of executive                                     Consequently, the impact of executive function on target language output
+function and the scores of source language comprehension. Similarly,                                scores becomes more significant.
+the results of the Bayesian linear regression analysis did not provide                                   Specifically, the study reveals that the updating function had a
+sufficient evidence to support a significant impact of the three                                    significant impact on output scores. Its main role is to monitor
+executive functions on source language comprehension scores in                                      information in working memory and promptly replace outdated and
+Japanese-to-Chinese consecutive interpreting. These findings can                                    no longer relevant information with new information. Higher
+be explained by two possibilities. The first explanation suggests that                              updating ability was associated with better output performance, which
+executive functions may have minimal or no effect on the source                                     is consistent with previous research findings (e.g., Dong et al., 2018;
+language comprehension scores. The second explanation proposes                                      Liu and Dong, 2020), highlighting the importance of updating
+that regardless of the level of executive function, participants prioritize                         in interpreting.
+attention to source language comprehension, even those participants                                      Furthermore, inhibition also demonstrated a significant effect
+with lower levels of executive function.                                                            on output scores. Previous research has established the crucial role
+     Upon further consideration, the first explanation appears less                                 of inhibition in simultaneous interpreting (e.g., Timarová et al.,
+likely to be valid in the Japanese-to-Chinese interpreting. Several                                 2014), and inhibition displayed a strong impact on consecutive
+reasons support this viewpoint. Although from a temporal perspective,                               interpreting in the present study. In the case of Japanese-to-Chinese
+the source language comprehension test in this study included                                       consecutive interpreting with unbalanced bilinguals, the strong
+integrated scores from both the source language input and target                                    influence of inhibition on output performance can be attributed to
+language output stages, it can be argued that understanding the source                              two main factors. Firstly, during the target language output stage,
+language is concentrated primarily during the input stage. If there is                              further comprehension of the source language may lead to
+no understanding of the source language during the input stage, there                               competition for cognitive resources between the two languages.
+would be no basis for comprehension during the reformulation and                                    Secondly, due to the shared Chinese character vocabulary between
+target language output stages. The limited explanatory power of                                     Chinese and Japanese, non-selective activation of their L1 Chinese
+fidelity scores on comprehension scores also indicates a limited                                    is more likely when processing and comprehending L2 Japanese
+contribution of the reformulation stage to overall comprehension.                                   (e.g., Matsumi et al., 2012; Fei et al., 2022). Although consecutive
+Additionally, the participants in this study were unbalanced bilinguals                             interpreting involves a time lag between source language
+and the materials were presented in their L2. A study by Wang and Fei                               comprehension and target language output, the output in the target
+(2022) demonstrated that the efficiency of cognitive resource                                       language still relies on the comprehension of L2 Japanese. Hence,
+allocation significantly affects source language comprehension in                                   inhibition becomes necessary to suppress the non-selective
+interpreting when the source language is L2. Therefore, it is reasonable                            activation of irrelevant information.
+to infer that L2 source language comprehension consumes cognitive                                        In contrast, the study did not find a significant effect of shifting on
+resources. Individuals with higher levels of executive function may                                 output scores. Interpreting is a demanding task that involves frequent
+have already completed a substantial amount of comprehension                                        language switching, and previous research has indicated that
+during the source language input stage, while those with lower levels                               interpreter training enhances shifting ability (e.g., Dong and Liu, 2016;
+of executive function may continue to rely on the reformulation stage                               Van de Putte et al., 2018; Zhao and Dong, 2020). Therefore, it can
+to some extent for source language comprehension, eventually                                        be speculated that the effect of shifting may be influenced by the
+achieving a similar level of understanding as individuals with higher                               interpreter’s experience of interpreting. Unbalanced bilinguals, who
+levels of executive function. This could explain why the overall impact                             have limitations in both L2 proficiency and interpreting experience,
+of executive function on comprehension scores was not significant.                                  may not demonstrate a significant effect of shifting.
+     Considering all of the aforementioned points, it can be inferred that                               In conclusion, the analysis of target language output in Japanese-to-
+since source language comprehension serves as the foundation for target                             Chinese consecutive interpreting indicates significant effects in terms of
+language output, the absence of significant variations in overall source                            updating and inhibition. This finding suggests that unbalanced bilinguals
+language comprehension among participants with different levels of                                  may not have fully suppressed the competition between the two languages
+
+
+Frontiers in Psychology                                                                        10                                                                       frontiersin.org
+Song et al.                                                                                                                     10.3389/fpsyg.2023.1236649
+
+
+
+
+and the non-selective activation of irrelevant information from their L1           language output in Chinese-to-Japanese consecutive interpreting.
+during L2 to L1 interpreting. Furthermore, in line with the second                 With reference to the Revised Hierarchical Model (Kroll and Stewart,
+explanation for the comprehension test results, it can be inferred that            1994), this finding suggests that, when unbalanced bilinguals process
+participants tended to prioritize the allocation of cognitive resources to         their L1, the non-selective activation of L2 is less likely. Moreover, as
+source language comprehension. However, further empirical research is              mentioned earlier, comprehension of the source language in Chinese-
+needed to confirm this inference.                                                  to-Japanese interpreting may occur predominantly during the input
+                                                                                   stage, reducing the possibility of bilingual competition. Although
+                                                                                   there is a significant moderate negative correlation between inhibition
+5.2. Effects of executive functions on                                             ability and output scores, there is still insufficient evidence to support
+Chinese-to-Japanese consecutive                                                    its significant impact on Chinese-to-Japanese consecutive interpreting
+interpreting                                                                       output scores. This outcome is consistent with previous studies and
+                                                                                   supports the explanatory logic of bilingual activation in unbalanced
+      The findings from the Bayesian linear regression analysis of                 Chinese-Japanese bilinguals (e.g., Matsumi et al., 2012; Fei et al., 2022;
+Chinese-to-Japanese consecutive interpreting did not provide                       Song et al., 2023).
+sufficient evidence to establish a significant influence of the three                    In similarity with the findings on Japanese-to-Chinese consecutive
+executive functions on the source language comprehension score.                    interpreting, there was a significant moderate negative correlation
+When the interpreter’s L1 is used as the source language, their                    between output scores and switching costs in Chinese-to-Japanese
+cognitive resource allocation for source language comprehension may                consecutive interpreting. However, the evidence is still insufficient to
+be less extensive than the allocation required when the source                     establish a significant effect of shifting. Previous empirical studies have
+language is L2 (e.g., Song and Matsumi, 2022). However, as mentioned               shown a relationship between shifting ability and interpreting
+earlier, this study’s comprehension test included integrated scores                proficiency (e.g., MacNamara et al., 2011). This further supports the
+from both the source language input and reformulation stages.                      speculation that the impact of shifting may be influenced by factors
+Therefore, it can not be ruled out entirely that further comprehension             such as the type of interpreting task and the interpreter’s experience
+of the source language during the reformulation and target language                of interpreting. Therefore, further investigation of shifting is warranted
+output stages may have led to the non-detection of a significant impact            to provide more empirical evidence, considering factors such as
+of executive functions.                                                            different interpreting tasks (e.g., simultaneous interpreting and
+      Exploring this possibility further, a moderate weak positive                 consecutive interpreting) and the participants’ experience
+correlation was found between comprehension scores and fidelity                    of interpreting.
+scores of the target language output. Additionally fidelity scores had                   By integrating the analysis of source language comprehension and
+significantly limited explanatory power for overall comprehension.                 target language output in Chinese-to-Japanese consecutive
+These findings suggest that even when participants understand the                  interpreting, it becomes evident that updating has the most
+content when listening, they may not interpret it accurately within the            pronounced impact. However, inhibition and shifting do not exhibit
+given time constraints. The results of Dong and Lin (2013)’s study also            significant effects. These findings suggest that the influence of
+indicate a lower likelihood of parallel retrieval of the target language           executive functions on the interpreting process is constrained by the
+in unbalanced bilinguals when the source language is their L1. Taking              direction of the source language.
+into account the results of this study along with previous findings, it
+can be inferred that the possibility of further comprehension of the
+source language during the reformulation and target language output                6. Conclusions and limitations
+stages is low, and the main focus of source language comprehension
+lies in the input stage. Therefore, in contrast to Japanese-to-Chinese             6.1. Conclusion
+consecutive interpreting, it is likely that the first hypothesis proposed
+earlier is supported by the findings.                                                   The present study has investigated the influence of three executive
+      When the source language is L1, the target language output stage             functions (shifting, updating, and inhibition) on source language
+may experience cognitive resource deficits (e.g., Dawrant and Setton,              comprehension and target language output in Japanese-to-Chinese and
+2016; Shang and Li, 2022). Specifically, when generating the target                Chinese-to-Japanese consecutive interpreting, involving Chinese-
+language output based on already-constructed source language                       Japanese unbalanced bilinguals. Based on a synthesis of the study’s
+representations, efficient and controlled cognitive processing becomes             findings, the following conclusions can be drawn. (1) Updating had a
+necessary to ensure accurate and fluent output. Thus, executive                    significant impact on both Japanese-to-Chinese and Chinese-to-
+functions demonstrate a significant effect on output scores. In terms              Japanese consecutive interpreting, indicating that higher updating
+of target language output scores in Chinese-to-Japanese consecutive                ability was associated with better interpreting performance. (2)
+interpreting, updating demonstrated a significant effect. Chinese-to-              Inhibition exhibited a significant effect on Japanese-to-Chinese
+Japanese consecutive interpreting imposes a higher cognitive load                  interpreting performance, whereas the effect was not significant in
+during the target language output stage due to the utilization of L2               Chinese-to-Japanese interpreting. (3) Shifting did not show significant
+(i.e., Japanese) for output. As a result, faster information updating in           effects in either Japanese-to-Chinese or Chinese-to-Japanese
+working memory becomes crucial for successful output, leading to a                 interpreting.
+pronounced influence of updating.                                                       Based on the results of this study, it is recommended that executive
+      In contrast to the findings in Japanese-to-Chinese consecutive               function training should be incorporated into interpreter teaching and
+interpreting, inhibition did not exhibit a significant effect on the target        training programs, with a particular focus on the updating and
+
+
+Frontiers in Psychology                                                       11                                                               frontiersin.org
+Song et al.                                                                                                                                                 10.3389/fpsyg.2023.1236649
+
+
+
+
+inhibition functions, in order to enhance the efficiency of cognitive                                  The studies were conducted in accordance with the local
+resource allocation for participants.                                                                  legislation and institutional requirements. The participants
+                                                                                                       provided their written informed consent to participate in
+                                                                                                       this study.
+6.2. Limitations and future research
+
+     Firstly, as mentioned earlier, this study utilized offline                                        Author contributions
+comprehension tests to infer the source language comprehension
+process. However, it is important to acknowledge that offline tests may                                   QS, TS, and XF contributed to the conception of the work. QS and
+not fully capture the real-time dynamics of online comprehension                                       XF collected the experimental data. QS conducted the data analysis
+processes. Future research could consider incorporating advanced                                       and wrote the first manuscript. All authors contributed to the article
+technologies such as eye-tracking and neurophysiological measures                                      and approved the submitted version.
+like EEG to provide a more accurate assessment of the source language
+comprehension process.
+     Secondly, building upon Miyake et al. (2000)’s “unity and                                         Funding
+diversity” model, this study examined the effects of three commonly
+postulated executive functions on the performance of Chinese and                                           This study was supported by the “Excellent Talents Program of
+Japanese consecutive interpreting. Given that previous research has                                    Beijing Foreign Studies University 2021 (2021-ZYQNJS-011)” and the
+also suggested that interpreting experience enhances primarily                                         “2022 Jilin Provincial Social Science Foundation Project, Research on
+monitoring ability rather than shifting ability (e.g., Babcock and                                     the Writing of ‘Alzheimer’s Disease’ in Contemporary Japanese
+Vallesi, 2017), future studies could further explore the impact of                                     Literature (2022B111743)”.
+monitoring on interpreting to gain a deeper understanding of its
+effect. Furthermore, broadening the scope of research to encompass
+both cool and hot executive functions could yield a more holistic                                      Conflict of interest
+understanding of the executive functions’ implications on interpreting.
+     Lastly, it would be valuable to explore source languages that impose                                  The authors declare that the research was conducted in the
+a higher cognitive load and to incorporate simultaneous interpreting tasks                             absence of any commercial or financial relationships that could
+in future studies. Additionally, expanding the research to include                                     be construed as a potential conflict of interest.
+professional and student interpreters as participants would allow for a
+comparative analysis in investigating how executive functions influence
+the interpreting process. This analysis would provide valuable theoretical                             Publisher’s note
+insights for interpreter training and contribute to the advancement of
+interpreter teaching methods.                                                                              All claims expressed in this article are solely those of the
+                                                                                                       authors and do not necessarily represent those of their affiliated
+                                                                                                       organizations, or those of the publisher, the editors and the
+Data availability statement                                                                            reviewers. Any product that may be evaluated in this article, or
+                                                                                                       claim that may be made by its manufacturer, is not guaranteed or
+    The raw data supporting the conclusions of this article will                                       endorsed by the publisher.
+be made available by the authors, without undue reservation.
+
+                                                                                                       Supplementary material
+Ethics statement
+                                                                                                            The Supplementary material for this article can be found online
+   The studies involving humans were approved by Beijing                                               at: https://www.frontiersin.org/articles/10.3389/fpsyg.2023.1236649/
+Center for Japanese Studies, Beijing Foreign Studies University.                                       full#supplementary-material
+
+
+
+References
+  Abdullah, M. N. S., Karpudewan, M., and Tanimale, B. M. (2021). Executive function                    Dawrant, A., and Setton, R. (2016). Conference interpreting: a trainer’s guide. In
+of the brain and its influences on understanding of physics concept. Trends. Neurosci.                 Conference Interpreting. Amsterdam: John Benjamins Publishing Company.
+Educ. 24:100159. doi: 10.1016/j.tine.2021.100159
+                                                                                                         Diamond, A. (2013). Executive functions. Annu. Rev. Psychol. 64, 135–168. doi:
+   Babcock, L., and Vallesi, A. (2017). Are simultaneous interpreters expert bilinguals, unique        10.1146/annurev-psych-113011-143750
+bilinguals, or both? Biling. Lang. Congn. 20, 403–417. doi: 10.1017/S1366728915000735
+                                                                                                         Dong, Y., and Li, P. (2020). Attentional control in interpreting: a model of
+  Bae, M., and Jeong, C. J. (2021). The role of working memory capacity in interpreting                language control and processing control. Biling. Lang. Congn. 23, 716–728. doi:
+performance: an exploratory study with student interpreters. Transl. Cogn. Behav. 4,                   10.1017/S1366728919000786
+26–46. doi: 10.1075/tcb.00050.bae
+                                                                                                         Dong, Y., and Lin, J. (2013). Parallel processing of the target language during source
+   Bürkner, P. C. (2017). Brms: an R package for Bayesian multilevel models using Stan.                language comprehension in interpreting. Biling. Lang. Congn. 16, 682–692. doi: 10.1017/
+J. Stat. Softw. 80, 1–28. doi: 10.18637/jss.v080.i01                                                   S1366728913000102
+
+
+
+
+Frontiers in Psychology                                                                           12                                                                          frontiersin.org
+Song et al.                                                                                                                                                 10.3389/fpsyg.2023.1236649
+
+
+
+
+  Dong, Y., and Liu, Y. (2016). Classes in translating and interpreting produce                      contributions to complex “frontal lobe” tasks: a latent variable analysis. Cogn. Psychol.
+differential gains in shifting and updating. Front. Psychol. 7:1297. doi: 10.3389/                   41, 49–100. doi: 10.1006/cogp.1999.0734
+fpsyg.2016.01297
+                                                                                                      Mizuno, A. (2005). Process model for simultaneous interpreting and working
+  Dong, Y., Liu, Y., and Cai, R. (2018). How does consecutive interpreting training                  memory. Meta 50, 739–752. doi: 10.7202/011015ar
+influence working memory: a longitudinal study of potential links between the two.
+                                                                                                       Morales, J., Padilla, F., Gómez-Ariza, C. J., and Bajo, M. T. (2015). Simultaneous
+Front. Psychol. 9:875. doi: 10.3389/fpsyg.2018.00875
+                                                                                                     interpreting selectively influences working memory and attentional networks. Acta
+  Dong, Y., and Wang, B. (2013). General v. interpretation-specific language                         Psychol. 155, 82–91. doi: 10.1016/j.actpsy.2014.12.004
+comprehension and production: a two-stage account of the interpreting process. Chinese
+                                                                                                       Namba, S., Kabir, R. S., Miyatani, M., and Nakao, T. (2018). Dynamic displays enhance
+Transl. J. 1, 19–24.
+                                                                                                     the ability to discriminate genuine and posed facial expressions of emotion. Front.
+  Fei, X., and Li, Y. (2022). An empirical study on the effect of the phonological loop of           Psychol. 9:672. doi: 10.3389/fpsyg.2018.00672
+working memory in simultaneous interpretation. Foreign Language Teaching and
+                                                                                                       Nour, S., Struys, E., Woumans, E., Hollebeke, I., and Stengers, H. (2020). An
+Research 3, 455–467. doi: 10.19923/j.cnki.fltr.2022.03.011
+                                                                                                     interpreter advantage in executive functions? A systematic review. Interpreting 22,
+  Fei, X., Zhao, S., and Liu, J. (2022). Auditory recognition of Chinese-Japanese cognates           163–186. doi: 10.1075/intp.00045.nou
+and homographs by Chinese JFL learners. Psychologia 64, 1–22. doi: 10.2117/
+                                                                                                       Peirce, J. W. (2007). PsychoPy-psychophysics software in Python. J. Neurosci. Methods
+psysoc.2021-A144
+                                                                                                     162, 8–13. doi: 10.1016/j.jneumeth.2006.11.017
+ Gile, D. (2009). Basic concepts and models for interpreter and translator training.
+                                                                                                      Pöchhacker, F. (2016). Introducing interpreting studies (2nd ed.). London:
+Amsterdam: John Benjamins Publishing Company.
+                                                                                                     Routledge.
+  Han, X., and Fei, X. (2021). A study of the cognitive mechanism in consecutive
+                                                                                                       R Core Team (2022). R: a language and environment for statistical computing. R
+interpreting with reference to working memory capacity and auditory lexical decision
+                                                                                                     Foundation for Statistical Computing, Vienna, Austria. Available at: http://www.r-
+speed. Shanghai Journal of Translators 2, 76–81.
+                                                                                                     project.org/index.html. (Accessed December 31, 2022).
+  Harvey, P. O., Le Bastard, G., Pochon, J. B., Levy, R., Allilaire, J. F., Dubois, B. E. E.,
+                                                                                                       Rinne, J. O., Tommola, J., Laine, M., Krause, B. J., Schmidt, D., Kaasinen, V., et al.
+et al. (2004). Executive functions and updating of the contents of working memory in
+                                                                                                     (2000). The translating brain: cerebral activation patterns during simultaneous
+unipolar depression. J. Psychiatr. Res. 38, 567–576. doi: 10.1016/j.jpsychires.2004.03.003
+                                                                                                     interpreting. Neurosci. Lett. 294, 85–88. doi: 10.1016/S0304-3940(00)01540-8
+  Henrard, S., and Van Daele, A. (2017). Different bilingual experiences might modulate
+                                                                                                       Rosiers, A., Woumans, E., Duyck, W., and Eyckmans, J. (2019). Investigating the
+executive tasks advantages: comparative analysis between monolinguals, translators, and
+                                                                                                     presumed cognitive advantage of aspiring interpreters. Interpreting 21, 115–134. doi:
+interpreters. Front. Psychol. 8:1870. doi: 10.3389/fpsyg.2011.00309
+                                                                                                     10.1075/intp.00022.ros
+ Kline, R. B. (2005). Principles and practice of structural equation modeling (2nd ed.).
+                                                                                                       Ruiz, J. O., and Macizo, P. (2019). Lexical and syntactic target language interactions in
+New York: Guilford Press.
+                                                                                                     translation. Acta Psychol. 199:102924. doi: 10.1016/j.actpsy
+  Kroll, J. F., and Stewart, E. (1994). Category interference in translation and picture
+                                                                                                       Ruiz, C., Paredes, N., Macizo, P., and Bajo, M. T. (2008). Activation of lexical and
+naming: evidence for asymmetric connections between bilingual memory
+                                                                                                     syntactic target language properties in translation. Acta Psychol. 128, 490–500. doi:
+representations. J. Mem. Lang. 33, 149–174. doi: 10.1006/jmla.1994.1008
+                                                                                                     10.1016/j.actpsy.2007.08.004
+  Li, R., Cheung, A. K., and Liu, K. (2022). A corpus-based investigation of extra-
+                                                                                                       Shang, X., and Li, D. (2022). A data-driven approach to exploring weighting schemes
+textual, connective, and emphasizing additions in English-Chinese conference
+                                                                                                     for assessing bi-directional interpreting performance: evidence from native Chinese-
+interpreting. Front. Psychol. 13:847735. doi: 10.3389/fpsyg.2022.847735
+                                                                                                     speaking raters. J. Foreign Lang. 45, 82–92.
+  Li, R., Liu, K., and Cheung, A. K. (2023). Interpreter visibility in press conferences: a
+                                                                                                       Song, Q. (2022). Mechanism of language processing in consecutive interpreting for
+multimodal conversation analysis of speaker-interpreter interactions. Humanit. Soc.
+                                                                                                     Chinese-Japanese unbalanced bilinguals: experimental study by manipulating the
+Sciences Commun. 10, 1–12. doi: 10.1057/s41599-023-01974-7
+                                                                                                     difficulty of the source language. Invit. Interpreting Transl. Stud. 24, 23–43.
+  Li, J., Zhang, W., and Chen, W. (2022). A study on the influence of the visual grammar
+                                                                                                       Song, Q., Fei, X., and Matsumi, N. (2023). The lexical processing of Japanese
+of consecutive interpreting note-taking on the quality of interpreting. Foreign Lang.
+                                                                                                     collocations by Chinese Japanese-as-a-foreign-language learners: an experimental
+Teach. 4, 36–47. doi: 10.13458/j.cnki.flatt.004883
+                                                                                                     study by manipulating the presentation modality, semantic transparency, and
+  Li, P., Zhang, F., Yu, A., and Zhao, X. (2020). Language history questionnaire (LHQ3):             translational congruency. Front. Psychol. 14:1142411. doi: 10.3389/
+an enhanced tool for assessing multilingual experience. Biling. Lang. Congn. 23,                     fpsyg.2023.1142411
+938–944. doi: 10.1017/S1366728918001153
+                                                                                                       Song, S., and Li, D. (2020). The predicting power of cognitive fluency for the
+  Lin, S. (2019). Japanese interpretation exam analysis: Level 3. Beijing: New World Press.          development of utterance fluency in simultaneous interpreting. Front. Psychol. 11:1864.
+                                                                                                     doi: 10.3389/fpsyg.2020.01864
+  Lin, J., Dong, Y., and Cai, R. (2015). The hierarchical relation in resource allocation
+between source language comprehension and language reformulation in interpreting.                      Song, Q., and Matsumi, N. (2022). “Inhibitory function in the processes of consecutive
+Foreign Lang. Teach. Res. 47, 447–457.                                                               interpreting between Chinese and Japanese” in Studies in education, vol. 3 (Bulletin of
+                                                                                                     the graduate School of Humanities and Social Sciences, Hiroshima University), 48–56.
+  Lin, Y., Lv, Q., and Liang, J. (2018). Predicting fluency with language proficiency,
+working memory, and directionality in simultaneous interpreting. Front. Psychol. 9:1543.               St Clair-Thompson, H. L., and Gathercole, S. E. (2006). Executive functions and
+doi: 10.3389/fpsyg.2018.01543                                                                        achievements in school: shifting, updating, inhibition, and working memory. Q. J. Exp.
+                                                                                                     Psychol. 59, 745–759. doi: 10.1080/17470210500162854
+   Liu, Y., Chen, X., and Dong, Y. (2021). Interpreting and working memory: a
+developmental view. Foreign Lang. China 5, 55–63. doi: 10.13564/j.cnki.                                Stroop, J. R. (1935). Studies of interference in serial verbal reactions. J. Exp. Psychol.
+issn.1672-9382.2021.05.007                                                                           18, 643–662. doi: 10.1037/h0054651
+  Liu, Y., and Dong, Y. (2020). A longitudinal study of the relationship between early-                Theodoraki, T. E., McGeown, S. P., Rhodes, S. M., and MacPherson, S. E. (2020).
+stage interpreting and working memory. J. Foreign Lang. 43, 112–121.                                 Developmental changes in executive functions during adolescence: a study of inhibition,
+                                                                                                     shifting, and working memory. Br. J. Dev. Psychol. 38, 74–89. doi: 10.1111/bjdp.12307
+  Ma, X. (2017). Researches on working memory in interpreting: trends and prospects.
+Shandong Foreign Lang. Teach. 1, 92–100. doi: 10.16482/j.sdwy37-1026.2017-01-012                       Timarová, S., Čeňkova, I., Meylaerts, R., Hertog, E., Szmalec, A., and Duyck, W.
+                                                                                                     (2014). Simultaneous interpreting and working memory executive control. Interpreting
+  Macizo, P., and Bajo, M. T. (2004). When translation makes the difference: sentence
+                                                                                                     16, 139–168. doi: 10.1075/intp.16.2.01tim
+processing in reading and translation. Psicológica 25, 181–205.
+                                                                                                        Tzou, Y. Z., Eslami, Z. R., Chen, H. C., and Vaid, J. (2012). Effect of language
+  Macizo, P., and Bajo, M. T. (2006). Reading for repetition and reading for translation:
+                                                                                                     proficiency and degree of formal training in simultaneous interpreting on working
+do they involve the same processes? Cognition 99, 1–34. doi: 10.1016/j.
+                                                                                                     memory and interpreting performance: evidence from mandarin-English speakers. Int.
+cognition.2004.09.012
+                                                                                                     J. Biling. 16, 213–227. doi: 10.1177/1367006911403197
+  MacNamara, B. N., Moore, A. B., Kegl, J. A., and Conway, A. R. A. (2011). Domain-
+                                                                                                       Van de Putte, E., De Baene, W., García-Pentón, L., Woumans, E., Dijkgraaf, A., and
+general cognitive abilities and simultaneous interpreting skill. Interpreting 13, 121–142.
+                                                                                                     Duyck, W. (2018). Anatomical and functional changes in the brain after simultaneous
+doi: 10.1075/intp.13.1.08mac
+                                                                                                     interpreting training: a longitudinal study. Cortex 99, 243–257. doi: 10.1016/j.
+  Matsumi, N., Fei, X., and Cai, F. (2012). “The lexical processing of Japanese kanji                cortex.2017.11.024
+words” in Second language acquisition research and language education. eds. K.
+                                                                                                       van der Linden, L., Van de Putte, E., Woumans, E., Duyck, W., and Szmalec, A. (2018).
+Hatasa, Y. Hatasa, M. Kudara and T. Shimizu (Tokyo: Kuroshio Shuppan Press),
+                                                                                                     Does extreme language control training improve cognitive control? A comparison of
+43–67
+                                                                                                     professional interpreters, L2 teachers and monolinguals. Front. Psychol. 9:1998. doi:
+  McNeish, D. (2016). On using Bayesian methods to address small sample problems.                    10.3389/fpsyg.2018.01998
+Struct. Equ. Model. Multidiscip. J. 23, 750–773. doi: 10.1080/10705511.2016.1186549
+                                                                                                       Wang, J., and Fei, X. (2022). Factors influencing the source language comprehension
+ Miyake, A., Friedman, N. P., Emerson, M. J., Witzki, A. H., Howerter, A., and                       of unbalanced Chinese-Japanese bilingual students in different directions of consecutive
+Wager, T. D. (2000). The unity and diversity of executive functions and their                        interpretation. J. PLA Univ. Foreign Lang. 45, 121–128.
+
+
+
+
+Frontiers in Psychology                                                                         13                                                                             frontiersin.org
+Song et al.                                                                                                                                              10.3389/fpsyg.2023.1236649
+
+
+
+
+  Woumans, E., Ceuleers, E., Van der Linden, L., Szmalec, A., and Duyck, W.                         Zhang, W., and Liu, Y. (2023). An empirical investigation of the predictive validity of an
+(2015). Verbal and nonverbal cognitive control in bilinguals and interpreters. J.                interpreting aptitude test battery. Foreign Lang. Teach. 2, 81–92. doi: 10.13458/j.cnki.
+Exp. Psychol. Learn. Mem. Cogn. 41, 1579–1986. doi: 10.1037/xlm0000107                           flatt.004936
+  Yang, C. (2005). Research on interpreting teaching: Theory and practice. Beijing: China          Zhao, H., and Dong, Y. (2020). The early presence and developmental trend of
+Translation Corporation.                                                                         interpreter advantages in cognitive flexibility: effects from task differences and L2
+                                                                                                 proficiency. Transl. Cogn. Behav. 3, 241–262. doi: 10.1075/tcb.00043.zha
+  Yudes, C., Macizo, P., and Bajo, T. (2011). The influence of expertise in simultaneous
+interpreting on non-verbal executive processes. Front. Psychol. 2:309. doi: 10.3389/              Zhao, X., and Zhou, R. (2011). Sub-function evaluation method of central executive system in
+fpsyg.2011.00309                                                                                 working memory. Chin. J. Clin. Psych. 6, 748–752. doi: 10.16128/j.cnki.1005-3611.2011.06.011
+  Zhang, Y., and Cheung, A. K. (2022). A corpus-based study of modal verbs in                      Zhong, J., Zoltan, D., and Chen, Z. (2017). Bayesian inference be introduced to the
+Chinese-English governmental press conference interpreting. Front. Psychol. 13:1065077.          psychological research: its necessity, ideas and field. J. Psychol. Sci. 6, 1477–1482. doi:
+doi: 10.3389/fpsyg.2022.1065077                                                                  10.16719/j.cnki.1671-6981.20170630
+
+
+
+
+Frontiers in Psychology                                                                     14                                                                              frontiersin.org
+

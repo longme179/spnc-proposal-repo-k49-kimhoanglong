@@ -1,0 +1,480 @@
+                                                                                                                                             BRIEF RESEARCH REPORT
+                                                                                                                                                    published: 12 July 2021
+                                                                                                                                           doi: 10.3389/fpsyg.2021.701926
+
+
+
+
+                                                Testing Effects of Foreign Language
+                                                Listening Anxiety on Chinese
+                                                University Students’ English
+                                                Listening Test Performance
+                                                Meihua Liu 1* and Hongliang Xu 2
+                                                1
+                                                  Department of Foreign Languages and Literatures, Tsinghua University, Beijing, China, 2 School of Foreign Studies, Fuyang
+                                                Normal University, Fuyang, China
+
+
+
+                                                The present research explored how foreign language listening anxiety (FLLA) affected
+                                                Chinese university students’ English listening test performance and how proficiency
+                                                and gender mediated the effects of FLLA on the latter. Two different populations from
+                                                two universities in China answered the 20-item Foreign Language Listening Anxiety
+                                                Scale (FLLAS) as well as a demographic questionnaire and took an English listening
+                                                test. Analyses of the collected data revealed the following major findings: (a) Five
+                                                latent factors underlay the FLLAS, (b) when working alone, FLLA significantly negatively
+                                                predicted students’ English listening test performance, and (c) when working with
+                                                proficiency and gender, English proficiency level, gender and FLLAS2 (proficiency in
+                                                English listening) significantly predicted students’ English listening test performance.
+                          Edited by:
+                Lawrence Jun Zhang,             These findings confirm the negative effects of FLLA on students’ English listening test
+ University of Auckland, New Zealand            performance. They also indicate that English proficiency and gender mediate FLLA’s
+                     Reviewed by:               effects on the latter, with English proficiency not only directly but also indirectly affecting
+                     Ehsan Rassaei,
+               Majan College, Oman
+                                                the latter.
+                     Honggang Liu,              Keywords: foreign language listening anxiety, test performance, English proficiency, gender, effect
+   Northeast Normal University, China
+                *Correspondence:
+                          Meihua Liu            INTRODUCTION
+      liumeihua@mail.tsinghua.edu.cn
+                                                Foreign language anxiety (FLA), an important psychological and affective variable, has been widely
+                   Specialty section:           researched in second language acquisition and proven to be an influencing factor for second/foreign
+         This article was submitted to          language learning outcomes (e.g., Horwitz et al., 1986; MacIntyre and Gardner, 1994). Even
+             Educational Psychology,            so, the current literature shows that most FLA research focuses on speaking which is generally
+               a section of the journal
+                                                acknowledged to be the most anxiety-provoking activity in second/foreign language learning
+               Frontiers in Psychology
+                                                (Horwitz et al., 1986; MacIntyre and Gardner, 1994; Liu, 2016). Other types of FLA such as listening
+             Received: 28 April 2021            anxiety, reading anxiety and speaking anxiety, though also existent in second/foreign language
+            Accepted: 14 June 2021
+                                                learning, has generally been under-researched (e.g., Elkhafaifi, 2005; Liu and Thondhlana, 2015).
+            Published: 12 July 2021
+                                                In particular, often intertwined with speaking, listening is also a very challenging and stressful task
+                              Citation:
+                                                for second/foreign language learners (Arnold, 2000). Although several questionnaires have been
+Liu M and Xu H (2021) Testing Effects
+of Foreign Language Listening Anxiety
+                                                developed to measure foreign language listening anxiety (Elkhafaifi, 2005; Yamauchi, 2014), they
+      on Chinese University Students’           need to be validated or analyzed to identify their underlying components to better understand
+   English Listening Test Performance.          their effects on learning listening to a second/foreign language. Hence, the present research aims
+           Front. Psychol. 12:701926.           to explore the latent factors underlying the Foreign Language Listening Anxiety Scale used in
+     doi: 10.3389/fpsyg.2021.701926             Elkhafaifi (2005). It also seeks to test how foreign language listening anxiety (FLLA) affects Chinese
+
+
+Frontiers in Psychology | www.frontiersin.org                                          1                                             July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                  Testing Effects of FLLA
+
+
+
+university students’ English listening test performance and how            Similarly, Wang and Cha’s (2019) study of 78 Chinese university
+English proficiency and gender mediate the effects of FLLA on              students showed that English proficiency mediated the effect of
+the latter.                                                                FLLA on students’ listening performance. In addition, Liu and
+                                                                           Thondhlana (2015) found that male students were significantly
+                                                                           more anxious about English listening and less satisfied with their
+LITERATURE REVIEW                                                          English listening proficiency than their female peers. Meanwhile,
+                                                                           Dewaele’s (2017) study of 1287 female and 449 male students
+As defined by MacIntyre and Gardner (1994, p.5), foreign                   revealed that females had more fun and anxiety in the foreign
+language anxiety is the “apprehension experienced when a                   language class. MacIntyre et al. (2002) and Hasan and Fatimah
+situation requires the use of a second language with which                 (2014) found that male students experienced greater anxiety than
+the individual is not fully proficient”. It refers to the nervous          their female counterparts when speaking English. By contrast,
+reactions when speaking, listening to, reading, or writing in the          Hwa’s (2014) exploration of 237 Malaysian undergraduate
+second/foreign language (Horwitz et al., 1986; MacIntyre and               students showed that female students were significantly more
+Gardner, 1994). Since the 1970s, a multitude of research has been          anxious than their male peers when speaking English. Evidently,
+done on FLA in various contexts of both traditional classroom              gender mediates foreign language anxiety in second/foreign
+and online learning situations, which generally reveals that FLA           language learning. It is likely to mediate FLLA as well, which
+is experienced by many learners and predominantly debilitates              needs to be researched.
+their learning of a second/foreign language (Horwitz et al., 1986;
+Xiangming et al., 2020; Liu, 2021).
+                                                                           RESEARCH QUESTIONS
+    The current literature also shows that FLA exists in all aspects
+of second/foreign language learning such as listening, speaking,           As reviewed above, foreign language listening anxiety is much
+reading and writing, although speaking is generally endorsed               under-researched though it exists in second/foreign learning.
+to be the most anxiety-provoking activity in second/foreign                Meanwhile, though the Foreign Language Listening Anxiety
+language learning and hence has been most researched (Horwitz              Scale (FLLAS) has been analyzed (Zhang, 2013) and used in
+et al., 1986; Gregersen, 2020). Nevertheless, research on these            empirical studies (Liu and Thondhlana, 2015; Liu, 2016), the
+types of FLA is rather inadequate (Elkhafaifi, 2005; Liu, 2016),           revealed latent components fail to cover all the items. Moreover,
+which shows that they are distinct and independent constructs.             as shown in Table 1, the FLLAS items generally reflect different
+Due to such factors as task unfamiliarity, incomprehensibility,            aspects of anxiety related to listening to English. For example,
+and fear of embarrassing outcomes (Elkhafaifi, 2005),                      item 1 “I get upset when I’m not sure whether I understand
+many learners tend to become anxious when listening to a                   what I’m hearing in English” concerns anxiety about listening to
+second/foreign language (Arnold, 2000; Zhang, 2013; Liu,                   English; item 2 “When I listen to English, I often understand the
+2016). To measure this anxiety, Elkhafaifi (2005) developed the            words but still can’t quite understand what the speaker is saying”
+20-item Foreign Language Listening Anxiety Scale (FLLAS) and               involves proficiency in English listening. It is thus necessary to
+administered it and a foreign language learning anxiety scale              explore again the factors underlying the FLLAS and investigate
+to 233 post-secondary students of Arabic as a foreign language.            their effects on second/foreign language learner’s listening
+He found that both general foreign language learning anxiety               performance. In addition, several studies reveal that proficiency
+and listening anxiety negatively affected students’ listening              mediates students’ FLLA levels or the effect of FLLA on their
+comprehension and their final grades. This finding is generally            listening performance (Liu, 2016; Wang and Cha, 2019). Gender
+supported by research adopting the FLLAS or other methods like             is also found to affect the levels of foreign language anxiety and
+interviews (Chang, 2008; Bekleyen, 2009; Golchi, 2012; Serraj              its effect on second/foreign language learning outcomes (Liu and
+and Noordin, 2013; Zhang, 2013; Wang and Cha, 2019).                       Thondhlana, 2015; Liu, 2021). Hence, it is also worthwhile to
+    To analyze the FLLAS’s latent components, Zhang (2013) ran             investigate how proficiency and gender mediate the effects of
+structural equation modeling on the FLLAS and revealed three               FLLA on students’ listening performance in a second/foreign
+dimensions: five-item general anxiety about English listening              language. Targeting Chinese undergraduate students, the present
+indicating nervousness, upset/distress, or feeling intimidated             study formulated the following research questions:
+when facing listening activities, three-item self-belief involving
+confidence and satisfaction with one’s foreign language listening          (1) What are the factors underlying the Foreign Language
+proficiency, and three-item listening decoding skills concerned                Listening Anxiety Scale?
+with learners’ cognitive ability related to memory, attention              (2) How does FLLA affect Chinese university students’ English
+and understanding. These three components were then used                       listening test performance?
+in Liu (2016; Liu and Thondhlana, 2015) together with                      (3) How do students’ English proficiency and gender mediate
+foreign language listening strategy use, which found that FLLA                 FLLA’s effects on their English listening test performance?
+significantly negatively predicted students’ English listening
+comprehension. The study also revealed that foreign language               RESEARCH DESIGN
+listening anxiety and strategy use were significantly correlated
+with each other and that proficiency greatly mediated students’            This paper reports on the results of an on-going project on
+FLLA levels and use of foreign language listening strategies.              affective and psychological variables and learning of English
+
+
+Frontiers in Psychology | www.frontiersin.org                          2                                     July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                                       Testing Effects of FLLA
+
+
+
+TABLE 1 | Loadings of Principal Components of FLLAS in Study 1 and Study 2.
+
+                                                                             FLLAS1              FLLAS2            FLLAS3            FLLAS4                FLLAS5
+
+1. I get upset when I’m not sure whether I understand what                 0.465/0.678         0.466/0.065       0.027/0.183       0.092/0.016          −0.054/0.092
+I’m hearing in English.
+2. When I listen to English, I often understand the words but              0.138/0.079         0.675/0.068       0.082/0.854      −0.043/0.050           0.076/0.009
+still can’t quite understand what the speaker is saying.
+3. When I’m listening to English, I get so confused I can’t                0.286/0.382         0.669/0.144       0.076/0.648       0.164/0.137          −0.053/0.116
+remember what I’ve heard.
+4. I feel intimidated whenever I have a listening passage in               0.607/0.603         0.314/0.154       0.174/0.238       0.177/0.301           0.058/-0.031
+English to listen to.
+5. I am nervous when I am listening to a passage in English                0.647/0.754         0.365/0.078       0.047/0.229       0.092/0.072          −0.079/0.046
+when I’m not familiar with the topic.
+6. I get upset whenever I hear unknown grammar while                       0.789/0.785         0.035/0.044       0.067/0.135       0.058/0.087          0.124/−0.005
+listening to English.
+7. When listening to English I get nervous and confused when               0.784/0.725         0.107/0.227       0.096/0.046       0.112/0.102         −0.095/−0.116
+I don’t understand every word.
+8. It bothers me to encounter words I can’t pronounce while                0.674/0.684         0.167/0.117       0.120/0.069       0.134/0.166          0.032/−0.155
+listening to English.
+9. I usually end up translating word by word when I’m                      0.459/0.288         0.225/0.065       0.291/0.417       0.155/0.146          0.230/−0.170
+listening to English.
+10. By the time I get past the strange sounds in English, it’s             0.318/0.385         0.517/0.270       0.141/0.432      0.045/−0.082          −0.008/0.058
+hard to remember what I’m listening to.
+11. I am worried about all the new sounds I have to learn to               0.196/0.298         0.310/0.164       0.032/0.188       0.544/0.478           0.213/0.178
+understand spoken English.
+12. I enjoy listening to English.                                          0.142/0.142         0.195/0.754       0.751/0.064       0.066/0.249          0.016/−0.204
+13. I feel confident when I am listening to English.                       0.141/0.214         0.254/0.794       0.706/0.219      −0.037/0.033         −0.240/−0.103
+14. Once I get used to it, listening to English is not so difficult.       0.106/0.162         0.075/0.483       0.611/0.013       0.078/0.318          0.405/−0.444
+15. The hardest part of learning English is learning to                   0.000/-0.080         0.117/0.057       −0.075/0.117      0.724/0.298          −0.318/0.650
+understand spoken English.
+16. I would be happy just to learn to read English rather than            0.194/-0.007       −0.153/−0.042       0.064/−0.097      0.667/0.773           0.184/0.130
+having to learn to understand spoken English.
+17. I don’t mind listening to English by myself but I feel very            0.371/0.252         0.055/0.136       0.125/0.149       0.419/0.462           0.087/0.003
+uncomfortable when I have to listen to English in a group.
+18. I am satisfied with the level of listening comprehension in            0.079/0.122         0.364/0.623       0.212/0.076      0.066/−0.311          −0.665/0.418
+English that I have achieved so far.
+19. English culture and ideas seem very foreign to me.                     0.102/0.167        0.316/−0.010       0.096/0.299       0.157/0.431           0.645/–0.290
+20. I have to know so much about English history and culture              −0.085/0.047        0.351/−0.170      −0.508/−0.079      0.005/0.009           0.060/0.645
+in order to understand spoken Arabic.
+
+The loadings of items and their corresponding factors are highlighted in bold.
+
+
+as a foreign language. In the present research, two studies                                  reading (35%) and translation (15%). The listening part consists
+were conducted on two student populations at different English                               of three parts: Three short monologs (7%), two long dialogues
+proficiency levels with appropriate gender ratios from various                               (8%) and three long texts (20%), each followed by multiple-choice
+disciplines of two universities in different parts of China. In                              questions. Students can take the test any time in university and
+both universities (A and B), undergraduate non-English majors                                most tend to take it in their third year of study. A testee who gets
+took a standardized English placement test upon entering the                                 85% or higher in the written test can take a speaking test which
+university prior to the start of formal classroom teaching, the                              is administered separately and later. Thus, an English Listening
+results of which placed them at different proficiency levels.                                and Speaking course is generally required for first- and second-
+University A put students into three proficiency levels (1–3)                                year non-English majors but optional for those in other years of
+while university B divided students to only two levels (1 and                                study in most universities.
+3). In both cases, a higher level meant higher proficiency in                                    Both universities had two major terms of an academic year,
+English and more students went to the level 1 group. Moreover, in                            yet university A had 16 weeks while university B had 18
+both universities, undergraduate non-English majors had to take                              weeks for each term. Both were state-owned and comprehensive
+the College English Test band 4 (CET-4) to graduate on time,                                 universities. Being more prestigious, university A was renowned
+which is an exit and proficiency test administered two times a                               for science and technology and was predominantly male. It
+year to all undergraduate non-English majors nationwide. The                                 was more challenging to be admitted into university A as well,
+written test consists of four parts: Writing (15%), listening (35%),                         which often required its students to study hard and be good in
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                            3                                      July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                                                  Testing Effects of FLLA
+
+
+
+TABLE 2 | Characteristics of the participants and the FLLAS.
+
+                                                                          Participants                                                                  The FLLAS (No. = 20)
+
+             Sample size                  Age                         Year of study                          English proficiency level              Reliability   MIT correlation
+
+             M          F        Mean       Range             1                2            3            1              2                3
+
+Study1     371        165         18.75     17–24       409/ 76.3%        82/15.3%       44/ 8.2%    197/36.8%      201/ 37.5%    138/25.7%            0.832           0.407
+Study2       82       317         19.65     17–23       200/ 50.1%       199/49.9%                   223/55.9%                    176/44.1%            0.828           0.403
+
+M, male (1); F, female (2); MIT correlation, mean item-total correlation (p = 0.01).
+
+
+
+study. University B was more balanced in the development of                                     English Listening Test Performance
+different disciplines and happened to have more female students.                                The participants’ English listening test performance was
+The participants of both studies for the present research were                                  measured by English listening tests they took in their respective
+sampled from those registered in an English Listening and                                       courses. Serving as mid-term exams in university A and
+Speaking course in both universities. Detailed information about                                final-term exams in university B, the listening tests used in
+the participants in each study was presented in Table 2, which                                  the two studies were designed by instructors of the same
+shows that study 1 and study 2 had contrasting gender ratios and                                course to suit their students respectively and thus might be
+that the respondents were at three different proficiency levels.                                at varying difficulty levels. Yet they all simulated that in
+Of 536 (371 male and 165 female) participants in study 1,409                                    CET-4, had 100 points in total and consisted of three parts:
+(76.3%) were first-year students, 82 (15.3%) second-year and 44                                 Multiple-choice questions for 15 short dialogues (15%) and three
+(8.2%) third-year students, 198 (36.8%) were level 1 students, 201                              longer conversations (40%), and dictation and multiple-choice
+(37.5%) level 2 and 138 (25.7%) level 3 students. Of 399 (82 male                               questions for two essays of around 500 words (45%).
+and 317 female) participants in study 2,200 (50.1%) were first-                                    Study 1 was conducted in the middle of university A’s 16-
+year and 199 (49.9%) second-year students, 223 (55.9%) were                                     week term and study 2 in the last week of university B’s 18-week
+level 1 and 176 (44.1%) level 2 students. Table 2 also shows that                               term in the first term of the same academic year. In both studies,
+the participants in both studies fell into a similar age range of                               the students took the listening test first and then answered the
+17–24, with those in study 1 having a larger age range. This was                                questionnaire together with a consent form. The collected test
+because the participants in study 1 were from the first-, second-                               scores and survey data were analyzed via SPSS 20. Principal
+and third-year of study respectively, while there were no third-                                components (varimax) factor analyses were run on the FLLAS to
+year respondents in study 2, although more than half participants                               identify its underlying factors. Then, multiple regression analyses
+in both studies were year-1 students.                                                           (stepwise) were conducted to examine the predicting effects of
+   The participants in both studies answered the 20-item Foreign                                FLLAS and the mediating effects of English proficiency and
+Language Listening Anxiety Scale, the background questionnaire                                  gender on students’ English listening test performance.
+and took an English listening test.
+                                                                                                FINDINGS
+Foreign Language Listening Anxiety Scale                                                        Factors Underlying the FLLAS
+                                                                                                Prior to regression analyses, the FLLAS was subjected to rotated
+The 20-item Foreign Language Listening Anxiety Scale (FLLAS)
+                                                                                                (varimax) principal components analysis in study 1 (Kaiser-
+used in Elkhafaifi (2005) was employed in the present research
+                                                                                                Meyer-Olkin measure of sampling adequacy/KMO = 0.871, χ 2
+to test its effect on students’ English listening test performance.
+                                                                                                = 265.2, N = 537, p = 0.001) and study 2 (KMO = 0.864,
+To better suit the present study, the expression “Arabic” in the
+                                                                                                χ 2 = 215.8, N = 399, p = 0.001), both of which yielded five
+original FLLAS items was changed to be “English”. Placed on a
+                                                                                                latent factors. The eigenvalues and loadings are displayed in
+5-point Likert scale, each FLLAS item had five choices, ranging
+                                                                                                Tables 3 and 1 respectively. With reference to Zhang (2013), the
+from “strongly disagree” to “strongly agree”, with values of 1–5
+                                                                                                five factors were: nine-item FLLAS1 reflective of anxiety about
+assigned to the choices respectively. The higher the score, the
+                                                                                                listening to English, four-item FLLAS2 suggestive of proficiency
+more anxious a respondent was. As presented in Table 2, the
+                                                                                                in English listening, three-item FLLAS3 concerned with English
+FLLAS had a reliability score range of 0.828 to 0.832 and mean
+                                                                                                listening decoding skills, two-item FLLAS4 indicative of liking
+item-total correlations ranging from 0.403 to 0.407 (p = 0.01) in
+                                                                                                for listening to English, and two-item FLLAS5 related to English
+the two studies, similar to the scores in Liu (2016).
+                                                                                                culture in learning English listening.
+
+                                                                                                Predicting Effects of FLLA
+Background Information Questionnaire                                                            To examine the predicting effects of FLLA on students’ listening
+The background information questionnaire aimed to collect such                                  performance, listening test scores were used as the dependent
+information about the participants as gender, age, discipline, year                             variable and the FLLAS scales were used as independent variables
+of study, and English proficiency levels.                                                       when running multiple stepwise regression analyses in the two
+
+
+Frontiers in Psychology | www.frontiersin.org                                              4                                                 July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                                          Testing Effects of FLLA
+
+
+
+TABLE 3 | Eigenvalues and explained variances of FLLAS factors.                                   variable, and the FLLAS scales, gender and English proficiency
+                                                                                                  level were used as independent variables when running multiple
+                Initial Eigenvalues              Rotation Sum of Squared Loadings
+                                                                                                  stepwise regression analyses in studies 1 and 2. As reported
+Factor        Total         % of Variance           Total            % of Variance                in Table 5, the analyses yielded one model with the change in
+                                                                                                  R2 being 0.071: model 1 (English proficiency level, β = 0.266,
+FLLAS1 5.356/5.472 26.779/27.361 3.396/3.681                         16.982/18.406
+                                                                                                  t = 6.288, p = 0.000, f2 = 0.071) for study 1. This meant
+FLLAS2 1.562/1.639           7.809/8.196        2.313/2.104          11.563/10.519                that English proficiency level significantly positively predicted
+FLLAS3 1.499/1.464           7.493/7.318        1.954/1.912           9.769/9.558                 students’ English listening test performance in study 1. The
+FLLAS4 1.155/1.312           5.777/6.558        1.619/1.765           8.093/8.824                 analyses revealed three models for study 2, with the change in
+FLLAS5 1.081/1.065           5.407/5.324        1.371/1.490           6.857/7.449                 R2 being 0.104 for model 1 (English proficiency level), 0.052
+FLLAS1, Anxiety about listening to English; FLLAS2, Proficiency in English listening;             for model 2 (English proficiency level, gender), and 0.008 for
+FLLAS3, English listening decoding skills; FLLAS4, Liking for listening to English; FLLA5,        model 3 (English proficiency level, gender, and FLLAS2). Model
+Culture in learning listening to English.                                                         3 proved to be the fittest: English proficiency level (β =0.326,
+In each line, the first number is for study 1 and the second for study 2.
+                                                                                                  t = 7.038, p = 0.000, f2 = 0.104), gender (β = 224, t =
+                                                                                                  4.854, p = 0.000, f2 = 0.078), and FLLAS2 (β = −0.092, t
+TABLE 4 | Regression coefficients and significance of predictors for english
+listening test performance (FLLAS scales as independent variables).
+                                                                                                  = −1.994, p = 0.047, f2 = 0.055) were powerful predictors
+                                                                                                  for students’ English listening test performance. Alternatively,
+                                English listening test performance                                generally with a medium effect size, English proficiency level
+                                                                                                  and gender significantly positively while FLLAS2 (proficiency
+Study 1             β                  t               p            VIF        Cohen’s f2
+                                                                                                  in English listening) significantly negatively predicted students’
+FLLAS3          −0.115          −2.684**            0.007          1.000         0.013            English listening test performance to.
+                                English listening test performance
+
+Study 2             β                  t               p            VIF        Cohen’s f2         DISCUSSION AND CONCLUSION
+FLLAS2          −0.127           −2.553*            0.011          1.000         0.016
+                                                                                                  The present study revealed five latent factors underlying the
+**, p ≤ 0.01; *, p ≤ 0.05; effect size of Cohen’s f2 : small, f2 ≤ 0.02; medium, f2 = 0.15;       FLLAS: Anxiety about listening to English (FLLAS1), proficiency
+large, f2 ≥ 0.35 (Cohen, 1988).
+                                                                                                  in English listening (FLLAS2), English listening decoding skills
+                                                                                                  (FLLAS3), liking for listening to English (FLLAS4) and English
+TABLE 5 | Regression coefficients and significance of predictors for english
+                                                                                                  culture (FLLAS5). These five factors reflected learners’ worry
+listening test performance (FLLAS, English proficiency and gender as independent
+variables).                                                                                       about the activity of listening to English and their own
+                                                                                                  proficiency in English listening, skills used to decode what was
+                                       English listening test performance to                      heard, attitudes toward listening to English and English culture
+                                                                                                  involved in comprehending what was heard in English. All
+Study 1                          β              t           p       VIF      Cohen’s f2
+                                                                                                  these were consistent with the definition that FLLA refers to
+English proficiency level      0.266         6.288**       0.000   1.000        0.071
+                                                                                                  the feeling of worry and apprehension resultant from listening-
+                                           English listening test performance
+                                                                                                  related activities (Zhang, 2013; Liu, 2016). Nevertheless, this
+                                                                                                  finding was different from Zhang’s (2013), mainly due to the
+Study 2                          β              t           p       VIF      Cohen’s f2           fact that Zhang’s three factors did not cover all the 20 items.
+English proficiency level      0.326         7.038**       0.000   1.009                          Since, FLLAS items reflective of liking for listening to English and
+gender                         0.224         4.854**       0.000   1.005                          English culture needed to learn English listening well are distinct
+FLLAS2                        −0.092         −1.994*       0.047   1.009        0.055             in meaning, they should be clustered on their own to indicate
+                                                                                                  respective dimensions of the overall FLLAS. The identification
+**, p ≤ 0.01; *, p ≤ 0.05; effect size of Cohen’s f2 : small, f2 ≤ 0.02; medium, f2 = 0.15;
+                                                                                                  of these factors helps us better understand which dimension
+large, f2 ≥ 0.35 (Cohen, 1988).
+                                                                                                  makes listeners anxious about listening to the target language and
+                                                                                                  affects their performance in listening to the language. All these
+studies (see Table 4). The analyses yielded one model with the                                    yet need to be further supported with data collected from varying
+change in R2 being 0.013: model 1 (FLLAS3, β = −0.115,                                            learner populations.
+t = −2.684, p = 0.007, f2 = 0.013) for study 1, and one                                               When working alone, FLLAS3 (English listening decoding
+model with the change in R2 being 0.016: model 1 (FLLAS2,                                         skills) proved to be a powerful negative predictor for students’
+β = −0.127, t = −2.553, p = 0.011, f2 = 0.016) for study                                          English listening test performance in study 1 and FLLAS2
+2. Namely, FLLAS3 (English listening decoding skills) was a                                       (proficiency in English listening) a powerful negative predictor
+powerful negative predictor for students’ English listening test                                  for the latter in study 2, as found in Liu (2016). Alternatively,
+performance in study 1 and FLLAS2 (proficiency in English                                         in study 1, failure to process or decode the listening input
+listening) a powerful negative predictor for the latter in study 2.                               (e.g., failing to remember what was heard due to confusion or
+    To examine the mediating effects of English proficiency and                                   strange sounds, translating word by word) powerfully predicted
+gender on FLLA, listening test scores were used as the dependent                                  students’ poor English listening test performance. In study 2,
+
+
+Frontiers in Psychology | www.frontiersin.org                                                 5                                      July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                   Testing Effects of FLLA
+
+
+
+low proficiency in English listening (e.g., inability to understand        this research clearly showed that anxiety did negatively affect
+the speaker, difficulty of English listening) powerfully negatively        students’ English listening test performance to, similar to the
+predicted students’ English listening test scores. This difference         finding in related studies of the current literature (Elkhafaifi,
+might be due to the characteristics of the participants in the two         2005; Yamauchi, 2014; Liu and Thondhlana, 2015; Liu, 2016;
+studies. As reported in Table 2, though the respondents in study           Wang and Cha, 2019). Even so, as discussed in Liu (2016),
+1 were largely evenly distributed among the three proficiency              students had better pay special attention to the strategies of
+levels, the difference between different levels might not be big           processing and decoding the input while listening to English.
+since the respondents were primarily first-year students. Coupled          It may be more helpful to use such strategies as guessing and
+with the fact that their university was more prestigious and more          predicting instead of translating word by word (Roussel, 2011).
+challenging, they were probably more proficient in English and             This can be done in explicit or implicit classroom teaching and
+more confident about their English proficiency. Consequently,              learning activities (Maleki, 2007). For example, Chang (2008)
+decoding skills instead of proficiency significantly predicted             found that students who previewed questions and listened to
+their’ listening test performance. Contrarily, the participants of         the same material repeatedly became significantly less anxious
+study 2 were nearly evenly divided between first- and second-              and performed better when listening to English. Yamauchi (2014)
+year students and between level 1 and level 3 groups, which                found that FLLA might be from lack of knowledge, difficulty of
+made proficiency a marked predictor for students’ listening                the material, inappropriate processing of the spoken input, and
+test performance.                                                          listeners’ metacognitive activities. Thus, students are advised to
+    When working with English proficiency level and gender,                maximize their exposure to and practice of listening to English
+no FLLAS factor was found to significantly predict students’               spoken with varying accents at differing speeds. By getting
+English listening test performance, while English proficiency level        used to various accents and speech rates, students may find it
+proved to significantly positively predict the latter in study 1. In       easier to process, decode and comprehend the spoken input
+study 2, English proficiency level and gender significantly while          while listening to English. Likewise, it is important for students
+FLLAS2 (proficiency in English listening) significantly negatively         to improve their proficiency in English, which is the primary
+predicted the latter. The different effects demonstrated by gender         source of confidence and anxiety in learning and using the target
+might be due to the contrasting yet different male to female               language in any form (Horwitz et al., 1986; Liu, 2016; Wang and
+rations in study 1 (371/165 = 2.25/1) and study 2 (82/317                  Cha, 2019).
+= 1/3.87). In general, these findings confirmed the finding                    Despite the revealing findings, some limitations existed in the
+that foreign language listening anxiety inversely affects students’        research. As shown in Table 2, the present research gathered
+English listening test performance (Elkhafaifi, 2005; Zhang, 2013;         data from first-, second- and third-year students in study 1 but
+Liu and Thondhlana, 2015; Liu, 2016, 2021; Wang and Cha,                   happened to collect no data from third-year students in study 2.
+2019). Meanwhile, they indicated that English proficiency level            This might be because few third-year students took the English
+and gender mediated FLLA’s effects on students’ English listening          Listening and Speaking course in university B when the research
+test performance, as found in Liu (2016, 2021) and Wang and                was conducted. Yet, although third-year students only accounted
+Cha (2019). Coupled with the fact that a higher FFLAS2 score               for a small percent (8.2%) of the total sample of study 1 and
+meant lower proficiency in English, these findings also implied            did not make significant difference to the general findings, an
+that English proficiency could not only directly affect learners’          inclusion of some third-year students in study 2 as well would
+English listening test performance but mediate FLLA to affect              have better reflected the diversity of the populations studied in
+it indirectly.                                                             the research. This, together with the absence of level 2 in study
+    The present research also revealed that FLLAS4 (liking for             2, should be carefully treated in future research. Future studies
+listening to English) and FLLAS5 (English culture) did not                 should also be cautious about the effects of other factors such
+predict the participants’ English listening test performance in            as age and year of study, which might mediate FLLA to varying
+either case. This might be because liking was not equal to real            degrees if researched.
+efforts invested to learn English listening or the ability to well
+understand what was heard in English. Meanwhile, since the
+course was primarily for first- and second-year students, the              DATA AVAILABILITY STATEMENT
+listening materials might not involve much unfamiliar English
+culture which would affect students’ comprehension. However,               The raw data supporting the conclusions of this article will be
+for similar reasons, FLLAS4 and FLLAS5 might exert effects on              made available by the authors, without undue reservation.
+students’ English listening (test) performance in other contexts,
+especially when the listening materials are loaded with culture of
+the target language. This further justifies more and continuous            ETHICS STATEMENT
+research on foreign language listening anxiety.
+    The present research did not reveal that anxiety about                 The      studies involving human    participants   were
+the activity of listening to English (FLLAS1) was a predictor              reviewed and approved by Research ethics committee,
+of students’ English listening test performance. Nevertheless,             Department of Foreign Languages and Literatures,
+as foreign language listening anxiety might result from                    Tsinghua University. The patients/participants provided
+unfamiliarity with words, topics or tasks, incomprehensibility,            their written informed consent to participate in
+and worry about outcomes (Elkhafaifi, 2005), the findings of               this study.
+
+Frontiers in Psychology | www.frontiersin.org                          6                                      July 2021 | Volume 12 | Article 701926
+Liu and Xu                                                                                                                                              Testing Effects of FLLA
+
+
+
+AUTHOR CONTRIBUTIONS                                                                       authors contributed             to    the    article    and      approved       the
+                                                                                           submitted version.
+ML designed the research, analyzed the data, wrote
+the Results and Discussion part, and proofread                                             FUNDING
+the manuscript. HX collected the data, wrote the
+other parts and proofread the manuscript.      All                                         This research was sponsored by 2021 Top-Notch Students of
+                                                                                           Basic Disciplines Training Program 2.0 Project (No. 20211008).
+
+
+REFERENCES                                                                                    and listening performance. Indones. J. Engl. Lang. Teach. 10, 30–51.
+                                                                                              doi: 10.25170/ijelt.v10i1.657
+Arnold, J. (2000). Seeing through listening comprehension exam anxiety. TESOL              MacIntyre, P. D., Baker, S. C., Clément, R., and Donovan, L. A. (2002). Sex and age
+   Q. 34, 777–786. doi: 10.2307/3587791                                                       effects on willingness to communicate, anxiety, perceived competence, and L2
+Bekleyen, N. (2009). Helping teachers become better English students: causes,                 motivation among junior high school French immersion students. Lang. Learn.
+   effects, and coping strategies for foreign language listening anxiety. System 37,          52, 537–564. doi: 10.1111/1467-9922.00194
+   664–675. doi: 10.1016/j.system.2009.09.010                                              MacIntyre, P. D., and Gardner, R. C. (1994). The subtle effects of language anxiety
+Chang, A. C. (2008). Sources of listening anxiety in learning English as a foreign            on cognitive processing in the second language. Lang. Learn. 44, 283–305.
+   language. Percept. Mot. Skills 10, 21–34. doi: 10.2466/pms.106.1.21-34                     doi: 10.1111/j.1467-1770.1994.tb01103.x
+Cohen, J. (1988). Statistical Power Analysis for the Behavioral Sciences, 2nd Edn.         Maleki, A. (2007). Teachability of communication strategies: an Iranian
+   Mahwah, NJ: Lawrence Erlbaum Associates.                                                   experience. System 35, 583–594. doi: 10.1016/j.system.2007.04.001
+Dewaele, J. M. (2017). The dynamic interactions in foreign language classroom              Roussel, S. (2011). A computer assisted method to track listening
+   anxiety and foreign language enjoyment of pupils aged 12 to 18. A                          strategies in second language learning. ReCALL 23, 98–116.
+   pseudo-longitudinal investigation. J. Eur. Second Lang. Assoc. 1, 12–22.                   doi: 10.1017/S0958344011000036
+   doi: 10.22599/jesla.6                                                                   Serraj, S., and Noordin, N. B. (2013). Relationship among Iranian EFL
+Elkhafaifi, H. (2005). Listening comprehension and anxiety in the Arabic language             students’ foreign language anxiety, foreign language listening anxiety and
+   classroom. Mod. Lang. J. 89, 206–220. doi: 10.1111/j.1540-4781.2005.00275.x                their listening comprehension. Engl. Lang. Teach. 6, 1–12. doi: 10.5539/elt.
+Golchi, M. M. (2012). Listening anxiety and its relationship with listening strategy          v6n5p1
+   use and listening comprehension among Iranian IELTS learners. Int. J. Engl.             Wang, S. Y., and Cha, K. W. (2019). Foreign language listening anxiety factors
+   Linguist. 2, 115–128. doi: 10.5539/ijel.v2n4p115                                           affecting listening performance of Chinese EFL learners. J. Asia TEFL 16,
+Gregersen, T. (2020). Dynamic properties of language anxiety. Stud. Second Lang.              121–134. doi: 10.18823/asiatefl.2019.16.1.8.121
+   Learn. Teach. 10, 67–87. doi: 10.14746/ssllt.2020.10.1.4                                Xiangming, L., Liu, M., and Zhang, C. (2020). Technological
+Hasan, D. C., and Fatimah, S. (2014). “Foreign language anxiety in relation                   impact on language anxiety dynamic. Comput. Edu. 150:103839.
+   to gender equity in foreign language learning: a comparative study between                 doi: 10.1016/j.compedu.2020.103839
+   Australia and Indonesia,” in Equality in Education: Fairness and Inclusion, eds         Yamauchi, Y. (2014). Revised version of the foreign language listening anxiety
+   H. Zhang, P. W. K. Chan, and C. Boyle (Boston, MA; Taipei: Sense Publishers),              scale: precise description of subordinate concepts’ influence on learners. Annu.
+   183–193. doi: 10.1007/978-94-6209-692-9_14                                                 Rev. Engl. Lang. Edu. Jpn. 1, 143–158. doi: 10.20581/arele.25.0_143
+Horwitz, E. K., Horwitz, M. B., and Cope, J. (1986). Foreign language classroom            Zhang, X. (2013). Foreign language listening anxiety and listening performance:
+   anxiety. Mod. Lang. J. 70, 125–132. doi: 10.1111/j.1540-4781.1986.tb05256.x                conceptualizations and causal relationships. System 41, 164–177.
+Hwa, S. P. (2014). The Impact of Gender on Speaking Anxiety Among Malaysian                   doi: 10.1016/j.system.2013.01.004
+   Tertiary ESL Learners. Retrieved from https://icsai.org/procarch/1icllce/1icllce-
+   42.pdf (accessed June 28, 2020).                                                        Conflict of Interest: The authors declare that the research was conducted in the
+Liu, M. (2016). Interrelations between foreign language listening anxiety and              absence of any commercial or financial relationships that could be construed as a
+   strategy use and their predicting effects on test performance of high-and low-          potential conflict of interest.
+   proficient Chinese university EFL learners. Asia Pac. Edu. Res. 25, 647–655.
+   doi: 10.1007/s40299-016-0294-1                                                          Copyright © 2021 Liu and Xu. This is an open-access article distributed under the
+Liu, M. (2021). Foreign language classroom anxiety, gender, discipline, and English        terms of the Creative Commons Attribution License (CC BY). The use, distribution
+   test performance: a cross-lagged regression study. Asia Pac. Edu. Res. 1, 1–11.         or reproduction in other forums is permitted, provided the original author(s) and
+   doi: 10.1007/s40299-020-00550-w                                                         the copyright owner(s) are credited and that the original publication in this journal
+Liu, M., and Thondhlana, J. (2015). A study of Chinese university EFL                      is cited, in accordance with accepted academic practice. No use, distribution or
+   learners’ foreign language listening anxiety, listening strategy use                    reproduction is permitted which does not comply with these terms.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                          7                                               July 2021 | Volume 12 | Article 701926
+

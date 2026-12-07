@@ -1,0 +1,1099 @@
+                                                                                                               TYPE Original Research
+                                                                                                               PUBLISHED 11 September 2026
+                                                                                                               DOI 10.3389/fpsyg.2026.1890808
+
+
+
+
+                                             Student-AI interaction in
+OPEN ACCESS
+                                             computer-assisted consecutive
+EDITED BY
+Aline Ferreira,
+                                             interpreting: patterns and
+University of California, Santa Barbara,
+United States                                performance
+REVIEWED BY
+Rui Xie,
+Shenzhen Technology University, China        Huolingxiao Kuang 1, Jingyi Li 2 and Yu Weng 2*
+Leonardo Nunes,
+Federal University of Minas Gerais, Brazil
+                                             1
+                                              School of Foreign Languages, Renmin University of China, Beijing, China, 2Department of Language
+Sukayna Ali,                                 Science and Technology, The Hong Kong Polytechnic University, Hong Kong, Hong Kong SAR, China
+The University of Jordan, Jordan
+
+*CORRESPONDENCE
+Yu Weng
+                                             While student-AI interaction patterns have been explored in self-paced cross-
+  yu-rachel.weng@polyu.edu.hk
+                                             linguistic tasks such as L2 writing and translation post-editing, little is known
+RECEIVED 25 May 2026
+REVISED 10 August 2026
+                                             about how students interact with AI in bilingual tasks under intense cognitive
+ACCEPTED 21 August 2026                      and temporal constraints. This study uses computer-assisted consecutive inter-
+PUBLISHED 11 September 2026
+                                             preting (CACI) as a window to examine student-AI interaction patterns in such
+CITATION                                     high-stakes environments. Twenty-two Chinese-native interpreting trainees,
+Kuang H, Li J and Weng Y (2026)
+Student-AI interaction in                    grouped by prior AI training experience, performed bidirectional CACI tasks using
+computer-assisted consecutive                AI-enabled systems integrating automatic speech recognition (ASR) and machine
+interpreting: patterns and performance.      translation (MT) features. With data collected from eye-tracking, pen-recording,
+Front. Psychol. 17:1890808.
+doi: 10.3389/fpsyg.2026.1890808              and voice-recording, the study reveals that: (a) four interpretable interaction pro-
+                                             files emerge: Intensive Engagers (heavy AI reliance), Fast Scanners (scanning-
+COPYRIGHT
+© 2026 Kuang, Li and Weng. This is an        based processing), Traditionalists (minimal AI reliance), and Frequent Switchers
+open-access article distributed under        (shifts between AI support and handwritten notes); (b) these patterns shift dynam-
+the terms of the Creative Commons            ically between the comprehension and production stages of interpreting, while
+Attribution License (CC BY). The use,
+distribution or reproduction in other        targeted CACI training was associated with more stable, AI-oriented patterns; and
+forums is permitted, provided the            (c) students’ interaction patterns during the comprehension stage, but not the
+original author(s) and the copyright         production stage, are significantly associated with performance quality. These
+owner(s) are credited and that the
+original publication in this journal is      findings highlight the heterogeneity and variability of student-AI interaction pat-
+cited, in accordance with accepted           terns across different stages of complex bilingual tasks and underscore training
+academic practice. No use, distribution      effects on shaping students’ behaviors and performance.
+or reproduction is permitted which does
+not comply with these terms.
+                                             KEYWORDS
+
+                                             behavioral patterns, computer-assisted consecutive interpreting, mixed-methods
+                                             study, student-AI interaction, training effects
+
+
+
+
+                                             1 Introduction
+                                                 The integration of artificial intelligence (AI) into language education has presented a dou-
+                                             ble-edged sword. On the one hand, AI systems built upon core functionalities like automatic
+                                             speech recognition (ASR) and machine translation (MT) have proven powerful learning
+                                             resources, providing timely and personalized support and enhancing learning efficiency (e.g.,
+                                             Tsai, 2022; Van Lieshout and Cardoso, 2022; Wang H. et al., 2023; Liu and Wang, 2024; Zhong
+                                             and Ma, 2025). On the other hand, uncritical adoption of these tools raises significant concerns
+                                             regarding over-reliance (Jose et al., 2025; Ninghardjanti et al., 2025; Zhong and Ma, 2025) and
+                                             unsustainable learning (Kim and Cho, 2025; Jose et al., 2025; Ninghardjanti et al., 2025).
+                                             Therefore, to ensure that AI serves as an empowering partner rather than a “free ride,” examin-
+                                             ing student-AI interaction patterns during actual task performance becomes imperative.
+
+
+Frontiers in Psychology                                            01                                                            frontiersin.org
+Kuang et al.                                                                                                                   10.3389/fpsyg.2026.1890808
+
+
+
+
+However, recent studies examining the behavioral patterns of student-               et al., 2018; Wang and Wang, 2019; Defrancq and Fantinuoli, 2021;
+AI interaction in different language mediation settings remain mostly               Cheung and Li, 2022; Ünlü and Doğan, 2024; Yu and Shao, 2025).
+confined to self-paced learning tasks, where learners are allowed to                More recent studies have shifted attention to the interpreting pro-
+pause, consult, and revise AI-generated output in an iterative manner               cess, examining AI tools’ potential to reduce interpreters’ cognitive
+(e.g., Wang X. et al., 2023; Ji et al., 2024; Cai and Tian, 2026; Li et al.,        load (e.g., Li and Chmiel, 2024; Yu and Shao, 2025) and psychologi-
+2026). Consequently, student-AI interaction patterns remain relatively              cal stress (e.g., Olalla-Soler et al., 2023), while also examining inter-
+underexplored in tasks characterized by high temporal pressure and                  preters’ perceptions of these tools (e.g., Su and Li, 2024; Wang et al.,
+intense cross-linguistic switching demand.                                          2025; Zhang et al., 2026). Despite these insights, three important
+      Interpreting is widely recognized as one of the most complex                  research gaps remain: (1) a predominant focus on simultaneous
+bilingual skills, characterized by rapid interlingual transfer under tight          interpreting (SI), leaving consecutive interpreting (CI) relatively
+time constraints (Yu and Dong, 2022) and inherent multitasking that                 underexplored; (2) a participant profile dominated by student inter-
+requires coordinated cognitive efforts such as listening and analysis,              preters with limited or no CAI training background; and (3) a
+production, memory, and coordination (Gile, 2002). These cognitive                  research focus largely on product improvement or process ease
+demands distinguish interpreting from other second-language-medi-                   (e.g., cognitive load), rather than on the student–AI interac-
+ated tasks, and its real-time, high-stakes nature offers a distinctive              tion itself.
+window to examine student-AI interaction dynamics.                                       The few prior CI studies converge on a consistent trade-off. Wang
+      These demands have motivated the development of computer-                     and Wang (2019) tested MT support from Google Translate, Ünlü and
+assisted interpreting (CAI), a family of tools, including AI-driven                 Doğan (2024) incorporated ASR, MT, and other support via Sight-
+technologies such as ASR and MT, that support interpreters at work.                 Terp, and Yu and Shao (2025) examined Otter.ai-generated ASR tran-
+In contemporary CAI, interpreters often work with real-time ASR                     scripts. All three studies reported improved interpreting accuracy or
+transcripts for source speech comprehension and MT references for                   fidelity in tool-assisted conditions. However, these gains were fre-
+target speech production. While offering aids, it requires dynamic                  quently accompanied by reduced fluency, evidenced by more disflu-
+coordination between internal cognitive processing and external AI                  ency markers, lower delivery rates, and longer task completion times.
+consultation (Fantinuoli, 2023), imposing an additional Human-                      Yu and Shao (2025) proposed that this performance trade-off arises
+Machine Interaction Effort (Gile, 2025). Unlike translation tasks, the              because AI-induced comprehension and memory benefits are offset
+fleeting nature of spoken language allows for no “pause-and-ponder”;                by additional coordination and processing demands when managing
+decisions to trust or reject AI input must be made under intense time               external input, an assumption supported by their finding that self-
+pressure. Recent studies suggest that interpreting trainees approach                reported task load remained similar in AI-supported versus conven-
+AI support in highly varied ways, largely due to their developing                   tional settings. Complementing this pattern of accuracy-fluency
+expertise and the lack of systematic, established strategies for engaging           trade-offs, findings from Zhang et al. (2026) point to a further quality
+with AI, which leads to notable effects on interpreting performance                 dimension shaped by directionality: with ASR and MT support (pro-
+(e.g., Wang and Wang, 2019; Defrancq and Fantinuoli, 2021; Sun et                   vided through iFlytek machine interpreting system), interpreting into
+al., 2021; Tan et al., 2025; Wang et al., 2025). Coupled with instructors’          the A language (L1) yielded superior performance and lower cognitive
+insufficient knowledge about student-AI interaction patterns, this pre-             load compared to into-B (L2). This suggests that technological affor-
+vents evidence-based curriculum design for AI-assisted interpreting                 dances offer limited mitigation of the fundamental processing asym-
+(Guo et al., 2024).                                                                 metries between into-A and into-B interpreting directions. Overall,
+      Against this backdrop, we examine student-AI interaction pat-                 existing empirical research on CACI reports mixed effects of AI sup-
+terns in complex bilingual tasks—using computer-assisted consecutive                port on interpreting quality while also indicating possible cognitive
+interpreting (CACI) as the study context—across four interconnected                 reconfiguration as interpreters adapt to technology integrated into the
+dimensions: (1) characterizing fine-grained interaction behaviors                   workflow.
+under varying AI-support conditions, (2) investigating pattern shifts                    CAI research broadly agrees that targeted training shapes how
+across the input (listening/note-taking) and output (reformulating/                 interpreters use AI support (Defrancq and Fantinuoli, 2021; Guo et
+note-reading) stages of interpreting (Gile, 2009), (3) examining how                al., 2023; Li and Chmiel, 2024), yet what counts as training varies
+formal training modulates interaction patterns, and (4) exploring                   notably regarding its duration and pedagogical approach: from
+associations between pattern adoption and interpreting performance.                 2 hours (Frittella and Rodríguez, 2022) to over 2 months (Chen and
+Altogether, we aim to contribute empirical insights into effective AI               Kruger, 2023, 2024a, 2024b), delivered through classroom demonstra-
+integration for interpreting and broader bilingual processing tasks,                tions (Tan et al., 2025), theory-and-practice seminars (Restuccia,
+contributing to practical design of CAI tools, pedagogical support for              2024), and self-paced online modules (Frittella and Rodríguez, 2022).
+interpreter training, and future research on human-AI collaboration.                Only three of these studies on CI provided structured training. Chen
+                                                                                    and Kruger (2023, 2024a, 2024b) proposed a novel CACI workflow in
+                                                                                    which interpreters respeak the source speech to trigger ASR transcrip-
+                                                                                    tion, then draw on the resulting transcript and its MT rendering when
+2 Research background                                                               producing the target speech. They developed and evaluated a 10-week
+                                                                                    blended training program for this mode. Post-training results showed
+     Existing empirical research on CAI has primarily focused on                    that students achieved overall higher interpreting quality in CACI
+the impact of technology integration on the product and process of                  than in conventional CI for both directions, though fluency gains and
+interpreting. Product-oriented studies have generally reported gains                reduced cognitive load appeared only from L1 into L2. Structured
+in interpreting accuracy, but not necessarily in fluency (e.g., Desmet              training and directionality therefore both condition CACI effects.
+
+
+
+Frontiers in Psychology                                                        02                                                             frontiersin.org
+Kuang et al.                                                                                                                 10.3389/fpsyg.2026.1890808
+
+
+
+
+     Yu and Shao (2025) provided participants with five two-hour ses-             (with and without CACI training experience), two interpreting direc-
+sions (spanning 10 weeks in total) covering ASR application and inter-            tions (from Chinese to English and vice versa), and three AI configu-
+preting practice. Beyond quantitative findings, interviews revealed               rations (low-quality ASR, high-quality ASR, and ASR-plus-MT) in the
+that participants struggled to integrate ASR transcripts with note-               investigation. Altogether, this study aims to provide a process-oriented
+taking—a core conventional CI component. The challenge lies in coor-              account of student-AI interaction patterns in CACI, investigating their
+dinating visual attention between the screen-displayed ASR transcript             shifts across different interpreting stages and following targeted train-
+and paper-based notes, which introduces frequent attentional switches             ing. By typologizing student-AI interaction in this time-pressured
+that counter any cognitive load reductions ASR might provide, thereby             bilingual task, this study seeks to inform interpreter education and
+undermining its potential efficiency benefits. Unlike the technology-             broader complex language skill acquisition where effective AI integra-
+as-assistance approaches, Chang and Yamada (2026) examined GenAI                  tion hinges on rapid, selective, and accountable AI use.
+as a learning tool, integrated into preparation, inter-attempt support,
+and post-performance feedback stages of interpreting. The eight-week
+study revealed students’ progression from passive tool use to metacog-
+nitive engagement, yet this focused training context differs fundamen-            3 Method
+tally from real-time interpreting demands, limiting the transferability
+of learning gains to authentic interpreting scenarios.                            3.1 Participants
+     Direct evidence on the interpreter-AI interaction itself is scarce.
+Within interpreting, the closest comes from Jiang (2025), who                          Twenty-seven native Chinese-speaking Master’s students were
+observed caption-viewing behavior in ASR-supported SI and identi-                 initially recruited from four interpreting programs in Beijing. After
+fied three patterns: (1) frequent caption viewing, reflecting difficulty          excluding the participants with incomplete eye-tracking data, 22 par-
+to balance speaking, reading, and listening simultaneously; (2) infre-            ticipants were included in the analysis. Participants were assigned to
+quent but prolonged viewing, indicating heavy reliance on captions;               two groups based on whether they had received formal AI-assisted
+and (3) moderate frequency and duration, representing strategic inte-             interpreting training. Group A (n = 11; 11 female) had completed sys-
+gration between independent processing and ASR consultation. In                   tematic CACI training and was recruited from a single institution to
+written translation, Cai and Tian (2026) quantified student-AI interac-           standardize that exposure. The training was delivered through a
+tion through process metrics such as AI engagement time and fre-                  16-week compulsory course in an interpreting program. At the time
+quency, identifying distinct interaction profiles that varied                     of data collection, the course had been offered for 2 years and there-
+significantly in translation quality. This finding underscores that inter-        fore followed a relatively well-established instruction design. It
+action patterns, and not the availability of AI support alone, pro-               focused on introducing core concepts of AI-assisted interpreting and
+foundly shape translation outcomes.                                               providing opportunities for students to practice with various AI tools,
+     However, Cai and Tian’s (2026) findings do not transfer directly             adhering to its pre-defined objectives and syllabus. Crucially, instruc-
+to interpreting. In self-paced translation, human-AI interaction is               tion emphasized exploratory engagement and critical reflections
+often mediated through explicit conversational turns, the extreme                 rather than prescribing specific interpreting workflows.
+temporal constraints of interpreting necessitate a distinct, implicit                  Group B (n = 11; 8 female, 3 male) had no systematic AI-assisted
+interaction where interpreters make trust-or-not decisions in real                interpreting training and was recruited from three other institutions.
+time, potentially inducing additional cognitive demands and workflow              Potential confounds related to institutional differences (e.g., curricula
+complexity (e.g., Du and Wang, 2025; Li and Chmiel, 2024; Peng et al.,            variation, teaching practices, student characteristics) were addressed
+2025; Zhang and Xie, 2025). Interpreting studies that invoke interac-             or mitigated in several ways. All participants, across both groups, were
+tion patterns to explain their findings typically infer them from post-           enrolled in the interpreting stream of two-year Master of Translation
+task interviews or unsystematic observations (e.g., Defrancq and                  and Interpreting (MTI) programs at top-tier universities. They had all
+Fantinuoli, 2021; Frittella and Rodríguez, 2022; Wang et al., 2025;               completed first-year core coursework covering both consecutive and
+Zhang and Xie, 2025). Jiang (2025) aside, no interpreting research has            simultaneous interpreting, providing them with comparable founda-
+derived interaction profiles from quantitative process data.                      tional training and curricular preparation. Furthermore, as detailed
+     To address these gaps, the present study examines student-AI                 in Table 1, the two groups had comparable self-reported English pro-
+interaction patterns in CACI, a prototypical high-pressure bilingual              ficiency and general interpreting training experience. Ethical approval
+task that introduces unique Human-Machine Interaction Effort based                was obtained prior to the study.
+on Gile’s (2025) updated Effort Model. The embedded time pressure
+and bilingual coordination demand of CACI, coupled with its stage-                3.2 Materials
+based structure (input and output), make interaction dynamics
+observable under shifting task demands. During the input stage,                        The study reported here belongs to a larger project on computer-
+where interpreters conventionally rely on note-taking for source infor-           assisted language learning, with eight speeches developed in total as
+mation storage and comprehension, real-time ASR transcripts and                   experimental stimuli. For this study, three Chinese and three English
+MT references provide externalized support that may reconfigure the               speeches were used for low-quality ASR, high-quality ASR, and ASR-
+trade-off between note-taking and memory. During the output stage,                plus-MT task conditions.
+students must deliver accurate and fluent renderings through a coor-                   Initial speech drafts were generated using ChatGPT-4o based on
+dinative use of handwritten notes and ASR/MT outputs. This work-                  two typical official conference addresses (one Chinese, one English).
+flow enables tracing how students distribute attention and integrate              A detailed prompt directed ChatGPT to create speeches of 110 words
+AI support across interpreting stages. To capture interaction patterns            in English and 165 words in Chinese (given the 1.5:1 Chinese charac-
+across diverse realistic conditions, we include two participant groups            ter-to-English word ratio in Sun et al., 1985). This length
+
+
+Frontiers in Psychology                                                      03                                                             frontiersin.org
+Kuang et al.                                                                                                                                10.3389/fpsyg.2026.1890808
+
+
+
+TABLE 1 Participant details.
+                                                                                                 corresponding English and Chinese speeches for each AI mode
+    Category                           Group A                     Group B                       (Table 2).
+                                       with CACI                   no CACI                            At the discourse level, the six speeches shared a comparable four-
+                                        training               training (n = 11)                 point enumerative conference-speech macrostructure. Each speech
+                                        (n = 11)                                                 began with an audience address and a brief topic introduction, explic-
+    Age                              24.45 (SD = 2.02)            23.27 (SD = 0.90)
+                                                                                                 itly previewed four main points, and then developed four numbered
+                                                                                                 thematic units. Each unit introduced a focal action or topic and pro-
+    English proficiency:             77.45 (SD = 4.30)           78.29 (SD = 4.42)2
+                                                                                                 vided explanatory, consequential, or benefit-related information.
+    TEM8 scores    1
+                                                                                                 None of the speeches contained an extended narrative, counterargu-
+    Interpreting training             2.14 (SD = 1.30)            2.18 (SD = 0.57)               ment, or separate concluding section, with closure generally incorpo-
+    time (years)                                                                                 rated into the final unit. The materials were therefore considered
+    Note-taking training              1.82 (SD = 1.23)            1.32 (SD = 0.75)               comparable in overall macrostructure.
+    time (years)
+1
+ The Test for English Majors Grade Eight (TEM8) is a national English test in China. 2The
+                                                                                                 3.3 Experiment set-up and procedures
+TEM8 score for Group B is based on 7 students. The remaining 4 students without TEM8
+scores had English proficiency at CEFR C1 level or above.                                             We used the iFlytek platform, which features an interface includ-
+                                                                                                 ing an ASR/MT display area on the left and a virtual notepad on the
+(approximately one-minute in duration) aligned with students’                                    right, to facilitate the experiment (Figure 1a). The platform automati-
+common classroom practices and interpreting proficiency test seg-                                cally divided speeches into segments based on transitional keywords
+ments. The speeches closely mirrored the reference texts’ content                                (e.g., “first of all”, “in conclusion”). As the materials were structured
+structure, tone, and linguistic style. Subsequently, two interpreting                            into five sections with such transitional expressions, the platform pro-
+instructors selected and refined eight speeches for logical coherence                            duced identical segment structures across all tasks, ensuring structural
+and appropriate expressions, ensuring both English and Chinese ver-                              and visual uniformity across different tasks.
+sions were comparable in complexity while varying only in content                                     Participants took notes using a digital pen on a Huion Kamvas
+and source language. A five-student pilot study confirmed that all                               Pro16 digital drawing tablet. The tablet offers a 1,920 × 1,080 pixel
+speeches conveyed a substantial amount of information that necessi-                              screen resolution and accompanies a foldable stand allowing for a
+tated note-taking for successful interpretation. While Chinese and                               comfortable 45° viewing angle. During the interpreting tasks, the par-
+English materials were controlled for length, pilot participants found                           ticipants were free to write anywhere on the screen, including the
+that the Chinese texts presented a higher overall information load. The                          ASR/MT display area.
+instructors therefore recalibrated Chinese text length to approximately                               Participants’ eye and pen movements were recorded during
+135 words. The finalized texts were reviewed for information load and                            both the input (listening and note-taking) and output (note-read-
+readability, with minor adjustments to ensure balance and consistency                            ing and speech production) stages of interpreting via a Tobii Glass
+across all materials (Table 2).                                                                  3 eye-tracker (sampling rate: 100 Hz) and a Huion digital pen. The
+     To complement the pilot feedback, we further assessed the materi-                           interpretation outputs were recorded using an iFlytek recording
+als using objective measures of lexical frequency, information density,                          pen to ensure accurate synchronization with system logs
+and syntactic complexity. These measures were intended to establish                              (Figure 1b).
+operational comparability for the experimental tasks. English idea                                    The experiment began with participants signing an informed con-
+density was calculated using CPIDR 5.0, while Chinese propositions                               sent and adjusting the eye-tracker lenses to match their vision pre-
+were manually coded through HanLP-assisted semantic-role analysis                                scriptions. In the warm-up session, participants completed one
+using rules informed by Chinese Proposition Bank 3.0 (CPB3;                                      interpreting task in the ASR-assisted mode and another in the ASR-
+LDC2013T13). Lexical difficulty was indexed by the mean Zipf fre-                                plus-MT assisted mode, followed by a time-free break. The main
+quency of nouns, verbs, adjectives, and adverbs, using SUBTLEX-US                                experiment comprised three tasks per direction (i.e., E-C and E-C)
+(Brysbaert and New, 2009) for English and SUBTLEX-CH (Cai and                                    presented in counterbalanced order. Following each task, participants
+Brysbaert, 2010) for Chinese. Syntactic complexity was indexed by                                completed a brief questionnaire assessing their perceptions of the AI
+dependency distance under the Universal Dependencies framework.                                  tools. After interpreting, cued retrospection interviews were con-
+Detailed calculation and preprocessing procedures are provided in                                ducted to discuss their experience with different interpreting modes,
+Appendix A, and the results are reported in Table 2.                                             explain their note-taking choices, and reflect on problem-solving
+     To ensure consistent audio quality and speaker style, all materials                         strategies. The experiment lasted 70–80 min.
+were converted into audio via www.text-to-speech.com using a stan-
+dard accent voice and uniform speech rate. No participants ques-                                 3.4 Measures
+tioned the authenticity of the synthesized voices in neither pilot nor
+the formal study. To avoid variability of ASR outputs across partici-                                Eye movements consists primarily of fixations and saccades.
+pants caused by network issues or model fluctuations, the AI outputs                             Fixations are relatively static states of the eyes, typically lasting
+for each speech was pre-recorded. During the experiment, the                                     around 200–300 milliseconds, where visual information is
+researcher played the videos where the ASR and MT results unfolded                               acquired and processed; saccades are rapid eye movements
+dynamically as the audio played. The ASR accuracy rate (calculated as                            between fixations, typically lasting between 20 and 200 millisec-
+the percentage of correctly-transcribed words) and MT quality (indi-                             onds (Carter and Luke, 2020). While fixations are commonly
+cated by BLEURT-20 score) were carefully matched between the                                     believed to indicate where cognitive processing is occurring and
+
+
+
+Frontiers in Psychology                                                                     04                                                             frontiersin.org
+      Kuang et al.                                                                                                                                                                                                                                                                                                                                                                                                                                                                                  10.3389/fpsyg.2026.1890808
+
+
+
+
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        the intensity of that processing, saccades are crucial for reposition-
+
+                                                  MT BLEURT-20
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        ing the eyes to bring new visual information into focus. This pro-
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        vides the fundamental basis for deriving relevant eye-tracking
+
+
+
+
+                                                                                                                                                                                 We targeted 85% ASR accuracy for the low-quality condition, as rates below 90% impair interpreting performance (Li and Chmiel, 2024), by introducing evenly-distributed recognition errors across word class (nouns, verbs, adjectives) and context dependency.
+                                                                 n/a                  n/a                  0.602         n/a                  n/a                  0.656                                                                                                                                                                                                                                                                                indicators to examine participants’ AI interaction patterns in this
+
+                                                      score
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        study. Meanwhile, established process-oriented translation and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        interpreting research employing eye-tracking and screen recording
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        have demonstrated that metrics such as interaction time, fixation
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        count per second, and regression measures are able to capture key
+                                                    ASR
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        aspects of translators’ and interpreters’ behavior (e.g., Doherty et
+                                                  accuracy       0.851                0.990                0.984         0.852                0.993                0.978
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        al., 2022; Du and Wang, 2025; Cai and Tian, 2026; Yuan and
+                                                    rate                                                                                                                                                                                                                                                                                                                                                                                                Wang, 2023).
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             Accordingly, we adopted six eye-tracking measures to quantify
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        participants’ interactions with AI tools for the subsequent cluster
+
+
+                                                  Duration
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        analysis (see Table 3). With areas of interest (AOIs) drawn on the AI
+                                                                    1′21”                1′16”                1′28”         1′25”                1′24”                1′18”                                                                                                                                                                                                                                                                             display area (for ASR and MT references) and the notepad area (for
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        handwritten notes), AI reading proportion and count of switches
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        between the two AOIs were used to capture the distribution and
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        dynamics of overt visual attention. Regression saccade rate and sac-
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        cade amplitude characterize scanning behavior, with the former indi-
+                                                  Dependency                                                                                                                                                                                                                                                                                                                                                                                            cating the frequency of backward eye movements for information
+                                                                 2.398                2.273                2.314         2.537                2.659                2.321                                                                                                                                                                                                                                                                                reanalysis and the latter reflecting the spatial extent of visual explora-
+                                                   distance
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        tion. Fixation frequency and deep fixation proportion index process-
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        ing density and depth, revealing whether interpreters engaged in
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        rapid, shallow scanning or slower, more deliberate cognitive
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        processing.
+                                                  Sentence                                                                                                                                                                                                                                                                                                                                                                                                   To investigate note-taking behavior, process-oriented (note-tak-
+                                                                 13.375               11.556               13.889        12.273               13.500               11.333                                                                                                                                                                                                                                                                               ing duration) and product-oriented (note counts) measures were
+                                                   length                                                                                                                                                                                                                                                                                                                                                                                               derived from pen-recordings following previous note-taking research
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        (Chen, 2020; Kuang and Zheng, 2022). These measures were calcu-
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        lated, respectively, for the left AI support area and the right notepad
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        area to identify whether students directly interacted with the AI out-
+                                                  Sentence                                                                                                                                                                                                                                                                                                                                                                                              puts or engaged in relatively independent note-taking.
+                                                                 8                    9                    9             11                   10                   12
+
+                                                   count
+                                                                                                                                                                                                                                                                                                                                                                                                                                                             Interpreting products were examined from two aspects: tempo-
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        ral features and interpretation quality. The former was assessed
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        through overall length (target speech duration), hesitation frequency
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        (silent pause count), hesitation intensity (silent pause duration pro-
+                                                   Idea                                                                                                                                                                                                                                                                                                                                                                                                 portion), and disruptions within ongoing speech (including filled
+                                                                 0.505                0.500                0.508         0.504                0.511                0.507
+                                                  density                                                                                                                                                                                                                                                                                                                                                                                               pauses and disfluencies such as repetitions, false starts, and repairs)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        based on previous studies (Yu and Van Heuven, 2017). The later was
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        investigated through expert ratings by two experienced interpreters
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        across three dimensions: information completeness (InfoCom), flu-
+                                                     Zipf                                                                                                                                                                                                                                                                                                                                                                                               ency of delivery (FluDel), and target language quality (TLQual)
+                                                                 4.091                4.006                3.821         4.552                4.369                4.620
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        (Han, 2019), using an 8-point scale distributed across four perfor-
+                                                  frequency                                                                                                                                                                                                                                                                                                                                                                                             mance bands. Raters first categorized performances into a band
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        before assigning specific scores. Inter-rater reliability coefficients of
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        the assessments (0.774 ~ 0.854) exceeded the acceptable threshold
+                                                  Word                                                                                                                                                                                                                                                                                                                                                                                                  of 0.70.
+                                                                 107                  104                  125           135                  135                  136
+                                                  count
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        3.5 Statistical analysis
+
+
+
+
+TABLE 2 Details of speeches used in this study.
+                                                                                                           ASR plus MT                                             ASR plus MT
+                                                                                                                                                                                                                                                                                                                                                                                                                                                            K-means cluster analysis was used to identify the fundamental
+
+                                                  AI mode        Low-quality          High-quality                       Low-quality          High-quality
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        interaction patterns across the two interpreting stages. For cross-
+                                                                               ASR1                  ASR                               ASR2                  ASR                                                                                                                                                                                                                                                                                        stage comparability, each task at each stage was treated as a separate
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        observation and entered a unified dataset, yielding 264 stage-level
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        observations (132 input-stage and 132 output-stage observations)
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        nested within 22 participants. Each observation was represented by
+
+                                                  Speech         English 1            English 2            English 3     Chinese 1            Chinese 2            Chinese 3
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        the same the six eye-tracking measures (see section 3.4), which were
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        standardized to Z-scores to ensure equal weighting (Jain, 2010).
+                                                                                                                                                                                         1,2                                                                                                                                                                                                                                                            Clusters were defined on this merged data, and the resulting cluster
+
+
+      Frontiers in Psychology                                                                                                                                                                                                                                                                                                                                                                                                                      05                                                              frontiersin.org
+Kuang et al.                                                                                                          10.3389/fpsyg.2026.1890808
+
+
+
+
+   FIGURE 1
+   Interface of iFlytek (a) and experimental setup (b) of the study.
+
+
+
+
+centers were used to assign cluster membership for samples from             centroids, principal component analysis projections of the four clus-
+each stage separately. This methodology ensures that cluster labels         ters, and the cluster determination details are provided in
+represent the same behavioral patterns across both stages, enabling         Appendix B.
+meaningful interpretation of pattern consistency and transitions.               To examine whether the identified clusters differed on the cluster-
+The optimal number of clusters (k) was determined using multiple            ing measures themselves, one-way ANOVAs or Kruskal–Wallis tests
+convergent criteria: silhouette coefficient (Rousseeuw, 1987),              (depending on distribution normality) were conducted. Post-hoc
+Calinski-Harabasz index (Caliński and Harabasz, 1974), and Gap              pairwise comparisons were performed using Tukey’s HSD for para-
+statistic (Tibshirani et al., 2001). A combined score was calculated        metric analyses or Dunn’s test with Bonferroni correction for non-
+by normalizing each criterion to [0,1] and averaging across the             parametric analyses. All statistical analyses were conducted using
+three criteria, with the k value yielding the highest combined score        Python (version 3.9) with scipy, scikit-learn, and scikit-posthocs
+(k = 4) selected as optimal. Internal validity metrics, cluster             packages.
+
+
+Frontiers in Psychology                                                06                                                            frontiersin.org
+Kuang et al.                                                                                                                                            10.3389/fpsyg.2026.1890808
+
+
+
+TABLE 3 Details of the measures.
+
+
+
+    Data source                             Measures                                     Operationalization
+    Eye-tracking                            AI reading proportion                        The proportion of fixation duration allocated to the AI display area / the total fixation
+                                                                                         duration of the corresponding input or output stage
+
+                                            Regression saccade rate                      Regressive saccade1 count / total saccade counts of the corresponding stage
+
+                                            Saccade amplitude                            Average saccade amplitude of the corresponding stage
+
+                                            Fixation frequency                           Fixation count per minute of the corresponding stage
+
+                                            Deep fixation proportion                     Number of fixations > 250 ms / total fixation counts of the corresponding stage
+
+                                            Switch count                                 Number of switches between AI and notepad of the corresponding stage
+
+    Pen-recording                           Note count                                   Number of notes taken on the AI display area and the notepad area respectively
+
+                                            Note-taking duration                         Total handwriting time during note-taking on the AI display area and the notepad area
+                                                                                         respectively
+
+    Voice-recording (temporal aspect)       Target speech duration                       Target speech duration in milliseconds
+
+                                            Pause count                                  Number of pauses at 250 ms threshold
+
+                                            Pause duration proportion                    Total pause duration (at 250 ms threshold) / target speech duration
+
+                                            Filler count                                 Number of filler words
+
+                                            Disfluency count                             Number of disfluency markers
+
+    Voice-recording (quality aspect)        Information completeness                     The accuracy and completeness of the conveyed message content
+
+                                            Fluency of delivery                          The smoothness and continuity of speech production
+
+                                            Target language quality                      The grammatical correctness and idiomaticity of the output language
+Regressive saccades (backward eye movements) were operationalized as saccades with directional angles of 90–225 degrees, filtered automatically and manually verified.
+1
+
+
+
+
+4 Results                                                                                        second-lowest values for both measures in the notepad area. This
+                                                                                                 behavioral configuration points to a fragmented interaction style
+4.1 Interaction patterns in CACI                                                                 characterized by rapid, localized scanning with frequent short fixa-
+                                                                                                 tions rather than sustained attention on visual elements.
+     The cluster analysis based on the full dataset (264 stage-level sam-                        Accordingly, this pattern is named as Fast Scanners.
+ples) yielded four interpretable interaction patterns, with significant                              Cluster 3 maintains a workflow closest to traditional consecutive
+differences observed in all measures across the clusters (Table 4). The                          interpreting, with the least reading proportion, note count and note-
+boxplots in Figure 2 illustrate the distribution of the eye-tracking mea-                        taking duration in the AI area, but the highest note count and note-
+sures across the clusters, and Table 5 presents the distribution of note-                        taking duration in the notepad area. With the lowest fixation
+taking measures.                                                                                 frequency but the highest deep fixation proportion, this cluster fea-
+     Cluster 1 is marked by the highest AI reading proportion and the                            tures selective but cognitively demanding engagement with limited
+lowest switch count between AI and notepad areas in both stages of                               visual input. Saccade amplitudes are relatively long, and regression
+interpreting. Accordingly, it features with the highest note count and                           saccade rates are moderate, suggesting broad visual movements and
+longest note-taking duration within the AI display area and the lowest                           certain reanalysis. Switching count between areas is also low, consis-
+values for these measures in the notepad area. These together reflect                            tent with their behavioral pattern of reliance on memory and self-
+substantial attention to the AI outputs and limited attention shifts                             generated notes. This pattern can be marked as Traditionalists.
+during interpreting. Other eye-tracking measures remain moderate                                     Cluster 4 is distinguished by the highest switch frequency. AI
+except for relatively high regression saccade rates, which suggest a                             reading proportion is moderate, while regression rate and saccade
+certain level of reanalysis during AI-output reading. Collectively, these                        amplitudes are high, suggesting balanced engagement with AI refer-
+features portray this cluster as Intensive Engagers who primarily inter-                         ences and self-generated notes, coupled with broad visual exploration
+act with AI output through reading and direct annotation, largely                                across the interface. Levels of fixation frequency and deep fixation
+bypassing traditional notepad usage.                                                             proportions indicate moderate processing depth. This pattern reflects
+     Cluster 2 features the highest fixation frequency, lowest regres-                           an intensive integration strategy, in which interpreters actively coor-
+sion rates, saccade amplitudes and deep fixation proportions, indi-                              dinate multiple visual resources (AI text and notes) through frequent
+cating visually dense but shallow, short-range, and linear scanning.                             visual transitions. It is thus tagged as Frequent Switchers.
+Students show highly dispersed AI reading distributions, com-
+bined with low-to-moderate switches between the two AOIs, sug-                                   4.2 Cross-stage pattern transitions
+gesting the co-existence of both AI- and self-reliant approaches
+within this cluster. Regarding note-taking behavior, despite no                                      To examine behavioral consistency, we compared cluster member-
+significant differences with Cluster 3 or Cluster 4, this cluster                                ships at the input and output stages for each task. Results showed that
+shows the second-highest note count and note-taking duration in                                  58.3% of task samples maintained the same pattern across stages,
+the AI display area (though still very limited), and the                                         while 41.7% exhibited pattern shifts.
+
+
+Frontiers in Psychology                                                                     07                                                                           frontiersin.org
+Kuang et al.                                                                                                                                               10.3389/fpsyg.2026.1890808
+
+
+
+TABLE 4 Descriptive and inferential statistics for eye-tracking measures by cluster.
+
+
+
+    Measure                                 Cluster 1                      Cluster 2                     Cluster 3                   Cluster 4                    F/H Statistics
+    Sample count
+    Overall (n = 264)                        98 (37.12%)                    76 (28.79%)                  54 (20.45%)                  36 (13.64%)                         N/A
+
+    Input (n = 132)                          51 (38.64%)                    26 (19.70%)                  43 (32.58%)                  12 (9.09%)                          N/A
+
+    Output (n = 132)                         47 (35.61%)                    50 (37.88%)                   11 (8.33%)                  24 (18.18%)                         N/A
+
+    AI reading proportion
+    Overall                                  0.83 (0.17)a                   0.27 (0.32)b,c               0.12 (0.19)b                 0.35 (0.22)c                  H = 152.31***
+
+    Input                                    0.93 (0.07)a                    0.33 (0.41)b                0.11 (0.20)b                0.302 (0.08)b                   H = 83.78***
+
+    Output                                   0.71 (0.16) a
+                                                                             0.24 (0.26)b
+                                                                                                         0.16 (0.18) b
+                                                                                                                                      0.37 (0.26)b
+                                                                                                                                                                     H = 66.49***
+
+    Regression rate
+    Overall                                  0.33 (0.05)a                    0.27 (0.07)b                0.32 (0.06)a                 0.33 (0.05)a                   F = 16.04***
+
+    Input                                    0.34 (0.05)a                    0.24 (0.06)b                0.32 (0.07)a                 0.34 (0.06)a                   F = 18.00***
+
+    Output                                   0.33 (0.06)a                    0.29 (0.06)b                0.34 (0.06)a,b              0.33 (0.05)a,b                   H = 12.56**
+
+    Saccade amplitude
+    Overall                                  3.24 (0.79)a                    2.20 (0.52)b                3.87 (1.13)c                 4.14 (1.09)c                  H = 119.53***
+
+    Input                                    3.43 (0.81)a                    1.99 (0.54)b                3.98 (1.17)a,c               4.78 (1.39)c                   H = 58.59***
+
+    Output                                   3.03 (0.73)a                    2.31 (0.48)b                3.43 (0.87)a,c               3.82 (0.75)c                   H = 54.25***
+
+    Fixation frequency
+    Overall                                165.43 (34.38)a                 218.61 (33.75)b              103.36 (37.50)c             163.40 (29.11)a                 H = 149.56***
+
+    Input                                  159.84 (41.78)    a
+                                                                           221.81 (43.59)    b
+                                                                                                        98.81 (38.55)      c
+                                                                                                                                    150.93 (36.46)      a
+                                                                                                                                                                     H = 67.02***
+
+    Output                                 171.50 (22.87)a                 216.95 (27.67)b              121.17 (27.84)c            169.63 (23.06)a,c                 H = 71.33***
+
+    Deep fixation proportion
+    Overall                                  0.39 (0.12)a                    0.17 (0.12)b                0.56 (0.12)c                 0.39 (0.11)a                  H = 150.77***
+
+    Input                                    0.41 (0.14) a
+                                                                             0.15 (0.14)b
+                                                                                                         0.56 (0.13)   c
+                                                                                                                                      0.38 (0.09)   a
+                                                                                                                                                                     H = 66.99***
+
+    Output                                  0.378 (0.099)a                 0.174 (0.105)b               0.535 (0.082)c              0.387 (0.120)a,c                H = 73.514***
+
+    Switch count
+    Overall                                  3.30 (4.25)a                   7.00 (8.80)a,b               7.65 (6.90)b                36.03 (9.45)c                  H = 105.01***
+
+    Input                                    3.47 (4.23) a
+                                                                           7.69 (10.58)    a,b
+                                                                                                         7.77 (7.00) b
+                                                                                                                                     39.50 (10.53)      c
+                                                                                                                                                                     H = 40.63***
+
+    Output                                   3.11 (4.32)a                    6.64 (7.81)a                7.18 (6.81)a                34.29 (8.56)b                   H = 63.12***
+Values are presented as mean (standard deviation). H values denote Kruskal–Wallis test statistics and F values denote one-way ANOVA test statistics. ***p < 0.001, **p < 0.01, *p < 0.05.
+Superscript letters indicate the results of Dunn’s/Tukey’s HSD post hoc comparisons across clusters; means in the same row sharing the same superscript letter do not differ significantly
+(p ≥ 0.05), whereas means with different superscript letters differ significantly at p < 0.05. These apply to all subsequent tables.
+
+
+
+
+      Specifically, Cluster 2 (Fast Scanners) demonstrated the highest                                (Traditionalists), with Fast Scanners remaining stable but
+consistency rate at 96.2%, followed by Cluster 1 (Intensive Engagers)                                 Traditionalists transitioning widely. Cluster 4 (Frequent Switchers)
+at 74.5% and Cluster 4 (Frequent Switchers) at 50%. Cluster 3                                         included both groups during input but turned dominated by Group B
+(Traditionalists) was highly shifty, with only 18.6% of participants                                  during output.
+maintaining this pattern consistently. The pattern distributions by
+group, task mode and interpreting direction are presented in Figure 3.                                4.3 Associations between interpreting
+      As shown in Figure 3, task mode and interpreting direction had                                  products and interaction patterns
+little impact on the clustering results, with near-even distribution
+across modes and directions. By contrast, CACI training experience                                        The overall high transition rate (58.3%) indicates noticeable inter-
+(the first two columns in Figure 3) shows a clear effect, with a marked                               action reconfiguration across interpreting stages. Consequently, we
+imbalance between the two groups across cluster-stage combinations.                                   examined the effects of stage-based interaction patterns on interpret-
+The transition status by cluster and group is thus presented in Figure 4.                             ing products separately (Table 6).
+Group A (trained students) demonstrated a higher consistency rate                                         Using interaction patterns identified at the input stage as
+(66.7%) than Group B (untrained students, 50.0%). During input,                                       grouping variables, only scores for fluency of delivery and target
+Group A dominated Cluster 1 (Intensive Engagers), with 20% later                                      language quality showed strong pattern-related differences. Post hoc
+transitioning to Cluster 2 (Fast Scanners) during output. Group B ini-                                tests indicated that for both fluency and target language quality,
+tially distributed across Cluster 2 (Fast Scanners) and Cluster 3                                     significant differences emerged between Cluster 1 (Intensive
+
+
+Frontiers in Psychology                                                                          08                                                                           frontiersin.org
+Kuang et al.                                                                                                                                    10.3389/fpsyg.2026.1890808
+
+
+
+
+    FIGURE 2
+    Eye-tracking profiles of student–AI interaction patterns: Intensive Engagers (C1), Fast Scanners (C2), Traditionalists (C3), and Frequent Switchers (C4).
+
+
+
+TABLE 5 Cluster comparison of note-taking measures.
+
+
+
+    Area                   Measure                     Cluster 1               Cluster 2               Cluster 3            Cluster 4                    Statistics
+    AI display             Note count                  8.61 (9.98)a
+                                                                               2.35 (3.36)b
+                                                                                                       0.05 (0.31) b
+                                                                                                                            0.08 (0.29)  b
+                                                                                                                                                           73.11***
+
+                           Note-taking duration       11,055 (18980)      a
+                                                                               1,071 (2310)   b
+                                                                                                          6 (41)
+                                                                                                               b
+                                                                                                                              89 (308)
+                                                                                                                                     b
+                                                                                                                                                           76.86***
+
+    Notepad                Note count                  2.18 (3.85)a           40.54 (27.45)b          48.88 (16.26)b       40.83 (11.24)b                  69.23***
+
+                           Note-taking duration        2,509 (4185)   a
+                                                                              39,042 (28027)      b
+                                                                                                      69,608 (77530)   b
+                                                                                                                           49,392 (16346)    b
+                                                                                                                                                           70.28***
+Note-taking duration is measured in milliseconds.
+
+
+
+
+    FIGURE 3
+    Pattern distributions across participant groups, task modes, and interpreting directions by cluster and stage.
+
+
+
+
+Frontiers in Psychology                                                             09                                                                        frontiersin.org
+Kuang et al.                                                                                                                         10.3389/fpsyg.2026.1890808
+
+
+
+
+    FIGURE 4
+    Stage transitions of interaction patterns: CACI training effect on behavioral consistency.
+
+
+
+TABLE 6 Cluster comparisons of interpreting products.
+
+
+
+    Measures                                    Cluster 1          Cluster 2                    Cluster 3            Cluster 4             F/H Statistics
+    Input-based
+    Target speech duration (ms)               125,556 (48364)     119,707 (40027)             120,763 (40422)       109,171 (32177)            H = 0.94
+
+    Pause count                                 50.47 (26.74)      44.08 (21.12)                45.51 (19.40)         42.50 (16.98)            H = 1.60
+
+    Pause duration proportion                    0.24 (0.09)        0.23 (0.10)                  0.22 (0.12)           0.21 (0.06)             F = 0.53
+
+    Filler count                                 5.69 (8.53)        2.00 (1.90)                  4.19 (5.93)           2.92 (1.78)             H = 1.43
+
+    Disfluencies                                 2.92 (3.45)        2.39 (2.21)                  1.93 (1.74)           1.33 (1.30)             H = 2.91
+
+    InfoCom                                      6.24 (1.00)        6.48 (0.59)                  6.26 (0.63)           6.71 (0.62)             H = 5.06
+
+    FluDel                                       5.46 (1.14)a       6.17 (0.92)b                 6.08 (0.75)b         6.46 (0.62)b           H = 15.03**
+
+    TLQual                                       5.70 (1.04)a       6.35 (0.85)b                 6.28 (0.72)b         6.67 (0.58)b           H = 18.31***
+
+    Output-based
+    Target speech duration (ms)               122,227 (47638)     124,253 (43264)             135,025 (37038)       107,335 (31439)            H = 4.70
+
+    Pause count                                 47.26 (25.70)      48.08 (21.85)                52.55 (21.82)         41.00 (17.75)            H = 2.66
+
+    Pause duration proportion                    0.23 (0.09)        0.24 (0.10)                  0.29 (0.11)           0.20 (0.10)             F = 2.28
+
+    Filler count                                 5.75 (8.76)        3.12 (3.84)                  2.18 (2.71)           4.46 (6.45)             H = 1.06
+
+    Disfluencies                                 2.93 (3.49)        2.22 (1.95)                  1.36 (2.20)           1.92 (1.74)             H = 4.36
+
+    InfoCom                                      6.30 (1.05)        6.46 (0.62)                  6.14 (0.51)           6.23 (0.63)             H = 3.99
+
+    FluDel                                       5.56 (1.14)        6.09 (0.89)                  6.09 (1.18)           6.04 (0.67)             H = 6.84
+
+    TLQual                                       5.83 (0.97)        6.27 (0.86)                  6.18 (1.19)           6.25 (0.73)             H = 7.32
+
+
+
+Engagers) and all the other three clusters. The temporal speech                         5 Discussion
+measures and information completeness scores did not show sig-
+nificant pattern-related differences. When using output-stage                                This study set out to investigate student-AI interaction patterns in
+behavioral patterns as grouping factors, none of the temporal                           CACI with eye-tracking, pen-recording, and voice-recording data col-
+speech measures or quality measures differed significantly across                       lected from 22 interpreting trainees, divided into two groups based on
+clusters.                                                                               prior CACI training experience. In summary, the analysis revealed
+
+
+Frontiers in Psychology                                                            10                                                              frontiersin.org
+Kuang et al.                                                                                                                10.3389/fpsyg.2026.1890808
+
+
+
+
+four interpretable interaction patterns: Intensive Engagers (heavy reli-        Weinberger, 2024) and technology anxiety (Zhong and Ma, 2025)
+ance on AI), Fast Scanners (scanning-based processing),                         documented in other educational contexts. Coupled with CACI’s
+Traditionalists (very limited AI reliance), and Frequent Switchers              severe temporal demand, which many emphasized made AI engage-
+(shifts between AI support and handwritten notes). Among these pro-             ment too risky, such skepticism may thus reinforce their preference
+files, Fast Scanners (Cluster 2) demonstrated the most stable pattern           for established, human-centric workflows in high-stakes interpreting
+across the two stages of CACI (96.2% consistency), while                        contexts.
+Traditionalists (Cluster 3) showed the greatest variability (18.6% con-              Between these extremes, Fast Scanners engaged in rapid, shallow,
+sistency). CACI training appeared to facilitate pattern stability—              and fragmented scanning across visual elements, while Frequent
+trained students (Group A) demonstrated a higher consistency rate               Switchers demonstrated active integration through frequent switching
+(66.7%) than untrained students (Group B, 50%). Notably, behavioral             between AI and notepad areas. Notably, the substantial within-cluster
+patterns at the input stage predicted interpretation quality outcomes—          variability in AI engagement for Fast Scanners suggests that this
+specifically fluency and target language quality—with Intensive                 superficial scanning style operates independently of resource prefer-
+Engagers (Cluster 1) showing lower fluency and quality scores than              ence: they may focus on AI outputs, their own notes, or both, yet all
+other patterns, whereas output-stage patterns showed no significant             exhibit shallow processing rather than deep engagement. By contrast,
+product differences. These findings highlight the heterogeneity of              Frequent Switchers adopted a more balanced approach, using AI out-
+student-AI interaction patterns, demonstrate training effects on                puts as supplementary support for their own cognitive processing,
+behavioral consistency, and reveal associations between interaction             which resembles AI-Assisted Code Refiners in Güner and Er (2025)
+profiles and interpreting performance.                                          focusing on programming tasks and Pro-active Learners in Stojanov
+                                                                                et al. (2024) examining students’ use of ChatGPT for learning pur-
+5.1 Heterogeneity of student-AI interaction                                     poses. These findings together highlight that heterogeneity in student-
+patterns in complex bilingual tasks                                             AI interaction during interpreting is multifaceted, extending beyond
+                                                                                AI reliance variations, and must account for distinct processing strate-
+     The cluster analysis revealed four interpretable behavioral pro-           gies and task-specific adaptations.
+files—Intensive Engagers, Fast Scanners, Traditionalists, and Frequent
+Switchers—each characterized by unique configurations of interaction
+pathways and cognitive routes.                                                  5.2 Dynamic transitions of interaction
+     On the one hand, this heterogeneity of student-AI interaction pat-         patterns and training effects
+terns aligns with prior research in educational contexts such as written
+translation (Cai and Tian, 2026), academic writing (Nguyen et al.,                   While existing studies primarily identify overall student-AI inter-
+2024), and programming (Güner and Er, 2025), where a spectrum of                action patterns (Cai and Tian, 2026; López-Pernas et al., 2025; Nguyen
+AI reliance and engagement from minimal to extensive have been                  et al., 2024), few examine pattern shifts across task stages. Those
+documented. On the other hand, due to the inherent temporal and                 exploring temporal dynamics often focus on semester-long trajecto-
+cross-linguistic pressure in CACI, these patterns manifest differently          ries (e.g., Chen et al., 2026) or intervention-induced shifts (e.g., Güner
+from those in self-paced tasks. Rather than being captured through              and Er, 2025). The present study, however, reveals substantial within-
+conversational turn-taking (Chen et al., 2026) or interaction duration          task variability with 41.7% of participants exhibiting pattern shifts
+(Cai and Tian, 2026), CACI interaction patterns emerge through                  across task stages, highlighting the adaptive nature of student-AI
+subtle differences in visual attention allocation, information retrieval        interaction and the need for stage-based analysis in real-time task
+strategies, and underlying processing routes.                                   environments.
+     Among the identified behavioral profiles, Intensive Engagers dis-               From a cluster perspective, Fast Scanners showed high stability
+played the highest AI reading proportion and concentrated their note-           (96.2%). This persistent, fragmented scanning likely reflects habitual
+taking within the AI display area, yet their processing depth remained          processing or attention control difficulties under tight time pressure
+moderate despite relatively high regression rates. Interview data               (as noted in Defrancq and Fantinuoli, 2021; Jiang, 2025; Yuan and
+revealed that this AI-centric, regressive pattern stemmed from an               Wang, 2023). Traditionalists, conversely, displayed the lowest stability
+intensive monitoring and verification strategy, where cognitive effort          (18.6%), often transitioning to AI-reliant or integrative patterns
+primarily focused on real-time evaluation of ASR accuracy and MT                during output. Interestingly, the divergence between these students’
+quality. This pattern diverges markedly from Cai and Tian’s (2026)              conscious intention to avoid AI—often perceiving it as disruptive or
+Reflective Deep Engagers who achieved deeper AI integration and                 even unethical as revealed in post-task interviews—and their actual
+better performance in written translation through recursive inquiry             behavior shifted adaptively toward AI use during production, suggests
+and refinement. For Intensive Engagers in interpreting, the inherent            that task demands might have overridden initial resistance.
+temporal demand may have precluded such deep engagement, shifting                    From a training perspective, trained interpreters (Group A) exhib-
+their attention toward immediate accuracy judgements. This suggests             ited higher overall pattern consistency (66.7%) than untrained stu-
+that deep, reflective AI engagement may conflict with the temporal              dents (50.0%). This enhanced stability suggests that training fosters
+constraints of bilingual tasks such as interpreting.                            more predictable and stable AI interaction strategies, likely due to
+     Conversely, Traditionalists maintained minimal AI engagement,              clearer understanding of their own competence and optimal AI col-
+relying instead heavily on short-term memory and self-generated                 laboration mode in the task (Chen et al., 2026; Güner and Er, 2025;
+notes, as evidenced by high deep-fixation proportions on notepads.              Yang et al., 2025).
+Interview data revealed that this avoidance stemmed from profound                    Among untrained interpreters (primarily comprised Fast Scanners
+apprehension about ineffective human-AI collaboration, echoing con-             and Traditionalists), some Traditionalists shifted to the most contrast-
+cerns about AI reliability (e.g., Güner and Er, 2025; Haindl and                ing profile: Intensive Engagers. Without CACI training, these students
+
+
+Frontiers in Psychology                                                    11                                                              frontiersin.org
+Kuang et al.                                                                                                                10.3389/fpsyg.2026.1890808
+
+
+
+
+initially deliberately avoided AI (as revealed in post-task interviews),              The performance disadvantage of Intensive Engagers in interpret-
+but persistent AI content visibility during output proved difficult to          ing fluency and target language quality is particularly noteworthy. This
+resist. When facing speech production challenges, many chose to con-            disadvantage may stem from the inherent challenges of multimodal
+sult AI references. This delayed AI incorporation, especially under             processing and increased coordination demands when managing
+time pressure, likely induced decision-making vacillation and cogni-            external AI-generated input during interpreting (e.g., Wang and
+tive overload from reconciling multi-source information (i.e., self-            Wang, 2019; Ünlü and Doğan, 2024; Yu and Shao, 2025), thereby
+generated notes and unfamiliar AI outputs). The resulting processing            undermining target speech organization and delivery of fluency and,
+inefficiency may explain why the late-stage transitions, despite lever-         in turn, affecting target language quality.
+aging more resources, yielded no performance advantages.                              Moreover, this pattern could also reflect inadequate listening com-
+     Trained interpreters who were Intensive Engagers during input              prehension. While this pattern superficially resembles Reflective Deep
+tended to reduce AI reliance during output. This likely reflects a stra-        Engagers in translation tasks who achieved superior performance (Cai
+tegic disengagement from external aids during task execution, a pat-            and Tian, 2026), the temporal constraints of CACI might have limited
+tern also observed among AI-assisted writers (Yang et al., 2025).               participants’ ability to integrate AI outputs deeply. As indicated by
+Alternatively, this could stem from the avoidance of interference from          their interview data and moderate regression rates, these students
+competing visual demands from AI outputs (ASR transcripts, MT                   were constantly verifying AI-generated information. They might have
+references). As observed in sight translation, students often look away         anchored comprehension to AI-generated text rather than integrating
+from source text during target speech production, as they found it              it with their own cognitive processing. Therefore, while ASR and MT
+difficult to resist linguistic interference (Chmiel and Lijewska, 2019).        support allowed them to generate comparably complete content as
+Similarly, trained interpreters may reduce AI consultation to minimize          other clusters, much of their effort appears to be consumed by con-
+visual and linguistic interference, thereby preserving cognitive                tent-related processing and verification, leaving fewer resources for
+resources for target speech generation.                                         fluent delivery and high-quality target language output. Overall, these
+                                                                                findings align with concerns on AI over-reliance in interpreting stud-
+5.3 Performance associations with                                               ies about superficial comprehension and influent renderings (Cheung
+interaction patterns                                                            and Li, 2022; Defrancq and Fantinuoli, 2021).
+                                                                                      Conversely, Frequent Switchers, who demonstrated dynamic
+     Analysis of interpreting products revealed that input-stage inter-         coordination between external AI support and internal cognitive pro-
+action patterns have lasting consequences for output quality, whereas           cessing, achieved the best performance. Rather than treating AI
+production-stage patterns appear less critical. This asymmetry appears          output as a substitute for their own efforts, Frequent Switchers
+different from Chen and Kruger (2024b), who reported that MT dwell              appeared to use it strategically as a complementary resource, actively
+time during the output phase of CACI correlated positively with inter-          cross-referencing AI suggestions against their own evolving under-
+preting quality in L2–L1 interpreting. This discrepancy may stem from           standing while maintaining autonomy during the interpreting process.
+workflow differences: their production relied on respeaking-based               This balanced approach leverages AI strengths while preserving
+ASR output together with MT where no note-taking was involved,                  human agency and critical evaluation (Gomez et al., 2025), a synergy
+making MT reference a direct resource for linguistic scaffolding. In            frequently found successful in educational settings (Güner and Er,
+the present workflow, output depended more heavily on the mental                2025; Gruenhagen et al., 2024; Jose et al., 2025; Ninghardjanti et al.,
+representations and notes established during input, with AI support             2025; Yang et al., 2025).
+serving as one of several available resources. The findings therefore                 Interestingly, Fast Scanners and Traditionalists achieved compa-
+suggest that the influence of output-stage AI interaction is conditional        rable intermediate performance levels that did not differ significantly
+on its functional role: it may be consequential when it directly sup-           from Frequent Switchers. Fast Scanners’ rapid, shallow scanning
+ports target-language production but less so when production is con-            might have allowed them to quickly extract key information from
+strained primarily by resources established during input.                       multiple sources without overinvesting in verification, while
+     Moreover, this finding resonates with Gile’s (2002, 2025) Effort           Traditionalists’ deep processing of self-generated notes serving as a
+Model, which posits that the input phase, involving intense competi-            highly personalized external memory (Albl-Mikasa, 2008)—though
+tion among Efforts to fulfill cognitive and mechanical task demands,            more cognitively demanding—ensured thorough comprehension.
+is crucial for determining interpreting quality. The cognitive founda-          This finding suggests that multiple pathways to adequate performance
+tion (e.g., a mental representation of the source) is also built during         exist in CACI, though the actively integrative strategy of Frequent
+this stage through active listening, memory encoding, and note-tak-             Switchers appears most robust.
+ing. Conversely, the output phase is characterized by “cognitive coop-                The lack of significant differences in information completeness
+eration between Efforts” (Gile, 2025, Slide 14) and mainly involves             across patterns is also noteworthy. Mean scores for all clusters
+leveraging the pre-processed representations, which may exert less              exceeded 6 out of 8, indicating that all four interaction approaches
+impact on overall interpreting quality. Empirical research on tradi-            enabled essential content capture. This might be due to the moderate
+tional consecutive interpreting provides further evidence that ear-pen          material length, which created a ceiling effect for content retention.
+span, a measure of input processing efficiency, negatively correlates           However, another possibility is that ASR/MT outputs, self-generated
+with interpretation quality (Chen, 2020). Our results similarly indicate        notes, and memory served as partially substitutable resources for
+that in CACI, cognitive processing relevant to interpreting quality is          information retention. The soft constraints hypothesis proposes that
+predominantly determined during input, reflecting the constraining              people can pursue the same task goal through different configurations
+influence of input-stage processing: even optimal AI interaction strat-         of internal and external resources, selected according to their relative
+egies during output may not fully compensate for inadequate input               costs and benefits (Gray and Fu, 2004; Gray et al., 2006). This account
+processing.                                                                     fits the observed profiles, which differed substantially in their reliance
+
+
+Frontiers in Psychology                                                    12                                                              frontiersin.org
+Kuang et al.                                                                                                                 10.3389/fpsyg.2026.1890808
+
+
+
+
+on these resources but showed no detectable differences in informa-              compare AI suggestions with their own rendering, and make explicit
+tion completeness, indicating that these configurations may have                 decisions about when to leverage AI support can cultivate evaluative
+maintained comparable access to the source content. However, since               skills necessary for human-AI collaboration.
+the compensatory processes underlying this mechanism was not                          Meanwhile, the performance advantages associated with the
+directly measured, this interpretation remains tentative.                        Frequent Switchers suggest that instead of considering AI support and
+    While information completeness assesses whether message con-                 traditional note-taking as mutually exclusive, students should develop
+tent is conveyed, fluency and target-language quality assess smooth              synergistic workflows. This could involve explicit instruction on using
+delivery and grammatical, idiomatic production. The latter depend on             AI transcripts for specific purposes (e.g., capturing proper nouns or
+both access to content units and a coherent, accessible representation           numerical data) while maintaining conventional note-taking for com-
+formed during input. Extending Gile’s (2025) Human-Machine                       prehension facilitation and speech organization.
+Interaction Effort proposal to CACI, intensive AI reading and verifica-               Finally, the stage-specific nature of interaction patterns has impli-
+tion during input may add demands to listening, memory, note-tak-                cations for interface design. CACI platforms should offer tailored dis-
+ing, and coordination. This could leave individual content units                 play configurations or interaction affordances for input versus output
+accessible while weakening their integration for later reformulation.            stages. For example, during input, interfaces can enhance ASR tran-
+Consistently, input-stage Intensive Engagers received significantly              script clarity through strategic formatting (e.g., spacing within mean-
+lower fluency and target-language quality scores, whereas output-stage           ing chunks, highlighting low-confidence segments) for rapid
+patterns did not differ.                                                         information filtering. During output, interfaces could simply facilitate
+                                                                                 flexible access to multiple resources while minimizing visual
+                                                                                 interference.
+                                                                                      This study, while offering valuable insights, is subject to several
+6 Implications and conclusions                                                   limitations. The relatively small sample and its restriction to top-tier
+                                                                                 interpreting programs in China may limit the generalizability of the
+    This study examined student-AI interaction patterns in computer-             findings. Moreover, recruiting CACI-trained participants from one
+assisted consecutive interpreting, a prototypical complex bilingual              institution and untrained participants from three others makes it dif-
+task with intense temporal pressure and cross-linguistic switching               ficult to separate training effects from institutional influences, includ-
+demands. Using triangulated eye-pen-voice data, we identified four               ing differences in participants’ academic and socio-cultural contexts.
+interpretable behavioral patterns, traced their transitions across inter-        Future research should employ larger, more diverse samples and care-
+preting stages, examined training effects on pattern adoption, and               fully designed multi-institutional comparisons. Additionally, while
+explored connections between cluster adoption and task performance.              our study examines training-related differences cross-sectionally, lon-
+These patterns should be interpreted as exploratory and context-                 gitudinal studies are needed to trace how student-AI interaction pat-
+bound behavioral patterns rather than stable participant types since             terns evolve over time.
+264 stage-level observations were nested within only 22 participants,
+which do not compensate for the limited participant-level sample.
+Despite the small sample size, this study provides key implications for
+AI integration in interpreter training and broader complex bilingual             Data availability statement
+task instruction.
+    First, the heterogeneity of interaction patterns suggests that stu-               The original contributions presented in the study are included in
+dents approach AI assistance in fundamentally different ways, and                the article/Supplementary material, further inquiries can be directed
+pedagogical interventions may account for individual differences.                to the corresponding author.
+Rather than prescribing a single “correct” approach, instructors could
+guide students to develop their own interaction strategy. Moreover,
+the implicitness of student-AI interaction patterns in interpreting
+(hidden in subtitle attention distribution and processing routes)                Ethics statement
+necessitates instructors guiding students to accurately describe and
+actively reflect on their experience and strategy, thereby enabling more              The studies involving humans were approved by Research
+targeted instruction.                                                            Ethics Committee of the School of Foreign Languages, Renmin
+    Such reflection exercises are also important since interaction pat-          University of China. The studies were conducted in accordance
+terns shift as tasks evolve. Promoting metacognitive awareness of                with the local legislation and institutional requirements. The par-
+strategy utilization enables students to critically evaluate why they            ticipants provided their written informed consent to participate in
+adopted specific approaches at different task stages and whether alter-          this study.
+natives are more effective. It also helps students develop adaptive
+expertise necessary for effective AI-assisted interpreting across diverse
+contexts.
+    Furthermore, the negative performance associations shown by the              Author contributions
+Intensive Engagers highlight the importance of training students to
+maintain critical in AI engagement. Instruction should emphasize that                HK: Writing – original draft, Methodology, Project administra-
+AI-generated text is a resource to be evaluated and integrated, not a            tion, Resources, Supervision, Investigation, Conceptualization,
+script to be followed. Encouraging students to identify AI errors,               Funding acquisition. JL: Software, Writing – review & editing,
+
+
+
+Frontiers in Psychology                                                     13                                                              frontiersin.org
+Kuang et al.                                                                                                                                            10.3389/fpsyg.2026.1890808
+
+
+
+
+Investigation, Visualization, Formal analysis, Data curation. YW:                                 Generative AI statement
+Validation, Formal analysis, Supervision, Writing – review & editing,
+Investigation, Methodology, Conceptualization.                                                        The author(s) declared that Generative AI was used in the creation
+                                                                                                  of this manuscript. During the preparation of manuscript, GPT-5.5
+                                                                                                  was used for language polishing only.
+                                                                                                      Any alternative text (alt text) provided alongside figures in this
+Funding                                                                                           article has been generated by Frontiers with the support of artificial
+                                                                                                  intelligence and reasonable efforts have been made to ensure accuracy,
+    The author(s) declared that financial support was received for this                           including review by the authors wherever possible. If you identify any
+work and/or its publication. This work was supported by the National                              issues, please contact us.
+Social Science Fund of China (No. 24CYY080).
+
+
+
+                                                                                                  Publisher’s note
+Acknowledgments
+                                                                                                      All claims expressed in this article are solely those of the authors
+    We would like to thank the Tobii China Innovation Program for                                 and do not necessarily represent those of their affiliated organizations,
+supporting this research and Dongran Wang for his technical support                               or those of the publisher, the editors and the reviewers. Any product
+with the eye-tracking equipment. We also gratefully acknowledge all                               that may be evaluated in this article, or claim that may be made by its
+the participants for their support.                                                               manufacturer, is not guaranteed or endorsed by the publisher.
+
+
+
+
+Conflict of interest                                                                              Supplementary material
+    The author(s) declared that this work was conducted in the                                         The Supplementary material for this article can be found online
+absence of any commercial or financial relationships that could be                                at: https://www.frontiersin.org/articles/10.3389/fpsyg.2026.1890808/
+construed as a potential conflict of interest.                                                    full#supplementary-material
+
+
+
+
+References
+Albl-Mikasa, M. (2008). (non-)sense in note-taking for consecutive interpreting.                  Chmiel, A., and Lijewska, A. (2019). Syntactic processing in sight translation by profes-
+Interpreting 10, 197–231. doi: 10.1075/intp.10.2.03alb                                            sional and trainee interpreters: professionals are more time-efficient while trainees view
+                                                                                                  the source text less. Target 31, 378–397. doi: 10.1075/target.18091.chm
+Brysbaert, M., and New, B. (2009). Moving beyond Kučera and Francis: a critical evalua-
+tion of current word frequency norms and the introduction of a new and improved word              Defrancq, B., and Fantinuoli, C. (2021). Automatic speech recognition in the booth:
+frequency measure for American English. Behav. Res. Methods 41, 977–990. doi: 10.3758/            assessment of system performance, interpreters’ performances and interactions in the
+BRM.41.4.977                                                                                      context of numbers. Target 33, 73–102. doi: 10.1075/target.19166.def
+Cai, Q., and Brysbaert, M. (2010). SUBTLEX-CH: Chinese word and character frequen-                Desmet, B., Vandierendonck, M., and Defrancq, B. (2018). “Simultaneous interpretation
+cies based on film subtitles. PLoS One 5:e10729. doi: 10.1371/journal.pone.0010729                of numbers and the impact of technological support,” in Interpreting and Technology, ed.
+                                                                                                  C. Fantinuoli (Berlin: Language Science Press), 13–27.
+Cai, Y., and Tian, S. (2026). Investigating student translators’ human-GenAI interaction
+patterns: an exploratory study using cluster analysis and epistemic network analysis.             Doherty, S., Martschuk, N., Goodman-Delahunty, J., and Hale, S. (2022). An eye-move-
+Interpreter Transl. Trainer 20, 40–58. doi: 10.1080/1750399X.2025.2543209                         ment analysis of overt visual attention during consecutive and simultaneous interpreting
+                                                                                                  modes in a remotely interpreted investigative interview. Front. Psychol. 13:764460. doi:
+Caliński, T., and Harabasz, J. (1974). A dendrite method for cluster analysis. Commun.
+                                                                                                  10.3389/fpsyg.2022.764460
+Stat. 3, 1–27. doi: 10.1080/03610927408827101
+                                                                                                  Du, M., and Wang, B. (2025). Cognitive processing in simultaneous interpreting with syn-
+Carter, B. T., and Luke, S. G. (2020). Best practices in eye tracking research. Int. J.
+                                                                                                  chronous captioning: an eye-tracking study of Chinese head-final noun phrases with varied
+Psychophysiol. 155, 49–62. doi: 10.1016/j.ijpsycho.2020.05.010
+                                                                                                  dependency distances. System 133:103761. doi: 10.1016/j.system.2025.103761
+Chang, C.-C., and Yamada, M. (2026). Prompting for growth: metacognitive development
+                                                                                                  Fantinuoli, C. (2023). “Towards AI-enhanced computer-assisted interpreting,” in
+in GenAI-assisted consecutive interpreting into a B language. Interpreting 28, 282–314.
+                                                                                                  Interpreting technologies–Current and future trends, eds. G. Corpas Pastor and B.
+doi: 10.1075/intp.00133.cha
+                                                                                                  Defrancq. (Amsterdam/Philadelphia: John Benjamins), 46–71.
+Chen, S. (2020). The process of note-taking in consecutive interpreting: a digital pen
+                                                                                                  Frittella, F. M., and Rodríguez, S. (2022). Putting SmartTerp to test: a tool for the chal-
+recording approach. Interpreting 22, 117–139. doi: 10.1075/intp.00036.che
+                                                                                                  lenges of remote interpreting. INContext 2, 137–166. doi: 10.54754/incontext.v2i2.21
+Chen, S., and Kruger, J.-L. (2023). The effectiveness of computer-assisted interpreting: a
+                                                                                                  Gile, D. (2002). Conference interpreting as a cognitive management problem. In The
+preliminary study based on English-Chinese consecutive interpreting. Transl. Interpreting
+                                                                                                  Interpreting Studies reader, eds. F. Pöchhacker and M. Shlesinger. (London and New York:
+Stud. 18, 399–420. doi: 10.1075/tis.21036.che
+                                                                                                  Routledge), 163–176. (Original work published 1997).
+Chen, S., and Kruger, J.-L. (2024a). A computer-assisted consecutive interpreting work-
+                                                                                                  Gile, D. (2009). Basic Concepts and Models for Interpreter and Translator Training.
+flow: training and evaluation. Interpreter Transl. Trainer 18, 380–399. doi:
+                                                                                                  Amsterdam/Philadelphia: John Benjamins Publishing Company.
+10.1080/1750399X.2024.2373553
+                                                                                                  Gile, D. (2025). The Effort Models and Gravitational Model: Clarifications and update
+Chen, S., and Kruger, J.-L. (2024b). Visual processing during computer-assisted consecu-
+                                                                                                  [PowerPoint slides]. CIRIN. Available online at: https://www.cirin-gile.fr/powerpoint/
+tive interpreting. Interpreting 26, 231–252. doi: 10.1075/intp.00104.che
+                                                                                                  The-Effort-Models-and-Gravitational-Model-Clarifications-and-update.pdf (Accessed
+Chen, Y., Shi, X., Liu, X., Wang, S., Liu, T. X., and Gašević, D. (2026). Not all students        August 8, 2026).
+engage alike: multi-institution patterns in GenAI tutor use. arXiv. https://arxiv.org/
+                                                                                                  Gomez, C., Cho, S. M., Ke, S., Huang, C. M., and Unberath, M. (2025). Human-AI col-
+html/2602.00447v1
+                                                                                                  laboration is not very collaborative yet: a taxonomy of interaction patterns in AI-assisted
+Cheung, A. K., and Li, T. (2022). Machine aided interpreting: an experiment of automatic          decision making from a systematic review. Front. Comput. Sci. 6:1521066. doi: 10.3389/
+speech recognition in simultaneous interpreting. Transl. Q. 104, 1–20.                            fcomp.2024.1521066
+
+
+
+Frontiers in Psychology                                                                      14                                                                            frontiersin.org
+Kuang et al.                                                                                                                                                    10.3389/fpsyg.2026.1890808
+
+
+
+Gray, W. D., and Fu, W.-T. (2004). Soft constraints in interactive behavior: the case of                Rousseeuw, P. J. (1987). Silhouettes: a graphical aid to the interpretation and valida-
+ignoring perfect knowledge in-the-world for imperfect knowledge in-the-head. Cogn. Sci.                 tion of cluster analysis. J. Comput. Appl. Math. 20, 53–65. doi:
+28, 359–382. doi: 10.1207/s15516709cog2803_3                                                            10.1016/0377-0427(87)90125-7
+Gray, W. D., Sims, C. R., Fu, W.-T., and Schoelles, M. J. (2006). The soft constraints                  Stojanov, A., Liu, Q., and Koh, J. H. L. (2024). University students’ self-reported reliance
+hypothesis: a rational analysis approach to resource allocation for interactive behavior.               on ChatGPT for learning: a latent profile analysis. Comput. Educ.: Artif. Intell. 6:100243.
+Psychol. Rev. 113, 461–482. doi: 10.1037/0033-295X.113.3.461                                            doi: 10.1016/j.caeai.2024.100243
+Gruenhagen, J. H., Sinclair, P. M., Carroll, J. A., Baker, P. R., Wilson, A., and Demant, D.            Su, W., and Li, D. (2024). Cognitive load and interpretation quality of technology-assisted
+(2024). The rapid rise of generative AI and its implications for academic integrity: stu-               simultaneous interpreting. Foreign Lang. Teach. Res. 56, 125–135. doi: 10.19923/j.cnki.
+dents’ perceptions and use of chatbots for assistance with assessments. Comput. Educ.                   fltr.2024.01.012
+Artif. Intell. 7:100273. doi: 10.1016/j.caeai.2024.100273
+                                                                                                        Sun, H., Li, K., and Lu, J. (2021). Rengong zhineng funeng yuyin shibie yu fanyi
+Güner, H., and Er, E. (2025). AI in the classroom: exploring students’ interaction with                 jishu dui tongshengchuanyi de yingxiang: Shiyan yu qishi [AI-assisted simultane-
+ChatGPT in programming learning. Educ. Inf. Technol. 30, 12681–12707. doi: 10.1007/                     ous interpreting—an experiment and its implications]. Waiyu dianhua jiaoxue
+s10639-025-13337-7                                                                                      6, 75–86.
+Guo, M., Han, L., and Anacleto, M. T. (2023). Computer-assisted interpreting tools: status              Sun, F., Morita, M., and Stark, L. W. (1985). Comparative patterns of reading eye
+quo and future trends. Theory Pract. Lang. Stud. 13, 89–99. doi: 10.17507/tpls.1301.11                  movement in Chinese and English. Percept. Psychophys. 37, 502–506. doi: 10.3758/
+                                                                                                        BF03204913
+Guo, M., Han, L., and Li, D. (2024). “Computer-assisted interpreting in China,” in The
+Routledge Handbook of Chinese Interpreting, eds. R. Moratto and C. Zhan (New York:                      Tan, S., Orăsan, C., and Braun, S. (2025). “Integrating automatic speech recognition into
+Routledge), 439–452.                                                                                    remote healthcare interpreting: a pilot study of its impact on interpreting quality,” in
+                                                                                                        Translating and the Computer 46, eds. J. Esteves-Ferreira, A. Haddad Haddad, V. Sosoni
+Haindl, P., and Weinberger, G. (2024). Students’ experiences of using ChatGPT in an
+                                                                                                        and O.-M. Stefanov (Geneva: Editions Tradulex), 175–191.
+undergraduate programming course. IEEE Access 12, 43519–43529. doi: 10.1109/
+ACCESS.2024.3380909                                                                                     Tibshirani, R., Walther, G., and Hastie, T. (2001). Estimating the number of clusters in a
+                                                                                                        data set via the gap statistic. J. R. Stat. Soc., B: Stat. Methodol. 63, 411–423. doi:
+Han, C. (2019). A generalizability theory study of optimal measurement design for a
+                                                                                                        10.1111/1467-9868.00293
+summative assessment of English/Chinese consecutive interpreting. Lang. Test. 36,
+419–438. doi: 10.1177/0265532218809396                                                                  Tsai, S. C. (2022). Chinese students’ perceptions of using Google translate as a translingual
+                                                                                                        CALL tool in EFL writing. Comput. Assist. Lang. Learn. 35, 1250–1272. doi:
+Jain, A. K. (2010). Data clustering: 50 years beyond K-means. Pattern Recogn. Lett. 31,
+                                                                                                        10.1080/09588221.2020.1799412
+651–666. doi: 10.1016/j.patrec.2009.09.011
+                                                                                                        Ünlü, C., and Doğan, A. (2024). Enhancing consecutive interpreting with ASR: sight-terp
+Ji, H., Han, I., and Park, S. (2024). Teaching foreign language with conversational AI: teacher-
+                                                                                                        as a computer-assisted interpreting tool. Tradumàtica tecnologies de la traducció 22,
+student-AI interaction. Lang. Learn. Technol. 28, 91–108. doi: 10.64152/10125/73573
+                                                                                                        401–425. doi: 10.5565/rev/tradumatica.382
+Jiang, Y. (2025). Human-machine interaction in simultaneous interpreting workflow: the
+                                                                                                        Van Lieshout, C., and Cardoso, W. (2022). Google translate as a tool for self-directed
+effect of ASR-generated live captions on student interpreting of speeches at different rates.
+                                                                                                        language learning. Lang. Learn. Technol. 26, 1–19. doi: 10.64152/10125/73460
+Interprèt. Soc. 5, 1–18. doi: 10.1177/27523810251403599
+Jose, B., Cherian, J., Verghis, A. M., Varghise, S. M., S, M., and Joseph, S. (2025). The               Wang, H., Li, Z., and Yang, C. (2023). “Interpreting technologies in the artificial intelli-
+cognitive paradox of AI in education: between enhancement and erosion. Front. Psychol.                  gence era,” in Conference Interpreting in China, eds. R. Moratto and I. A. Zhang (London:
+16:1550621. doi: 10.3389/fpsyg.2025.1550621                                                             Routledge), 232–250.
+
+Kim, J., and Cho, Y. H. (2025). My teammate is AI: understanding students’ perceptions                  Wang, X., Liu, Q., Pang, H., Tan, S. C., Lei, J., Wallace, M. P., et al. (2023). What matters
+of student-AI collaboration in drawing tasks. Asia Pac. J. Educ. 45, 1013–1027. doi:                    in AI-supported learning: a study of human-AI interactions in language learning using
+10.1080/02188791.2023.2286206                                                                           cluster analysis and epistemic network analysis. Comput. Educ. 194:104703. doi: 10.1016/j.
+                                                                                                        compedu.2022.104703
+Kuang, H., and Zheng, B. (2022). How does interpreting performance correlate with note-
+taking process, note-taking product and note-reading process? An eye-tracking and pen-                  Wang, X., and Wang, C. (2019). Can computer-assisted interpreting tools assist interpret-
+recording study. Across Lang. Cult. 23, 167–186. doi: 10.1556/084.2022.00281                            ing? TRANSL INTERPRET 3, 109–139.
+
+Li, T., and Chmiel, A. (2024). Automatic subtitles increase accuracy and decrease cogni-                Wang, X., Wang, B., and Yuan, L. (2025). The function of ASR-generated live transcription
+tive load in simultaneous interpreting. Interpreting 26, 253–281. doi: 10.1075/intp.00111.li            in simultaneous interpreting: trainee interpreters’ perceptions from post-task interviews.
+                                                                                                        Humanit. Soc. Sci. Commun. 12:166. doi: 10.1057/s41599-025-04492-w
+Li, X., Wang, X., and Daems, J. (2026). Impact of proficiency on Chinese EFL learners’
+interaction with AI-generated feedback for translation revision. Comput. Assist. Lang.                  Yang, K., Cheng, Y., Zhao, L., Raković, M., Swiecki, Z., Gašević, D., et al. (2025). Ink and
+Learn. 1–24. doi: 10.1080/09588221.2026.2631658                                                         algorithm: exploring temporal dynamics in generative AI-assisted writing. Br. J. Educ.
+                                                                                                        Technol. 57, 508–534. doi: 10.1111/bjet.70031
+Liu, W., and Wang, Y. (2024). The effects of using AI tools on critical thinking in English
+literature classes among EFL learners: an intervention study. Eur. J. Educ. 59:e12804. doi:             Yu, Z., and Dong, Y. (2022). The emergence of a complex language skill: evidence from
+10.1111/ejed.12804                                                                                      the self-organization of interpreting competence in interpreting students. Biling. Lang.
+                                                                                                        Congn. 25, 269–282. doi: 10.1017/S1366728921000870
+López-Pernas, S., Misiejuk, K., Kaliisa, R., and Saqr, M. (2025). Capturing the process of
+students’ AI interactions when creating and learning complex network structures. IEEE                   Yu, Z., and Shao, Z. (2025). Does automatic speech recognition help in consecutive inter-
+Trans. Learn. Technol. 18, 556–568. doi: 10.1109/TLT.2025.3568599                                       preting that involves varying accents? Evidence from interpreting performance and cogni-
+                                                                                                        tive load. Linguistica Antverpiensia, New Series: Themes in Translation Studies 24, 137–159.
+Nguyen, A., Hong, Y., Dang, B., and Huang, X. (2024). Human-AI collaboration patterns                   doi: 10.52034/lans-tts.v24i.837
+in AI-assisted academic writing. Stud. High. Educ. 49, 847–864. doi:
+10.1080/03075079.2024.2323593                                                                           Yu, W., and Van Heuven, V. J. (2017). Predicting judged fluency of consecutive interpret-
+                                                                                                        ing from acoustic measures: potential for automatic assessment and pedagogic implica-
+Ninghardjanti, P., Umam, M. C., Subarno, A., Winarno, W., Langgi, N. R., and Widodo, J.                 tions. Interpreting 19, 47–68. doi: 10.1075/intp.19.1.03yu
+(2025). Evaluating the impact of AI on the critical thinking skills among the higher educa-
+tion students by combining the TAM model and critical thinking theory. Front. Educ.                     Yuan, L., and Wang, B. (2023). Cognitive processing of the extra visual layer of live cap-
+10:1719625. doi: 10.3389/feduc.2025.1719625                                                             tioning in simultaneous interpreting. Triangulation of eye-tracked process and perfor-
+                                                                                                        mance data. Ampersand 11:100131. doi: 10.1016/j.amper.2023.100131
+Olalla-Soler, C., Spinolo, N., and Muñoz Martín, R. (2023). Under pressure? A study of
+heart rate and heart-rate variability using SmarTerp. Hermes J. Lang. Commun. Bus. 63,                  Zhang, W., and Xie, R. (2025). Monolingual versus bilingual captioning: an ergonomic
+119–142. doi: 10.7146/hjlcb.vi63.134292                                                                 perspective on computer-assisted simultaneous interpreting. Interpret. Soc. 5, 131–153.
+                                                                                                        doi: 10.1177/27523810251323943
+Peng, X., Wang, X., and Chen, G. (2025). Multimodal input in computer-assisted simul-
+taneous interpreting: effects on interpreting quality, cognitive load, and attention dynam-             Zhang, W., Xie, R., and Xian, Y. (2026). Directional effects in machine interpreting-
+ics. Linguistica Antverpiensia, New Series: Themes in Translation Studies 24, 114–136. doi:             assisted consecutive interpreting: insights from professional assessment and self-evalua-
+10.52034/lans-tts.v24i.829                                                                              tion. Interpret. Soc. 6, 74–101. doi: 10.1177/27523810261433117
+Restuccia, M. (2024). Automatic speech recognition in conference interpreting: an explor-               Zhong, L., and Ma, X. (2025). Investigating student interpreters’ use of automatic speech
+atory study on consecutive interpreting assisted by sight-terp. The Interpreters’ Newsletter,           recognition in China: insights from the extended technology acceptance model. Comput.
+29 bis, 59–78. doi: 10.13137/2421-714X/36765                                                            Assist. Lang. Learn., 1–44. doi: 10.1080/09588221.2025.2497497
+
+
+
+
+Frontiers in Psychology                                                                            15                                                                              frontiersin.org
+

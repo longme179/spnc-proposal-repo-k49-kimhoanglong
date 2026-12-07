@@ -1,0 +1,1229 @@
+                                                                                                                        TYPE Original Research
+                                                                                                                        PUBLISHED 05 December 2025
+                                                                                                                        DOI 10.3389/fpsyg.2025.1604825
+
+
+
+
+                                                    Enhancing interpreting
+OPEN ACCESS                                         performance, engagement, and
+                                                    self-regulated learning through
+EDITED BY
+Pedro Jesús Ruiz-Montero,
+University of Granada, Spain
+
+REVIEWED BY
+Siddiqua Aamir,
+                                                    peer assessment: an attachment
+Prince Mohammad bin Fahd University,
+Saudi Arabia
+Sri Marmoah,
+                                                    theory perspective
+Sebelas Maret University, Indonesia
+
+*CORRESPONDENCE                                     Chunwen Yang               *, Shuai Hou
+                                                                               1                     2
+                                                                                                         and Jing Chen           1
+                                                                                                                                  *
+Chunwen Yang
+                                                    School of Advanced Translation and Interpretation, Dalian University of Foreign Languages, Dalian,
+                                                    1
+  2464408027@student.dlufl.edu.cn
+                                                    China, 2School of English Studies, Dalian University of Foreign Languages, Dalian, China
+Jing Chen
+  cj7115@163.com
+
+RECEIVED 02 April 2025                              This study addresses the challenge of limited personalized feedback in interpreter
+REVISED 20 October 2025
+ACCEPTED 12 November 2025
+                                                    training, which often hinders students’ engagement, self-regulation, and performance
+PUBLISHED 05 December 2025                          development. Guided by Attachment Theory, it explores how peer assessment can
+CITATION
+                                                    serve as a secure relational scaffold that enhances learning outcomes. Employing
+Yang C, Hou S and Chen J (2025) Enhancing           a quasi-experimental design with 30 undergraduate interpreting students divided
+interpreting performance, engagement, and           into experimental and control groups, the study combined pre- and post-tests with
+self-regulated learning through peer
+assessment: an attachment theory                    surveys and thematic analysis to evaluate interpreting performance, engagement, and
+perspective.                                        self-regulated learning (SRL). Quantitative results showed significant improvement
+Front. Psychol. 16:1604825.                         in interpreting performance, engagement, and SRL in the peer-assessment group,
+doi: 10.3389/fpsyg.2025.1604825
+                                                    while qualitative findings revealed improved confidence, reflective thinking, goal-
+COPYRIGHT
+                                                    setting, and peer support. Peer assessment fostered emotional safety, motivation,
+© 2025 Yang, Hou and Chen. This is an
+open-access article distributed under the           and strategic learning behaviors that enhanced both engagement and SRL. These
+terms of the Creative Commons Attribution           findings imply that attachment-informed peer feedback can strengthen interpreters’
+License (CC BY). The use, distribution or
+                                                    cognitive, affective, and behavioral learning dimensions, promoting sustainable skill
+reproduction in other forums is permitted,
+provided the original author(s) and the             development and learner autonomy. Overall, the study underscores the pedagogical
+copyright owner(s) are credited and that the        value of designing peer assessment practices that balance evaluative rigor with
+original publication in this journal is cited, in
+                                                    psychological safety in interpreter training.
+accordance with accepted academic
+practice. No use, distribution or reproduction
+is permitted which does not comply with             KEYWORDS
+these terms.
+                                                    attachment theory, interpreter training, learning engagement, peer assessment, self-
+                                                    regulated learning (SRL)
+
+
+
+                                                    1 Introduction
+                                                        Student engagement is a multidimensional construct encompassing behavioral, emotional,
+                                                    and cognitive dimensions, all of which contribute to meaningful learning outcomes (Gao and
+                                                    Fan, 2024; Liu and Aryadoust, 2024; Wong and Liem, 2022; Xue and Liu, 2024). Students with
+                                                    high level of engagement invest sustained effort, display curiosity, and demonstrate persistence
+                                                    when facing challenges, which in turn enhances academic achievement and skill acquisition.
+                                                    In higher education, engagement is closely linked to students’ willingness to interact with
+                                                    feedback and take active roles in their own learning processes (Zhang and Hyland, 2022).
+                                                    Perceived teacher support can further reinforce engagement by fostering motivation,
+                                                    attentiveness, and resilience (Tao et al., 2022). Alongside engagement, self-regulated learning
+                                                    (SRL) refers to learners’ ability to set goals, select strategies, monitor progress, and adapt
+                                                    approaches to optimize performance (Li and Lajoie, 2022). Recent research demonstrates that
+                                                    SRL improves learning outcomes across disciplines (Xu et al., 2023) and supports the
+                                                    development of complex skills, such as language proficiency (Öztürk and Çakıroğlu, 2021;
+
+
+Frontiers in Psychology                                                   01                                                              frontiersin.org
+Yang et al.                                                                                                                 10.3389/fpsyg.2025.1604825
+
+
+
+
+Yang et al., 2024). Thus, engagement and SRL form a foundation for               more effectively into curricula, balancing the need for professional
+effective and sustainable learning, enabling students to accomplish              standards with the cultivation of supportive learning communities.
+greater academic growth.                                                         Ultimately, this research seeks to contribute to the development of
+     One prevailing pedagogical solution to enhancing both                       pedagogical strategies that improve interpreting skills and foster
+engagement and SRL is peer assessment, where learners evaluate and               lifelong learning dispositions essential to the interpreting as
+provide feedback on each other’s work using shared criteria (Holewik,            a profession.
+2020; Iglesias Pérez et al., 2020; Lee, 2016; Li et al., 2023; Wu and
+Schunn, 2023; Zhao et al., 2023). By engaging in critical reflection,
+justifying evaluations, and offering constructive suggestions, students          2 Literature review
+activate metacognitive strategies that directly support self-regulation
+(Ortega-Ruipérez and Correa-Gorospe, 2024). Peer feedback activities             2.1 Peer assessment
+including those supported by educational technology can promote
+motivation, collaborative learning, and the transfer of strategies across            Peer assessment has been widely recognized as a pedagogical
+tasks (Tran and Qing, 2024; Yin et al., 2022). Moreover, according to            strategy for promoting student learning by fostering active
+Attachment Theory, learning is strongly influenced by the presence of            engagement, metacognitive awareness, and self-regulation (Massey
+secure emotional bonds, which provide a foundation of trust, empathy,            and Brändli, 2016; Ortega-Ruipérez and Correa-Gorospe, 2024; Chen
+and consistent support (Bretherton, 1985). It offers an important lens           and Han, 2025). While traditional teacher-led feedback often positions
+for understanding the interpersonal dynamics of peer assessment, as              learners as passive recipients of information, peer feedback on the
+secure and supportive peer relationships foster psychological safety,            contrary, positions students as both knowledge producers and
+openness to criticism, and a willingness to experiment with new                  evaluators, enhancing their capacity to internalize quality criteria and
+strategies (London et al., 2023; Toffoli, 2015). When students feel              apply them in their own work (Er et al., 2020; Cui et al., 2021).
+emotionally secure in their peer networks, they are more receptive to            Previous studies consistently report that structured and trained peer
+feedback, more likely to engage actively in dialogue about                       feedback can yield gains in performance, self-efficacy, and autonomous
+performance, and more confident in applying improvements. This                   motivation comparable to or exceeding teacher feedback (Cui et al.,
+relational dimension of peer assessment thus extends its value beyond            2021; Cheng et al., 2023). Additionally, Cao et al. (2022) reveal that
+skill development to include affective and motivational benefits that            online peer feedback through technology-mediated platforms
+underpin deeper learning.                                                        contributes to iterative revisions, rubric-guided evaluation, and timely
+     Interpreting is a cognitively demanding and performance-driven              feedforward. However, learning effectiveness depends on systematic
+practice requiring the rapid processing, comprehension, and                      curriculum design and with clear guidance, anonymity protocols, and
+reformulation of spoken messages under strict time constraints (Gile             structured criteria (Er et al., 2020; Ortega-Ruipérez and Correa-
+and Lei, 2020; Mei and Yang, 2025; Zou et al., 2025). Feedback                   Gorospe, 2024).
+therefore plays a critical role in improving interpreting performance,               Moreover, recent studies also reveal the affective and social
+guiding learners to identify errors, refine techniques, and develop              dimensions of peer assessment, highlighting the role of trust,
+professional standards (Du and Salaets, 2025; Lee J., 2018; Lee S. B.,           psychological safety, and emotional engagement in shaping learning
+2018; Yang, 2025). However, in many interpreter training contexts,               outcomes (Jongsma et al., 2024; Xu and Zhang, 2025). While
+due to the large number of students, interpreter trainers cannot always          anonymity can protect students from peer pressure, dialogic
+provide personalized, immediate feedback to each student and in most             interaction fosters richer feedback exchanges and deeper reflection,
+cases, students have to record their voice, recall back their                    suggesting a need to balance safety with interactivity (Jongsma et al.,
+performance, and give feedback by their own. This limitation can leave           2024). In addition, mobile-assisted and computer-mediated
+gaps in learners’ understanding of their performance and hinder                  environments have further diversified peer assessment practices,
+timely skill refinement. In this regard, peer assessment offers a                enabling learners to provide oral or written feedback in both first and
+practical and pedagogically sound solution to this challenge, enabling           target languages, which can enhance speaking performance, reduce
+students to receive more frequent and diversified feedback while                 anxiety, and build willingness to communicate (WTC) (Ebadijalal and
+simultaneously cultivating their evaluative judgment and reflective              Yousofi, 2021). From a sociocultural perspective, peer feedback
+abilities. Through structured peer review, students interpreters can             engages learners in dynamic affective, cognitive, and behavioral
+deepen their awareness of performance criteria, learn from the varied            processes, where emotions can catalyze or constrain engagement (Xu
+strategies of their peers, and sustain engagement in                             and Zhang, 2025). However, while these studies affirm the academic
+continuous improvement.                                                          and motivational benefits of peer assessment, uneven feedback quality,
+     Thus, given the roles of engagement, SRL, and supportive peer               variable student commitment, and emotional vulnerabilities remain
+relationships in skill-based learning, the present study aims to                 central issues in evaluating the learning effectiveness of
+examine the impact of peer assessment on student interpreters’                   peer assessment.
+performance, engagement, and SRL, using Attachment Theory as the
+guiding framework. By exploring how structured peer feedback
+influences both cognitive and affective dimensions of interpreter                2.2 Engagement
+training, the study addresses a gap in the current literature where the
+relational and motivational aspects of peer assessment in interpreting               Student engagement plays a crucial role in students’ learning
+training remain underexplored. The findings hence have the potential             outcomes in language learning (Yu et al., 2025). It has been widely
+to inform interpreter trainers on how to integrate peer assessment               recognized as a multidimensional construct encompassing behavioral,
+
+
+Frontiers in Psychology                                                     02                                                             frontiersin.org
+Yang et al.                                                                                                                 10.3389/fpsyg.2025.1604825
+
+
+
+
+cognitive, emotional, and social facets (Sun and Zhang, 2024). Studies           SRL-based feedback interventions significantly improved students’
+have shown that engagement is shaped by internal motivational                    goal-oriented monitoring, idea planning, and emotional control, while
+factors and external support systems. For instance, Luan et al. (2020)           Kumar et al. (2023) demonstrated that both self- and peer-assessment
+demonstrated that perceived teacher and peer support significantly               activities significantly enhanced SRL, critical thinking, and problem-
+enhance engagement, with behavioral engagement mediating its                     solving skills.
+effects on cognitive, emotional, and social engagement. Similarly, Liu                Additionally, recent research has also examined how different
+and Feng (2023) and Guo et al. (2025) found that both academic and               feedback modalities and learning designs shape SRL processes in
+emotional teacher support predict learning engagement, though the                different ways. Tian et al. (2022) and Tran and Qing (2024) found that
+mechanisms differ. Academic support operates through self-efficacy               feedback source influences the type of SRL strategies activated as
+and achievement goals, while emotional support functions primarily               automated feedback tends to elicit more cognitive strategies, while
+through mastery goals. In addition, the quality of teacher–student               teacher feedback prompts greater motivational regulation, and peer
+interaction also matters. For example, Dewaele and Li (2021) revealed            feedback fosters collaborative reflection and help-seeking. Similarly,
+that teachers’ enthusiasm influences students’ social-behavioral                 online and blended learning contexts present both challenges and
+engagement indirectly by increasing enjoyment and reducing                       opportunities for SRL. For example, Rasheed et al. (2021)
+boredom. In blended learning environments, Huang et al. (2022)                   demonstrated that scaffolding peer-learning SRL strategies in the
+noted that activity type and teacher role affect emotional and cognitive         online component of blended learning can mitigate social loafing and
+engagement differently, showing that engagement is context-sensitive             significantly improve performance. Intervention studies further reveal
+and mediated by instructional design.                                            that reflective and portfolio-based approaches (Zhang and Chieh,
+     Beyond the influence of teaching and context, learner engagement            2025) and online peer feedback (Öztürk et al., 2025) can cultivate
+also depends on how students interact with feedback and regulate their           metacognitive awareness, responsibility for learning, and strategic
+learning processes. For instance, Liu and Feng (2023) emphasized that            planning. Yan (2019) adds that self-assessment plays a pivotal role
+engagement is indispensable for the effectiveness of corrective feedback,        across SRL phases, with performance-phase monitoring and feedback-
+advocating for explicit strategies to help learners work with feedback.          seeking particularly predictive of achievement. These studies affirm
+Wang et al. (2025) expanded on this by detailing cognitive, behavioral,          that SRL is a dynamic process shaped by motivational beliefs,
+and affective engagement with teacher oral feedback, noting that while           contextual affordances, and the quality of learner–feedback interaction.
+students generally respond positively, engagement levels vary depending
+on self-regulatory capacity. Moreover, engagement is also closely linked
+to psychological well-being. For example, Cong et al. (2024) showed that         2.4 Attachment theory
+higher engagement predicts lower burnout among EFL students, partly
+by enhancing academic self-efficacy. Furthermore, Sun and Zhang                       Rooted in Bowlby’s ethological account, attachment theory
+(2024) observed that while multiple engagement dimensions correlate              explains how proximity-seeking to reliable others organizes behavior
+with outcomes, actual behavioral engagement such as task completion,             under stress and scaffolds exploration (Bowlby, 1979). Ainsworth’s
+was the strongest predictor of performance, signaling the importance of          refinements and Bretherton’s synthesis foreground internal working
+measurable, observable actions. Thus, these findings suggest that                models such as expectancies about self and others that regulate
+fostering engagement requires creating supportive, emotionally positive          attention, affect, and help-seeking in learning contexts (Bretherton,
+learning environments and equipping students with the skills and                 1985). In adulthood, these models manifest as secure, anxious, or
+dispositions to actively process feedback, sustain motivation, and               avoidant strategies of affect regulation with clear cognitive
+manage their own learning.                                                       consequences that security promotes openness and flexible problem
+                                                                                 solving, whereas insecurity biases attention, narrows strategy use, and
+                                                                                 amplifies defensive responding (Mikulincer et al., 2003). Evidence
+2.3 Self-regulated learning                                                      from clinical and community settings shows that secure attachment
+                                                                                 relates to better emotion regulation and engagement, and that systems
+    Self-regulated learning (SRL) has been identified as a decisive              which cultivate predictable, empathic relationships support adaptive
+factor in fostering learner autonomy, sustained motivation, and                  functioning (Goodwin, 2003; Shoshani et al., 2014). Theoretically,
+improved academic performance in various EFL contexts. Prior                     attachment dovetails with motivation frameworks that under stress,
+studies show that SRL strategies, ranging from goal setting and self-            secure learners tend to pursue learning goals and constructive
+monitoring to feedback handling and motivational regulation,                     strategies, while insecure learners gravitate toward self-validation and
+positively influence skill development across writing, speaking, and             defensive coping (Rusk and Rothbaum, 2010). Despite this strong
+integrated language tasks (Sun and Wang, 2020; Öztürk and Çakıroğlu,             conceptual match with classroom processes such as feedback uptake,
+2021; Bai and Wang, 2023). SRL effectiveness, however, often hinges              risk-taking, and self-regulation, language education has only
+on learners’ self-efficacy and their ability to strategically deploy             sporadically leveraged attachment as an explanatory lens, with notable
+cognitive and metacognitive resources. For example, Xu et al. (2024)             calls to relate learner autonomy and out-of-class learning to
+found that SRL strategies in smart classrooms do not directly predict            attachment-derived differences in help-seeking and exploration
+engagement but operate through the mediating role of self-efficacy,              (Toffoli, 2015). In short, the field recognizes that emotion and
+suggesting that confidence in task completion is a prerequisite for              relationship climates shape engagement, yet attachment-informed
+sustained strategy use. Therefore, teacher- and peer-mediated                    designs remain under-theorized and under-tested in L2 settings.
+interventions have emerged as effective scaffolds for SRL development.                Peer assessment is a promising lens for attachment-informed
+For instance, Yang et al. (2022) and Zimmerman (2002) showed that                pedagogy. Dialogic peer feedback can be structured to move from
+
+
+Frontiers in Psychology                                                     03                                                             frontiersin.org
+Yang et al.                                                                                                                   10.3389/fpsyg.2025.1604825
+
+
+
+
+socially shared regulation to co-regulation and, ultimately, self-                 willingness to give, receive, and act upon feedback in high-pressure
+regulation (Domínguez Araújo, 2019). However, its benefits depend                  interpreting tasks. Additionally, much of the current evidence is
+on psychological safety, trust, and constructive relational norms (Er et           context-specific, frequently limited to short-term interventions, single
+al., 2020; London et al., 2023). Studies in L2 writing and speaking                skill areas, or particular technologies, leaving open questions about
+show that well-trained peer feedback can match teacher feedback on                 the transferability of findings to interpreting classrooms and their
+competence gains, bolster autonomous motivation, reduce anxiety                    applicability across cultural settings. This gap points to the need for
+and deepen behavioral, cognitive, and affective engagement (Cui et al.,            research that examines how peer feedback, guided by Attachment
+2021; Ebadijalal and Yousofi, 2021; Cao et al., 2022; Cheng et al., 2023;          Theory, can be designed to foster sustained engagement and SRL in
+Xu and Zhang, 2025). Interpreter training adds two critical divergence             student interpreters, while accounting for the interplay of cognitive,
+that students value teacher authority yet seek emotional support, and              behavioral, and affective processes in this specialized and
+peer assessment quality varies with rater expertise and task features,             performance-intensive learning environment.
+therefore call for explicit training and dialogic safeguards (Lee J., 2018;
+Lee S. B., 2018; Fowler, 2007; Han, 2018a,b; Han and Zhao, 2020;
+Jongsma et al., 2024). Thus, attachment-sensitive design with                      2.6 The present study
+anonymity where needed, clear rubrics, iterative dialogue, and
+feedback literacy can convert peer work into a secure relational                       Building on the identified gaps in the literature, the present study
+scaffold that enhances WTC, emotion regulation, and SRL in language                investigates the role of peer assessment in the context of interpreter
+learning. The critical research direction is to operationalize attachment          training. While prior research has examined peer feedback,
+constructs within peer-feedback ecologies in L2 and interpreting                   engagement, and SRL in general language learning contexts, few
+classrooms, exploring how security-promoting features such as                      studies have integrated these constructs within interpreting training or
+predictable routines, empathetic discourse moves mediate learning                  examined them through the lens of Attachment Theory. Attachment
+gains and reduce the variance in rater accuracy and feedback uptake.               Theory provides a useful framework for understanding how
+                                                                                   interpersonal dynamics, trust, and perceived security in peer
+                                                                                   interactions may influence learning behaviors and affective responses.
+2.5 Gaps                                                                           By situating peer assessment in an interpreting classroom, this study
+                                                                                   aims to explore its associations with interpreting performance, learning
+    Previous research demonstrates that peer assessment and SRL                    engagement, and SRL, offering insights into how feedback processes
+each play important roles in enhancing EFL learners’ performance,                  can be optimized for specialized, high-stakes language tasks. Therefore,
+motivation, and autonomy, yet studies have largely examined these                  the present study aims to answer the following research questions:
+constructs in isolation or in loosely connected pairs. Peer feedback
+research has advanced frameworks for dialogic exchange (Er et al.,                     RQ 1: Is peer assessment associated with improved interpreting
+2020) and documented its cognitive, affective, and behavioral benefits                 performance among student interpreters?
+(Cui et al., 2021; Xu and Zhang, 2025), yet little is known about how
+such feedback processes directly interact with learners’ engagement                    RQ 2: Is peer assessment associated with improved learning
+patterns and SRL strategies. Similarly, engagement studies highlight                   engagement among student interpreters?
+the influence of social support, teacher enthusiasm, and activity
+design on behavioral, cognitive, emotional, and social dimensions                      RQ 3: Is peer assessment associated with improved self-regulated
+(Luan et al., 2020; Dewaele and Li, 2021), but they rarely address how                 learning among student interpreters?
+engagement mediates or is mediated by peer-feedback activities in
+professional skill training such as interpreting, which involves high
+cognitive load, real-time performance, and interpersonal skills. In                3 Methodology
+addition, research on SRL confirms that strategy use and self-efficacy
+are crucial for language learning success (Sun and Wang, 2020; Zhang               3.1 Research design
+and Chieh, 2025), but few studies have investigated how peer feedback
+can serve as a catalyst for SRL development in interpreting contexts,                   The purpose of this study is to explore the impact of peer
+where rapid self-monitoring and adaptive problem-solving                           assessment on interpreter students’ interpreting performance,
+are essential.                                                                     engagement and SRL, underpinned by Attachment Theory. To achieve
+    Moreover, the integration of these three domains remains                       this objective, a quasi-experimental design was adopted, involving two
+underexplored in terms of their dynamic, reciprocal relationships and              groups: an experimental group and a control group, each consisting
+their combined impact on learning outcomes in interpreting training.               of 15 undergraduate students enrolled in a Reading and Interpreting
+Existing studies tend to focus on general EFL or writing skills without            class. The experimental group participated in structured peer
+systematically addressing the unique demands of interpreting, such as              assessment activities throughout the class, while the control group
+sustained attention, split processing, and management of performance               received only traditional teacher-led feedback. To evaluate students’
+anxiety. The affective dimension, while recognized as influential in               interpreting performance, both groups completed a pre-test and post-
+both engagement (Dewaele and Li, 2021) and feedback uptake (Xu                     test assessed by professional raters using a standardized rubric. In
+and Zhang, 2025), has not been deeply examined through the lens of                 addition, students in the experimental group completed a post-
+Attachment Theory, which could explain how learners’ perceived                     intervention survey that included both closed-ended and open-ended
+relational security with peers and instructors influences their                    survey questions (Zarei Hajiabadi et al., 2022). This mixed-methods
+
+
+Frontiers in Psychology                                                       04                                                             frontiersin.org
+Yang et al.                                                                                                                      10.3389/fpsyg.2025.1604825
+
+
+
+
+design allowed for a comprehensive comparison of learning outcomes                  interpreting trainers using a standardized rubric adopted from Lee
+between the two groups, while also capturing students’ subjective                   (2015), with a total score of 100 points. The rubric consisted of three key
+experiences with peer assessment in relation to engagement and SRL.                 dimensions: Content, Form, and Delivery, each comprising seven
+                                                                                    marking criteria. The Content dimension focused on accuracy,
+                                                                                    completeness, and coherence; the Form dimension assessed grammatical
+3.2 Participants                                                                    correctness, clarity, and appropriate use of language; and the Delivery
+                                                                                    dimension evaluated fluency, confidence, and time management. The
+     To achieve the research objective of examining the associations                structured rubric used for both peer and teacher assessment is provided
+between peer assessment, interpreting performance, learning                         in Appendix I. The final score for each student was calculated by
+engagement, and SRL in an interpreting training classroom, the                      averaging the two interpreter trainers’ ratings. As suggested by Shabara
+present study targeted second-year undergraduate students majoring                  et al. (2024), a two-way random effects model with absolute agreement
+in translation at Dalian University of Foreign Languages. Due to the                was used to assess inter-rater reliability. The results showed moderate-
+limited class size of the targeted interpreting course in the study                 to-good consistency between raters, ICC(2,k) = 0.66, 95% CI [0.29,
+semester, only 30 students (7 male, 23 female) were recruited. While                0.84], p = 0.002, thereby confirming acceptable inter-rater reliability.
+the sample size was constrained by course enrollment, prior research
+suggests that meaningful thematic saturation can often be achieved                  3.3.2 Intervention
+with relatively small participant numbers. For example, Guest et al.                     The intervention was conducted during the 2024 fall semester over
+(2006) observed that core themes typically emerge within the first 12               19 weeks, with the experimental procedures implemented from Week
+interviews, with additional data providing refinement rather than                   5 to Week 13. In the first 4 weeks, all students received instruction on
+fundamentally changing the findings. This supports for the adequacy                 fundamental theories and practical techniques in reading, translation
+of the present sample in generating valid and meaningful qualitative                and interpreting, ensuring a common foundational competence before
+results. However, the authors hope that, with the expansion of                      the experimental phase began. From Week 5 onward, both groups
+enrollment in translation and interpreting programs, future research                completed interpreting activities according to the schedule in Table 2.
+can be conducted with a larger sample size to enhance the                           The interpreting materials were designed to resemble authentic
+generalizability of findings.                                                       professional scenarios and were adapted from instructor’s prior
+     All participants were native Chinese speakers with good English                interpreting experiences. An excerpt of the training materials is
+proficiency and a foundational understanding of interpreting,                       provided in Appendix II. Each task type differed in length and
+acquired through prior coursework and training. Participants were                   complexity: dialogues averaged about 50 words per exchange, mini-
+assigned to two groups (see Table 1), an experimental group (n = 15)                talks approximately 100 words, and speeches 150 to 200 words. Most
+and a control group (n = 15) using systematic sampling based on                     vocabulary items were familiar to students. For specific terms, a 5-min
+student ID to ensure balanced and objective group allocation                        glossary preview was provided before each session. Task difficulty was
+(Ballance, 2024; Mahama et al., 2022; Wilhelm et al., 2017). To                     calibrated to maintain comparable cognitive demand across weeks. All
+facilitate ongoing collaboration and minimize disruption from                       students were allowed to take notes freely during interpreting. Note-
+absences or withdrawals, the experimental group was further divided                 taking was treated as an integral part of performance practice and
+into five smaller peer assessment sub-groups, each comprising three                 feedback from peers and the instructor occasionally addressed note-
+members. The control group consisted of 15 students who did not                     taking effectiveness as part of qualitative comments. Each class session
+participate in peer assessment activities.                                          lasted about 45 min, including roughly 25 min of interpreting practice
+                                                                                    and 20 min of assessment.
+                                                                                         Students in the experimental group engaged in peer assessment
+3.3 Experiment                                                                      immediately after performing their tasks. They used a structured
+                                                                                    rubric adopted from Lee (2015) and provided written feedforward
+3.3.1 Pre-test                                                                      comments to guide their peers’ future improvement. Prior to the
+    Before the intervention, a pre-test was conducted to evaluate each              intervention, students received brief training on how to apply the
+student’s interpreting performance and establish a baseline for                     rubric, review sample performances, and conduct calibration and
+comparison. All 30 students were assessed by two experienced                        practice rounds to ensure consistency and reliability in peer feedback.
+                                                                                    The control group completed the same interpreting tasks but received
+                                                                                    feedback solely from the instructor, who also used the same rubric for
+TABLE 1 Participant group and sub-group allocation.
+                                                                                    evaluation. Due to time limitations, not all control-group students
+ Group               Sub-group       Participant                                    received detailed in-class comments each week. However, the
+                                                                                    instructor maintained assessment records to ensure that every student
+ Experiment Group    Group 1         I01, I11, I21
+                                                                                    was provided with individualized feedback at least once every two class
+                     Group 2         I03, I13, I23
+                                                                                    sessions. This design allowed a controlled comparison between peer-
+                     Group 3         I05, I15, I25                                  assessed and teacher-assessed interpreting practice, examining their
+                     Group 4         I07, I17, I27                                  respective effects on students’ performance, engagement, and SRL.
+                     Group 5         I09, I19, I29
+                                                                                    3.3.3 Post-test
+ Control Group       Group 6         I02, I04, I06, I08, I10, I12, I14, I16,
+                                                                                       Following the instructional intervention, a post-test was
+                                     I18, I20, I22, I24, I26, I28, and I30
+                                                                                    conducted to measure any changes in interpreting performance. The
+
+
+Frontiers in Psychology                                                        05                                                               frontiersin.org
+Yang et al.                                                                                                                                                10.3389/fpsyg.2025.1604825
+
+
+
+
+TABLE 2 Intervention Schedule.
+
+ No.           Time             Topic                                                Activity                                               Duration
+ 1             Week 5           Tourism                                              Dialogue Consecutive Interpreting                      45 min (≈25 min training practice; ≈20 min
+
+ 2             Week 6–7         Education                                            Mini Talk Consecutive Interpreting                     assessment)
+
+ 3             Week 8–9         Culture                                              Mini Talk Consecutive Interpreting
+
+ 4             Week 10–11       Science and Technology                               Speech Consecutive Interpreting
+
+ 5             Week 12–13       Environmental Protection                             Speech Consecutive Interpreting
+All interpreting activities for each week involve 1 English to Chinese session and 1 Chinese to English session prepared for respective topics.
+
+
+
+format, procedure, and scoring rubric were identical to those used in                                     Open-ended survey responses were examined through thematic
+the pre-test to maintain consistency. Each student was evaluated by                                  analysis following the constant comparative method (Boeije, 2002).
+the same two interpreter trainers. Following the same procedure,                                     Data were manually coded and reviewed to identify recurring ideas,
+inter-rater reliability for the post-test was examined using ICC(2,k),                               distinctive perspectives, and emerging conceptual patterns. Codes
+which indicated moderate agreement between raters, ICC(2,k) = 0.56,                                  were refined iteratively and organized into overarching themes and
+95% CI [0.01, 0.80], p = 0.002. The final score was again calculated as                              subthemes, each illustrated with representative quotes. A conceptual
+the average of their ratings. This post-test provided a reliable basis for                           analysis approach (Byrne, 2022) was also applied to interpret the
+comparing performance improvement between the experimental and                                       meanings associated with students’ perceptions of peer feedback in
+control groups and for assessing the overall effectiveness of the peer                               relation to performance, engagement, and SRL. The analysis followed
+assessment intervention.                                                                             a three-phase process of transcription, coding, and thematic
+                                                                                                     interpretation (Braun and Clarke, 2012; Cresswell, 2013). The initial
+3.3.4 Post-intervention survey                                                                       coding was completed by the first author, with verification and
+     To explore the students’ perceptions of peer assessment and its                                 refinement by the second and third authors. Any discrepancies were
+impact on their interpreting performance, engagement, and SRL, a post-                               resolved through discussion, ensuring analytical consistency and
+intervention survey was conducted with all students in the experimental                              depth of interpretation.
+group (n = 15). The survey was designed in alignment with attachment
+theory, emphasizing the emotional and social dimensions of peer
+interaction in learning. It consisted of both closed-ended and open-                                 4 Results and findings
+ended questions. The closed-ended questions (n = 9) focused on
+students’ emotional support, confidence, participation, reflection, and                              4.1 Relating to RQ1
+learning behaviors, comparing their experiences with peer assessment
+and traditional teacher-led feedback. These questions were designed to                               4.1.1 Quantitative results
+capture students’ agreement on the usefulness and emotional impact of                                     To answer RQ1 (Is peer assessment associated with improved
+peer assessment. The open-ended questions (n = 9) invited students to                                interpreting performance among student interpreters?), independent-
+elaborate on their experiences with peer relationships, feedback                                     samples t-tests were carried out to examine potential pre-existing
+usefulness, changes in learning strategies, and emotional or motivational                            differences between the experimental group and the control group in
+differences between peer and teacher feedback. Furthermore, in order                                 demographic and baseline performance measures. No significant
+to ensure content validity, the survey questions were sent to an expert                              differences emerged between groups in gender distribution,
+in the same educational field before distributing to the students.                                   t(28) = −0.42, p = 0.68, age, t(28) = −0.57, p = 0.57, or pre-test
+                                                                                                     interpreting scores, t(28) = −0.16, p = 0.87. The EG (M = 74.67,
+                                                                                                     SD = 2.19) and CG (M = 74.80, SD = 2.27) demonstrated comparable
+3.4 Data analysis                                                                                    interpreting proficiency prior to the intervention, indicating that both
+                                                                                                     groups were equivalent at baseline and ensuring the validity of
+    All quantitative analyses were conducted using SPSS (version 26)                                 subsequent group comparisons. Before proceeding to the main
+and JASP (version 0.95.4, Apple Silicon). SPSS was used to calculate the                             analyses, the normality assumption was tested using the Shapiro–Wilk
+Intraclass Correlation Coefficient (ICC) to assess inter-rater reliability                           statistic. All score distributions were found to be approximately
+based on a two-way random effects model with absolute agreement.                                     normal, with p-values exceeding the 0.05 criterion for the EG pre-test
+Independent-samples t-tests were employed to assess group equivalence                                (0.843), CG pre-test (0.289), EG post-test (0.673), and CG post-test
+and potential differences, while the Shapiro–Wilk test was used to verify                            (0.391). Although the 0–100 scale could potentially introduce ceiling
+the normality of score distributions. When assumptions of normality                                  effects, supplementary non-parametric analyses (Mann–Whitney U
+were uncertain, Mann–Whitney U tests were performed as a robustness                                  tests) yielded results consistent with the parametric tests, thereby
+check. To examine the effects of time (pre-test vs. post-test) and group                             confirming the robustness of the findings.
+(experimental vs. control), a 2 × 2 mixed ANOVA was conducted                                             A two-way mixed-design ANOVA (2 × 2) was then conducted,
+(Ajabshir, 2024; Zou et al., 2025). Descriptive statistics, including                                with time (pre-test vs. post-test) as a within-subjects factor and group
+frequencies and percentages, were also calculated for the closed-ended                               (experimental vs. control) as a between-subjects factor. The results
+survey items to summarize students’ views on how peer assessment                                     revealed a significant main effect of time, F(1, 28) = 127.76, p < 0.001,
+contributed to their engagement, emotional support, and SRL.                                         η2ₚ = 0.82, indicating that participants’ interpreting performance
+
+
+Frontiers in Psychology                                                                         06                                                                         frontiersin.org
+Yang et al.                                                                                                                10.3389/fpsyg.2025.1604825
+
+
+
+
+improved substantially from pre-test (M = 74.73, SD = 2.20) to post-           performance. Each theme highlighted specific benefits and advantages
+test (M = 82.73, SD = 3.10) across both groups. As illustrated in              attributed to peer assessment. These qualitative insights align with and
+Figures 1, 2, both groups showed performance gains over time,                  reinforce the quantitative findings, thereby providing triangulated
+although the improvement was more pronounced in the experimental               evidence in response to RQ1.
+group. A significant time × group interaction, F(1, 28) = 9.97,
+p = 0.004, η2ₚ = 0.26, further confirmed that the intervention had a           4.1.2.1 Theme 1: increased awareness of specific
+greater positive effect on the experimental group. According to                weaknesses
+Cohen’s (2013) benchmarks, these effect sizes are large, with time                 This theme revealed that peer assessment significantly enhanced
+explaining 82% of the variance and the interaction accounting for              student interpreters’ awareness of specific weaknesses in their
+26.2%. Follow-up analyses using independent-samples t-tests on gain            interpreting performance. Many students reported that feedback
+scores (post–pre) showed that the experimental group [M = 9.80,                from peers helped them notice recurring issues they had previously
+SD = 3.91, 95% CI (7.63, 11.97)] achieved significantly larger                 overlooked, such as literal translation, poor pacing, or missing critical
+improvements than the control group [M = 6.20, SD = 3.84, 95% CI               content like numbers or names. For example, one participant shared
+(4.07, 8.33)], t(28) = 2.54, p = 0.017, Hedges’ g = 0.90 [95% CI (0.14,        that he “often missed translating numbers… especially when they were
+1.65)]. These findings indicate that although both groups                      mentioned quickly (Student I03)” and began to practice number-heavy
+demonstrated learning progress, the peer assessment intervention               speeches to improve accuracy. Moreover, one participant (Student
+produced notably greater gains for the experimental group. The                 I11) reflected that her peer told her interpreting “lacked structure,”
+overall performance trend is depicted in Figure 3.                             prompting her to use sequencing words like “first” “then” and “finally”
+    The survey results further supported the RQ1. As shown in                  to make her output more organized. Several participant (Student I03,
+Figure 4, a large majority of students perceived peer assessment as            I09 and I13) emphasized how peer feedback exposed “awkward
+beneficial to their interpreting performance. For Question 1 (Did you          sentence structures” and helped them shift from word-for-word
+think the feedback you receive from your peer(s) are constructive for          translation to more natural paraphrasing. These insights illustrate that
+your interpreting learning?), 13 out of 15 students (86.7%) agreed that        peer comments served as a diagnostic tool and also as a catalyst for
+the feedback they received from their peers was constructive for their         strategic adjustments. The immediacy and relatability of peer
+interpreting learning, while only 2 students (13.3%) responded                 feedback allowed students to recognize weaknesses in a
+negatively. In Question 2 (Did peer feedback help you build confidence         non-threatening environment and take timely action to refine their
+in your interpreting skills?), 10 students (66.7%) reported that peer          interpreting skills.
+feedback helped build their confidence in interpreting, although 5
+(33.3%) did not agree on this view yet observe improvement in their            4.1.2.2 Theme 2: improved delivery and fluency
+interpreting performance. Notably, in Question 3 (Did you adjust your               The theme 2 revealed that peer assessment played a meaningful
+interpreting strategies based on the comments you receive from your            role in helping student interpreters enhance their delivery and
+peer(s)?), all 15 students (100%) indicated that they adjusted their           fluency during interpreting tasks. Many students reported that peer
+interpreting strategies based on the comments received from peers.             feedback made them more aware of how their tone, pacing, and
+These results suggest that peer assessment played a key role in raising        speaking style affected the clarity and professionalism of their
+students’ awareness of their performance and encouraging actionable            performance. For instance, one participant mentioned that he was
+improvement, even if its impact on confidence varied                           told his “intonation was flat and boring (Student I09),” which led him
+among individuals.                                                             to “practice with emotion and emphasis” to sound more confident and
+                                                                               natural. Another participant also shared that her peer pointed out
+4.1.2 Qualitative results                                                      their habit of using filler words, so she began “pausing silently instead
+    Five key themes emerged regarding student interpreters’                    of filling the gaps (Student I15),” which significantly improved the
+perceptions of how peer assessment influenced their interpreting               smoothness of her speech. Some students also noted that peer
+
+
+
+      90                                                                            90
+
+      85                                                                            85
+
+      80                                                                            80
+
+      75                                                                            75
+
+      70       I01
+               I03                                                                  70       I02
+                                                                                             I04
+               I05
+               I07
+               I09
+               I11
+               I13
+               I15                                                                           I06
+                                                                                             I08
+                                                                                             I10
+                                                                                             I12
+                                                                                             I14
+                                                                                             I16
+               I17
+               I19
+               I21
+               I23
+               I25                                                                           I18
+                                                                                             I20
+                                                                                             I22
+                                                                                             I24
+                                                                                             I26
+                                                                                             I28
+               I27
+               I29                                                                           I30
+
+                          Pre-tes          Post-test                                                     Pre-tes            Post-test
+    FIGURE 1                                                                      FIGURE 2
+    Interpreting performance changes—EG.                                          Interpreting performance changes—CG.
+
+
+
+
+Frontiers in Psychology                                                   07                                                             frontiersin.org
+Yang et al.                                                                                                                     10.3389/fpsyg.2025.1604825
+
+
+
+
+    FIGURE 3
+    Changes in interpreting performance scores between groups.
+
+
+
+
+                           1. Did you think the feedback you receive
+                                                                                                                            13
+                          from your peer(s) are constructive for your
+                                     interpreting learning?                              2
+
+
+                               2. Did peer feedback help you build                                                10
+                              confidence in your interpreting skills?                            5
+
+                                3. Did you adjust your interpreting
+                                                                                                                                  15
+                             strategies based on the comments you
+                                    receive from your peer(s)?                 0
+
+                                                                           0         2       4   6      8    10        12   14    16
+
+                                                                         Yes         No
+    FIGURE 4
+    Student perceived impact of peer assessment on their interpreting performance.
+
+
+
+
+comments prompted them to speak louder and with clearer                            that after being told her “note-taking lacked structure (Student I15),”
+articulation, as one participant recalled being told her voice was “too            she modified her learning method by incorporating more symbols and
+soft and unclear (Student I19)” motivating her to monitor her volume               arrows to improve coherence. Another participant reflected that a peer
+and intonation more closely. These findings thus suggest that peer                 suggested “finishing thoughts instead of cutting off mid-sentence
+assessment encouraged interpreters to shift their focus beyond                     (Student I21),” which prompted her to practice more complete and
+content accuracy and to consider the listener’s experience, resulting              logically connected outputs. Another participant also shared that she
+in more polished and effective delivery.                                           “used to translate everything literally (Student I23)” but after peer
+                                                                                   feedback, began experimenting with paraphrasing to sound more
+4.1.2.3 Theme 3: strategy adjustment and technique                                 natural. Students also reported revising their pacing, time
+refinement                                                                         management, and even preparation habits in response to repeated
+    This theme found that peer assessment benefits student                         peer observations. These perspectives suggest that peer feedback
+interpreters by encouraging to adjust their interpreting strategies and            provided a practical framework for self-monitoring, encouraging
+refine techniques based on received assessment. Participants                       students to shift from passive reception to active strategy
+frequently described making specific, targeted changes in response to              implementation, enabling them to achieve polished and effective
+the feedback they received. For example, one participant explained                 interpreting performances.
+
+
+Frontiers in Psychology                                                    08                                                                frontiersin.org
+Yang et al.                                                                                                                       10.3389/fpsyg.2025.1604825
+
+
+
+
+4.1.2.4 Theme 4: confidence and motivation boost                                  evaluation, where both giving and receiving feedback enhanced their
+    This theme finds that peer assessment contributed to skill                    awareness and engagement. Overall, their responses suggest that peer
+development and at the same time, played a crucial role in boosting               assessment functioned as a learning aid and also as a sustainable and
+students’ confidence and motivation during interpreting training.                 accessible alternative to instructor-led evaluation, offering consistent
+Many participants expressed that receiving feedback from peers                    and meaningful input throughout the interpreting training.
+helped reduce their anxiety and encouraged them to keep improving.
+For example, one participant noted that hearing positive comments
+made her “feel more confident and less nervous in class (Student I05)”            4.2 Relating to RQ2
+while another participant said peer feedback felt “like advice from a
+teammate, not criticism (Student I15),” making it easier to accept and            4.2.1 Quantitative results
+apply suggestions. Several participants also mentioned feeling seen                    With regard to RQ2 (Is peer assessment associated with improved
+and supported, with one claiming that peer feedback “gave me more                 learning engagement among student interpreters?), the survey results
+confidence because it came more frequently and felt more personal                 illustrated in Figure 5 indicate that peer assessment was generally
+(Student I17).” These experiences suggest that the non-judgmental and             perceived to enhance learning engagement among student
+collaborative nature of peer assessment created an emotionally safe               interpreters. A majority of participants reported positive emotional
+learning environment, thus students were more willing to take risks,              and behavioral effects: 12 out of 15 students (80%) agreed that having
+stay engaged, and persist in refining their interpreting skills under this        a consistent partnership during peer assessment made them feel more
+attachment. As a result, peer interactions acted as performance                   comfortable taking risks in interpreting tasks, and 10 students (66.7%)
+evaluators and also as motivators that sustained students’ enthusiasm             felt more emotionally supported in peer assessment compared to
+and commitment throughout the interpreting training.                              previous traditional teacher feedback sessions. Similarly, 10 students
+                                                                                  (66.7%) indicated that receiving feedback from peers increased their
+4.1.2.5 Theme 5: peer feedback as a practical and                                 willingness to participate actively in interpreting tasks. Emotional
+accessible tool                                                                   support from peers during the peer assessment process was
+    The last theme further points out that students viewed peer                   acknowledged by just over half of the students (8 students, 53.3%),
+assessment as informative, practical and accessible tool that supported           suggesting that while the practice fostered engagement for many, the
+sustained learning. Unlike teacher feedback, which some participants              degree of perceived emotional support varied among individuals.
+found less frequent or harder to act on, peer feedback was described                   For those who did not perceive such benefits, it might be due to
+by one participant as “more regular and easier to apply (Student I09).”           lower degrees of attachment between group members, which could
+Several students emphasized the immediacy and relatability of                     often contribute to personality clashes between peers or concerns
+comments from their group members, with one participant noting                    about the quality and accuracy of peer feedback. As Han and Zhao
+that peer feedback was “more specific to what we had just practiced               (2020) have shown that the accuracy of peer ratings can be influenced
+(Student I13),” making it timely and directly relevant. In addition, one          by factors such as rater experience, the directionality of interpreting,
+participant reflected that peer suggestions were “relevant and                    and the inherent difficulty of assessing certain quality dimensions
+achievable (Student I29),” particularly because they came from                    (e.g., fluency, expression). In cases where peer raters were less
+individuals at a similar skill level who understood the same challenges.          experienced or feedback was perceived as unhelpful, the engagement-
+This made the feedback feel more actionable and less intimidating.                enhancing effect of peer assessment may have been diminished.
+Furthermore, students appreciated the two-way nature of peer                      Overall, these findings suggest that while peer assessment is often
+
+
+
+
+                                                                                            3
+                                                                                                                                  12
+
+                            2. Were you more willing to participate
+                                                                                                   5
+                          actively in interpreting tasks after receiving
+                                 peer feedback from peer(s) ?                                                           10
+
+                            3. Did you feel emotionally supported by
+                                                                                                          7
+                            your peer(s) during the peer assessment
+                                            process?                                                           8
+
+                          4. Did you feel more emotionally supported
+                                                                                                   5
+                               during peer assessment than during
+                             traditional teacher feedback sessions?                                                     10
+
+                                                                             0        2      4      6      8       10        12        14
+
+                                                                        No         Yes
+    FIGURE 5
+    Students’ perceived impact of peer assessment on learning engagement.
+
+
+
+
+Frontiers in Psychology                                                      09                                                                frontiersin.org
+Yang et al.                                                                                                                 10.3389/fpsyg.2025.1604825
+
+
+
+
+associated with increased comfort, emotional support, and                       4.2.2.3 Theme 3: enhanced focus and active participation
+participation, its effectiveness depends on degrees of peer attachment               This theme demonstrates that peer assessment encouraged greater
+and the reliability of peer feedback.                                           focus and active participation during interpreting tasks. Most
+                                                                                participants reported being more mentally engaged because they were
+4.2.2 Qualitative results                                                       not only responsible for interpreting tasks but also for evaluating their
+    Four themes were identified from thematic analysis. Each theme              peers. For example, one participant explained that she “could not just
+uncovers the unique perspective of influence of peer assessment on              sit back and listen” because she had to “pay close attention to give fair
+student interpreters’ engagement in the class. These qualitative results        and useful feedback (Student I01).” Another respondent noted that the
+further answer RQ2.                                                             dual role of being both interpreter and assessor made the activity
+                                                                                “more interactive and less passive (Student I09)” than traditional
+4.2.2.1 Theme 1: peer relationships foster emotional                            teacher-led sessions. In addition, one participant said that peer
+safety and motivation                                                           assessment kept her on task for the entire class period, as she were
+    This theme finds that peer assessment fostered emotional safety             “constantly thinking about how to improve both myself and my partner
+and motivation among student interpreters, which in turn enhanced               (Student I19).” Moreover, one participant highlighted that this
+their learning engagement. Many students expressed that working                 structure encouraged her to stay tentatively at class even when not
+with close peers created a sense of trust and emotional comfort that            performing, since she was “learning by observing and listening to
+allowed them to take more risks and be more open to learning. For               classmates carefully (Student I23).” Another participant also added
+example, one participant described feeling “more relaxed when                   that “the need to give feedback made me more aware of what makes a
+receiving peer feedback (Student I03),” explaining it felt like “a              good interpretation (Student I29),” which deepened her learning
+conversation between friends” rather than formal evaluation. Another            engagement. These comments suggest that the interactive,
+participant reflected that “we trusted each other, I wasn’t afraid to           collaborative nature of peer assessment fostered a more cognitively
+make mistakes (Student I07)” and this supportive relationship                   stimulating learning environment that encouraged sustained focus
+encouraged him to try new strategies in class. Surprisinly, some                and meaningful participation.
+participants (Student I17 and I19) contrasted this with teacher
+feedback, which often felt “more critical” or “too formal and distant”          4.2.2.4 Theme 4: increased confidence and sustained
+while peer input was “simpler, more relatable” and emotionally                  engagement through encouragement
+encouraging. This safe environment thus lowered anxiety and                         This theme shows that peer encouragement played a significant role
+strengthened motivation, as students were more willing to participate           in boosting students’ confidence and sustaining their engagement
+and persist. Participant also stated, “having a friend to lean on made          throughout the interpreting training. Many respondents described how
+the experience more positive (Student I23).” Overall, these findings            peer feedback was corrective and uplifting, helping them feel seen and
+suggest that peer relationships cultivated through assessment                   valued. For example, one participant shared that her peer’s praise made
+practices were instrumental in building an engaging and emotionally             her “realize I was improving (Student I21),” which “motivated me to keep
+secure classroom climate.                                                       going even when I felt stuck.” Another respondent noted that “positive
+                                                                                feedback from classmates gave me more courage to speak up even during
+4.2.2.2 Theme 2: increased engagement through social                            challenging tasks (Student I15).” Moreover, several respondents
+accountability and partnership                                                  emphasized that peer support helped reduce self-doubt. For instance,
+    This theme suggests that peer assessment enhanced student                   one respondent shared that “my classmate’s encouragement made me feel
+engagement by fostering a sense of social accountability and                    more capable, which helped me participate more actively in later sessions
+partnership. Many participants reported that knowing their peers                (Student I19).” In addition, another respondent mentioned that hearing
+were relying on them for feedback, and vice versa, made them more               his peer say “I liked how you handled the numbers (Student I27)” gave
+attentive and responsible during interpreting tasks. For instance, one          him a confidence boost that lasted after that session. Some other
+participant shared that he “did not want to let my partner down                 participants (Student I13, I17 and I29) said that regular peer feedback
+(Student I03),” which motivated him to stay focused and well-                   helped them “stay motivated” because they could “see progress over time,”
+prepared for class. Another participant also emphasized that the                reinforcing their long-term commitment to the class. These findings
+consistent peer interaction created “a team-like environment” where             highlight that beyond its academic function, peer assessment fostered
+“everyone cared about each other’s progress (Student I09).” Several             emotional resilience and long-term motivation by creating a secure
+students noted that peer work created a feeling of shared                       supportive and affirming interpersonal attachment.
+responsibility, as they were not only interpreters but also evaluators,
+which made them more engaged throughout the assessment activity.
+As one participant put it, “I had to listen carefully to give good              4.3 Relating to RQ3
+feedback, so I stayed alert even when it wasn’t my turn (Student I23).”
+Another participant added that she felt “more invested (Student I19)”           4.3.1 Quantitative results
+in the learning process because peer assessment was not just about                  Regarding RQ 3 (Is peer assessment associated with improved
+personal performance but about helping the group improve together.              SRL among student interpreters?), as shown in Figure 6, peer
+These responses collectively highlight how peer partnerships elevated           assessment was generally perceived to support the development of
+classroom participation by establishing mutual expectations,                    SRL among student interpreters. Fourteen out of fifteen students
+encouraging accountability, and deepening the students’ emotional               (93.3%) reported that they set personal goals after receiving peer
+and cognitive investment in the learning experience.                            feedback, suggesting that the process effectively encouraged learners
+
+
+Frontiers in Psychology                                                    10                                                             frontiersin.org
+Yang et al.                                                                                                                      10.3389/fpsyg.2025.1604825
+
+
+
+
+to take proactive steps in directing their own progress. In addition, 10           independence, with one participant commenting, “I do not need
+students (66.7%) stated that peer assessment prompted them to reflect              someone else to always tell me what’s wrong, because I can now catch
+on their interpreting strengths and weaknesses, while 5 students                   some of my own errors (Student I23).” Overall, these responses suggest
+(33.3%) did not perceive such an effect. This difference suggests that             that peer assessment supported language and interpreting skill
+while most students benefited from the reflective opportunities                    development and at the same time nurtured a deeper, self-directed
+provided by peer assessment, a significant minority did not fully                  learning approach.
+engage in self-evaluation. From the perspective of Attachment Theory,
+students who felt secure and supported within their peer relationships             4.3.2.2 Theme 2: goal setting and strategic learning
+may have been more willing to critically examine their own                         planning
+performance and set challenging goals, seeing feedback as constructive                 This theme reveals that peer assessment encouraged students to
+rather than threatening. In contrast, those with less secure peer                  set personal learning goals and engage in strategic planning to guide
+connections or lower trust in their partners may have been less                    their interpreting improvement. Several participants described how
+inclined to internalize feedback or engage deeply in reflection,                   repeated peer feedback helped them identify specific problem areas
+focusing instead on task completion without self-assessment. This                  and take intentional steps to address them. For instance, one
+variation implies the role of perceived relational security in shaping             participant noted that “I wrote down what my peers said and made a
+the extent to which peer assessment fosters SRL in interpreter training.           plan to work on one issue each week (Student I11),” showing how
+                                                                                   feedback became a tool for short-term goal setting. Similarly, one
+4.3.2 Qualitative results                                                          respondent shared that she “started planning my practice more
+     Qualitative results further convince the impact of peer assessment            purposefully (Student I17)” after realizing from feedback that she
+on student interpreters’ SRL. Thematic analysis yield four themes, with            needed to improve her pacing. In addition, some respondents
+student interpreters perceive peer assessment as effective learning                described that the desire to avoid repeating the same mistakes in
+strategies to improve their SRL in different perspectives such as                  future assessments motivated them to set weekly learning targets. For
+reflective thinking, goal-setting, self-tailored practicing and so on.             example, one participant mentioned, “My peer said I lacked confidence
+                                                                                   in delivery, so I practiced in front of a mirror every day before class
+4.3.2.1 Theme 1: development of reflective thinking and                            (Student I19).” Moreover, one participant also said he “focus on doing
+self-awareness                                                                     business report in The Economist (Student I07)” after being reminded
+     This theme indicates that peer assessment significantly contributed           of his misuse of business terminologies. These reflections suggests that
+to the development of student interpreters’ reflective thinking and                peer assessment helped students become more aware of their
+self-awareness. Many participants reported that the process of both                weaknesses and also empowered them to take proactive and structured
+giving and receiving feedback helped them identify patterns in their               steps toward improvement.
+performance and become more mindful of their strengths and
+weaknesses. For example, one participant noted that he started                     4.3.2.3 Theme 3: tailored and targeted practice habits
+“thinking more carefully about what went well and what needed                          This theme shows that peer assessment motivated students to
+improvement (Student I03)” after each round of peer assessment,                    develop tailored and targeted practice habits that addressed their
+which fostered a habit of regular self-reflection. Another respondent              individual interpreting challenges. Many participants described how
+shared that she “used the rubric not just for giving feedback but also for         specific peer comments prompted them to create individualized
+checking my own performance (Student I21),” showing how peer                       practice routines. For example, one respondent explained that after
+assessment served as a framework for self-evaluation. Moreover,                    receiving feedback on frequent hesitation, she began “timing myself
+participants also began comparing their own work to that of their                  when interpreting to stay within the time limit (Student I17).” Another
+peers, with one participant commenting that “seeing how my peers                   respondent also reported that his peer noticed issues with number
+performed… made me realize it wasn’t just me struggling (Student I15).”            accuracy, so he “made a habit of practicing number-heavy talks every
+This sense of shared learning thus helped normalize mistakes and                   day (Student I03)” to strengthen his interpreting performance.
+enhanced critical thinking. Additionally, several participants                     Additionally, several respondents said that they customized their
+mentioned that peer assessment pushed them toward greater                          home practice to align with peer observations, such as “shadowing
+
+
+
+
+                          1. Did peer assessment encourage you to
+                                                                                                                  10
+                          reflect on your own interpreting strengths
+                                                                                                5
+                                      and weaknesses?
+                                 2. Did you set personal goals after                                                             14
+                                      receiving peer feedback?                      1
+
+                                                                              0      2     4     6      8    10        12   14        16
+
+                                                                          Yes        No
+    FIGURE 6
+    Student perceived impact of peer assessment on self-regulated learning.
+
+
+
+
+Frontiers in Psychology                                                       11                                                              frontiersin.org
+Yang et al.                                                                                                                   10.3389/fpsyg.2025.1604825
+
+
+
+
+short speeches with fast speakers to improve fluency (Student I25),” or           peer assessment can yield substantial pedagogical advantages, its
+“practiced interpreting speeches with many figures and trained myself to          impact is not universal, suggesting that degrees of peer attachment,
+write down numbers faster (Student I23)” after struggling to interpret            individual learner differences and feedback conditions may
+figures. Furthermore, one respondent recalled how she “recorded my                influence outcomes.
+interpreting and compared it with the feedback (Student I15),” turning                 Regarding RQ1 (association between peer assessment and
+peer input into measurable targets for improvement. Another                       interpreting performance), a greater improvement in interpreting
+respondent also began “reviewing grammar rules and doing exercises                performance in the experimental group than control group are
+(Student I23)” after being reminded of frequent tense errors. These               consistent with research showing that dialogic, structured peer
+diverse responses illustrate that peer assessment encouraged students             feedback enhances learning outcomes by engaging students as active
+to take ownership of their learning by designing practice tasks that              evaluators (Cui et al., 2021; Er et al., 2020). Additionally, students who
+directly targeted their weak points, making their preparation more                benefited most claimed observing peers’ work, receiving diverse
+focused, meaningful, and effective.                                               perspectives, and reflecting with rubrics as critical factors, which
+                                                                                  aligns with the findings that peer input improved both competence
+4.3.2.4 Theme 4: use of peer feedback as a learning                               and confidence (Ebadijalal and Yousofi, 2021; Li and Ke, 2022; Wang
+framework                                                                         and Han, 2013). However, 33.3% of students in our study did not
+     The last theme indicates that many students began to internalize             attribute performance improvement to peer assessment, often due to
+peer feedback as an integral part of their learning process, using it as          vague or inconsistent comments. As noted by Cao et al. (2022) and
+a framework to guide both self-reflection and future improvement.                 Jongsma et al. (2024), the effectiveness of peer feedback depends
+Rather than viewing feedback as a one-time comment, students                      heavily on quality, trust, and psychological safety. Therefore, without
+described using it to shape their ongoing learning routines. One                  explicit training or a dialogic framework, some students may not fully
+participant explained that he “built a checklist based on peer suggestions        integrate feedback into performance improvement.
+and used it every time I practiced (Student I09).” Another respondent                  In relation to RQ2 (association between peer assessment and
+noted that she “reflected on my peer’s feedback even after class to adjust        learning engagement), most students reported increased willingness
+how I interpreted the next session (Student I25),” showing that feedback          to participate (66.7%) and greater risk-taking in performance (80.0%),
+became a reference point for sustained improvement. Several                       aligning with Luan et al. (2020) and Liu et al. (2023) who highlight
+respondents also shared that giving peer feedback helped them                     peer support and interaction as drivers of engagement. Nevertheless,
+become more aware of learning standards, with one respondent                      46.7% of participants did not feel emotionally supported, suggesting
+stating, “evaluating others helped me apply the same standards to myself          that for some, the peer assessment context lacked the perceived safety
+(Student I21).” Similarly, others began incorporating the feedback                needed to encourage openness, which was also noted by Xu and
+rubric into their own learning, such as one respondent claimed that               Zhang (2025) in their sociocultural analysis of affective engagement.
+she “used the same criteria to self-assess after each recording (Student          This disengagement may stem from lower degree of peer attachment,
+I29).” Additionally, one respondent also highlighted that she “set                personality mismatches, competitive dynamics, or insufficient
+clearer goals when my peers pointed out areas to improve such as                  feedback dialogue, as described in Jongsma et al. (2024). Generally,
+constant pause and hesitation fillers (Student I11),” highlighting how            these findings reinforce that engagement benefits are maximized when
+feedback shaped the structure of her learning process. Altogether,                peer feedback is embedded in a collaborative, supportive, and secure
+these responses suggest that peer assessment enhanced interpreting                environment that builds trust among peers.
+performance and provided students with a self-directed, consistent,                    For RQ3 (association between peer assessment and SRL), the
+and reflective learning framework that extended beyond                            present study finds that the majority of respondents reflected on
+classroom practice.                                                               strengths and weaknesses (66.7%) and set personal goals (93.3%) after
+                                                                                  receiving peer feedback, indicating that peer assessment can stimulate
+                                                                                  metacognitive processes crucial for SRL (Kumar et al., 2023; Ortega-
+5 Discussion                                                                      Ruipérez and Correa-Gorospe, 2024; Theobald and Bellhäuser, 2022).
+                                                                                  This is also consistent with Rasheed et al. (2021) and Tran and Qing
+5.1 The impact of peer assessment on                                              (2024), who found that structured peer activities promote monitoring,
+student interpreters’ interpreting                                                goal-setting, and self-correction. However, a small group did not
+performance, engagement, and                                                      engage in such reflection or goal-setting, possibly due to low
+self-regulated learning                                                           confidence in the feedback source or uncertainty about how to act on
+                                                                                  it due to highly demanding interpreting tasks (Öztürk et al., 2025).
+    This study aimed to examine the effects of peer assessment on                 This suggests that while peer assessment promotes SRL, it requires
+student interpreters’ performance, learning engagement, and SRL. A                clear rubrics, scaffolding, and possibly technology-supported
+quasi-experimental design compared an experimental group, which                   processes to ensure all learners can translate feedback into
+engaged in peer assessment, with a control group, which received only             concrete strategies.
+teacher feedback. Both groups improved in interpreting performance,                    In conclusion, our findings confirm that peer assessment can
+but the peer assessment group achieved greater interpreting                       positively influence interpreting performance, engagement, and SRL,
+performance. Survey findings further triangulated the findings that               but these benefits are contingent on the quality of feedback, the degree
+most students perceived peer assessment as beneficial for reflection,             of emotional safety, and learners’ readiness to act on input. These
+goal-setting, and participation, while a smaller proportion did not               findings highlight the potential of peer assessment to foster both
+report such benefits. These mixed responses highlight that although               cognitive and affective dimensions of learning. However, the findings
+
+
+Frontiers in Psychology                                                      12                                                              frontiersin.org
+Yang et al.                                                                                                                  10.3389/fpsyg.2025.1604825
+
+
+
+
+also point out cautions that uneven benefits are common without                  address both micro-level linguistic accuracy and macro-level
+systematic curriculum design and harmonious interpersonal                        discourse organization (Ortega-Ruipérez and Correa-Gorospe, 2024;
+relationships. To optimize interpreting training outcomes, interpreter           Su, 2019). Such scaffolding fosters higher cognitive engagement and
+trainers should integrate peer assessment with technology-assisted               strengthens affective engagement by creating a psychologically safe
+training, build supportive peer relationships, and provide structured            environment for criticism, as peer attachment quality can enhance
+opportunities to apply feedback.                                                 psychological safety and, in turn, facilitate feedback uptake (London
+                                                                                 et al., 2023). Furthermore, embedding peer assessment into regular
+                                                                                 interpreting practice, rather than as isolated tasks, can cultivate
+5.2 Theoretical implications                                                     sustainable SRL habits, as evidenced in studies showing peer feedback’s
+                                                                                 positive influence on motivation and strategic learning behaviors (Cui
+     The results of the present study map cleanly onto core propositions         et al., 2021; Tran and Qing, 2024; Han, 2018a,b).
+of Attachment Theory. Most students reported greater comfort taking                   However, trainers should also be mindful of potential challenges,
+risks (80%), higher willingness to participate (66.7%), strategy use             such as peer pressure, distrust, or overemphasis on surface-level
+(100% adjusted strategies), and SRL behaviors (93.3% set goals; 66.7%            feedback (Cao et al., 2022; Power and Tanner, 2023). To mitigate these
+reflected) under peer assessment, alongside significant performance              risks, feedback sessions should balance anonymity with opportunities
+gains in the experimental group. This pattern is consistent with the             for constructive dialogue (Jongsma et al., 2024; Sha et al., 2022) and
+“from secure base to exploration” mechanism (Bretherton, 1985).                  include reflective debriefs where trainees discuss how they have acted
+When interactions feel safe, learners are more willing to try, revise,           on feedback received. Trainers should also monitor the emotional
+and persist. It also aligns with models of feedback acceptance that              dimension of feedback exchanges, as affective responses can strongly
+hinge on psychological safety. Constructive, frequent, future-focused            shape subsequent engagement and learning outcomes (Ajjawi et al.,
+input is more likely to be taken up when relationships feel secure               2021; Xu and Zhang, 2025). Furthermore, integrating technology-
+(London et al., 2023). However, the minority who did not feel                    mediated peer assessment, such as online platforms that allow
+emotionally supported (46.7%) or did not report reflection (33.3%)               structured, trackable exchanges, can enhance immediacy, traceability,
+are partially associated with lower peer feedback acceptance, greater            and revision opportunities (Chang et al., 2023; Ebadijalal and Yousofi,
+threat sensitivity, and dampening WTC and engage (Amirian et al.,                2021; Öztürk et al., 2025; Yang et al., 2025a,b; Zou et al., 2025). Last
+2022). Moreover, the strong goal-setting and self-tailored practice              but not least, trainees should critically adopt peer assessment approach
+echo attachment-informed accounts of how secure relational contexts              to ensure it is a well-orchestrated and characterized by clear criteria,
+scaffold learner autonomy in language learning (Toffoli, 2015).                  psychological safety, structured dialogue, and iterative reflection so as
+     Theoretically, the study extends Attachment Theory into adult               to make it possible to internalize peer feedback, deepen SRL strategies,
+interpreter training by specifying a peer-level mechanism in which               and achieve higher professional performance standards.
+high-quality peer attachment fosters psychological safety, which in
+turn promotes feedback uptake, encourages the development of SRL
+routines, and ultimately enhances interpreting performance (Jin et al.,          5.4 Conclusion, limitations and future
+2022). It also surfaces boundary conditions. First, mismatches in                research directions
+attachment-related interaction styles may blunt feedback acceptance
+(London et al., 2023), helping to explain mixed engagement and                        This study explored how peer assessment can influence interpreter
+support ratings in our sample. Secondly, affect is not incidental. Where         students’ interpreting performance, engagement, and SRL,
+safety is weaker, anxiety likely suppresses risk-taking and participation        underpinned by Attachment Theory. Using a quasi-experimental
+(Amirian et al., 2022), limiting the SRL dividends of peer work. By              design with pre- and post-tests and a post-intervention survey, the
+positioning autonomy-relevant SRL behaviors (goal setting, targeted              research compared a peer-assessment group with a control group that
+practice) as outcomes of safe peer feedback rather than only individual          received only teacher feedback. The findings showed that peer
+traits, our findings enrich attachment-informed accounts of learner              assessment enhanced interpreting performance and encouraged
+autonomy (Toffoli, 2015) and broaden the theory’s application from               reflective learning, goal-setting, and greater willingness to engage in
+teacher–student relationships (Ozturk, 2024) to student–student                  future self-improvement. While most participants reported benefits
+feedback dynamics in higher education.                                           in emotional support and reflective practice, a small number expressed
+                                                                                 reservations, suggesting that the interpersonal and emotional aspects
+                                                                                 of peer feedback warrant careful consideration. Overall, the results
+5.3 Pedagogical implications                                                     point to peer assessment as a valuable tool for fostering both skill
+                                                                                 development and learner autonomy in interpreter training.
+    The findings of the present study highlight that peer assessment,                 However, several limitations should be acknowledged. First, the
+when considerately designed and scaffolded, can significantly enhance            quasi-experimental design relied on systematic sampling based on
+interpreter trainees’ interpreting performance, learning engagement,             student ID rather than full randomization. Although baseline
+and SRL. For future interpreting training, trainers should adopt a               equivalence between the experimental and control groups was
+dialogic peer feedback approach that promotes active sense-making,               statistically confirmed, potential allocation bias cannot be completely
+co-construction of meaning, and follow-up action (Er et al., 2020;               ruled out, as student IDs may correlate with other unobserved factors
+Jongsma et al., 2024; Massey and Brändli, 2016). Structured peer                 such as class section or enrollment order. This limitation may affect
+assessment activities should include preparatory guidance on                     the internal validity of the findings. Future research should therefore
+providing balanced, constructive feedback, with explicit rubrics that            employ fully randomized controlled trials to minimize allocation bias
+
+
+Frontiers in Psychology                                                     13                                                             frontiersin.org
+Yang et al.                                                                                                                  10.3389/fpsyg.2025.1604825
+
+
+
+
+and strengthen causal inference. In addition, the relatively small and             relationships scale–short form (ECR-S) for attachment anxiety and
+homogeneous sample which consists entirely of L1 Chinese students                  avoidance, psychological safety scales, WTC instruments, and peer
+with high English proficiency from a single institution, limits the                trust questionnaires to empirically examine these proposed
+generalizability of the results. Contextual factors such as course                 pathways. Employing mediational or longitudinal designs would
+structure, interpreting task types, and instructional style may have               allow for testing whether peer assessment promotes engagement
+influenced learning outcomes, bounding the transferability of the                  and performance through attachment-related mechanisms.
+findings to other pedagogical settings. To enhance external validity,              Moreover, as the study was conducted entirely in a face-to-face
+future studies should include larger and more diverse samples drawn                classroom environment, it did not consider the potential influence
+from multiple institutions, covering different linguistic backgrounds,             of technology-mediated or AI-assisted peer assessment tools,
+proficiency levels, and interpreter training contexts.                             which are becoming increasingly prevalent in interpreter training.
+     A second major limitation concerns differences in feedback                    Future studies could explore how digital feedback systems,
+exposure between groups. The experimental group received weekly                    AI-supported evaluation platforms, or online collaborative
+peer feedback, whereas the control group obtained instructor feedback              environments shape the emotional, cognitive, and social
+approximately every 2 weeks due to class time constraints. Although                dimensions of peer assessment, providing richer insights into its
+both groups accumulated comparable total feedback across the                       evolving pedagogical role.
+intervention period, variation in feedback frequency, immediacy, and
+interpersonal engagement may have influenced learning gains
+independently of feedback source. As a result, it is difficult to                  Data availability statement
+completely separate the effects of peer assessment from those of
+exposure to feedback itself. Future research should control for                         The original contributions presented in the study are included in
+feedback exposure either by equalizing feedback frequency across                   the article/Supplementary material, further inquiries can be directed
+conditions or by including feedback frequency as a covariate in                    to the corresponding authors.
+statistical models such as ANCOVA. Sensitivity analyses could also be
+employed to assess whether the observed differences remain robust
+under matched exposure conditions. Furthermore, future studies may                 Ethics statement
+explore how feedback depth, timing, and learner receptivity contribute
+to the pedagogical effectiveness of peer and teacher feedback within                   Ethical review and approval was not required for the study on
+interpreter training.                                                              human participants in accordance with the local legislation and
+     Third, although inter-rater reliability was established using                 institutional requirements. The participants provided their written
+intraclass correlation coefficients for overall interpreting scores, raters        informed consent to participate in this study.
+provided holistic rather than dimension-specific ratings based on the
+three criteria of Content, Form, and Delivery. This prevented
+sub-dimensional analyses that might have revealed which                            Author contributions
+performance aspects such as accuracy, fluency, or delivery benefited
+most from the intervention. Future research should incorporate                         CY: Conceptualization, Data curation, Formal analysis, Funding
+analytic rubrics with separate dimension ratings to enable a more                  acquisition, Investigation, Methodology, Project administration,
+diversified interpretation of where learning gains occur. Moreover,                Resources, Software, Supervision, Validation, Visualization,
+while this study reported mean scores and significance levels, it did              Writing – original draft, Writing – review & editing. SH:
+not include delayed post-tests, which limits insight into the long-term            Conceptualization, Methodology, Resources, Software, Writing –
+retention of interpreting skills fostered through peer assessment.                 review & editing. JC: Conceptualization, Methodology, Project
+Incorporating delayed post-tests would help determine whether                      administration, Supervision, Validation, Writing – review & editing.
+performance improvements persist over time. Additionally, the survey
+items assessing engagement, SRL, and emotional support were self-
+developed and analyzed at the item level without psychometric                      Funding
+validation. Although conceptually aligned with the study’s theoretical
+framework, internal consistency such as Cronbach’s α was not                           The author(s) declare that no financial support was received for
+established, and no standardized measures of attachment,                           the research and/or publication of this article.
+psychological safety, or WTC were employed. Future research should
+therefore utilize validated multi-item instruments and assess internal
+consistency to strengthen the reliability and comparability of survey-             Acknowledgments
+based findings.
+     Finally, from a theoretical perspective, while the study was                      The authors would first like to express their heartfelt
+framed by Attachment Theory, attachment-relevant constructs                        appreciation to Associate Professor Jing Chen, whose professional
+such as peer trust, psychological safety, and WTC were not directly                guidance and expertise in interpreter training greatly shaped the
+measured. Consequently, the mechanisms linking peer assessment                     direction of this study. Her insights into simultaneous and
+to enhanced engagement and self-regulated learning remain                          consecutive interpreting provided valuable inspiration for the
+inferential rather than empirically tested. Future research should                 research design and pedagogical implications. We are also sincerely
+incorporate validated measures such as the experiences in close                    grateful to the 30 translation students who participated in this
+
+
+Frontiers in Psychology                                                       14                                                           frontiersin.org
+Yang et al.                                                                                                                                             10.3389/fpsyg.2025.1604825
+
+
+
+
+research. Their engagement and cooperation made this study                                        critically reviewed, revised, and approved all content, and takes full
+possible. The authors would further like to thank the reviewers for                               responsibility for the integrity and accuracy of the final manuscript.
+their constructive suggestions during the review process, which                                        Any alternative text (alt text) provided alongside figures in this
+helped enhance the academic rigor and clarity of the manuscript.                                  article has been generated by Frontiers with the support of artificial
+Special thanks are extended to Prof. Walton Wider from INTI                                       intelligence and reasonable efforts have been made to ensure accuracy,
+International University for his long-term encouragement,                                         including review by the authors wherever possible. If you identify any
+guidance, and support, which have significantly contributed to                                    issues, please contact us.
+Chunwen Yang’s academic development.
+
+                                                                                                  Publisher’s note
+Conflict of interest
+                                                                                                      All claims expressed in this article are solely those of the authors
+    The authors declare that the research was conducted in the                                    and do not necessarily represent those of their affiliated
+absence of any commercial or financial relationships that could be                                organizations, or those of the publisher, the editors and the
+construed as a potential conflict of interest.                                                    reviewers. Any product that may be evaluated in this article, or claim
+                                                                                                  that may be made by its manufacturer, is not guaranteed or endorsed
+                                                                                                  by the publisher.
+Generative AI statement
+    The authors declare that Gen AI was used in the creation of this                              Supplementary material
+manuscript. During the preparation of this work, the author used
+ChatGPT (OpenAI, GPT-4.1 and GPT-5, version as of October 19,                                          The Supplementary material for this article can be found online
+2025) and QuillBot (version as of October 19, 2025) to solely enhance                             at: https://www.frontiersin.org/articles/10.3389/fpsyg.2025.1604825/
+language clarity and grammar. After using these tools, the author                                 full#supplementary-material
+
+
+
+References
+  Ajabshir, Z. F. (2024). Empowering EFL writing through digital storytelling: a quasi-             Chen, S., and Han, C. (2025). The role of annotating in peer assessment of interpreting:
+experimental assessment of CALF measures and multidimensional engagement. Acta                    a quasi-experimental investigation. Asia-Pac. Educ. Res. 34, 2109–2118. doi: 10.1007/
+Psychol. 250:104564. doi: 10.1016/j.actpsy.2024.104564                                            s40299-025-01018-5
+  Ajjawi, R., Kent, F., Broadbent, J., Tai, J. H. M., Bearman, M., and Boud, D. (2021).             Cohen, J. (2013). Statistical power analysis for the behavioral sciences (2nd ed.). New
+Feedback that works: a realist review of feedback interventions for written tasks. Stud.          York, NY: Routledge. doi: 10.4324/9780203771587
+High. Educ. 47, 1343–1356. doi: 10.1080/03075079.2021.1894115
+                                                                                                    Cong, Y., Yang, L., and Ergün, A. L. P. (2024). Exploring the relationship between
+  Amirian, S. M. R., Daneshrah, A., and Mehrabadi, H. (2022). Examining the role of               burnout, learning engagement and academic self-efficacy among EFL learners: a
+foreign language anxiety and attachment style in willingness to communicate. Psychol.             structural equation modeling analysis. Acta Psychol. 248:104394. doi: 10.1016/j.
+Stud. 67, 480–487. doi: 10.1007/s12646-022-00681-8                                                actpsy.2024.104394
+  Bai, B., and Wang, J. (2023). Conceptualizing self-regulated reading-to-write in ESL/             Cresswell, J. (2013). Qualitative inquiry & research design: choosing among five
+EFL writing and investigating its relationships to motivation and writing competence.             approaches. 2nd Edn. Thousand Oaks, California: Sage Publications.
+Lang. Teach. Res. 27, 1193–1216. doi: 10.1177/1362168820971740
+                                                                                                    Cui, Y., Schunn, C. D., Gai, X., Jiang, Y., and Wang, Z. (2021). Effects of trained peer
+  Ballance, O. J. (2024). Sampling and randomisation in experimental and quasi-                   vs. teacher feedback on EFL students’ writing performance, self-efficacy, and
+experimental CALL studies: issues and recommendations for design, reporting, review,              internalization of motivation. Front. Psychol. 12:788474. doi: 10.3389/fpsyg.2021.788474
+and interpretation. ReCALL 36, 58–71. doi: 10.1017/S0958344023000162
+                                                                                                    Dewaele, J. M., and Li, C. (2021). Teacher enthusiasm and students’ social-behavioral
+  Boeije, H. (2002). A purposeful approach to the constant comparative method in the              learning engagement: the mediating role of student enjoyment and boredom in Chinese
+analysis of qualitative interviews. Qual. Quant. 36, 391–409. doi: 10.1023/A:1020909529486        EFL classes. Lang. Teach. Res. 25, 922–945. doi: 10.1177/13621688211014538
+  Bowlby, J. (1979). The Bowlby-Ainsworth attachment theory. Behav. Brain Sci. 2,                   Domínguez Araújo, L. (2019). Feedback in conference interpreter education: perspectives
+637–638. doi: 10.1017/S0140525X00064955                                                           of trainers and trainees. Interpreting 21, 135–150. doi: 10.1075/intp.00023.dom
+  Braun, V., and Clarke, V. (2012). “Thematic analysis” in APA handbook of research                 Du, R., and Salaets, H. (2025). Collaborative learning in translation and interpreting:
+methods in psychology, Vol. 2: Research designs: Quantitative, qualitative,                       a meta-study. Interpr. Transl. Train. 19, 1–26. doi: 10.1080/1750399X.2025.2453356
+neuropsychological, and biological. eds. H. Cooper, P. M. Camic, D. L. Long, A. T.
+                                                                                                    Ebadijalal, M., and Yousofi, N. (2021). The impact of mobile-assisted peer feedback
+Panter, D. Rindskopf and K. J. Sher (Washington, DC: American Psychological
+                                                                                                  on EFL learners’ speaking performance and anxiety: does language make a difference?
+Association), 57–71.
+                                                                                                  Lang. Learn. J. 51, 112–130. doi: 10.1080/09571736.2021.1957990
+ Bretherton, I. (1985). Attachment theory: retrospect and prospect. Monogr. Soc. Res.
+                                                                                                    Er, E., Dimitriadis, Y., and Gašević, D. (2020). A collaborative learning approach to
+Child Dev. 50:3. doi: 10.2307/3333824
+                                                                                                  dialogic peer feedback: a theoretical framework. Assess. Eval. High. Educ. 46, 586–600.
+  Byrne, D. (2022). A worked example of Braun and Clarke’s approach to reflexive                  doi: 10.1080/02602938.2020.1786497
+thematic analysis. Qual. Quant. 56, 1391–1412. doi: 10.1007/s11135-021-01182-y
+                                                                                                    Fowler, Y. (2007). “Formative assessment: using peer and self-assessment in interpreter
+  Cao, S., Zhou, S., Luo, Y., Wang, T., Zhou, T., and Xu, Y. (2022). A review of the ESL/         training” in The critical link 4: Professionalisation of interpreting in the community.
+EFL learners’ gains from online peer feedback on English writing. Front. Psychol.                 Selected papers from the 4th international conference on interpreting in legal, health and
+13:1035803. doi: 10.3389/fpsyg.2022.1035803                                                       social service settings, Stockholm, Sweden, 20–23 may 2004. eds. C. Wadensjö, B. Englund
+                                                                                                  Dimitrova and A. Nilsson (Amsterdam & Philadelphia: John Benjamins), 253–262.
+  Chang, D. H., Lin, M. P.-C., Hajian, S., and Wang, Q. Q. (2023). Educational design
+principles of using AI chatbot that supports self-regulated learning in education: goal             Gao, B., and Fan, J. (2024). Understanding student engagement with teacher feedback
+setting, feedback, and personalization. Sustainability 15:12921. doi: 10.3390/                    in Chinese-to-English consecutive interpreting courses. Lang. Teach. Res. 1–24. doi:
+su151712921                                                                                       10.1177/13621688241304168
+  Cheng, X., Liu, Y., and Wang, C. (2023). Understanding student engagement with                    Gile, D., and Lei, V. (2020). “Translation, effort and cognition” in The Routledge
+teacher and peer feedback in L2 writing. System 119:103176. doi: 10.1016/j.                       handbook of translation and cognition. Eds. F. Alves, and A. L. Jakobsen (New York:
+system.2023.103176                                                                                Routledge), 263–278.
+
+
+
+
+Frontiers in Psychology                                                                      15                                                                           frontiersin.org
+Yang et al.                                                                                                                                                10.3389/fpsyg.2025.1604825
+
+
+
+
+  Goodwin, I. (2003). The relevance of attachment theory to the philosophy,                        in Towards authentic experiential learning in translator education, Eds. D. Kiraly et al.
+organization, and practice of adult mental health care. Clin. Psychol. Rev. 23, 35–56. doi:        (Mainz: Mainz Univeristy Press) vol. 43, 177–199.
+10.1016/S0272-7358(02)00145-9
+                                                                                                     Mei, H., and Yang, S. (2025). Empowering metacognitive interpreter training: how
+  Guest, G., Bunce, A., and Johnson, L. (2006). How many interviews are enough? An                 standards-based self-assessment affects metacognitive strategy use and interpreting
+experiment with data saturation and variability. Field Methods 18, 59–82. doi:                     performance. Int. J. Appl. Linguist. doi: 10.1111/ijal.12814
+10.1177/1525822X05279903
+                                                                                                     Mikulincer, M., Shaver, P. R., and Pereg, D. (2003). Attachment theory and affect
+   Guo, W., Wang, J., Li, N., and Wang, L. (2025). The impact of teacher emotional                 regulation: the dynamics, development, and cognitive consequences of attachment-
+support on learning engagement among college students mediated by academic self-                   related strategies. Motiv. Emot. 27, 77–102. doi: 10.1023/A:1024515519160
+efficacy and academic resilience. Sci. Rep. 15:3670. doi: 10.1038/s41598-025-88187-x
+                                                                                                     Ortega-Ruipérez, B., and Correa-Gorospe, J. M. (2024). Peer assessment to promote
+  Han, C. (2018a). A longitudinal quantitative investigation into the concurrent validity          self-regulated learning with technology in higher education: systematic review for
+of self and peer assessment applied to English-Chinese bi-directional interpretation in            improving course design. Front. Educ. 9:1376505. doi: 10.3389/feduc.2024.1376505
+an undergraduate interpreting course. Stud. Educ. Eval. 58, 187–196. doi: 10.1016/j.
+                                                                                                     Ozturk, L. (2024). Exploring the relevance of an attachment theory perspective to the
+stueduc.2018.01.001
+                                                                                                   behaviour management of challenging students: perceptions of education professionals
+  Han, C. (2018b). Latent trait modelling of rater accuracy in formative peer assessment           advocate an attachment theory perspective. Pastor. Care Educ., 1–22. doi:
+of English-Chinese consecutive interpreting. Assess. Eval. High. Educ. 43, 979–994. doi:           10.1080/02643944.2024.2371793
+10.1080/02602938.2018.1424799
+                                                                                                     Öztürk, M., and Çakıroğlu, Ü. (2021). Flipped learning design in EFL classrooms:
+  Han, C., and Zhao, X. (2020). Accuracy of peer ratings on the quality of spoken-                 implementing self-regulated learning strategies to develop language skills. Smart Learn.
+language interpreting. Assess. Eval. High. Educ. 46, 1299–1313. doi:                               Environ. 8:2. doi: 10.1186/s40561-021-00146-x
+10.1080/02602938.2020.1855624
+                                                                                                     Öztürk, M., Yüce, E., and Türker, P. M. (2025). Online peer feedback versus online
+  Holewik, K. (2020). Peer feedback and reflective practice in public service interpreter          teacher feedback? Effect of online feedback on students’ self-regulated learning. Technol.
+training. Theory Pract. Second Lang. Acquis. 2, 133–159. doi: 10.31261/TAPSLA.7809                 Knowl. Learn. 30, 769–787. doi: 10.1007/s10758-024-09812-8
+  Huang, M., Kuang, F., and Ling, Y. (2022). EFL learners’ engagement in different                   Power, J. R., and Tanner, D. (2023). Peer assessment, self-assessment, and resultant
+activities of blended learning environment. Asia-Pac. J. Second Foreign Lang. Educ. 7:9.           feedback: an examination of feasibility and reliability. Eur. J. Eng. Educ. 48, 615–628. doi:
+doi: 10.1186/s40862-022-00136-7                                                                    10.1080/03043797.2023.2185769
+  Iglesias Pérez, M. C., Vidal-Puga, J., and Pino Juste, M. R. (2020). The role of self and          Rasheed, R. A., Kamsin, A., and Abdullah, N. A. (2021). An approach for scaffolding
+peer assessment in higher education. Stud. High. Educ. 47, 683–692. doi:                           students peer-learning self-regulation strategy in the online component of blended
+10.1080/03075079.2020.1783526                                                                      learning. IEEE Access 9, 30721–30738. doi: 10.1109/ACCESS.2021.3059916
+  Jin, T., Jiang, Y., Gu, M. M., and Chen, J. (2022). “Their encouragement makes me feel             Rusk, N., and Rothbaum, F. (2010). From stress to learning: attachment theory meets
+more confident”: exploring peer effects on learner engagement in collaborative reading             goal orientation theory. Rev. Gen. Psychol. 14, 31–43. doi: 10.1037/a0018123
+of academic texts. J. Engl. Acad. Purp. 60:101177. doi: 10.1016/j.jeap.2022.101177
+                                                                                                     Shabara, R., ElEbyary, K., and Boraie, D. (2024). Teachers or ChatGPT: the issue of
+  Jongsma, M. V., Scholten, D. J., Houtkamp, J., Meeter, M., and van                               accuracy and consistency in L2 assessment. Teach. Engl. Technol. 24, 71–92. doi:
+Muijlwijk-Koezen, J. E. (2024). Enhancing trust, safety and quality: exploring the role            10.56297/vaca6841/LRDX3699/XSEZ5215
+of dialogue in peer feedback on professional competencies. Cogent Educ. 11:2349355.
+                                                                                                     Sha, L., Wang, X., Ma, S., and Mortimer, T. A. (2022). Investigating the effectiveness
+doi: 10.1080/2331186X.2024.2349355
+                                                                                                   of anonymous online peer feedback in translation technology teaching. Interpreting 16,
+  Kumar, T., Soozandehfar, S. M. A., Hashemifardnia, A., and Mombeini, R. (2023). Self             325–347. doi: 10.1080/1750399X.2022.2097984
+vs. peer assessment activities in EFL-speaking classes: impacts on students’ self-regulated
+                                                                                                     Shoshani, A., Nakash, O., Zubida, H., and Harper, R. A. (2014). Mental health and
+learning, critical thinking, and problem-solving skills. Lang. Test. Asia 13:36. doi:
+                                                                                                   engagement in risk behaviors among migrant adolescents in Israel: the protective
+10.1186/s40468-023-00251-3
+                                                                                                   functions of secure attachment, self-esteem, and perceived peer support. J. Immigr.
+  Lee, J. (2018). Feedback on feedback: guiding student interpreter performance. Transl.           Refug. Stud. 12, 233–249. doi: 10.1080/15562948.2013.827769
+Interpr. 10, 152–170. doi: 10.12807/ti.110201.2018.a09
+                                                                                                     Sun, P. P., and Zhang, L. J. (2024). Investigating the effects of Chinese university
+  Lee, S. B. (2015). Developing an analytic scale for assessing undergraduate students’            students’ online engagement on their EFL learning outcomes. Asia-Pac. Educ. Res. 33,
+consecutive interpreting performances. Interpreting 17, 226–254. doi: 10.1075/                     747–757. doi: 10.1007/s40299-023-00800-7
+intp.17.2.04lee
+                                                                                                     Sun, T., and Wang, C. (2020). College students’ writing self-efficacy and writing self-
+  Lee, S. B. (2016). University students’ experience of ‘scale-referenced’ peer assessment         regulated learning strategies in learning English as a foreign language. System 90:102221.
+for a consecutive interpreting examination. Assess. Eval. High. Educ. 42, 1015–1029. doi:          doi: 10.1016/j.system.2020.102221
+10.1080/02602938.2016.1223269
+                                                                                                     Su, W. (2019). Interpreting quality as evaluated by peer students. Interpr. Transl. Train.
+  Lee, S. B. (2018). Scale-referenced, summative peer assessment in undergraduate                  13, 177–189. doi: 10.1080/1750399X.2018.1564192
+interpreter training: self-reflection from an action researcher. Educ. Action Res. 27,
+                                                                                                     Tao, Y., Meng, Y., Gao, Z., and Yang, X. (2022). Perceived teacher support, student
+152–172. doi: 10.1080/09650792.2018.1477609
+                                                                                                   engagement, and academic achievement: a meta-analysis. Educ. Psychol. 42, 401–420.
+  Li, M., Yu, S., Mak, P., and Liu, C. (2023). Exploring the efficacy of peer assessment in        doi: 10.1080/01443410.2022.2033168
+university translation classrooms. Interpr. Transl. Train. 17, 585–609. doi:
+                                                                                                     Theobald, M., and Bellhäuser, H. (2022). How am I going and where to next?
+10.1080/1750399X.2023.2236920
+                                                                                                   Elaborated online feedback improves university students' self-regulated learning and
+  Li, S., and Lajoie, S. P. (2022). Cognitive engagement in self-regulated learning: an            performance. Internet High. Educ. 55:100872. doi: 10.1016/j.iheduc.2022.100872
+integrative model. Eur. J. Psychol. Educ. 37, 833–852. doi: 10.1007/s10212-021-00565-x
+                                                                                                     Tian, L., Liu, Q., and Zhang, X. (2022). Self-regulated writing strategy use when
+  Liu, H., and Feng, M. (2023). The role of learner engagement with corrective feedback            revising upon automated, peer, and teacher feedback in an online English as a
+in EFL/ESL classrooms. Front. Psychol. 14:1118467. doi: 10.3389/fpsyg.2023.1118467                 foreign language writing course. Front. Psychol. 13:873170. doi: 10.3389/
+                                                                                                   fpsyg.2022.873170
+  Liu, T., and Aryadoust, V. (2024). Orchestrating teacher, peer, and self-feedback to
+enhance learners’ cognitive, behavioral, and emotional engagement and public speaking                Toffoli, D. (2015). “Attachment theory: insights into student postures in autonomous
+competence. Behav. Sci. 14:725. doi: 10.3390/bs14080725                                            language learning” in New directions in language learning psychology. Eds. C.
+                                                                                                   Gkonou, D. Tatzl, S. Mercer (Cham: Springer International Publishing), 55–70.
+  Li, X., and Ke, P. (2022). An empirical study of peer feedback in translation didactics:
+quality, response and student perceptions. Assess. Eval. High. Educ. 47, 1231–1244. doi:             Tran, T. T. T., and Qing, M. A. (2024). Online peer feedback training based on self-
+10.1080/02602938.2022.2044013                                                                      regulated learning in English as a foreign language writing: perceived usefulness and
+                                                                                                   students’ engagement. Stud. Educ. Eval. 83:101418. doi: 10.1016/j.stueduc.2024.101418
+  London, M., Volmer, J., Zyberaj, J., and Kluger, A. N. (2023). Gaining feedback
+acceptance: leader-member attachment style and psychological safety. Hum. Resour.                    Wang, B., Yu, S., Zheng, Y., and Teo, T. (2025). Student engagement with teacher oral
+Manag. Rev. 33:100953. doi: 10.1016/j.hrmr.2023.100953                                             feedback in EFL university classrooms. Lang. Teach. Res. 29, 1994–2018. doi:
+                                                                                                   10.1177/13621688221105772
+  Luan, L., Hong, J. C., Cao, M., Dong, Y., and Hou, X. (2020). Exploring the role of
+online EFL learners’ perceived social support in their learning engagement: a structural              Wang, K., and Han, C. (2013). Accomplishment in the multitude of counsellors: peer
+equation     model.      Interact.   Learn.     Environ.      31,   1703–1714.      doi:           feedback in translation training. Transl. Interpr. 5, 62–75. doi: 10.12807/
+10.1080/10494820.2020.1855211                                                                      ti.105202.2013.a05
+  Mahama, I., Dramanu, B. Y., Eshun, P., Nandzo, A., Baidoo-Anu, D., and                             Wilhelm, M., Tillé, Y., and Qualité, L. (2017). Quasi-systematic sampling from a
+Amponsah, M. A. (2022). Personality traits as predictors of self-regulated learning and            continuous population. Comput. Stat. Data Anal. 105, 11–23. doi: 10.1016/j.
+academic engagement among college students in Ghana: a dimensional multivariate                    csda.2016.07.011
+approach. Educ. Res. Int. 2022:2255533. doi: 10.1155/2022/2255533
+                                                                                                     Wong, Z. Y., and Liem, G. A. D. (2022). Student engagement: current state of the
+  Massey, G., and Brändli, B. (2016). “Collaborative feedback flows and how we can                 construct, conceptual refinement, and future research directions. Educ. Psychol. Rev. 34,
+learn from them: investigating a synergetic learning experience in translator education”           107–138. doi: 10.1007/s10648-021-09628-3
+
+
+
+
+Frontiers in Psychology                                                                       16                                                                              frontiersin.org
+Yang et al.                                                                                                                                                 10.3389/fpsyg.2025.1604825
+
+
+
+
+  Wu, Y., and Schunn, C. D. (2023). Passive, active, and constructive engagement with                  Yan, Z. (2019). Self-assessment in the process of self-regulated learning and its
+peer feedback: a revised model of learning from peer feedback. Contemp. Educ. Psychol.               relationship with academic achievement. Assess. Eval. High. Educ. 45, 224–238. doi:
+73:102160. doi: 10.1016/j.cedpsych.2023.102160                                                       10.1080/02602938.2019.1629390
+  Xue, R., and Liu, Q. (2024). Exploring student interpreters’ engagement with different               Yin, S., Chen, F., and Chang, H. (2022). Assessment as learning: How does peer
+sources of feedback on note-taking. Innov. Educ. Teach. Int. 62, 1135–1148. doi:                     assessment function in students’ learning?. Front Psychol. 13. doi: 10.3389/
+10.1080/14703297.2024.2354739                                                                        fpsyg.2022.912568
+  Xu, J., and Zhang, S. (2025). Understanding the dynamics of EFL learner affective                    Yu, Y., Wei, W., and Chen, Z. (2025). Comparing learners’ engagement strategies with
+engagement with receiving peer feedback: a case study from the sociocultural                         feedback from a generative AI chatbot and peers in an interpreter training programme:
+perspective. Learn. Individ. Differ. 120:102662. doi: 10.1016/j.lindif.2025.102662                   a quasi-experimental study. Interpret. Transl. Train. 19, 338–356. doi:
+                                                                                                     10.1080/1750399X.2025.2533069
+  Xu, J., Li, J., and Yang, J. (2024). Self-regulated learning strategies, self-efficacy, and
+learning engagement of EFL students in smart classrooms: a structural equation                         Zarei Hajiabadi, Z., Gandomkar, R., Sohrabpour, A. A., and Sandars, J. (2022).
+modeling analysis. System 125:103451. doi: 10.1016/j.system.2024.103451                              Developing low-achieving medical students’ self-regulated learning using a combined
+                                                                                                     learning diary and explicit training intervention. Med. Teach. 45, 475–484. doi:
+  Xu, Z., Zhao, Y., Liew, J., Zhou, X., and Kogut, A. (2023). Synthesizing research
+                                                                                                     10.1080/0142159X.2022.2152664
+evidence on self-regulated learning and academic achievement in online and blended
+learning environments: a scoping review. Educ. Res. Rev. 39:100510. doi: 10.1016/j.                    Zhang, Y., and Chieh, Y. (2025). The effects of two self-regulated learning interventions
+edurev.2023.100510                                                                                   on Chinese EFL students’ self-regulated writing-strategy use, motivational beliefs, and
+                                                                                                     writing performance. System 129:103603. doi: 10.1016/j.system.2025.103603
+ Yang, C. (2025). Exploring essential personality traits for professional interpreters: a
+Delphi method study. Front. Educ. 10:1597064. doi: 10.3389/feduc.2025.1597064                          Zhang, Y., Hu, Y., and Yu, M. (2024). Exploring emotional support and engagement
+                                                                                                     in adolescent EFL learning: the mediating role of emotion regulation strategies. Lang.
+  Yang, C., Cai, R., Huang, W., Vijayaratnam, P. A., Wider, W., Udang, L. N., et al. (2024).
+                                                                                                     Teach. Res.:13621688241266184. doi: 10.1177/13621688241266184
+Influence of home environment on Chinese overseas students’ English learning. Forum
+Linguist. Stud. 6, 913–924. doi: 10.30564/fls.v6i5.6817                                                Zhang, Z. V., and Hyland, K. (2022). Fostering student engagement with feedback: an
+                                                                                                     integrated approach. Assess. Writ. 51:100586. doi: 10.1016/j.asw.2021.100586
+  Yang, C., Chen, J., and Hou, S. (2025a). Educational technology in EFL teaching and
+learning in China: types, effectiveness, determinants, and challenges. Asian J. Distance               Zhao, Y., Zhang, F., Schunn, C. D., He, P., Li, D., and Zhao, Y. (2023). Feedback,
+Educ. 20, 1–24. doi: 10.5281/zenodo.16746678                                                         feedback-on-feedback and re-feedback: effects of written dialogic peer feedback on
+                                                                                                     English as a foreign language writing. Assess. Eval. High. Educ. 49, 523–538. doi:
+  Yang, C., Chen, J., Hou, S., Wider, W., and Yi, W. L. (2025b). How AI benefits student
+                                                                                                     10.1080/02602938.2023.2278017
+translators: an exploratory study on the impact of ChatGPT feedback on translation
+proficiency. Forum Linguist. Stud. 7, 526–541. doi: 10.30564/fls.v7i10.11080                           Zimmerman, B. J. (2002). Becoming a self-regulated learner: an overview. Theory
+                                                                                                     Pract. 41, 64–70. doi: 10.1207/s15430421tip4102_2
+  Yang, L. F., Liu, Y., and Xu, Z. (2022). Examining the effects of self-regulated learning-
+based teacher feedback on English-as-a-foreign-language learners’ self-regulated writing               Zou, D., Zhang, H., Zhao, Y., and Xu, P. (2025). Unleashing the potential: how
+strategies and writing performance. Front. Psychol. 13:1027266. doi: 10.3389/                        ChatGPT improves gisting skills in student interpreters. Interpret. Transl. Train. 1–25,
+fpsyg.2022.1027266                                                                                   1–25. doi: 10.1080/1750399X.2025.2507540
+
+
+
+
+Frontiers in Psychology                                                                         17                                                                            frontiersin.org
+

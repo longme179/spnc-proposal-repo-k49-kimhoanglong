@@ -1,0 +1,807 @@
+                                                                                                                          TYPE Original Research
+                                                                                                                          PUBLISHED 05 May 2023
+                                                                                                                          DOI 10.3389/fpsyg.2023.1180379
+
+
+
+
+                                                    Momentary engagement in
+OPEN ACCESS                                         simultaneous versus consecutive
+                                                    interpreting: through the lens of
+EDITED BY
+Andrew K. F. Cheung,
+Hong Kong Polytechnic University,
+Hong Kong SAR, China
+
+REVIEWED BY
+                                                    translanguaging and CDST
+Xingcheng Ma,
+Southeast University, China
+Nan Zhao,
+                                                    Lili Han 1, Jing Lu 1, Zhisheng (Edward) Wen 2 and Yuan Tian 1*
+Hong Kong Baptist University,                       1
+                                                        Faculty of Languages and Translation, Macao Polytechnic University, Macau, Macao SAR, China,
+Hong Kong SAR, China                                2
+                                                        English Language and Literature, Hong Kong Shue Yan University, North Point, Hong Kong SAR, China
+*CORRESPONDENCE
+Yuan Tian
+  tianyuan@mpu.edu.mo                               Through the lens of translanguaging theory and the complex, dynamic system
+RECEIVED 06 March 2023                              theory (CDST) approach, the interpreting process is considered a highly complex
+ACCEPTED 07 April 2023                              and dynamic activity that engages the interpreter’s cognition, emotion, and
+PUBLISHED 05 May 2023
+                                                    action during successive “translanguaging moments” of meaning-making.
+CITATION                                            Meanwhile, the two dominant types of interpreting, namely, simultaneous
+Han L, Lu J, Wen ZE and Tian Y (2023)
+Momentary engagement in simultaneous
+                                                    interpreting, and consecutive interpreting are assumed to entail distinct time
+versus consecutive interpreting: through the        sensitivity and consume different amounts of cognitive resources at different
+lens of translanguaging and CDST.                   stages. Based on these assumptions, the present study analyzes interpreters’
+Front. Psychol. 14:1180379.
+doi: 10.3389/fpsyg.2023.1180379
+                                                    momentary engagement during the distinct workflow tasks associated with these
+                                                    two modes of interpreting, with a view to probing their underlying non-linearity,
+COPYRIGHT
+© 2023 Han, Lu, Wen and Tian. This is an            self-organization and emergence dynamics from a micro-level perspective.
+open-access article distributed under the terms     Furthermore, we triangulated the textual description with multimodal transcription
+of the Creative Commons Attribution License         to portray these “translanguaging moments,” which are augmented with a follow-
+(CC BY). The use, distribution or reproduction
+in other forums is permitted, provided the          up emotional survey that corroborated our findings.
+original author(s) and the copyright owner(s)
+are credited and that the original publication in
+                                                    KEYWORDS
+this journal is cited, in accordance with
+accepted academic practice. No use,                 simultaneous interpreting, consecutive interpreting, translanguaging moments,
+distribution or reproduction is permitted which     moment analysis, pause analysis, CDST, multicompetence
+does not comply with these terms.
+
+
+
+
+                                                    1. Introduction
+                                                        Viewed from the lens of translanguaging (Li, 2011, 2018, 2022) and the complex dynamic
+                                                    (network) approach (Lin et al., 2021), the interpreting process can be regarded as a highly
+                                                    complex and dynamic cognitive activity that implicates a bi/multilingual individual (Aka the
+                                                    interpreter) engaging in successive “translanguaging moments” for meaning-making (Han et al.,
+                                                    2023). In this process, the interpreters’ multi-linguistic repertoires (e.g., L1, L2, and Lx
+                                                    proficiency) and their cognitive capacities (e.g., working memory, attentional control) constitute
+                                                    their multicompetence (Cook, 2016), which in turn interacts cooperatively or competitively with
+                                                    other internal or external factors to impact their interpreting performance. The composition
+                                                    and allocation of mental operations during the process of interpreting are best captured by the
+                                                    Effort Model (Gile, 1995/2009, 2016), in which simultaneous interpreting (SI) is conceptualized
+                                                    and demarcated as a process consisting of listening and analysis effort, short-term memory
+                                                    effort, speech production effort, and coordination effort, mathematically represented as L, M,
+                                                    P + C. In contrast, consecutive interpreting (CI) is composed of two phases, namely the
+                                                    comprehension phase and the reformulation phase (Gile, 1995/2009, 2016).
+                                                        Although SI and CI are assumed to implicate different cognitive complexity (Xiao and
+                                                    Muñoz, 2020; Lin et al., 2021), it remains unknown whether they consume different amounts
+
+
+Frontiers in Psychology                                                       01                                                            frontiersin.org
+Han et al.                                                                                                                      10.3389/fpsyg.2023.1180379
+
+
+
+
+of cognitive resources and to what extent. As such, the present study              moments when interpreters use their full linguistic repertoires to
+sets out to analyze the momentary complexity and dynamic                           make meaning for themselves and for their clients, such as during
+architecture of the interpreting process by focusing on the distinct               conference interpreting when time constraints require interpreters to
+workflow tasks of SI and CI, with a view to better understanding the               make instant albeit strategic decisions on how to convey meaning
+underlying non-linearity, emergence and self-organization dynamics                 across languages.
+of these two interpreting modes. More importantly, we aim to advance                    Interpreting, when conceived as the translanguaging practice of
+current knowledge on interpreter engagement from a micro-level                     meaning-making, is composed of multilayered “translanguaging spaces”
+perspective as informed by the emerging theory of translanguaging in               (Li, 2011, 2018; Tai and Li, 2021) constantly and accumulatively created
+human cognition and communication (Li, 2011, 2018, 2022). Inspired                 by dynamic interactional “moments” between the interpreter and the
+by the key tenets and principles of translanguaging, which epitomize               external environment within the broader social-cultural contexts as well
+multilingual and multimodal resources, we combined textual                         as among the interpreter’s individual-based multicompetence blended
+description with multimodal transcription to analyze interpreters’                 with those multimodal affordances in the external environment (Han
+“translanguaging moments” during the SI and CI task performance.                   et al., 2023). In this multimodal, multisemiotic, and multisensory
+In particular, we video-taped and focused on the interpreters’ note-               communicative process, the interpreters’ multi-linguistic repertoires
+taking (specifically for CI), facial expressions, gestures, images, speech,        (e.g., L1, L2, and Lx proficiency) and cognitive capacities (e.g., working
+and textual outputs during the interpreting process. Finally,                      memory, attentional control) constitute their “multicompetence” (Cook,
+we triangulated our findings with a follow-up emotional engagement                 2016) interacting cooperatively and competitively in interpreting
+survey (Dao et al., 2021).                                                         performance. Such a translanguaging lens for interpreting performance,
+                                                                                   when augmented by integrated research methods from neighboring
+                                                                                   disciplines such as the complex dynamic systems theory (CDST; Dong,
+2. Literature review                                                               2018; Hiver and Al-Hoorie, 2020; Hiver et al., 2021) approach, allows us
+                                                                                   to adequately simulate, explain, and predict the emergence, self-
+    Recent scholarly developments in interpreting studies attest to the            organization, and real-time performance of interpreting. The
+growing perception among researchers that, in understanding the                    engagement of individual students’ momentary involvement in
+processes of interpreting as the meaning-making practice, insights                 interpreting is itself a complex and dynamic system comprised of
+from such emerging concepts of multimodality, multisensory, and                    emotion, motivation, mental action, and physical action in the ongoing
+multisemiotics are making significant contributions. Under these                   task architecture (Symonds et al., 2020). This CDST insight sheds light
+views, interpreting is now conceived as a highly complex and dynamic               on our analysis and understanding of the translanguaging moments in
+cognitive activity engaging the interpreter in successive “moments” of             interpreting performance at a micro-level.
+meaning-making. During this process, s/he mobilizes a whole array                       On the other hand, interpreting performance can be categorized
+of para-verbal resources, such as voice quality, cadence, inflection, rate         and analyzed from different perspectives (Pöchhacker, 2015,
+of speech, and nonverbal resources, such as facial expressions,                    pp. 228–29). For example, it can be classified in terms of modality,
+gestures, and gaze (Poyatos, 1997; Mason, 2001, 2009; Mason and                    namely, we have spoken (language) interpreting versus signed
+Stewart, 2001; Pasquandrea, 2012; Pérez-González, 2014, 2020;                      (language) interpreting. Alternatively, it can be analyzed in terms of
+Davitti, 2015; Davitti and Pasquandrea, 2017; Canals, 2021). As an                 institutional contexts, which subsumes legal interpreting, healthcare
+integrated system of meaning-making, interpreting should thus                      interpreting, and educational interpreting. Nevertheless, it can
+be analyzed as a whole so that we can arrive at a thorough                         be categorized in terms of the format of interaction; thus, we have
+understanding of the communicative dynamics of the interlingual and                dialog interpreting and conference interpreting. Most relevantly, in
+intercultural transfer via the interpreter.                                        terms of the temporal relationship between the target discourse and
+    Meanwhile, in applied linguistics and language education, the past             the source discourse, we have consecutive interpreting (CI) versus
+two decades have witnessed the emergence of the practical theory of                simultaneous interpreting (SI), among others. The last dichotomy of
+translanguaging (Li, 2011, 2018, 2022), making its foray into a broad              interpreting performance, that of CI and SI, represents two dominant
+range of human cognition and communication domains that are                        modes of interpreting, and they are the focus of our current study.
+characterized by superdiverse, multilingual, multicultural, and                         These two modes of interpreting performance entail different
+multisemiotic social contexts, including translation and interpreting              sub-level components. The composition and allocation of
+practice (Baynham and Lee, 2019; Runcieman, 2021).                                 constituent mental operations during the process of interpreting
+    According to Li (2018), translanguaging refers to the “ability of              are best captured by the Effort Model (Gile, 1995/2009, 2016). In
+multilingual speakers to shuttle between languages, treating the                   this model, simultaneous interpreting (SI) is conceptualized as a
+diverse linguistic resources that form their repertoire as an integrated           process consisting of a listening and analysis effort, a short-term
+system” (p. 10). Based on this, we adopt the working definition of                 memory effort, a speech production effort, and a coordination
+translanguaging performance/spaces in the present study as the                     effort, which can be mathematically visualized as L (Listening) + M
+approach to language use that goes beyond the traditional boundaries               (Memory) + P (Production) + C (Coordination). In contrast,
+of language and encourages speakers to use their full range of                     Consecutive Interpreting (CI) is processed in two phases, namely,
+linguistic resources to communicate effectively. Translanguaging                   the comprehension phase (L + N note-taking + M + C) and the
+spaces are environments where this approach to language use is                     reformulation phase (R remember + Read note-reading + P + C;
+particularly evident, where individuals use a combination of                       Gile, 1995/2009, 1999, 2016). In this way, Gile decomposes and
+languages, dialects, and registers to communicate and negotiate                    identifies the behavioral stages of the SI and CI process, which
+meaning. In interpreting contexts, translanguaging spaces refer to the             sheds important light on interpreting pedagogy as it simulates the
+
+
+Frontiers in Psychology                                                       02                                                              frontiersin.org
+Han et al.                                                                                                                   10.3389/fpsyg.2023.1180379
+
+
+
+
+interpreting process. Such portrayals of CI and SI have provided                       repertoire to adapt to its stringent time sensitivity and thus
+inspiration for designing tailor-made instructions to help students                    achieve optimal performance in interpreting?
+and practitioners appreciate and understand the cognitive                           3. By the same token, how do the cognitive constructs of CI
+functions of the brain and yield practical tools for interpreting                      interact within the interpreter’s full range of repertoire to adapt
+training. In addition, the identified behavioral stages of the SI and                  to its delayed time sensitivity and thus achieve optimal
+CI process contribute to locating and capturing the                                    performance in interpreting?
+translanguaging spaces and moments. These are in turn replete                       4. What are the pedagogical implications of distinguishing the
+with fluid and dynamic interactions of cognitive constructs, in                        translanguaging spaces between SI and CI?
+joint interplay with the multimodal, multisemiotic, and
+multisensory resources employed by the interpreter during the
+successive “translanguaging moments” of meaning-making.
+Through observing such behaviors as pauses, gestures, facial                     3.2. Participants
+expressions, and other small gestures, we are making inferences to
+conceive the emergence, attractor, and self-organization in an                       The participants in the present study were year two students of the
+individual’s interpreting performance.                                           Chinese-Portuguese Master of Translation and Interpreting students
+    As SI and CI are assumed to entail distinct time sensitivity and             (n = 8) at a university in Macau. They were already familiar with
+may likely consume different amounts of cognitive resources                      interpreting after receiving one-semester training in consecutive
+(Timarová et al., 2011; Timarová, 2015), previous studies have been              interpreting in year one. When the data were collected, they were
+conducted in terms of inter-modal cognitive load in CI versus SI (Lv             enrolled in two subject courses, namely, advanced interpreting and
+and Liang, 2019) via a product-oriented approach, and in terms of                simultaneous interpreting. All students in the sample group passed the
+time lag (décalage), known as eye-voice span (mainly in SI) via a                interpreting aptitude exam of Directorate General for Interpretation
+process-oriented approach. The latter has focused on the temporal                (DGI) before they studied interpreting. In this case, their language
+delay between the source discourse input and the target discourse                proficiency is at a similar level. Their subject teachers have confirmed
+output to examine the cognitive loads in the interpreting process                their proficiency levels based on their performance thus far in the
+(Barik, 1973; Lee, 2002; Christoffels and De Groot, 2004; Kim, 2005;             master’s program. We invited a total of eight students to participate in
+Čeňková et al., 2014). In light of the key tenets and principles of              the study. They were all well informed and signed their consent to
+translanguaging theory (Li, 2018, 2022), the present study sets out to           participate in the project (with the understanding that they could
+adopt the process-oriented approach, probing into the “‘spur-of-the-             withdraw at anytime).
+moment’ actions that are semiotically highly significant” (Li, 2011,                 Among the eight students surveyed, three were men and five were
+p. 1222) to the interpreters, aiming to examine the momentary                    women, with an average age of 24.5 years. Among them, four come
+complexity and dynamic architecture of the interpreting process. To              from the Chinese mainland, and the rest are from Macau. Regarding
+this end, we focused on the different workflow tasks of SI and CI to             the native language, three speak Mandarin as their native and
+gain a better understanding of their underlying non-linearity,                   dominant language in daily life, four speak Cantonese, and one speaks
+emergence, and self-organization dynamics in these two distinct                  Portuguese. Most of them started learning Portuguese at university. It
+modes of interpreting. We were hoping that through this micro-level              should be noted that the student whose mother tongue is Portuguese
+perspective of translanguaging, the current understanding of                     understands a little Cantonese and has been learning Mandarin since
+interpreting engagement associated with the two distinct modes of                birth. All of the participants have passed the DGI Chinese-Portuguese/
+interpreting could be further advanced.                                          Portuguese-Chinese Interpreting Aptitude exam for a degree of
+                                                                                 Master in Chinese-Portuguese Translation and Interpreting, which
+                                                                                 ensures that all the participants have met the basic requirements for
+3. The current study                                                             the professionalized training. Among them, three students have the
+                                                                                 certificate of the China Accreditation Test for Translators and
+    This section reports on the details of the empirical study. It begins        Interpreters (Chinese-Portuguese) of level 3 (CATTI 3) and one with
+with the research questions and then moves on to discuss the                     the certificate of level 2 (CATTI 2). Regarding proficiency in
+background of the participants and the details of the research methods           Portuguese as a foreign language, there is one student who has passed
+and procedures of the experiments.                                               the Portuguese exam DUPLE (Diploma Universitário de Português
+                                                                                 Língua Estrangeira, equivalent to C2), four who have passed DAPLE
+                                                                                 (Diploma Avançado de Português Língua Estrangeira, equivalent to
+3.1. Research questions                                                          CI) and one who has passed Celpe-Bras – Avançado superior
+                                                                                 (Brazilian certificate in Portuguese as a foreign language, advanced
+   Inspired by translanguaging theory as our analytical lens, in this            superior level, equivalent to C2), which means they are proficient
+paper, we aim to answer the following questions:                                 Portuguese users according to the Common European Framework of
+                                                                                 reference for Languages. In addition, two students attended and held
+    1. How does the different time sensitivity of SI and CI result in            English proficiency certificates, including China’s national Test for
+       different translanguaging performances/spaces?                            English Majors (TEM-8), Business English Certificate (BEC) Higher,
+    2. In such translanguaging spaces of meaning-making moments                  and IELTS. All students had experience living or studying in Portugal,
+       during simultaneous interpreting, how do the cognitive                    and two of them had been to Brazil. Most of them stayed there in the
+       constructs of SI interact within the interpreter’s full range of          host country for 1 year and a half. During interpretation, seven
+
+
+Frontiers in Psychology                                                     03                                                             frontiersin.org
+Han et al.                                                                                                                    10.3389/fpsyg.2023.1180379
+
+
+
+
+students use Portuguese as Language B and the remaining one as                   as much as possible. In addition, the mean sentence length, lexical
+Language A; three use Mandarin as Language A, three as Language B,               variety (TTR) and lexical density of the two tasks are similar. More
+and two as Language C; four use Cantonese as Language A and four                 details of the two interpreting tasks are listed below in Table 1.
+as Language C; and three use English as Language B and five as
+Language C.                                                                      3.3.1. Language directionality
+     For Portuguese proficiency, the average self-assessment is 7.25 on             Both tasks require interpreting performance from Portuguese to
+a scale from 1 to 10, with the average of written comprehension being            Mandarin/Cantonese. That is, the source discourse is in Portuguese,
+the highest (7.75) and written production being the lowest (6.75).               while the target discourse is in Mandarin or Cantonese.
+Regarding Mandarin proficiency, the average is 8.68, with the average
+oral comprehension being the highest (9.13) and the written                      3.3.2. Test method
+production the lowest (8.13). Concerning Cantonese proficiency, the                   Before the test the students first conducted the Consecutive
+average is 6.68, with the average for listening and writing the highest          Interpreting task with notebooks provided to them beforehand. After
+(7) and oral production the lowest (6.13). For Chinese-Portuguese                CI, they performed the simultaneous interpreting task. In between the
+interpretation proficiency, the self-assessment average is 5.66, with the        two exercises there was a break of several minutes for the participants
+highest average in the Mandarin-Portuguese combination (6.88) and                to reduce the fatigue effect. The whole process was video-recorded.
+the lowest in the Portuguese-Cantonese combination (4.5). For the                The recording took place in real-time, giving no chance of a
+Chinese-Portuguese translation proficiency, the self-assessment                  second recording.
+average is 6.84, with little difference between the various language                  Due to the limited recording equipment and technical support,
+combinations, and the highest average is in the Portuguese-Simplified            we divided the eight students into two groups. To avoid the exchange
+Chinese combination (7) and the lowest in the Portuguese-Traditional             of information between the two groups, the experiment was arranged
+Chinese and Portuguese-Simplified Chinese (6.75). Regarding their                on the same day. All students were instructed to gather in the waiting
+bilingual ability (Portuguese and Chinese), the average self-assessment          room at the same time. Then, they were divided into two groups
+was 6.75. Three of them have previous working experience as                      randomly. Group One went to the testing room first. Group Two
+an interpreter.                                                                  stayed in the waiting room and entered the testing room after Group
+                                                                                 One finished the task.
+
+3.3. Research methods and procedures                                             3.3.3. The setting of the equipment
+                                                                                      In front of each student, there was a computer (screen) with two
+    The empirical study was designed and conducted to answer the                 selected videos prepared in advance. Students used earphones to listen
+four research questions. Both a consecutive interpreting performance             to the recorded video. The notebooks and the bilingual terminology
+and a simultaneous interpreting performance of a group of students               sheets had been placed on the table before the experiment began. First,
+(from Portuguese to Chinese – Mandarin or Cantonese) were                        video A (for CI) was broadcast. After video A, students performed
+recorded, transcribed, and analyzed, followed by an inquiry of                   consecutive interpreting (which was video recorded). When the CI
+emotional engagement a posteriori. In addition to analyzing textual              finished, video B (for SI) was broadcast, and students performed the
+transcription as in most previous studies, we also analyzed multimodal           simultaneous interpreting task.
+transcription of the SI and CI interpreting data. We analyzed their
+note-taking – specifically for CI, facial expressions, gestures, images,         3.3.4. Recording procedures
+and speech performance of interpreting. To triangulate these data,                    For the CI task, the procedures included (1) the input stage—
+we conducted an emotional engagement survey to further probe into                listening, memory, note-taking, and coordination; and (2) the output
+their emotions aroused in task interaction during interpreting, which
+can be enjoyment, boredom, tedium, discouragement, frustration, or
+annoyance (Aubrey, 2017; Phung, 2017; Dao and McDonough, 2018;                   TABLE 1 Characteristics of the two interpreting tasks.
+Dao, 2019; Yoshida, 2020; Dao et al., 2021; Sampson and
+                                                                                  Speech details for the CI            Speech details for the SI
+Yoshida, 2021).                                                                   task                                 task
+    Two interpreting tasks were selected for the students to complete:
+                                                                                  Speech number: 23904                 Speech number: 23905
+one was conducted as Consecutive Interpreting (CI) and the other as
+Simultaneous Interpreting (SI). Students were requested to finish the             Duration: 04:37                      Duration: 07:17
+
+two tasks in the same sequence: CI first and then SI. Two recorded                Language: (pt) portuguese            Language: (pt) portuguese
+speeches were selected as the interpreting tasks from the DGI speech              Level: Intermediate                  Level: Intermediate
+repository. Both tasks are of intermediate level (corresponding to the
+                                                                                  Use: consecutive                     Use: simultaneous
+EU interpreting training criteria in terms of time duration, structure,
+                                                                                  Type: pedagogical material           Type: pedagogical material
+complexity, vocabulary). Both tasks are in Portuguese, spoken by
+Portuguese native speakers. One task is for the SI and the other for the          Domains: Fisheries and Maritime      Domains: Energy, Environment
+CI mode. Although the two selected speeches for interpreting were                 Affairs, Humanitarian Aid
+spoken by the same speaker, they were on two different topics                     Mean sentence length: 29 words       Mean sentence length: 29 words
+unrelated to each other. The reason for choosing the speeches of the              Type-token-ratio (TTR): 0.48         Type-token-ratio (TTR): 0.45
+same speaker was to maintain the register, accent, and speech rate as
+                                                                                  Lexical density: 22.92%              Lexical density: 29.4%
+stable variables to reduce the noise coming from the source language
+
+
+Frontiers in Psychology                                                     04                                                                  frontiersin.org
+Han et al.                                                                                                                  10.3389/fpsyg.2023.1180379
+
+
+
+
+stage – remembering, note-reading, production, and coordination.                episodes were selected from the CI speech for analysis. The related
+Meanwhile, a camera was set and maintained at a 45° angle to capture            parts of the videos that present the participants’ interpreting
+the interaction between students and the (computer) screen, as well             multimodal and multisemiotic moments (including facial expressions
+as the nonverbal reactions of students. Similarly, for the SI task,             and gestures) were captured in a screenshot and the corresponding
+starting from the play of the source speech to the end of the whole             parts of the notes taken town (including Chinese characters, words,
+performance, a camera was set and maintained at a 45° angle to                  letters, symbols and numbers) were also captured. In the SI analysis,
+capture the interaction between students and the screen as well as the          two episodes were identified from the SI speech. The starting and
+nonverbal reactions of students.                                                ending times of all the pauses (over 5 s) in the videos that occur during
+                                                                                the interpretation of these texts were registered and the corresponding
+3.3.5. Materials prepared                                                       parts of the videos that present the participants’ multimodal and
+     All students were provided with notebooks, earphones, and                  multisemiotic interpreting moment (including facial expressions and
+bilingual terminology sheets. To ensure the smooth running of the               gestures) were captured.
+experiments, we also adopted the following measures to reduce
+interferences: (1) Before the experiment, the students were briefed
+about the whole recording process, and (2) The student helpers                  4. Data analysis
+(doctoral candidates in the translation/interpreting program) who
+recorded the video were trained not to distract the attention of                     A total of 16 videos (CI and SI) and 8 notebooks were collected.
+students, and were instructed to remain silent throughout (having no            The 16 videos were then transcribed, anonymized, and subtitled for
+interactions with the students during the whole recording process).             analysis of meaning negotiation. The notebooks were digitalized,
+     The detailed procedures of the experiments are summarized below:           anonymized, and analyzed to understand the interpreting moments,
+                                                                                especially for the CI task. Our current study focuses on the pauses
+    1. The students were informed of the test in advance.                       shown in CI and in SI to examine the time-sensitivity of both modes
+    2. The test was conducted with their written consent signed                 of interpretation. Our goal is to probe into the underlying interplay of
+       in advance.                                                              cognitive resources in the interpreting process implicated in these two
+    3. Before the tasks, all students were informed of the procedure            distinct modes of interpreting. Inspired by translanguaging theory,
+       and had half an hour of practice trials under the guidance of            we also analyzed multiple interpreting resources (including
+       their interpreting teacher.                                              multimodal, multisemiotic and multilingual, and multisensory) such
+    4. Notebooks for note-taking, pens, earphones, and terminology              as note-taking (for CI) as well as non-verbal resources such as gestures,
+       sheets were provided in the testing room.                                postures, and gaze (McNeill, 1992; Krauss and Hadar, 1999), to
+    5. When recording, each of the students was arranged in a                   demystify the process of meaning-making and negotiation
+       separate classroom, with the camera already arranged in all              during interpreting.
+       four classrooms.                                                              For the video recordings, the multimodal transcription method
+    6. Before the experiment, research assistants double-checked to             was employed to analyze the SI and CI interpreting performance. The
+       ensure that each camera operated normally.                               pause moments are captured in a screenshot and analyzed by
+    7. The video was broadcast only after students were ready.                  referencing several transcription methods and conventions (c.f.
+       Students controlled the start button and the ending button.              Jefferson, 2004; Seedhouse and Richards, 2007; Mondada, 2018). For
+    8. To guarantee the quality of the recording during the COVID-19            the CI task, the multimodal transcription was analyzed in a
+       period, the mask could be temporarily removed, but social                comparative manner: the pause screenshots were complemented by
+       distance remained in force.                                              the note-taking pictures. This method was triangulated with an
+    9. The test was not repeated. Participants had only one chance              emotional engagement survey following the experiment. The
+       to do it.                                                                analytical approach to emotions served to corroborate how the
+   10. After the experiment, all the notebooks were collected for               students perceive their own translanguaging practices at specific
+       data analysis.                                                           moments in interpreting performance, and this in-depth exploration
+   11. After the recording, the technician checked whether the                  of personal emotions helped investigate their performance. In our
+       recording had worked well.                                               study, the moment analysis triangulated with the emotional survey
+   12. A Thank-You message was sent to all the participants after the           helped to unveil the hidden competition among the cognitive
+       whole procedure (via Wechat).                                            constructs in the time-sensitive interpreting performance.
+
+
+
+3.3.6. Data transcription, alignment, and                                       5. Results and discussion
+annotation
+     All 16 videos are subtitled using video editing software “Jianying”            The findings of the present study are presented in two sections
+(Capcut in English). For the videos in Mandarin, the software has the           that focus on the two interpreting modes, respectively. The first
+function of automatically recognizing the voice and adding subtitles.           section provides an account of the translanguaging performance of
+As for the ones in Cantonese, subtitles were added manually by the              the CI task and its time sensitivity observed in the episodes of the
+authors. It is important to emphasize that the subtitles transcribe             input stage and the output stage, during which note-taking and note-
+faithfully what the students were saying, including modal particles,            reading figure prominently, thus providing answers to research
+pauses, repetition and grammatical errors. In the CI analysis, three            questions 1 and 2. The second section analyzes the translanguaging
+
+
+Frontiers in Psychology                                                    05                                                             frontiersin.org
+Han et al.                                                                                                                     10.3389/fpsyg.2023.1180379
+
+
+
+
+episodes of the SI task and its time sensitivity observed in the pause              5.1.1. Multimodal transcription of CI exercise
+analysis, which complements research question 1 and answers                              The interpreting of the syntactically complex sentence involved
+research question 3, specifically. Taken together, these results and                one adverbial clause (to ensure…), one objective clause (European
+findings contribute to our deeper understanding of the meaning                      Union rules provide that…), and one attributive clause (fishery
+negotiation process during the interpreting process, ultimately                     products that…). Thus, it constituted a demanding challenge for the
+illuminating research question 4.                                                   cognitive load in comprehension and note-taking. Based on the eight
+                                                                                    students’ notes, the speech information was written down in various
+                                                                                    forms, including symbols, complete or simplified Portuguese words,
+5.1. Translanguaging moments and time                                               abbreviations, and Chinese characters. All students used at least two
+sensitivity in CI                                                                   of these forms to write the main idea of the original speech, resorting
+                                                                                    to their available repertoires in the cognitively demanding
+     Compared with the SI task, the CI task did not have the same                   multitasking moment. As trained students, they only focused on the
+required time-sensitivity in terms of simultaneity. The two stages of               information instead of writing the complicated sentence structure. As
+the CI exercise, the input and output stages, render its time sensitivity           to their notes, a diagonal layout is presented with some sufficient
+focusing more on the interplay of working memory and note-taking                    space (except for student F). However, due to this technique of note-
+and reading. Also, note-taking can be considered an external tool that              taking, most students skipped the internal logic hidden in the
+helps to recall the original speech and thus becomes a technique or aid             syntactically complex sentence, resulting in piling-up information
+of memory, per se (Gillies, 2013). In interpreting, especially in                   (especially in the cases of students E and G) and leading, to some
+consecutive interpreting, during which process an interpreter provides              extent, to their unsatisfactory performance at the output stage. Only
+several rounds of interpretation, note-taking becomes an essential                  students A and F managed to jot the word that indicates the logical
+device to complement the limitation of short-term memory, an                        relationship “para (to)” using its abbreviated form or in Chinese.
+external device to strengthen our limited working memory capacity                   Students A, B, and C used the symbol “$” to represent the original
+by reducing the cognitive load placed on the interpreting task (Cowan,              word “preço (price),” whereas others wrote the full expression of
+2000; Dong et al., 2018; Wen and Dong, 2019). In addition, in the CI                “preço.”
+exercise, the time sensitivity is visibly represented in note-taking, as
+during CI, the verbal inputs via mental exercises (comprehension,                   5.1.2. CI moments of a semantically complex
+memory, analysis) are multimodally and semiotically transformed                     sentence
+into visualized images, symbols, numbers, and linguistic                                 The students’ interpretation of the single sentence containing
+representations in note-taking, which in turn helps to verbally                     condensed information, including terminologies such as preço de
+transmit the voice in the output stage. The whole process of these                  retirada comunitário (community withdrawal price), comissão
+“translanguaging spaces” is best captured and reflected in the notes                (commission), peixe (fish), crustáceos (crustaceans), and mariscos
+taken by the interpreters. Following this rationale, we highlighted the             (shellfish). Therefore, it can be cognitively demanding to analyze,
+note-taking of the participants (interpreters) of some critical moments             write, memorize, and process the information simultaneously.
+to give them close snapshots.                                                            The notes of the eight students came in different forms including
+     To facilitate our analysis, we adopted multimodal transcription to             symbols, abbreviations, complete and simplified Portuguese words,
+analyze these momentary translanguaging spaces. Episodes of the                     and Chinese characters. Although student G was weak in reproducing
+original speech are selected from three aspects: (a) syntactically                  syntactically complex sentences with notes, she did well with the
+complex sentences,1 (b) semantically enriched sentences, and (c)                    semantically complex sentences by relying on the list of terminologies.
+sentences containing two or three figures. Notes taken by the
+participants were also screen captured to observe how information                   5.1.3. CI moments of a sentence with two figures
+was visibly reflected. The interpreting output was also transcribed to                   Regarding the CI moments of a sentence with two figures, this
+triangulate the time sensitivity entailed in note-taking as a result of the         single sentence contains two figures, namely mais de mil (more than
+competition of various cognitive loads (comprehension, memory, and                  one thousand) and mais de 200 mil (more than 200 thousand).
+note-taking). Sentences within each category were matched in terms                  Attention should be allocated to the figures and the modifying
+of length and structure.                                                            components of “mais de” (more than). The notes of the eight students
+     It should be noted that the interpreting textual transcript is exactly         continued to be diversified. It was found that both Student E and G
+the same as what each student had uttered, including the modal                      failed to write down any of these two figures in their notes, while
+particles (hesitations) and repetitions. In addition, we accompany the              student H wrote down one and all other students wrote down both.
+data with an image of the notes taken and a screenshot of the
+interpreting at the moment of interpreting to give a visual picture of              5.1.4. Summary of CI moments
+the critical moments as important clues of the multi-dimensional and                    In short, with the multimodal description of the CI moments of
+multimodality analysis.                                                             the eight students in interpreting three types of complex sentences
+                                                                                    from Portuguese to Chinese (Mandarin or Cantonese), we can discern
+                                                                                    the translanguaging spaces in note-taking and note-reading.
+                                                                                    Multimodal, multisemiotic, and multilingual signals were used in the
+1 To guarantee the objective measure of the syntactically complex sentences,        note-taking stage (symbols, figures, abbreviations, words in
+we adopted the Index of Syntactic Complexity (Beaman, 1984; Givón, 1991)            Portuguese, Chinese, or English) when simultaneously, all the
+which emphasizes the subordinate clause structures and embeddedness.                cognitive and sensory repertoire could be mobilized in listening,
+
+
+Frontiers in Psychology                                                        06                                                            frontiersin.org
+Han et al.                                                                                                                  10.3389/fpsyg.2023.1180379
+
+
+
+
+information analysis, memorization, and note -taking (input stage)              boundaries between the verbal input and verbal output in SI and make
+and memory retrieval, note-reading, and production (output stage).              the complex moments of competition of cognitive load visualized
+     Furthermore, it could be observed from these moment analyses               semiotically. With this rationale, we applied pause analysis as a
+that the more diversified signals were used in note-taking, the better          measure of time sensitivity in analyzing the SI task and focused on the
+the coordination between comprehension, memory, notes, and                      pauses in this study that lasted longer than 5 s. As the statistics show
+production, and the better the interpretation performance. Those who            (in the following table), in the CI exercise, no pauses of over 5 s were
+were used to writing only one signal were accustomed to writing the             detected in this trained group, while in the SI exercise, almost all the
+words in their full expression, which was not a wise strategy in terms          participants showed some pauses in their performance (between 2 and
+of time sensitivity. In addition in this complex process, attention             18 times), except for one participant who had worked as a professional
+allocation is another important intervening factor that can make a              interpreter before enrollment in the course. The following table shows
+huge difference to the outcome of interpretation, as shown in the case          the pause situation in the performance of the CI and SI tasks in terms
+presented above about interpreting figures. Many students neglected             of time sensitivity (Table 2).
+or forgot the modifying components of the figures in their notes,                    In the following analysis, we will only focus on the pauses detected
+which influenced their memory retention and consequently affected               in the SI performances that lasted longer than 5 s, with a view to
+the final performance. On the other hand, in the production phase               probing the internal cognitive struggle and its external manifestations.
+when there was difficulty in retrieving the contents from memory or             The multisemiotic, multimodal, and multisensory manifestations
+reading the notes, students usually uttered broken language and made            (gestures, facial expressions, gazes, etc.) of participants are examined
+facial expressions or body gestures. Specifically, they uttered modal           at the pause moments, along with the performance information (such
+particles, unduly repeated words, with temporal stuttering, long                as accuracy, loss, omission) to capture the translanguaging space in
+pauses, or a slowed-down pace. Sometimes. they made gestures,                   the complex moments of SI.
+frowned, repeatedly looked around, and played with a pen in hand.                    Again, the multimodal transcription method was adopted to
+     Regarding the accuracy and integrity of the production of the              present the pause analysis in the SI task. Episodes of the pauses that
+three types of complex sentences, the students encountered greater              the participants had in common are highlighted for detailed analysis.
+difficulty in processing, noting, and interpreting the information of           The input sentences were located and selected following the identified
+the syntactically complex sentence than in the semantically complex             pauses. The pause moments (the first 5 s) of participants were screen-
+sentence and the sentence with two figures. This is mainly due to the           captured to see how the participants reacted to the pause. As one
+large difference between Portuguese and Chinese syntax, which                   participant did not show any pauses, his or her interpreting output is
+requires extra cognitive effort in segmentation and analysis in our             presented as a benchmark to contrast the pause phenomenon of the
+mental space. This implies that more attention could be paid to the             other participants to detect the different cognitive manipulation in
+practice of interpreting syntactically complex sentences during                 favor of time sensitivity in SI.
+interpreter training in the future.                                                  In the analysis of the SI task, the most common pauses among the
+                                                                                eight students are presented. The utterances with which the vast
+                                                                                majority of students presented a long pause during interpretation, along
+5.2. Translanguaging moments and time                                           with the location of the respective pauses in the recorded videos, the
+sensitivity in SI                                                               interpretation transcripts, and the screenshots. We found that the
+                                                                                focused pause occurred in a syntactically and semantically complex
+     In the simultaneous interpreting (SI) task, the time-sensitivity is        sentence. It is an appositive clause, containing an adverbial clause of
+entailed in the competition of the entire cognitive load implicated,            result (since…), with a gerund clause (increasing…). In the sentence,
+namely when the input verbal information is visualized and archived             the expression of the transition phrase “not even (not even)” has a
+in the mental space, processed simultaneously with newly input verbal           meaning contrary to what was said earlier, thus increasing the
+information, and then verbally rendered in another language. As                 complexity. Furthermore, the contents of the sentence were less
+shown by many SI studies, the whole process tolerates a time lag of             common in everyday life. Additionally, the verb tenses were varied
+between 2 and 5 s; otherwise, the accuracy is considerably endangered           (present tense, infinitive, present subjunctive). During the
+(Barik, 1973; Lee, 2002). The time lag can serve as a temporal variable         interpretation, all students except for student A had one to three long
+and sensitive measure to reflect the speed of underlying processing in          pauses (longer than 5 s). In Student B’s pause (which lasted 6 s), the
+the cognitive approach to research on interpreting (Timarová et al.,            student stared at the screen, looking around at times, with a struggling
+2011; Timarová, 2015). Pause detection and analyses have been                   facial expression and frown. The information she reproduced, although
+studied in language and translation production (Butterworth, 1980;              informational, was contrary to the meaning of the original discourse.
+Schilperoord, 1996; Jakobsen, 1998; Dragsted and Hansen, 2009). In              Student C had a longer pause (approximately 17 s), stared at the
+the past 20 years, pauses have been investigated as a measure of (dis)          computer, and looked around from time to time. She did not understand
+fluency in interpreting studies (Tissi, 2000; Pio, 2003; Tohyama and            the original speech, and the information she reproduced was merely the
+Matsubara, 2006; Xu, 2010; Han, 2015; Yang, 2015; Song and Cheung,              repetition of the previous information in other sentences. Regarding
+2019; Han and An, 2021). Though different research studies have                 Student D’s pause (of 9 s), the student stared at the computer, with a
+implemented different lengths, the thresholds of pause have varied              frown on her face and compressed lips. She followed the principle of
+from the low cut-off points of 0.25 s to the high cut-off points of 5 s.        “listening to one’s self while speaking” during SI, leaving one ear
+To gain a deep insight into these pauses, we have opted to select the           untapped by earphones. In production, she correctly reproduced part
+highest end of cut off points, i.e., 5 s in the present study. As an            of the speech but missed the logical linking words [that is, the word
+observable variable, a pause can visibly show the hesitation and                “nem sequer” (not even)]. At Student E’s pause (of 6 s), the student
+
+
+Frontiers in Psychology                                                    07                                                             frontiersin.org
+Han et al.                                                                                                                           10.3389/fpsyg.2023.1180379
+
+
+
+
+TABLE 2 Pauses in the performance of the CI versus the SI task.
+
+ Participants               Time of           Time of CI           Time of SI               Pauses in CI              Pauses in SI (longer than 5s)
+ (Pseudo names)           note-taking                                                     (longer than 5s)
+ A                        4 min 35s (275 s)   4 min 01s (241 s)   7 min 23s (443 s)               No                                     No
+
+ B                        4 min 31s (271 s)   4 min 16s (256 s)   7 min 18s (438 s)               No                       1) 06:29–06:39; 2) 07:34–07:40
+
+ C                        4 min 19s (259 s)   3 min 20s (200 s)   7 min 18s (438 s)               No              1) 01:24–01:34; 2) 01:39–01:51; 3) 02:01–02:12; 4)
+                                                                                                                   02:17–02:23; 5) 02:29–02:38; 6) 02:47–02:54; 7)
+                                                                                                                  03:18–03:32; 8) 03:43–03:52; 9) 04:27–04:33; 10)
+                                                                                                                 04:52–05:07; 11) 05:24–05:32; 12) 06:00–06:17; 13)
+                                                                                                                            07:05–07:22; 14) 07:31–07:43
+
+ D                        4 min 50s (290 s)   3 min 42s (222 s)   7 min 14s (434 s)               No              1) 03:24–03:33; 2) 04:37–04:45; 3) 04:49–04:55; 4)
+                                                                                                                   05:01–05:08; 5) 05:29–05:38; 6) 05:51–05:57; 7)
+                                                                                                                  06:46–06:55; 8) 07:14–07:20; 9) 07:29–07:38; 10)
+                                                                                                                            08:02–08:11; 11) 08:26–08:34
+
+ E                        5 min 08s (308 s)   5 min 59s (359 s)   7 min 20s (440 s)           16:50–17:00         1) 06:35–06:41; 2) 06:47–06:56; 3) 09:30–09:36; 4)
+                                                                                                                            11:09–11:17; 5) 12:05–12:11
+
+ F                        5 min 24s (324 s)   5 min 17s (317 s)   7 min 26s (446 s)               No              1) 02:40–02:50; 2) 03:36–03:44; 3) 04:35–04:46; 4)
+                                                                                                                   05:58–06:06; 5) 06:23–06:31; 6) 06:50–06:59; 7)
+                                                                                                                                    07:20–07:27
+
+ G                        4 min 43s (283 s)   3 min 39s (219 s)   7 min 18s (438 s)           06:43–06:49         1) 00:51–01:02; 2) 01:33–01:48; 3) 02:07–02:18; 4)
+                                                                                                                   02:34–02:41; 5) 02:49–03:06; 6) 03:14–03:27; 7)
+                                                                                                                  03:37–03:55; 8) 03:56–04:07; 9) 04:13–04:22; 10)
+                                                                                                                 04:26–04:36; 11) 04:56–05:06; 12) 05:30–05:41; 13)
+                                                                                                                 05:48–05:57; 14) 06:03–06:14; 15) 06:21–06:34; 16)
+                                                                                                                   06:35–06:41; 17) 06:56–07:28; 18) 07:29–07:35
+
+ H                        6 min 34s (394 s)   3 min 28s (208 s)   7 min 19s (439 s)               No              1) 03:45–03:51; 2) 04:23–04:29; 3) 04:41–04:48; 4)
+                                                                                                                   05:15–05:24; 5) 05:48–05:55; 6) 06:08–06:17; 7)
+                                                                                                                  06:43–06:51; 8) 07:57–08:08; 9) 08:32–08:39; 10)
+                                                                                                                                    09:21–09:27
+
+ Mean                     ≈5 min (300.5 s)       ≈4 min12s           ≈7 min18s
+                                                  (252.8 s)           (439.5 s)
+
+ SD                            ≈43.1               ≈56.6                ≈3.6
+
+
+
+stared at the computer, with one hand covering the headset. At student                 what we have found in the case of the CI task. Considering that SI
+F’s pause (of 9 s), the student stared at the computer with one hand                   requires stronger time sensitivity than the CI task, we found that
+supporting his head. He also followed the principle of “listening to one’s             gestures and facial expressions during SI were less frequent and less
+self while speaking,” leaving one ear untapped by earphones. During the                diverse than those in CI, given that the students needed to look at the
+pause, he frowned, touched his nose, showing the inner struggle of not                 screen (by gazing) to pay close attention to the speaker and the speech
+understanding the original speech and producing irrelevant speech. The                 (by pressing the earphone set), rather than looking primarily at the
+content produced did not correspond to the original meaning. Student                   note written during CI (by glancing at glossary, looking around,
+G had two subsequent long pauses. In the first pause (practically 32 s),               pen-playing and gesturing). Furthermore, during SI, when hearing
+the student stared at the screen (the speaker), adjusted the headset, and              information that they cannot understand, students tend to omit that
+moved her lips, with a hand supporting the chin. After uttering a modal                information to avoid missing the following information. In the case of
+particle (hesitation), there came another pause (of 6 s), during which                 the CI task, on the contrary, when students cannot understand or
+time the student continued to stare at the screen with one hand on the                 reproduce what they hear and what they have written, they also resort
+headset, frowning. The production revealed that she did not understand                 to reimagination to complete the original information instead of
+the original content and produced nothing. Regarding student H’s                       omitting that information, which is reflected in pen-playing, looking
+pause (of 6 s), the student blinked continuously, with one hand pressing               around, although all these gestures and facial expressions
+all the time on the handset. He also moved his body and lips, which                    happen unconsciously.
+manifested his physical discomfort aroused by cognitive hardship in
+understanding the speech.
+     In short, by using the selected sentence with a complex syntactic                 5.3. Emotional engagement survey
+structure and rich meanings, even the trained students showed their
+inner mental struggle by manifesting diversifying reactions in                             To triangulate the SI and CI interpreting data, we also conducted
+response to the cognitive torture. This situation also corresponds to                  an emotional engagement survey. As both the SI and CI reflected the
+
+
+Frontiers in Psychology                                                           08                                                                  frontiersin.org
+Han et al.                                                                                                                     10.3389/fpsyg.2023.1180379
+
+
+
+
+TABLE 3 Results of the emotional engagement.
+                                                                                  the working definition of translanguaging and its key tenets.
+ Number         Description                                 Average   SD          We focused on interpreting engagement from a micro-level
+                                                                                  perspective as inspired by the method of “moment analysis” advocated
+ 1              I felt that the task was enjoyable to do.     6.50    1.51
+                                                                                  by the emerging translanguaging theory (Li, 2011, 2018, 2022). For
+ 2              I felt interested while I was doing the       6.63    1.06
+                                                                                  the CI task, as note-taking was the nexus connecting the input and
+                task.
+                                                                                  output stages, the translanguaging space of note-taking was analyzed
+ 3              I felt excited while I was doing the          6.00    2.00        to better understand the underlying non-linearity, emergence, and
+                task.                                                             self-organization dynamics of listening comprehension and
+ 4              I felt content while I was doing the          5.25    1.49        production. For the SI task, pauses (of over 5 s) were selected as the
+                task.                                                             departure point, as pauses are sensitive to the ear-voice span between
+ 5              I felt satisfied while I was doing the        4.50    1.69        the hearing of the source speech and its corresponding reformulation.
+                task.                                                             The intense struggle of the cognitive process of SI is manifested in the
+                                                                                  translanguaging space of pauses. In addition to textual transcription,
+ Mean of 1–5                                                 5.776
+                                                                                  we also employed multimodal transcription to analyze the SI and CI
+ 6              I felt bored while I was doing the task.      8.38    2.26        interpreting data, which were further triangulated by a follow-up
+ 7              I felt the task was tedious.                  8.63    1.77        emotional engagement survey.
+ 8              I felt annoyed while I was doing the          7.75    1.67             The empirical study of analyzing the CI and SI momentary
+                task.                                                             performances allows us to identify the segments that are cognitively
+                                                                                  demanding in interpreting performance. For the CI task, three types
+ 9              I felt discouraged while I was doing          6.63    2.67
+                                                                                  of segments were selected according to their complexity in terms of
+                the task.
+                                                                                  syntax, semantics, and quantity of figures. It turned out that
+ 10             I felt frustrated while I was doing the       6.50    2.62
+                                                                                  syntactically complex sentences constituted the most difficult task
+                task.
+                                                                                  even for trained students, while semantically complex sentences or
+ Mean of 6–10                                                7.578                sentences with a certain quantity of figures are relatively less difficult.
+                                                                                  The more demanding the task, the more hesitations with modal
+                                                                                  particles were shown and complemented with gestures, facial
+inner mental struggle of students, such a survey of their emotional               expressions, and uneasy body adjustment as well as mobilization of
+engagement could be revealing. The survey was composed of 10                      other extralinguistic repertoires. However, if the notes were
+descriptions, of which the first five were positive and the remaining             diversifying and well organized (especially those with logical links),
+five were negative. Students were requested to assess their actual                fewer hesitations were detected. The analysis of the translanguaging
+situation according to these descriptions on a scale of 1 to 10 (1 refers         space in the notes thus helps us to organize the working brain and
+to “strongly disagree” and 10 to “strongly agree”). The results and               keep the workflow in order.
+findings of the survey are presented in the following Table 3.                         In contrast, SI performance occurs during a much shorter time lag
+     Based on the answers collected, the average and the standard                 between understanding and reproduction. In the pause analysis of the
+deviation (SD) of each description presented above were calculated.               SI task, it was found that almost all the pauses occurred in syntactically
+From the table, it can be observed that the scores attributed to                  and semantically complex sentences, which again confirmed the
+students’ responses to the five negative-sense descriptions are                   patterns detected in the CI task. The misunderstanding and infelicities
+higher (mean of 7.579) than those to the five positive-sense                      such as omission, incompleteness, and incoherence all occurred in the
+descriptions (mean of 5.776). That is, all of the respondents affirmed            long pauses (of over 5 s). All other sensory efforts such as gaze,
+that the tasks were not tedious and that they did not feel annoyed                frowning, and ear pressing that happened frequently attests to the
+during the tasks. Furthermore, most respondents indicated that the                inner cognitive struggle, which, in turn, shows competition in mental
+tasks were enjoyable and made them feel interested. However,                      space and attentional control.
+generally speaking, students did not feel satisfied with their                         Taken as a whole, the results and findings of the empirical study
+performance while performing the two interpreting tasks. This may                 reported here further corroborate that simultaneous interpreting and
+be related to the fact that their translation and interpretation                  consecutive interpreting entail different levels of time sensitivity and
+proficiency was still not very advanced, considering the low average              likely consume different amounts of cognitive resources within the
+self-assessment in the background survey. Even so, they did not get               translanguaging environments. As such, it is hoped that the present
+frustrated. Therefore, it can be concluded that the students had a                study serves as a good starting point to find better solutions in
+moderately positive attitude toward the two tasks of SI and                       interpreting pedagogy that will orient the interpreting students’
+CI exercise.                                                                      coping strategies in attentional allocation and control, both in CI and
+                                                                                  in SI. The field is expecting more research into this line of inquiry.
+
+6. Conclusion and pedagogical
+implications                                                                      Data availability statement
+     Based on the different time-sensitivity of CI and SI, this present                The original contributions presented in the study are included in
+paper examines the momentary complexity and dynamic architecture                  the article/supplementary material, further inquiries can be directed
+of the distinct workflow tasks of the two modes of interpreting within            to the corresponding author.
+
+
+Frontiers in Psychology                                                      09                                                               frontiersin.org
+Han et al.                                                                                                                                                   10.3389/fpsyg.2023.1180379
+
+
+
+
+Author contributions                                                                                 the paper considerably. We also thank our Ph.D. candidates at MPU
+                                                                                                     (Guo Meng, Mu Siqing, and Yu Meng) for their generous help at the
+    LH and ZW: conceptualization, methodology, and writing—                                          data collection stage. We are responsible fully and solely for all
+review and editing. JL: data collection. JL and YT: data analysis. LH,                               remaining shortcomings and limitations herein.
+JL, and YT: writing—original draft preparation. LH: funding
+acquisition. All authors contributed to the article and approved the
+submitted version.                                                                                   Conflict of interest
+                                                                                                         The authors declare that the research was conducted in the
+Funding                                                                                              absence of any commercial or financial relationships that could
+                                                                                                     be construed as a potential conflict of interest.
+   The work was supported by a Macao Polytechnic University
+Research Project (RP/FLT-11/2022).
+                                                                                                     Publisher’s note
+Acknowledgments                                                                                          All claims expressed in this article are solely those of the authors
+                                                                                                     and do not necessarily represent those of their affiliated
+    The authors appreciate the help from all participants who took                                   organizations, or those of the publisher, the editors and the
+part in the study. We acknowledge our thanks to Richard Sparks and                                   reviewers. Any product that may be evaluated in this article, or
+colleagues for their constructive comments and meticulous                                            claim that may be made by its manufacturer, is not guaranteed or
+proofreading of earlier drafts that have helped improve the quality of                               endorsed by the publisher.
+
+
+
+References
+  Aubrey, S. (2017). Inter-cultural contact and flow in a task-based Japanese EFL                      Dragsted, B., and Hansen, I. (2009). Exploring translation and interpreting hybrids.
+classroom. Lang. Teach. Res. 21, 717–734. doi: 10.1177/1362168816683563                              The case of sight translation. Meta 54, 588–604. doi: 10.7202/038317ar
+  Barik, H. C. (1973). Simultaneous interpretation: Temporal and quantitative data.                    Gile, D. (1995/2009). Basic concepts and models for interpreter and translator training
+Lang. Speech 16, 237–270. doi: 10.1177/002383097301600307                                            (Revised ed.). Amsterdam: John Benjamins.
+ Baynham, M., and Lee, T. K. (2019). Translation and translanguaging. London:                          Gile, D. (1999). Testing the effort Models' tightrope hypothesis in simultaneous
+Routledge.                                                                                           interpreting-a contribution. HERMES-J. Lang. Commun. Bus. 23, 153–172.
+  Beaman, K. (1984). “Coordination and subordination revisited: syntactic complexity                   Gile, D. (2016). The effort models and gravitational model. Clarifications and Update.
+in spoken and written narrative discourse” in Coherence in spoken and written discourse.             Available at: https://www.researchgate.net/publication/325485989 (Accessed April 23,
+eds. D. Tannen and R. Freedle, 45–80.                                                                2023).
+  Butterworth, B. (1980). Evidence from pauses in speech. Lang. Prod. 1, 155–176.                      Gillies, A. (2013). Conference interpreting: A student’s practice book. London & New
+                                                                                                     York: Routledge.
+  Canals, L. (2021). Multimodality and translanguaging in negotiation of meaning.
+Foreign Lang. Ann. 54, 647–670. doi: 10.1111/flan.12547                                                 Givón, T. (1991). Markedness in grammar: distributional, communicative and
+                                                                                                     cognitive correlates of syntactic structure. Stud. Lang. 15, 335–370. doi: 10.1075/
+  Čeňková, I., Meylaerts, R., Hertog, E., Szmalec, A., and Duyck, W. (2014).
+                                                                                                     sl.15.2.05giv
+Simultaneous interpreting and working memory executive control. Interpreting 16,
+139–168. doi: 10.1075/intp.16.2.01tim                                                                   Han, C. (2015). (Para)linguistic correlates of perceived fluency in English-to-Chinese
+                                                                                                     simultaneous interpretation. Int. J. Comp. Lit. Translat. Stud. 3, 32–37. doi: 10.7575/aiac.
+  Christoffels, I. K., and De Groot, A. M. (2004). Components of simultaneous
+                                                                                                     ijclts.v.3n.4p.3
+interpreting: comparing interpreting with shadowing and paraphrasing. Biling. Lang.
+Congn. 7, 227–240. doi: 10.1017/S1366728904001609                                                      Han, C., and An, K. (2021). Using unfilled pauses to measure (dis) fluency in English-
+                                                                                                     Chinese consecutive interpreting: in search of an optimal pause threshold (s).
+ Cook, V. (2016). “Premises of multi-competence” in The Cambridge handbook of linguistic
+                                                                                                     Perspectives 29, 917–933. doi: 10.1080/0907676X.2020.1852293
+multi-competence. eds. V. Cook and W. Li (Cambridge: Cambridge University Press), 1–25.
+                                                                                                       Han, L., Wen, Z., Lin, Z. Y., and Li, W. (2023). “An aptitude model for translation
+  Cowan, N. (2000). Processing limits of selective attention and working memory:
+                                                                                                     and interpreting: insights from translanguaging theory” in Language aptitude
+potential implications for interpreting. Interpreting 5, 117–146. doi: 10.1075/intp.5.2.05cow
+                                                                                                     theory and practice. eds. Z. Wen, P. Skehan and R. Sparks (Cambridge: Cambridge
+  Dao, P. (2019). Effects of task goal orientation on learner engagement in task performance.        University Press), 326–354.
+Int. Rev. Appl. Linguist. Lang. Teach. 59, 315–334. doi: 10.1515/iral-2018-0188
+                                                                                                       Hiver, P., and Al-Hoorie, A. H. (2020). Research methods for complexity theory in
+   Dao, P., and McDonough, K. (2018). Effect of proficiency on Vietnamese EFL learners’              applied linguistics. Bristol, England: Multilingual Matters.
+engagement in peer interaction. Int. J. Educ. Res. 88, 60–72. doi: 10.1016/j.
+                                                                                                       Hiver, P., Al-Hoorie, A. H., and Larsen-Freeman, D. (2021). Toward a transdisciplinary
+ijer.2018.01.008
+                                                                                                     integration of research purposes and methods for complex dynamic systems theory:
+  Dao, P., Nguyen, M. X. N. C., Duong, P. T., and Tran-Thanh, V. U. (2021). Learners’                beyond the quantitative–qualitative divide. Int. Rev. Appl. Linguist. Lang. Teach. 60, 7–22.
+engagement in L2 computer-mediated interaction: chat mode, interlocutor familiarity,                 doi: 10.1515/iral-2021-0022
+and text quality. Mod. Lang. J. 105, 767–791. doi: 10.1111/modl.12737
+                                                                                                       Jakobsen, A. L. (1998). Logging time delay in translation. LSP Texts Proc Trans 1,
+  Davitti, E. (2015). “Gaze” in The Routledge encyclopedia of interpreting studies. ed. F.           173–101.
+Pöchhacker (London & New York: Routledge), 168.
+                                                                                                       Jefferson, G. (2004). “Conversation analysis: studies from the first generation” in
+  Davitti, E., and Pasquandrea, S. (2017). Embodied participation: what multimodal                   Glossary of transcript symbols with an introduction. ed. G. Lerner (Amsterdam and
+analysis can tell us about interpreter-mediated encounters in pedagogical settings. J.               Philadelphia: John Benjamins).
+Pragmat. 107, 105–128. doi: 10.1016/j.pragma.2016.04.008
+                                                                                                       Kim, H. R. (2005). Linguistic characteristics and interpretation strategy based on EVS
+  Dong, Y. (2018). Complex dynamic systems in students of interpreting training. TIS                 analysis of Korean-Chinese, Korean-Japanese interpretation. Meta 50. doi:
+13, 185–207. doi: 10.1075/tis.00011.don                                                              10.7202/019846ar
+  Dong, Y., Liu, Y., and Cai, R. (2018). How does consecutive interpreting training                   Krauss, R. M., and Hadar, U. (1999). “The role of speech-related arm/hand gestures in
+influence working memory: a longitudinal study of potential links between the two.                   word retrieval” in Gesture, speech, and sign. eds. R. Campbell and L. Messing (Oxford:
+Front. Psychol. 9:875. doi: 10.3389/fpsyg.2018.00875                                                 Oxford University Press), 93–116.
+
+
+
+
+Frontiers in Psychology                                                                         10                                                                             frontiersin.org
+Han et al.                                                                                                                                                 10.3389/fpsyg.2023.1180379
+
+
+
+
+ Lee, T. H. (2002). Ear voice span in English into Korean simultaneous interpretation.             Runcieman, A. J. (2021). Proposal for a ‘translanguaging space' in interpreting studies:
+Meta 47, 596–606. doi: 10.7202/008039ar                                                           meeting the needs of a superdiverse and translanguaging world. Transl. Translanguaging
+                                                                                                  Multiling. Contexts 7, 133–152. doi: 10.1075/ttmc.00070.run
+  Li, W. (2011). Moment analysis and translanguaging space: discursive construction of
+identities by multilingual Chinese youth in Britain. J. Pragmat. 43, 1222–1235. doi:                Sampson, R. J., and Yoshida, R. (2021). L2 feelings through interaction in a Japanese-
+10.1016/j.pragma.2010.07.035                                                                      English online chat exchange. Innov. Lang. Learn. Teach. 15, 131–142. doi:
+                                                                                                  10.1080/17501229.2019.1710514
+  Li, W. (2018). Translanguaging as a practical theory of language. Appl. Linguis. 39,
+9–30. doi: 10.1093/applin/amx039                                                                    Schilperoord, J. (1996). It's about time: Temporal aspects of cognitive processes in text
+                                                                                                  production (Vol. 6). Amsterdam: Rodopi.
+  Li, W. (2022). Translanguaging as method. Res. Method. Appl. Linguist. 1:100026. doi:
+10.1016/j.rmal.2022.100026                                                                           Seedhouse, P., and Richards, K. (2007). Describing and analysing institutional varieties
+                                                                                                  of interaction, conversation analysis and language for specific purposes, vol. 63. Bern: Peter
+  Lin, Y., Xu, D., and Liang, J. (2021). Differentiating interpreting types: connecting
+                                                                                                  Lang, 17–36.
+complex networks to cognitive complexity. Front. Psychol. 12:590399. doi: 10.3389/
+fpsyg.2021.590399                                                                                   Song, S., and Cheung, A. K. (2019). Disfluency in relay and non-relay simultaneous
+                                                                                                  interpreting: An initial exploration. Forum 17, 1–19. doi: 10.1075/forum.18016.che
+  Lv, Q., and Liang, J. (2019). Is consecutive interpreting easier than simultaneous
+interpreting?–a corpus-based study of lexical simplification in interpretation.                     Symonds, J. E., Kaplan, A., Upadyaya, K., Salmela Aro, K., Torsney, B. M., Skinner, E.,
+Perspectives 27, 91–106. doi: 10.1080/0907676X.2018.1498531                                       et al. (2020). Momentary student engagement as a dynamic developmental system.
+                                                                                                  Available at: https://www.researchgate.net/publication/337002455 (Accessed April 23,
+  Mason, Ian. (2001). Triadic exchanges: Studies in dialogue interpreting. Manchester: St.
+                                                                                                  2023).
+Jerome.
+                                                                                                    Tai, K. W., and Li, W. (2021). Constructing playful talk through translanguaging in
+  Mason, Ian. (2009). “Role, positioning and discourse in face-to-face interpreting.”
+                                                                                                  English medium instruction mathematics classrooms. Appl. Linguis. 42, 607–640. doi:
+In Interpreting and translating in public service settings. Policy, practice, pedagogy,
+                                                                                                  10.1093/applin/amaa043
+ed. Pedro RicoyRaquel de, Isabelle Perez and Christine Wilson, 52–73. Manchester:
+St. Jerome.                                                                                         Timarová, Š. (2015). “Time lag” in Routledge encyclopedia of interpreting studies
+                                                                                                  (London and New York: Routledge), 318–420.
+  Mason, I., and Stewart, M. (2001). “Interactional pragmatics, face and the dialogue
+interpreter” in Triadic exchanges: Studies in dialogue interpreting. ed. I. Mason                   Timarová, Š., Dragsted, B., and Hansen, I. G. (2011). “Time lag in translation and
+(Manchester: St. Jerome), 51–70.                                                                  interpreting: a methodological exploration” in Methods and strategies of process research:
+                                                                                                  Integrative approaches in translation studies. eds. C. Alvstad, A. Hild and E. Tiselius
+  McNeill, D. (1992). Hand and mind: What gestures reveal about thought. Chicago and
+                                                                                                  (Amsterdam and Philadelphia: John Benjamins) 121–146.
+London: University of Chicago Press.
+                                                                                                    Tissi, B. (2000). Silent pauses and disfluencies in simultaneous interpretation: a
+  Mondada, L. (2018). Multiple temporalities of language and body in interaction:
+                                                                                                  descriptive analysis. Interpreters’ Newslet. 10, 103–127.
+challenges for transcribing multimodality. Res. Lang. Soc. Interact. 51, 85–106. doi:
+10.1080/08351813.2018.1413878                                                                       Tohyama, H., and Matsubara, S. (2006). “Influence of pause length on listeners’
+                                                                                                  ompressions in simultaneous interpretation,” in Ninth International Conference on
+  Pasquandrea, S. (2012). Co-constructing dyadic sequences in healthcare interpreting:
+                                                                                                  Spoken Language Processing (INTERSPEECH 2006-ICSLP). ISCA (International Speech
+a multimodal account. New Voices Transl. Stud. 8, 132–157.
+                                                                                                  Communication Association). Pittsburgh, PA USA. 893–896.
+   Pérez-González, L. (2014). “Multimodality in translation and interpreting studies:
+                                                                                                    Wen, H., and Dong, Y. (2019). How does interpreting experience enhance working
+theoretical and methodological perspectives” in A companion to translation studies. eds.
+                                                                                                  memory and short-term memory: a meta-analysis. J. Cogn. Psychol. 31, 769–784. doi:
+S. Berman and C. Porter (Chichester: Wiley-Blackwell), 119–131.
+                                                                                                  10.1080/20445911.2019.1674857
+  Pérez-González, L. (2020). “Multimodality” in Routledge encyclopedia of
+                                                                                                     Xiao, K., and Muñoz, M. (2020). Cognitive translation studies: models and methods
+translation studies. eds. M. Baker and G. Saldanha (London and New York:
+                                                                                                  at the cutting edge. LANS – TTS 19, 1–24. doi: 10.52034/lanstts.v19i0.593
+Routledge), 346–351.
+                                                                                                   Xu, H.-M. (2010). 汉英交替传译活动中的口译停顿现象实证研究: 以国际会议职
+  Phung, L. (2017). Task preference, affective response, and engagement in L2 use
+                                                                                                  业口译受训译员为例[pauses in conference consecutive interpreting from English to
+in a US university context. Lang. Teach. Res. 21, 751–766. doi: 10.1177/
+                                                                                                  Chinese: An empirical study]. Foreign Lang. Res. 119, 64–71.
+1362168816683561
+                                                                                                    Yang, L.-Y. (2015). 中国口译学习者汉英交替传译流利度的探索性研究[An
+  Pio, S. (2003). The relation between ST delivery rate and quality in simultaneous
+                                                                                                  exploratory study of fluency in english output of Chinese consecutive interpreting
+interpretation. Interpreters’ Newslet. 12, 69–100.
+                                                                                                  learners]. J. Zhejiang Univ. Stud. Univ. 1, 60–68.
+  Pöchhacker, F. (2015). Routledge encyclopedia of interpreting studies Routledge.
+                                                                                                    Yoshida, R. (2020). Learners’ emotions in foreign language text chats with native
+  Poyatos, Fernando, ed. (1997). Nonverbal communication and translation. Amsterdam:              speakers. Comput. Assist. Lang. Learn. 35, 1507–1532. doi: 10.1080/09588221.2020.
+John Benjamins.                                                                                   1818787
+
+
+
+
+Frontiers in Psychology                                                                      11                                                                              frontiersin.org
+

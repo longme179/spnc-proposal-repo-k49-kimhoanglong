@@ -1,0 +1,482 @@
+                                                                                                                                                ORIGINAL RESEARCH
+                                                                                                                                             published: 08 October 2020
+                                                                                                                                         doi: 10.3389/fpsyg.2020.02228
+
+
+
+
+                                            Factor Structure and Gender
+                                            Invariance of Chinese Version
+                                            State-Trait Anxiety Inventory (Form
+                                            Y) in University Students
+                                            Yan Han 1,2 , Jie Fan 1 , Xiang Wang 1 , Jie Xia 1 , Xingze Liu 1 , Huan Zhou 1 , Yi Zhang 1 and
+                                            Xiongzhao Zhu 1,2,3*
+                                            1
+                                              Medical Psychological Center, The Second Xiangya Hospital, Central South University, Changsha, China, 2 Medical
+                                            Psychological Institute, Central South University, Changsha, China, 3 National Clinical Research Center for Mental Disorders,
+                                            Changsha, China
+
+
+                                            Background: Anxiety can be classified as state anxiety and trait anxiety which present
+                                            the current level of anxiety and the generalized anxiety tendencies of individuals,
+                                            respectively. The State-Trait Anxiety Inventory form Y (STAI-Y) is a reliable instrument
+                           Edited by:       used to test both the levels of state and trait anxiety across various countries. However,
+                   Cesar Merino-Soto,       the optimal factor structure of STAI-Y in different populations is not consistent and is not
+   University of San Martín de Porres,
+                                 Peru
+                                            clear in Chinese university students. In addition, the gender invariance is the premise
+                         Reviewed by:
+                                            for comparing the scores of STAI-Y between men and women which also need to
+                     Mengcheng Wang,        be verified. Therefore, this study explored the optimal factor structure of STAI-Y and
+         Guangzhou University, China
+                                            examined whether the optimal factor structure satisfied measurement invariance across
+                          Ali Montazeri,
+  Iranian Institute for Health Sciences     gender in Chinese university students.
+                         Research, Iran
+                                            Method: A sample of 2117 Chinese university students participated in this study
+                 *Correspondence:
+                      Xiongzhao Zhu         including 748 men and 1369 women. The optimal factor structure was decided by
+           xiongzhaozhu@csu.edu.cn          singer group confirmatory factor analysis (CFA) and exploratory structural equation
+                                            modeling (ESEM). Furthermore, the configural invariance, metric invariance, scalar
+                   Specialty section:
+         This article was submitted to      invariance, and strict invariance models were administrated in multigroup CFA to detect
+              Quantitative Psychology       the measurement equivalence of STAI-Y across gender in Chinese university students.
+                    and Measurement,
+               a section of the journal
+                                            The reliability of STAI-Y was tested by Cronbach’s alpha coefficient and McDonald’s
+               Frontiers in Psychology      omega coefficients.
+            Received: 25 May 2020
+                                            Results: The optimal factor structure of STAI-Y was four-factor model and reached
+         Accepted: 10 August 2020
+        Published: 08 October 2020          strict gender invariance in Chinese university students. Moreover, the STAI-Y also had
+                               Citation:    adequate reliability in Chinese university students.
+          Han Y, Fan J, Wang X, Xia J,
+    Liu X, Zhou H, Zhang Y and Zhu X        Conclusion: This study explored the factor structure and gender invariance of STAI-Y
+  (2020) Factor Structure and Gender        in Chinese university students. In sum, the four-factor structure of STAI-Y obtained the
+         Invariance of Chinese Version
+ State-Trait Anxiety Inventory (Form Y)
+                                            best goodness-of-fit and satisfied gender invariance which deepened the understanding
+                 in University Students.    of STAI-Y in Chinese university students.
+              Front. Psychol. 11:2228.
+      doi: 10.3389/fpsyg.2020.02228         Keywords: state anxiety, trait anxiety, State-trait anxiety inventory, factor structure, Gender invariance
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                      1                                            October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                     The State-Trait Anxiety Inventory (Form Y)
+
+
+
+
+INTRODUCTION                                                                 distinction in many researches, especially in clinical patients, and
+                                                                             the Japanese general population (Iwata and Mishima, 1999). In
+Anxiety is an emotional status including nervous, apprehensive               addition, there are other factor models for STAI-Y. For example,
+and tensed feelings (Vitasari et al., 2011), which are common                Hallit et al. (2019) found three factors for state anxiety and four
+in the lives of healthy people and have become clinical                      factors for trait anxiety in Lebanese population; Vigneau and
+symptoms of anxiety disorders, depression as well as other                   Cormier (2008) found that the two-construct, two-method model
+mental illnesses (Kabacoff et al., 1997; Bui and Fava, 2017).                is superior to the one-factor, two-factor, and four-factor models
+Anxiety has complex constructs on the basis of different theories,           in French-Canadian university students and French adults; The
+Spielberger (1966) suggested that anxiety should be separated                principal components analysis revealed seven factors of STAI-Y
+into trait anxiety and state anxiety. Specifically, trait anxiety            in Greek healthy volunteers and depressed patients (Fountoulakis
+refers to individual’s relatively stable response to threat and              et al., 2006). In Chinese studies, the factor structure was also
+stress, is usually related to personality, and reflects individual           incongruent. Cao and Liu (2015a) compared 11 factor models
+differences, while state anxiety is defined as emotional arousal             indicating that the state-trait anxiety factor structure obtained the
+and unpleasant feelings to the threatening situation which can               best goodness-of-fit indices in Chinese children and adolescents.
+change along with time and circumstances (Shedletsky and                     Similarly, Chen et al. (2013) found a state-trait anxiety two factor
+Endler, 1974; Andrade et al., 2001; Endler and Kocovski, 2001).              structure in Chinese migrant children. While Ma et al. (2013)
+Whereafter, the classification of trait anxiety and state anxiety            found a four-factor structure in Taiwanese outpatients with
+has been recognized and applied by many scholars in the field                anxiety disorders. Besides, Li and Qian (1995) revised the norm of
+of psychology (Endler and Kocovski, 2001).                                   STAI-Y in Chinese university students which also illustrated that
+   In order to test the levels of state anxiety and trait anxiety,           the four-factor structure is the most appropriate factor model.
+Spielberger et al. (1983) developed the original State-Trait                 However, the sample size is small and the confirmatory factor
+Anxiety Inventory and revised it as State-Trait Anxiety Inventory            analysis (CFA) was not conducted in the Li and Qian’s study.
+form Y (STAI-Y) in 1983 which included 20 items for state                        Furthermore, the gender differences of the scores on STAI-
+anxiety and 20 items for trait anxiety (Shek, 1988). The STAI-Y              Y were inconsistent in previous studies. Part researches revealed
+showed satisfactory reliability and validity in numerous countries           that the performance on STAI-Y between men and women had
+such as Greece (Fountoulakis et al., 2006), France (Bouchard                 significant differences (Andrade et al., 2001; Zhang et al., 2005; Jia
+et al., 1998), Malaysia (Vitasari et al., 2011), the United States           et al., 2016), while other part studies demonstrated that men had
+(Kabacoff et al., 1997), Portugal (Andrade et al., 2001), Lebanon            similar STAI-Y scores with women (Li and Qian, 1995; Li et al.,
+(Hallit et al., 2019), Caribbean (Maynard et al., 2010), and so              2006; Cooper et al., 2007; Ma et al., 2013). Actually, the gender
+on. These studies included general population and psychiatric                invariance of STAI-Y is the premise of comparing the scores of
+patients. In terms of the application of STAI-Y in China, we                 STAI-Y between men and women (Zhou et al., 2019).
+found several studies. For example, Cao and Liu (2015a) test                     From the above, the STAI-Y has been widely used as a reliable
+the factor structure and measurement invariance of STAI-Y                    instrument to measure the level of anxiety in China (Zhang
+in Chinese children and adolescents; Zhang and Gao (2012)                    et al., 2005; Zhang and Gao, 2012; Ma et al., 2013; Cao and Liu,
+explored the validation of the Trait Anxiety Scale for STAI-Y in             2015a,b). However, as one of the important characteristics, the
+Suicide Victims and Living Controls of Chinese Rural Youths;                 factor structure is unclear in Chinese college students. Further,
+Ma et al. (2013) evaluated the psychometric properties of STAI-Y             many studies have compared the scores of STAI-Y between men
+in Taiwanese outpatients with anxiety disorders. Although STAI-              and women (Li and Qian, 1995; Zhang et al., 2005; Li et al.,
+Y has been developed for many years and has been used in                     2006; Ma et al., 2013), but no study proved gender invariance
+China for a long time, there are still many controversial questions          of STAI-Y in Chinese university students. Therefore, one aim of
+to be addressed.                                                             our study is to explore the optimal factor structure of STAI-Y
+   For the factor structure of STAI-Y, we found that it varies               in a large sample of Chinese college students and another is to
+among foreign studies. Some researchers found there was a four-              explore whether the best fit factor model of STAI-Y meets the
+factor structure, that is state-present anxiety, state-absent anxiety,       measurement invariance across gender in our sample.
+trait-present anxiety, and trait-absent anxiety, which revealed
+both of the theoretical and methodological bases of STAI-Y
+including the state-trait anxiety distinction and the anxiety-               MATERIALS AND METHODS
+present/absent distinction (Spielberger et al., 1983; Gauthier and
+Bouchard, 1993; Suzuki et al., 2000). Particularly, the four-factor          Participants
+solutions was recognized by many previous scholars (Spielberger              This survey was administrated in Hunan University of Chinese
+et al., 1980; van der Ploeg et al., 1980; Bernstein and Eveland,             Medicine between October and November, 2019. A total of
+1982). The typical two-factor structure of STAI-Y consisting of              2278 new college students were invited to participate in our
+state anxiety and trait anxiety or consisting of anxiety-present and         study, and we collected 2278 questionnaires overall. After
+anxiety-absent reported by most studies (Kabacoff et al., 1997;              our screening, we found 154 invalid questionnaires including
+Iwata and Mishima, 1999; Maynard et al., 2010; Vitasari et al.,              various incomplete data and multivariate outliers, moreover, 7
+2011). It is worth noting that anxiety-absent/present two factors            participants had history of psychiatric disorders. We removed
+distinction was more popular than state-trait anxiety two factors            these undesirable questionnaires and finally there were 2117
+
+
+Frontiers in Psychology | www.frontiersin.org                            2                                      October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                     The State-Trait Anxiety Inventory (Form Y)
+
+
+
+undergraduates included in this study, all of whom voluntarily                tested by Mann–Whitney U tests. The reliability parameters
+completed the written informed consent. There were 748 men                    were evaluated by Cronbach’s alpha coefficients and McDonald’s
+and 1369 women. The age of men ranged from 16 to 24 years                     omega coefficients. Furthermore, we tested the correlations of
+(M = 19.26; SD = 0.81) and the age of women ranged from 16 to                 latent variables of STAI using a multiple-indicator multiple-cause
+23 years (M = 19.14; SD = 0.71).                                              (MIMIC) approach.
+
+Instruments
+The STAI-Y (Spielberger et al., 1983) is a self-report instrument             RESULTS
+testing state anxiety and trait anxiety. State anxiety is a temporary
+emotional state which requires individuals to mainly consider the             Descriptive Statistics
+present feelings. In contrast, trait anxiety is a relatively stable           The average score for each item is 1.227 at the lowest and 3.148
+response to stressful situations which requires individuals to                at the highest. All items had significant P values of skewness and
+consider the general feelings of anxiety that they experience all             kurtosis which were summarized in Table 1.
+the time. The Chinese version STAI-Y contained 40 items, half of
+them assess state anxiety and the other half measure trait anxiety.           Confirmatory Factor Analysis and
+All items rated from 1 (not at all) to 4 (very much so). In addition,         Exploratory Structural Equation
+there are 19 items (1, 2, 5, 8, 10, 11, 15, 16, 19, 20, 21, 23, 26, 27,
+30, 33, 34, 36, and 39) performing absent anxiety which need to be            Modeling
+reversely scored. The total score of STAI-Y was accumulated by                In CFAs, all fit indices of the one-factor model and state-trait
+the sum of all items. Higher scores indicated higher anxiety level.           anxiety factor model did not reach the required standard in
+                                                                              total sample and gender groups. For the anxiety-absent/present
+Statistical Analysis                                                          factor model and four-factor model (state anxiety absent; state
+We used the softwares of SPSS version 25.0 and Mplus version 7.0              anxiety present; trait anxiety absent; and trait anxiety present),
+in this study. Single group CFAs were administrated to obtain the             both the values of CFA and TLI were higher than 0.90 and
+fit indices of the following factor models: one-factor model, state-          the value of RMSEA was lower than 0.08. Specifically, the fit
+trait anxiety factor model, anxiety-absent/present factor model,              indices of anxiety-absent/present factor model were as followings:
+four-factor model (state anxiety absent; state anxiety present; trait         χ2 = 9119.634, df = 739, CFI = 0.919, TLI = 0.914, and
+anxiety absent; and trait anxiety present), and correlated trait –            RMSEA = 0.073 (total sample); χ2 = 3431.141, df = 739,
+correlated method minus one model. It’s worth noting that the                 CFI = 0.926, TLI = 0.922, and RMSEA = 0.070 (men); and
+correlated trait – correlated method minus one model was used to              χ2 = 5863.689, df = 739, CFI = 0.924, TLI = 0.920, and
+examine the method effect in STAI-Y. Moreover, the exploratory                RMSEA = 0.071 (women). Comparatively speaking, the four-
+structural equation modeling (ESEM) was implemented to verify                 factor model (state anxiety absent; state anxiety present; trait
+the optimal factor structure among one factor model, two factor               anxiety absent; and trait anxiety present) had a better goodness-
+model and four factor model. Given that the analysis data                     of-fit than anxiety-absent/present factor model and was the
+were categorical variables, the weighted least squares means and              best fit model with the following fit indices: χ2 = 8019.482,
+variance adjusted (WLSMV) estimator was employed in all CFAs                  df = 734, CFI = 0.929, TLI = 0.925, and RMSEA = 0.068 (total
+and ESEM. Due to the fact that the value of chi-square (χ2 )                  sample); χ2 = 3108.040, df = 734, CFI = 0.935, TLI = 0.931, and
+is sensitive to sample size, according to previous research, the              RMSEA = 0.066 (men); χ2 = 5130.041, df = 734, CFI = 0.935,
+comparative fit index (CFI), Tucker-Lewis index (TLI), and root-              TLI = 0.931, and RMSEA = 0.066 (women). Moreover, the
+mean-square error of approximation (RMSEA) were sufficient                    correlated trait-correlated method minus one model also reached
+to assess the goodness-of-fit. Generally, CFI and TLI greater                 all fitting requirements and performed a similar goodness-of-
+than 0.90, and RMSEA less than 0.08 indicate that the model                   fit to the anxiety-absent/present factor model. The standardized
+fit is acceptable (Hu and Bentler, 1999; Chaix et al., 2017).                 factor loadings of the four-factor model (state anxiety absent;
+The fitting indicators of the optimal model should be the best                state anxiety present; trait anxiety absent; and trait anxiety
+(Sun, 2005). Furthermore, we conducted multigroup CFAs to                     present) in CFA ranged from 0.300 to 0.876 which are exhibited
+test the gender invariance of the optimal model of STAI-Y.                    in Table 1. Other specific information is shown in Table 2.
+There were four stepwise processes testing configural invariance,             In ESEM, neither one-factor structure nor two factor structure
+metric invariance, scalar invariance and strict invariance, which             can meet the fitting requirements totally, but the four factor
+can examine whether the composition of factor structure, factor               structure reached a satisfactory goodness-of-fit which is exhibited
+loadings of variables, intercepts of each item and latent variable            in Table 3.
+variation are equal across gender, respectively, (Han et al., 2020).
+Similarly, the sample size can easily disturb the χ2 change test,             Gender Invariance of STAI-Y Four-Factor
+therefore, the equivalent model is considered acceptable when                 Model
+the value of the difference of CFI (1CFI) was less than 0.010                 According to the results of single CFAs and ESEM, the four-
+(Li et al., 2019). Because the Kolmogorov–Smirnov normality test              factor structure (state anxiety absent; state anxiety present; trait
+showed that the data was not satisfied by the normal distribution,            anxiety absent; and trait anxiety present) was used as the baseline
+the mean differences of STAI-Y between men and women were                     model in the measurement invariance testing. The fit indices
+
+
+Frontiers in Psychology | www.frontiersin.org                             3                                     October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                                             The State-Trait Anxiety Inventory (Form Y)
+
+
+
+TABLE 1 | Descriptive data of STAI-Y in total sample.                                       TABLE 2 | Goodness-of-fit indices of CFA in demographic subgroups.
+
+                     M        SD       Skewness        Kurtosis        Standardized         Item                       χ2         df        CFI      TLI      RMSEA (90%CI)
+                                                                      factor loadings
+                                                                                            Model 1       Total     26546.192    740       0.750    0.736    0.128(0.127 0.130)
+State anxiety absent                                                                                       Men       9346.587    740       0.765    0.752    0.125(0.122 0.127)
+Item1             2.890      0.807       −0.205         −0.649                 0.691                      Women     16430.411    740       0.769    0.756    0.124(0.123 0.126)
+Item2             3.148      0.800       −0.622         −0.258                 0.734        Model 2       Total     25300.119    739       0.762    0.749    0.125(0.124 0.127)
+Item5             2.558      0.897       −0.026         −0.765                 0.684                       Men       8970.266    739       0.775    0.762    0.122(0.120 0.124)
+Item8             2.464      0.899       −0.061         −0.781                 0.826                      Women     15661.948    739       0.780    0.768    0.121(0.120 0.123)
+Item10            2.668      0.863       −0.124         −0.660                 0.855        Model 3       Total      9119.634    739       0.919    0.914    0.073(0.072 0.075)
+Item11            2.696      0.858       −0.095         −0.693                 0.754                       Men       3431.141    739       0.926    0.922    0.070(0.067 0.072)
+Item15            2.667      0.898       −0.103         −0.786                 0.842                      Women      5863.689    739       0.924    0.920    0.071(0.069 0.073)
+Item16            2.552      0.911       −0.067         −0.798                 0.861        Model 4       Total      8019.482    734       0.929    0.925    0.068(0.067 0.070)
+Item19            2.613      0.844       −0.022         −0.629                 0.787                       Men       3108.040    734       0.935    0.931    0.066(0.063 0.068)
+Item20            2.751      0.854       −0.157         −0.671                 0.864                      Women      5130.041    734       0.935    0.931    0.066(0.064 0.068)
+State anxiety present                                                                       Model 5       Total      8764.712    718       0.922    0.915    0.073(0.071 0.074)
+Item3             1.664      0.770         0.942          0.220                0.713                       Men       3271.151    718       0.930    0.924    0.069(0.067 0.071)
+Item4             1.512      0.741         1.364          1.223                0.773                      Women      5685.153    718       0.927    0.920    0.071(0.069 0.073)
+Item6             1.815      0.801         0.727        −0.055                 0.774        Note: Model 1 = one factor; Model 2 = state anxiety + trait anxiety; Model
+Item7             1.405      0.700         1.795          2.801                0.777        3 = anxiety absent + anxiety present; Model 4 = state anxiety absent + state anxiety
+Item9             1.414      0.659         1.550          1.972                0.746        present + trait anxiety absent + trait anxiety present; Model 5 = Correlated Trait-
+                                                                                            Correlated Method minus one model; CFI, comparative fit index; TLI, Tucker-Lewis
+Item12            1.466      0.760         1.613          1.903                0.779
+                                                                                            index; and RMSEA, root-mean-square error of approximation.
+Item13            1.227      0.563         2.789          8.048                0.857
+Item14            1.973      0.901         0.675        −0.307                 0.522
+Item17            1.745      0.753         0.783          0.193                0.825        TABLE 3 | Goodness-of-fit indices of ESEM in demographic subgroups.
+Item18            1.496      0.691         1.273          1.095                0.822
+                                                                                            Item                         χ2         df       CFI      TLI     RMSEA (90%CI)
+Trait anxiety absent
+Item21            2.890      0.749       −0.201         −0.402                 0.822        One factor      Total    26546.192     740      0.750   0.736    0.128(0.093 0.096)
+Item23            2.499      0.850         0.042        −0.614                 0.756        model           Men       9346.586     740      0.765   0.752    0.125(0.122 0.127)
+Item26            2.576      0.827         0.060        −0.587                 0.760                       Women     16430.411     740      0.769   0.756    0.124(0.123 0.126)
+Item27            2.550      0.847         0.078        −0.634                 0.761        Two factor      Total    11789.542     701      0.893   0.880    0.086(0.085 0.088)
+Item30            2.799      0.788       −0.144         −0.517                 0.876        model           Men       3989.130     701      0.910   0.900    0.079(0.077 0.082)
+Item33            2.880      0.828       −0.228         −0.669                 0.819                       Women      7417.148     701      0.901   0.890    0.084(0.082 0.085)
+Item34            2.372      0.871         0.161        −0.646                 0.536        Four factor     Total     5804.862     626      0.950   0.937    0.063(0.061 0.064)
+Item36            2.629      0.853       −0.061         −0.645                 0.868        model           Men       2106.046     626      0.960   0.950    0.056(0.054 0.059)
+Item39            2.594      0.801         0.055        −0.524                 0.728                       Women      3795.770     626      0.953   0.942    0.061(0.059 0.063)
+Trait anxiety present
+                                                                                            Note: CFI, comparative fit index; TLI, Tucker-Lewis index; and RMSEA, root-mean-
+Item22            1.534      0.717         1.237          1.051                0.790        square error of approximation.
+Item24            2.462      1.028       −0.005         −1.143                 0.300
+Item25            1.422      0.705         1.709          2.475                0.788
+Item28            1.778      0.815         0.837          0.084                0.697        Reliability and Correlations Among the
+Item29            1.898      0.860         0.746        −0.084                 0.665        Latent Variables of STAI-Y
+Item31            1.717      0.803         0.917          0.176                0.755
+                                                                                            The Cronbach’s alpha coefficients of four factors ranged from
+Item32            1.989      0.886         0.689        −0.184                 0.671
+                                                                                            0.868 to 0.921 in total sample; ranged from 0.875 to 0.920 in
+Item35            1.691      0.744         0.913          0.503                0.735
+                                                                                            the men sample; and ranged from 0.865 to 0.921 in the women
+Item37            1.938      0.881         0.620        −0.426                 0.720
+                                                                                            sample. The McDonald’s omega coefficients of four factors ranged
+Item38            1.552      0.793         1.365          1.150                0.826
+                                                                                            from 0.691 to 0.800 in total sample; ranged from 0.706 to 0.800 in
+Item40            2.030      0.865         0.485        −0.480                 0.607
+                                                                                            the men sample; and ranged from 0.684 to 0.801 in the women
+Note: All of the standardized factor loadings are statistically significant.                sample. The specific results including 90% CI are displayed in
+                                                                                            Table 5.
+                                                                                               Controlling the effects of age, all correlations among the latent
+of the configural invariance model (χ2 = 8094.188, df = 1468,                               variables of STAI-Y were significant with P < 0.01. Specifically,
+CFI = 0.936, TLI = 0.932, and RMSEA = 0.065) were all                                       the correlations were moderate and negative between anxiety
+acceptable. In addition, both the values of 1CFI between nested                             absent factors and anxiety present factors (absolute value: 0.485–
+models were 0.001 which indicated that the four-factor structure                            0.546, total; 0.485–0.537, men; and 0.489–0.557, women) but high
+reached strict invariance between men and women. The specific                               and positive between state anxiety absent and trait anxiety absent
+information is summarized in Table 4.                                                       (0.893, total; 0.888, men; and 0.898, women) as well as between
+
+
+Frontiers in Psychology | www.frontiersin.org                                           4                                                October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                                         The State-Trait Anxiety Inventory (Form Y)
+
+
+
+TABLE 4 | Gender invariance testing of the SATI-Y.                                        TABLE 6 | Correlations among the latent variables of STAI-Y
+                                                                                          using MIMIC approach.
+Model                  χ2        df      CFI     TLI     RMSEA (90%CI)        1CFI
+                                                                                                                   State anxiety         State anxiety        Trait anxiety
+Configural          8094.188 1468 0.936 0.932 0.065(0.064 0.067)                                                      absent               present               absent
+invariance
+Metric invariance   8029.837 1536 0.937 0.936 0.063(0.062 0.065) 0.001                    Total sample
+Scalar invariance   8025.704 1580 0.938 0.938 0.062(0.061 0.063) 0.001                    State anxiety absent             1
+                                                                                          State anxiety present       −0.546**                 1
+Note: CFI, comparative fit index; TLI, Tucker-Lewis index; RMSEA, root-mean-
+square error of approximation; and 1CFI, change in comparative fit index.                 Trait anxiety absent          0.893**            −0.485**                   1
+                                                                                          Trait anxiety present       −0.528**               0.838**            −0.526**
+
+TABLE 5 | The reliability parameters of STAI-Y in this study.                             Men
+                                                                                          State anxiety absent             1
+                                       Cronbach’s alpha           McDonald’s              State anxiety present       −0.537**                 1
+                                         coefficients           omega coefficient         Trait anxiety absent          0.888**            −0.485**                   1
+                                           (90%CI)                  (90%CI)
+                                                                                          Trait anxiety present       −0.518**               0.853**            −0.536**
+Total          State anxiety absent     0.921(0.916 0.925)      0.800 (0.790 0.810)       Women
+(N = 2118)     State anxiety present    0.874(0.867 0.881)      0.733(0.717 0.748)        State anxiety absent             1
+                Trait anxiety absent    0.896(0.890 0.901)      0.775(0.764 0.786)        State anxiety present       −0.557**                 1
+               Trait anxiety present    0.868(0.861 0.875)      0.691(0.678 0.705)        Trait anxiety absent          0.898**            −0.489**                   1
+Men            State anxiety absent     0.920(0.912 0.927)      0.800(0.790 0.810)        Trait anxiety present       −0.535**               0.828**            −0.520**
+(N = 748)      State anxiety present    0.876(0.864 0.887)      0.726(0.699 0.753)        Note:**P < 0.01; MIMIC, multiple-indicator multiple-cause; and The effects of age
+                Trait anxiety absent    0.899(0.890 0.908)      0.782(0.763 0.800)        was controlled in the analysis.
+               Trait anxiety present    0.875(0.863 0.885)      0.706(0.683 0.728)
+Women          State anxiety absent     0.921(0.916 0.926)      0.801(0.789 0.813)
+(N = 1370)     State anxiety present    0.873(0.864 0.881)      0.724(0.705 0.744)        TABLE 7 | Comparison of STAI-Y scores between different gender.
+                Trait anxiety absent    0.894(0.887 0.901)      0.773(0.760 0.787)
+               Trait anxiety present    0.865(0.856 0.874)      0.684(0.667 0.701)        Variables                    M          SD    Mean difference         P           r
+
+                                                                                          State anxiety      Men     27.487    6.764
+                                                                                          absent           Women     26.743    6.491           0.744          0.010       0.056
+state anxiety present and trait anxiety present (0.838, total; 0.853,
+                                                                                          State anxiety      Men     15.971    5.237
+men; and 0.828, women; Table 6)
+                                                                                          present          Women     15.575    4.952           0.396          0.162
+                                                                                          Trait anxiety      Men     24.102    5.689
+Mann–Whitney U Tests                                                                      absent           Women     23.607    5.371           0.495          0.031       0.045
+As presented in Table 7, the significant differences across gender
+                                                                                          Trait anxiety      Men     19.944    6.186
+were just found in the state anxiety absent dimension and trait
+                                                                                          present
+anxiety absent dimension (P < 0.05). However, both effect sizes                                            Women     20.038    5.912           0.094          0.435
+                                                                                          STAI               Men     76.642    6.054
+were lower than 0.3 (Fritz et al., 2012).
+                                                                                                           Women     76.403    5.721           0.239          0.114
+
+
+DISCUSSION
+This study explored the optimal factor structure of the Chinese                           anxiety present, trait anxiety absent, and trait anxiety present)
+version of STAI-Y and whether the best fit factor model reached                           was superior to other factor models in total sample and subgroups
+measurement invariance across gender in university students.                              with satisfactory goodness-of-fit. Besides, the results of ESEM
+   According to previous studies, the factor structure varied in                          also verified that the four-factor model (state anxiety absent, state
+different populations and cultures (Bernstein and Eveland, 1982;                          anxiety present, trait anxiety absent, and trait anxiety present)
+Vigneau and Cormier, 2008; Vitasari et al., 2011; Hallit et al.,                          was the best fit factor structure. Actually, the ESEM not only
+2019). In Chinese research, the factor structure was also not                             exhibited the advantages of exploratory factor analysis and CFA,
+consistent (Chen et al., 2013; Ma et al., 2013; Cao and Liu,                              but also showed new advantages in research and application
+2015a). Therefore, it is important to figure out what the best                            (Asparouhov and Muthén, 2009; Marsh et al., 2009). For example,
+factor structure of STAI-Y is in Chinese university students.                             the results concluded by ESEM were closer to the real situation
+Actually, the typical factor structures included state-trait anxiety                      (Marsh et al., 2011). Therefore, in this study, ESEM and CFA
+factors, anxiety absent/present factors and four-factors (state                           were combined to determine the optimal factor structure of
+anxiety absent, state anxiety present, trait anxiety absent, and                          STAI-Y, which could obtain more objective and realistic results
+trait anxiety present). Therefore, we administrated CFA for these                         than previous studies. Moreover, the correlated trait-correlated
+factor models as well as a one-factor model which deemed that all                         method minus one model did not improve the fit to the data
+40 items loaded onto one factor measured anxiety level. Finally,                          over the anxiety-absent/present factor model which claimed
+we found that the four-factor model (state anxiety absent, state                          that the negative-item substantively separated from positive-item
+
+
+Frontiers in Psychology | www.frontiersin.org                                         5                                             October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                                           The State-Trait Anxiety Inventory (Form Y)
+
+
+
+regarding as a meaningful factor construct (Forsterlee and Ho,                             strict invariance across gender. Moreover, the STAI-Y was also
+1999). In terms of the standardized factor loadings, the lowest                            a reliable instrument in Chinese university students.
+value was 0.300 for item 24 “I wish I could be as happy as                                     This study was approved by the Ethics Committee of the
+others seem to be” which also be found in previous Chinese                                 Second Xiangya Hospital, Central South University.
+research (Li and Qian, 1995) and according to Li and Qian (1995),
+the reasonable interpretations may be that the “unhappy” was
+classified in depression checklist rather than in anxiety checklist                        DATA AVAILABILITY STATEMENT
+by Chinese psychologists and the rhetorical problems about the
+Chinese translation of item 24. Due to the standardized factor                             The datasets generated for this study are available on request to
+loading of item 24 was not lower than 0.300, we didn’t remove                              the corresponding author.
+it in this study (Cordova et al., 2019).
+    In order to examine whether the four-factor structure (state
+anxiety absent, state anxiety present, trait anxiety absent, and                           ETHICS STATEMENT
+trait anxiety present) reached a measurement invariance across
+gender groups, we tested configural invariance model, metric                               The studies involving human participants were reviewed and
+invariance model, scalar invariance model, and strict invariance                           approved by The Ethics Committee of the Second Xiangya
+model in multi-group CFA successively. Finally, we confirmed                               Hospital of Central South University. The participants provided
+that the four-factor structure (state anxiety absent, state anxiety                        their written informed consent to participate in the study.
+present, trait anxiety absent, and trait anxiety present) achieved
+strict gender invariance in Chinese university students and the
+Mann–Whitney U tests revealed significant differences in state
+                                                                                           AUTHOR CONTRIBUTIONS
+anxiety absent dimension and trait anxiety absent dimension                                YH and XZ conceived and designed the study. YH, JF, and
+between men and women.                                                                     XW collected the data and revised the manuscript. YH, JX,
+    Consistently with previous researches, both Cronbach’s alpha                           and XL organized and supervised data collection and inputting.
+coefficients and McDonald’s omega coefficients showed adequate                             YH drafted the manuscript, organized and supervised the data
+reliability of four factor dimensions (state anxiety absent, state                         analysis. HZ and YZ provided critical comments on various
+anxiety present, trait anxiety absent, and trait anxiety present) in                       drafts of the manuscript. All authors read and approved the
+total sample and subgroups. In addition, four factors of STAI-Y                            final manuscript.
+were significantly correlated with each other when controlling the
+effect of age and the anxiety-absent factors were negatively related
+to anxiety-present factors which conformed to the theoretical and                          FUNDING
+methodological basis of STAI-Y.
+    One limitation in our study was the unitary sample which                               This work was supported by the National Natural Science
+was just taken from one university in the Hunan Province                                   Foundation of China (Grant No. 81671341).
+of China. Moreover, we had no data to discuss the test-retest
+reliability parameter and more types of validity about STAI-Y in
+Chinese college students. Therefore, related contents need to be                           ACKNOWLEDGMENTS
+supplemented and explored by further studies.
+    In summary, our study confirmed that the STAI-Y had a four-                            We are grateful for the efforts by all the participants and authors
+factor structure in Chinese university students which reached                              on this project.
+
+
+REFERENCES                                                                                 Cao, Y., and Liu, Z. (2015a). Factor structure and factorial invariance of the state-
+                                                                                             trait anxiety inventory for Chinese children and adolescents. Psych. J. 4, 74–87.
+Andrade, L., Gorenstein, C., Vieira Filho, A. H., Tung, T. C., and Artes, R. (2001).         doi: 10.1002/pchj.78
+   Psychometric properties of the portuguese version of the state-trait anxiety            Cao, Y., and Liu, Z. (2015b). Use of the state-trait anxiety inventory with children
+   inventory applied to college students: factor analysis and relation to the beck           and adolescents in china: issues with reaction times. Soc. Behav. Personal. Int. J.
+   depression inventory. Braz. J. Med. Biol. Res. 34, 367–374. doi: 10.1590/s0100-           43, 397-410.
+   879x2001000300011                                                                       Chaix, J., Golay, P., Fankhauser, C., Nguyen, A., Gooding, D. C., and Favrod, J.
+Asparouhov, T., and Muthén, B. (2009). Exploratory structural equation modeling.             (2017). Confirmatory factor analysis of the french version of the anticipatory
+   Struct. Equat. Model. 16, 397–438. doi: 10.1080/10705510903008204                         and consummatory interpersonal pleasure scale. Front. Psychol. 8:1296. doi:
+Bernstein, I. H., and Eveland, D. C. (1982). State vs trait anxiety: a case study in         10.3389/fpsyg.2017.01296
+   confirmatory factor analysis. Personal. Individ. Diff. 3, 361–372. doi: 10.1016/        Chen, Y., Cao, Y., and Liu, Z. (2013). The application of a revised Chinese version
+   0191-8869(82)90002-2                                                                      of the state-trait anxiety inventory in migrant children. Chin. J. Behav. Med.
+Bouchard, S., Ivers, H., Gauthier, J. G., Pelletier, M., and Savard, J. (1998).              Brain Sci. 22, 755–757.
+   Psychometric properties of the french version of the state-trait anxiety                Cooper, A. J., Perkins, A. M., and Corr, P. J. (2007). A confirmatory factor analytic
+   inventory (form y) adapted for older adults. Can. J. Aging 17, 440–453. doi:              study of anxiety, fear, and behavioral inhibition system measures. J. Individ. Diff.
+   10.1017/s0714980800012708                                                                 28, 179–187. doi: 10.1027/1614-0001.28.4.179
+Bui, E., and Fava, M. (2017). From depression to anxiety, and back. Acta Psychiatr.        Cordova, D., Coleman-Minahan, K., Bull, S., and Borrayo, E. A. (2019).
+   Scand. 136, 341–342. doi: 10.1111/a.12801                                                 Development of the brief social capital for youth sexual and reproductive health
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                          6                                              October 2020 | Volume 11 | Article 2228
+Han et al.                                                                                                                                  The State-Trait Anxiety Inventory (Form Y)
+
+
+
+    scale: exploratory and confirmatory factor analysis. Youth Soc. 51, 570–587.                  Maynard, D. M. B., Campbell, M. H., Devonish, D., Leon, T., and Roberti, J. W.
+    doi: 10.1177/0044118X17704088                                                                    (2010). Psychometric properties and factorial structure of the state trait anxiety
+Endler, N. S., and Kocovski, N. L. (2001). State and trait anxiety revisited. J. Anxiety             inventory-trait version (stai-t) in caribbean university students. J. Psychol. Afr.
+    Disord. 15, 231–245. doi: 10.1016/s0887-6185(01)00060-3                                          20, 7–12. doi: 10.1080/14330237.2010.10820337
+Forsterlee, R., and Ho, R. (1999). An examination of the short form of the need                   Shedletsky, R., and Endler, N. S. (1974). Anxiety: the state-trait model and
+    for cognition scale applied in an Australian sample. Educ. Psychol. Meas. 59,                    the interaction model1. J. Pers. 42, 511–527. doi: 10.1111/j.1467-6494.1974.
+    471–480. doi: 10.1177/00131649921969983                                                          tb00690.x
+Fountoulakis, K. N., Papadopoulou, M., Kleanthous, S., Papadopoulou, A., and                      Shek, D. T. L. (1988). Reliability and factorial structure of the chinese version of
+    Kaprinis, G. S. (2006). Reliability and psychometric properties of the greek                     the state-trait anxiety inventory. J. Psychopathol. Behav. Assess. 10, 303–317.
+    translation of the state-trait anxiety inventory form y: preliminary data. Ann.                  doi: 10.1007/bf00960624
+    Gen. Psychiatry 5:2.                                                                          Spielberger, C. D. (1966). Chapter 14–the effects of anxiety on complex learning
+Fritz, C. O., Morris, P. E., and Richler, J. J. (2012). Effect size estimates: current use,          and academic achievement. Anxiety Behav. 361–398. doi: 10.1016/b978-1-
+    calculations, and interpretation. J. Exp. Psychol. 141:2. doi: 10.1037/a0024338                  4832-3131-0.50019-6
+Gauthier, J., and Bouchard, S. (1993). Adaptation canadienne-francaise de la forme                Spielberger, C. D., Gorsuch, R. L., Lushene, R., Vagg, P. R., and Jacobs, G. A.
+    revisee du state-trait anxiety inventory de spielberger. Can. J. Behav. Sci 25,                  (1983). Manual for the State-Trait Anxiety Inventory (Form Y). Palo Alto,CA:
+    559–578. doi: 10.1037/h0078881                                                                   Consulting Psychologists Press.
+Hallit, S., Haddad, C., Hallit, R., Akel, M., Obeid, S., Haddad, G., et al. (2019).               Spielberger, C. D., Vagg, P. R., Barker, L. R., Donham, G. W., and Westburry, L. G.
+    Validation of the hamilton anxiety rating scale and state trait anxiety inventory                (1980). “The factor structure of the State-Trait Anxiety Inventory,” in Stress
+    A and B in arabic among the Lebanese population. Clin. Epidemiol. Glob. Health                   and Anxiety, Vol. 7, eds I. G. Sarason, and C. D. Spielberger (Washington, DC:
+    7, 464–470. doi: 10.1016/j.cegh.2019.02.002                                                      Hemisphere), 95–109.
+Han, Y., Zhu, J., Li, L., Zhou, H., Li, S., Zhang, J., et al. (2020). Psychometric                Sun, J. (2005). Assessing goodness of fit in confirmatory factor analysis. Meas. Eval.
+    properties of the chinese version of anxiety sensitivity index-3 in women                        Couns. Dev. 37, 240–256. doi: 10.1080/07481756.2005.11909764)
+    diagnosed with breast cancer. Front. Psychol. 11:12. doi: 10.3389/fpsyg.2020.                 Suzuki, T., Tsukamoto, K., and Abe, K. (2000). Characteristic factor structures
+    00012                                                                                            of the Japanese version of the state-trait anxiety inventory: coexistence of
+Hu, L. T., and Bentler, P. M. (1999). Cutoff criteria for fit indexes in covariance                  positive-negative and state-trait factor structures. J. Pers. Assess. 74, 447–458.
+    structure analysis: conventional criteria versus new alternatives. Struct. Equat.                doi: 10.1207/s15327752jpa7403_8
+    Model. 6, 1–55. doi: 10.1080/10705519909540118                                                van der Ploeg, H. M., Defares, P. B., and Spielberger, C. D. (1980). Handleiding bij
+Iwata, N., and Mishima, N. (1999). Reliability of the state-trait anxiety inventory,                 de Zelf-Beoordelings Vrangenligst, ZBV [Manual for the Dutch adaptation of the
+    form y in Japanese samples. Psychol. Rep. 84, 494–496. doi: 10.2466/pr0.1999.                    STAI–Y]. Lisse: Swets and Zeitlinger.
+    84.2.494                                                                                      Vigneau, F., and Cormier, S. (2008). The factor structure of the state-trait anxiety
+Jia, J., Mo, S., Li, X., Ma, B., and Yang, L. (2016). Investigation and research on the              inventory: an alternative view. J. Pers. Assess. 90, 280–285. doi: 10.1080/
+    differences of state and trait anxiety among high school students. Forw. Posit. 2,               00223890701885027
+    71–74.                                                                                        Vitasari, P., Wahab, M. N. A., Herawan, T., Othman, A., and Sinnadurai, S. K.
+Kabacoff, R. I., Segal, D. L., Hersen, M., and Van Hasselt, V. B. (1997). Psychometric               (2011). Re-test of state trait anxiety inventory (STAI) among engineering
+    properties and diagnostic utility of the beck anxiety inventory and the state-trait              students in malaysia: reliability and validity tests. Proc. Soc. Behav. Sci. 15,
+    anxiety inventory with older adult psychiatric outpatients. J. Anxiety Disord. 11,               3843–3848. doi: 10.1016/j.sbspro.2011.04.383
+    33–47. doi: 10.1016/s0887-6185(96)00033-3                                                     Zhang, J., and Gao, Q. (2012). Validation of the trait anxiety scale for state-trait
+Li, L., Li, S., Wang, Y., Yang, Y., and Zhu, X. (2019). Factor structure and                         anxiety inventory in suicide victims and living controls of chinese rural youths.
+    measurement invariance for the cognitive emotion regulation questionnaire                        Arch. Suic. Res. 16, 85–94. doi: 10.1080/13811118.2012.641440
+    (CERQ) among women newly diagnosed with breast cancer. Front. Psychol.                        Zhang, Y., Shan, H., and Nuo, M. (2005). A survey of normal university graduates’
+    10:1132. doi: 10.3389/fpsyg.2019.01132                                                           state and trait anxiety and its correlative factors. Chin. J. Clin. Psychol. 13,
+Li, Q., Liu, D., and Li, X. (2006). A survey of medical graduates’ state and trait                   62–63.
+    anxiety and its correlative factors. J. Ning. Med. Coll. 28, 120–121.                         Zhou, H., Liu, W., Fan, J., Xia, J., Zhu, J., and Zhu, X. (2019). The temporal
+Li, W., and Qian, M. (1995). The revised norm of state-trait anxiety scale in chinese                experience of pleasure scale (TEPS): measurement invariance across gender in
+    college students. J. Peking Univ. 31, 108–114.                                                   chinese university students. Front. Psychol. 10:2130. doi: 10.3389/fpsyg.2019.
+Ma, W. F., Liu, Y. C., Chen, Y. F., Lane, H. Y., Lai, T. J., and Huang, L. C. (2013).                02130
+    Evaluation of psychometric properties of the chinese mandarin version state-
+    trait anxiety inventory y form in taiwanese outpatients with anxiety disorders.               Conflict of Interest: The authors declare that the research was conducted in the
+    J. Psychiatr. Ment. Health Nurs. 20:499. doi: 10.1111/j.1365-2850.2012.01945.x                absence of any commercial or financial relationships that could be construed as a
+Marsh, H. W., Liem, G. A. D., Martin, A. J., Morin, A. J. S., and Nagengast,                      potential conflict of interest.
+    B. (2011). Methodological measurement fruitfulness of exploratory structural
+    equation modeling (ESEM): new approaches to key substantive issues in                         Copyright © 2020 Han, Fan, Wang, Xia, Liu, Zhou, Zhang and Zhu. This is an
+    motivation and engagement. J. Psychoeducat. Assess.29, 322–346. doi: 10.1177/                 open-access article distributed under the terms of the Creative Commons Attribution
+    0734282911406657                                                                              License (CC BY). The use, distribution or reproduction in other forums is permitted,
+Marsh, H. W., Muthén, B., Asparouhov, T., Lüdtke, O., Robitzsch, A., Morin,                       provided the original author(s) and the copyright owner(s) are credited and that the
+    A. J. S., et al. (2009). Exploratory structural equation modeling, integrating                original publication in this journal is cited, in accordance with accepted academic
+    CFA and EFA: application to students’ evaluations of university teaching. Struct.             practice. No use, distribution or reproduction is permitted which does not comply
+    Equat. Model. 16, 439–476. doi: 10.1080/10705510903008220                                     with these terms.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                                 7                                              October 2020 | Volume 11 | Article 2228
+

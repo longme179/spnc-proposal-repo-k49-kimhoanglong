@@ -1,0 +1,969 @@
+Psychological Research (2026) 90:32
+https://doi.org/10.1007/s00426-026-02242-4
+
+
+
+
+Effects of source language duration on note-decoding effectiveness in
+novice interpreters’ consecutive interpreting
+Yantao Wang1 · Deyan Zou2             · Yuchen Gao2 · Jing Chen2
+
+Received: 11 July 2025 / Accepted: 15 January 2026 / Published online: 12 February 2026
+© The Author(s) 2026
+
+
+Abstract
+This study examines how source language (SL) duration affects note-decoding effectiveness in consecutive interpreting
+(CI) among novice interpreters. Grounded in Gile’s Effort Model, we used a mixed-methods within-subjects design with
+30 undergraduate interpreting students who interpreted three English segments of different durations (80s, 140s, 200s).
+Results showed a non-linear effect of SL duration on note-decoding effectiveness, with the sharpest performance decline
+occurring between the 80s and 140s durations. Longer segments were associated with higher interpreting anxiety, which
+correlated more strongly with performance decline at extended durations. Qualitative data corroborated these findings and
+revealed challenges including cognitive overload and note-structure breakdown. The results provide empirical validation
+of Gile’s tightrope hypothesis for Phase Two of CI and offer practical implications for interpreter training and assessment,
+particularly regarding duration-sensitive pedagogy and standardized duration classifications in CI examinations.
+
+Keywords Consecutive interpreting · Source language duration · Note-decoding effectiveness · Interpreter training ·
+Novice interpreters
+
+
+Introduction                                                                 brief idea unit and may not require notes, while long con-
+                                                                             secutive in conference interpreting can extend to 5–10 min
+Consecutive interpreting (CI) is a complex cognitive pro-                    or, per AIIC, up to about 15 min, necessitating systematic
+cess requiring coordinated source language (SL) compre-                      note-taking (AIIC, 2019; Cai et al., 2015; Gillies, 2017;
+hension, working memory operations, and target language                      Pöchhacker, 2022).
+(TL) production. As one of the primary conference inter-                        CI maintains its significance across diverse professional
+preting modes, CI involves rendering SL stretches ranging                    contexts, particularly in diplomatic meetings, bilateral
+from a few seconds to several minutes (González, 2012;                       negotiations, and small-group discussions where equip-
+Setton & Dawrant, 2016). This study examines how SL                          ment setup is impractical or direct interaction is preferred
+duration relates to note-decoding effectiveness among nov-                   (AIIC, 2019; Setton & Dawrant, 2016). Professional train-
+ice interpreters, drawing on Gile’s (2009) Effort Model.                     ing programs and certification examinations include long
+   CI is commonly divided into short and long consecutive,                   consecutive segments to develop fundamental interpreting
+a distinction that is particularly important in conference                   competences and prepare interpreters for high-stakes sce-
+interpreting. Short consecutive often covers a sentence or                   narios where comprehensive understanding and accurate
+                                                                             reproduction are essential (Gillies, 2017; Pöchhacker, 2022).
+                                                                             This approach to CI assessment reflects both its pedagogical
+    Deyan Zou
+                                                                             value and its continued relevance in professional practice
+    deannazdy@163.com                                                        (Chen, 2023; Wang, 2023).
+                                                                                Gile’s (2009) Effort Model posits a dynamic allocation
+1
+    School of English Studies, Dalian University of Foreign                  of limited cognitive resources across listening, note‑taking,
+    Languages, West 6#, South Road, Lvshun District,
+    Dalian 116044, Liaoning, China
+                                                                             memory, and production. In Phase Two (CI = Remember-
+2
+                                                                             ing + Note‑Reading + Production), the “Note‑Reading”
+    School of Advanced Translation and Interpretation, Dalian
+    University of Foreign Languages, West 6#, South Road,
+                                                                             (note‑decoding) component entails reconstructing mean-
+    Lvshun District, Dalian 116044, Liaoning, China                          ing from individually generated, often elliptical notes while
+
+
+
+                                                                                                                               13
+32 Page 2 of 15                                                                               Psychological Research (2026) 90:32
+
+
+integrating remembered content. Building on this frame-          Phase Two is expressed as: CI = Rem + Read + P (Gile, 2009,
+work, we hypothesize that longer SL durations increase           pp. 175–176), where Rem (Remembering) recalls informa-
+combined processing demands across remembering, note             tion not captured in notes, Read (note-Reading) decodes and
+reading, and production, thereby reducing note‑decoding          extracts meaning from notes, and P (Production) reformu-
+effectiveness among novice interpreters.                         lates TL output. The tightrope hypothesis posits that when
+    Prior research documents the difficulty of balancing         combined effort demands exceed available resources, per-
+comprehension and note‑taking and the resulting errors,          formance deteriorates.
+omissions, or infelicities (EOIs) during reformulation (Gile,        For our study, longer durations increase Rem demands
+2009; Seeber, 2013). Studies on parallel processing high-        through two mechanisms: greater information volume
+light CI’s multifaceted cognitive load (Dong & Li, 2020;         requiring retention and extended temporal distance between
+Jin, 2010; Lin et al., 2021; Song et al., 2023; Zou & Guo,       encoding and decoding. This increased Rem load reduces
+2024). While previous studies have examined CI perfor-           available resources for Read, predicting decreased note-
+mance across different durations (e.g., Cai et al., 2015), no    decoding effectiveness. We acknowledge critics argue the
+research has isolated SL duration as an independent vari-        model oversimplifies interactive cognitive processes and
+able while controlling for speech rate, content complexity,      may inadequately capture discourse reconstruction com-
+and individual differences to examine its specific impact on     plexity (Mizuno, 2005; Setton, 2002). However, we main-
+note-decoding effectiveness—a methodological gap this            tain Gile’s framework is most appropriate because: (1) our
+study addresses.                                                 research targets phase-specific note-decoding processes
+    To address this gap, we adopt a mixed‑methods                which Gile explicitly addresses, (2) alternative models
+within‑subjects design examining how three controlled SL         (Seeber & Kerzel, 2012; Setton, 2002) address simultane-
+durations (80s, 140s, 200s—representing short, medium, and       ous interpreting or lack isolated note-decoding constructs,
+long segments typical of interpreter training contexts) affect   and (3) our metrics directly operationalize Gile’s Read
+novice interpreters’ note‑decoding effectiveness (operation-     construct.
+alized via transformation rate: successfully decoded propo-          Empirical studies support the model’s predictions.
+sitions per unit time, and transformation ratio: proportion      Seeber and Kerzel (2012) used pupillometry to demon-
+of successfully decoded noted propositions). By focusing         strate resource competition during high-density segments,
+on SL duration as an independent variable, the study aims        while Korpal (2017) found omission errors correlate
+to inform pedagogical sequencing of input lengths and to         with increased cognitive load during complex structures.
+refine theoretical accounts of cognitive load distribution in    However, the model’s applicability to extended discourse
+CI. Specifically, this study addresses the following research    remains contested. Mizuno (2005) identifies limitations
+questions:                                                       in applying Gile’s framework to extended discourse, par-
+                                                                 ticularly regarding dynamic discourse reconstruction when
+● RQ1: What is the relationship between source language          working memory demands increase with longer segments,
+  duration and student interpreters’ note-decoding effec-        a concern directly relevant to our manipulation of SL dura-
+  tiveness in consecutive interpreting?                          tion (80s, 140s, 200s). Setton (2002) similarly argues the
+● RQ2: How do transformation rate and transformation             model oversimplifies interactive cognitive processes and
+  ratio change as SL duration increases, and at what du-         neglects the pragmatic dimension of interpreting. Despite
+  ration thresholds do the most significant change occur?        these limitations, Gile’s framework remains most appropri-
+● RQ3: What factors are associated with or moderate the          ate for this study because it directly addresses the phase-
+  influence of source language duration on student inter-        specific constraints we investigate. Our operationalization
+  preters’ note-decoding effectiveness?                          of transformation rate and ratio directly measures the
+                                                                 Read construct, allowing us to test whether increased Rem
+                                                                 demands from longer durations compromise Read capac-
+Literature review                                                ity, a phase-specific prediction that alternative models do
+                                                                 not address.
+Theoretical framework: Gile’s Effort Model                           This framework informs our operationalization: trans-
+                                                                 formation rate (successfully decoded propositions per unit
+This study adopts Gile’s (2009) Effort Model as its theo-        time) measures Read efficiency; transformation ratio (pro-
+retical framework because it uniquely operationalizes note-      portion of successfully decoded noted propositions) mea-
+decoding as a distinct construct within CI’s reformulation       sures Read effectiveness. By manipulating SL duration (80s,
+phase. Drawing on Kahneman’s (1973) capacity theory,             140s, 200s) while controlling speech rate, content complex-
+Gile conceptualizes CI as a resource-limited activity where      ity, and individual differences, we test whether increased
+
+
+
+13
+Psychological Research (2026) 90:32                                                                       Page 3 of 15 32
+
+
+Rem demands reduce Read resources, testing Gile’s tight-     language reformulation (Gillies, 2017). This process is par-
+rope hypothesis for Phase Two note-decoding.                 ticularly susceptible to temporal pressures, as interpreters
+                                                             must simultaneously access memory traces, decode notes,
+Empirical studies on cognitive demands and                   and produce TL output within strict time constraints (Gile,
+temporal factors in CI                                       2009). Recent evidence from bilingual language control
+                                                             research (Chen & Dong, 2025) demonstrates that articula-
+Cognitive load and resource competition                      tion processes—the overt production of language output—
+                                                             play a more important role in cognitive resource allocation
+Yan et al. (2024) demonstrated that CI imposes signifi-      than pre-articulatory formulation processes, suggesting that
+cantly higher mental demand compared to simultaneous         in CI, where reformulation involves articulation of TL out-
+interpreting and other interpreting modes, with Phase Two    put, the articulation phase may represent a bottleneck in
+reformulation requiring intensive coordination of memory     note-mediated CI performance. Mellinger (2023) character-
+retrieval and language production. Similarly, Chen and       izes notes as integral components of distributed cognitive
+Dong (2025) found that articulation processes play an        processing that actively contribute to meaning construction.
+important role in cognitive control during language pro-     Despite the recognized importance of note-decoding, little
+duction, suggesting that the reformulation phase—which       research has examined how specific features of notes—such
+involves articulation of TL output—represents a key locus    as duration of information—influence this integration pro-
+of resource competition in bilingual processing. Zhao et     cess under temporal pressure.
+al. (2022) found that working memory capacity signifi-
+cantly predicts CI performance, particularly for tasks       Duration and temporal factors: an underexplored domain
+requiring sustained information retention and transforma-
+tion. Meta-analytic evidence further confirms that profes-   While extensive research has addressed note-taking strate-
+sional interpreters demonstrate greater working memory       gies and overall CI performance (Dam, 2021; Gillies, 2017;
+capacity than bilingual non-interpreters and monolingual     Zou & Guo, 2024), studies examining how SL duration
+controls (Mellinger & Hanson, 2019), particularly in ver-    affects note-decoding remain limited. Existing research
+bal-based tasks (Ghiselli, 2022). Notably, such working      acknowledges duration as a difficulty factor—Cai et al.
+memory advantages emerge through interpreting experi-        (2015) identify segment length as contributing to task com-
+ence, with beginner interpreters showing no significant      plexity—but no studies manipulate duration while con-
+advantage over bilingual controls, while intermediate and    trolling speech rate, content complexity, and individual
+expert interpreters demonstrate considerable gains in both   differences, to isolate temporal effects on Phase Two per-
+working memory and short-term memory spans (Wen &            formance. (Research demonstrates that under time pressure
+Dong, 2019).                                                 and extended durations, note-structure breakdown becomes
+                                                             a challenge (Zhou & Dong, 2024), suggesting that duration-
+Note-taking and note-decoding as distinct processes          specific note-taking strategies may be necessary for effec-
+                                                             tive note-decoding.
+Research establishes note-taking and note-decoding as           The choice of language in which notes are taken remains
+distinct cognitive operations with differential resource     an open debate and may interact with duration effects. While
+demands. Notes function as memory reinforcers rather         some advocate a-lingual approaches to minimize cognitive
+than transcription tools (Ahrens & Orlando, 2022; Dam,       load (Gillies, 2017), others argue noting inherently involves
+2021; Liu et al., 2023), with Zhou and Dong (2024) dem-      linguistic processing (Dam, 2021). Liu et al. (2024) found
+onstrating that note-taking significantly enhances both      that increased cognitive load reduces language switching in
+accuracy and fluency of source text recall, with facilita-   Chinese-English bilinguals, suggesting potential benefits of
+tive effects increasing as expertise develops. Dam (2021)    single-language systems during complex tasks, though indi-
+found expert interpreters produce more TL notes, suggest-    vidual differences significantly influence strategies (Korpal
+ing simultaneous SL processing and TL preparation. Zou       & Mellinger, 2025). Psychological factors including anxiety
+and Guo (2024) demonstrated that interpreters optimize       also affect performance: Chiang (2010) demonstrated that
+note-taking strategies for dual-task coordination through    anxiety negatively impacts linguistic proficiency and inter-
+deliberate practice.                                         preting quality, while Hubscher-Davidson (2020) empha-
+   However, note-decoding involves distinct cognitive        sized stress management as key for sustained performance.
+demands beyond note-taking: information retrieval from       However, no research examines whether anxiety interacts
+notes, synthesis of noted and memorized content, and rapid   with duration to compound note-decoding difficulties.
+
+
+
+
+                                                                                                               13
+32 Page 4 of 15                                                                                  Psychological Research (2026) 90:32
+
+
+Research gap and present study                                    Participants
+
+The literature reveals an important gap: no controlled stud-      The study involved 30 junior students (29 females, 1 male;
+ies isolate duration effects on note-decoding while system-       mean age = 21 years, SD = 0.8) majoring in translation and
+atically controlling speech rate, content complexity, and         interpreting. All participants were native Chinese speak-
+individual differences. Prior research conflates duration         ers with no professional interpreting experience beyond
+with content variables (longer speeches typically contain         academic training. They had completed CI courses in the
+more complex content), preventing causal inference about          previous semester, accumulating one semester of system-
+temporal effects. While Gile’s model predicts resource com-       atic note-taking training (approximately 36 contact hours).
+petition, empirical validation for duration-specific effects on   Selection criteria ensured participants possessed sufficient
+Phase Two is absent. Understanding whether performance            English listening proficiency and CI skills. All participants
+deterioration follows linear or threshold patterns has direct     had achieved minimum IELTS scores of 7.0 (mean = 7.3,
+pedagogical implications for training sequencing, yet this        SD = 0.4), and their CI course performance ranged between
+remains unexplored. Additionally, the roles of anxiety, note      80 and 85 out of 100 (mean = 82.5, SD = 1.8), assessed
+quality, and individual differences in moderating temporal        using standardized criteria including accuracy, fluency, and
+impacts require investigation.                                    completeness.
+   The present study addresses this gap through a mixed-             To ensure scientific rigor, stratified random sampling was
+methods within-subjects experimental design manipulat-            employed. Participants were first stratified into three grade
+ing SL duration (80s, 140s, 200s) while controlling speech        bands based on their previous semester’s interpreting course
+rate, content complexity, and individual differences. Fol-        performance (80.0-81.9，82.0-83.9，84.0-85.0), with 10
+lowing Zou and Guo (2024) and Chen (2017, 2022), we               participants randomly selected from each stratum to ensure
+operationalize note-decoding through transformation rate          sample representativeness across skill levels. Participants
+(successfully decoded propositions per unit time, measuring       were then randomly assigned to different experimental
+efficiency) and transformation ratio (proportion of success-      time slots to control for temporal effects. Participants were
+fully decoded noted propositions, measuring effectiveness).       recruited through announcements in relevant university
+Propositions are identified following Goldman-Eisler’s            courses. The study was approved by the University’s Insti-
+(1972) classification of predicate-argument structures,           tutional Review Board, and all participants provided written
+expanded to include single content words functioning as           informed consent before participating in the study.
+independent meaning units to accommodate student inter-              Research indicates that interpreters’ individual differ-
+preter competence levels.                                         ences—including personality traits, emotional stability, and
+   This design directly tests Gile’s tightrope hypothesis for     stress management capabilities—may significantly impact
+Phase Two in CI: whether increased Rem demands from               performance (Korpal & Mellinger, 2025). By controlling
+longer durations reduce available resources for Read pro-         for learning experience, CI performance levels, and English
+cessing, manifesting as decreased transformation rate and         proficiency, this study minimized these factors as potential
+ratio. The findings will provide empirical foundation for         confounds. While the sample exhibits gender imbalance
+duration-progressive training protocols and standardized          (96.7% female), this demographic characteristic reflects the
+assessment practices in interpreter training.                     typical gender distribution in interpreting programs and pro-
+                                                                  fessional interpreting contexts (Korpal & Mellinger, 2025;
+                                                                  Magnifico & Defrancq, 2020). Gender was not a variable of
+Research design                                                   interest in this study; the research focused on the relation-
+                                                                  ship between SL duration and note-decoding effectiveness.
+This study employs a mixed-methods within-subjects exper-         The homogeneity in participants’ academic background,
+imental design to examine how SL duration affects note-           skill level, and linguistic profile provides a solid foundation
+decoding effectiveness in CI, following established best          for investigating these research questions.
+practices in cognitive interpreting research (Rojo López &
+Muñoz Martín, 2025). The within-subjects design enables           Research instruments
+direct comparison of each participant’s performance across
+three different SL durations (80s, 140s, 200s) while control-     This study employed three primary research instruments
+ling for speech rate, content complexity, and individual dif-     to collect both quantitative and qualitative data: CI tasks,
+ferences. This section describes the participants, research       retrospective interviews, and expert evaluations. This multi-
+instruments, materials, procedure, and data collection and        instrument approach enabled comprehensive examination
+analysis.                                                         of the relationship between SL duration and note-decoding
+
+
+
+13
+Psychological Research (2026) 90:32                                                                             Page 5 of 15 32
+
+
+performance, with quantitative measures addressing perfor-       the Production Effort during reformulation (Gile, 2009). To
+mance outcomes and qualitative data providing supplemen-         ensure a manageable speech rate for student interpreters,
+tary insights into underlying cognitive processes.               the audio was modified using nvplayer.exe. Specifically, the
+                                                                 audio was decelerated by 20%, extending duration from 7
+CI tasks Three CI tasks of varying durations (80s, 140s,         to 8.5 min and reducing speech rate from 142 to 117 wpm,
+200s) were designed, covering stress reduction techniques.       thereby mitigating the negative impact of rapid speech on
+These tasks provided quantitative measures of interpreting       cognitive load (Gile, 2009).
+performance across different SL durations.                          Pre-test results confirmed that the lecture topic (stress
+                                                                 reduction techniques) did not significantly impact interpret-
+Retrospective interviews Semi-structured interviews were         ing performance across participants, indicating that topic
+conducted immediately after the interpreting tasks, focus-       familiarity and prior knowledge were controlled as poten-
+ing on participants’ cognitive processes, strategies, and        tial confounds. The material’s readability, assessed using
+perceived challenges. These interviews yielded qualitative       Flesch’s (1948) formula, yields a score of 71.6, classified
+insights into participants’ interpreting experiences.            as “standard” difficulty, ensuring that the content itself does
+                                                                 not introduce undue challenges.
+Expert evaluations Two professional interpreters with over          The material was divided into three segments with dura-
+10 years of experience evaluated the interpreting perfor-        tions of approximately 1, 2, and 3 min, presented sequen-
+mances using a standardized rubric that assessed success-        tially from shorter to longer. This structure enabled isolation
+fully interpreted propositions.                                  of SL duration effects on note-decoding effectiveness. Par-
+                                                                 ticipants received standardized instructions and prompting
+Materials                                                        cards before the video-recorded interpreting sessions to
+                                                                 ensure consistent task administration.
+The study employs a CI task comprising three segments of
+varying durations, utilizing a 996-word IELTS mini lecture       Procedure
+as source material. The direction of interpreting is from
+English to Chinese (L2 to L1), chosen to focus on syntac-        The study was conducted in two phases: a pilot study and
+tic conversion processes while minimizing confounding            the main study. The pilot study ran for two weeks, allowing
+variables (Xu & Liu, 2024). Three segment durations (80s,        for refinement of research tools and methods, followed by a
+140s, 200s) were selected based on theoretical and practi-       six-week main study period. This timeline ensured adequate
+cal considerations, representing short, medium, and long         participant recruitment and data collection while maintain-
+CI segments commonly encountered in interpreter training         ing study relevance.
+(Gillies, 2017; Pöchhacker, 2022) that remain appropriate           Three undergraduate students with profiles similar to
+for novice interpreters.                                         the target participants were recruited from the university’s
+    The L2-to-L1 direction was selected for several meth-        translation and interpreting department based on academic
+odological reasons. While L1-to-L2 interpreting might            performance and language proficiency. The pilot procedure
+reduce listening comprehension issues, variations in par-        was conducted in a language lab equipped with computers
+ticipants’ L2 production abilities could obscure the focus on    and writing materials and included brief preparation, task
+syntactic conversion. Although L2-to-L1 interpreting may         introduction, CI of three audio segments, and semi-struc-
+increase cognitive demands on trainee interpreters (Chou et      tured interviews. The entire process was video-recorded to
+al., 2021), it enables more consistent output in participants’   capture both note-taking and interpreting output. Based on
+native language and avoids the complexities of quantifying       pilot feedback, material adjustments were made, including
+L2 production levels.                                            the addition of prompting cards with main ideas and chal-
+    Several factors were considered in material preparation:     lenging vocabulary, and removal of individual long sen-
+delivery speed, subject familiarity, and readability. Research   tences that significantly impacted comprehension. These
+on interpreting has identified 95–120 words per minute           modifications resulted in three segments of 80, 140, and
+(wpm) as optimal for simultaneous interpreting (Gerver,          200 s, representing incrementallyshort, medium, and long
+1976; Pöchhacker, 2022), with speech rates exceeding             CI segments based on established training practices (AIIC,
+140 wpm considered problematic due to increased cogni-           2019; Dam, 2021), while maintaining consistent delivery
+tive demands (Barghout et al., 2015; Gile, 2009). Although       speed (117 wpm).
+these findings primarily concern simultaneous interpreting,         Thirty participants completed the formal experiment in the
+rapid delivery similarly affects CI by compromising both         same lab setting. The procedure comprised familiarization
+the Listening and Analysis Effort during note-taking and         with prompting cards, CI tasks with audio segments presented
+
+
+
+                                                                                                                     13
+32 Page 6 of 15                                                                                     Psychological Research (2026) 90:32
+
+
+from shortest to longest (80s→140s→200s), unrestricted             interpreting performance and the qualitative aspects of how
+interpretation time after each segment, researcher marking         interpreters manage varying input lengths.
+of misinterpretations and omissions, participant marking of
+unrecognizable notes, and cued retrospective interviews. The
+fixed ascending order was chosen to minimize initial anxiety       Results
+by starting with manageable durations and reflect authentic
+pedagogical progression in interpreter training. While this        Source language duration and note-decoding
+design does not fully control for order effects, we acknowl-       effectiveness (RQ1)
+edge that performance decline may be partially attributable
+to cumulative fatigue, which is addressed through qualitative      To examine the relationship between SL duration and CI
+analysis of participant reports (as detailed in the qualitative    performance, we employed a one-way repeated measures
+analysis). Each session lasted approximately 30–45 min.            ANOVA to analyze the impact of SL duration on student
+   All interpretations were independently scored by two            interpreters’ note-decoding effectiveness. Data were gath-
+raters, achieving strong inter-rater reliability (Cohen’s          ered from the CI task across three different durations (80s,
+kappa = 0.85, exceeding the minimum acceptable value of            140s, 200s) (Table 1).
+0.80). Data analysis involved quantitative measures (prop-            A one-way repeated measures ANOVA (Table 1)
+osition recall rates) and qualitative analysis of interview        showed significant effects of SL duration on both stu-
+responses. The study received Institutional Review Board           dent interpreters’ overall performance (F(2, 58) = 22.23,
+approval, with all participants providing written informed         p < .001, ηp² = 0.28) and the ratio of misinterpretations and
+consent and being informed of their withdrawal rights. Con-        omissions (F(2, 58) = 22.33, p < .001, ηp² = 0.29). Accord-
+fidentiality was ensured through unique identifier codes,          ing to Cohen’s (1988) benchmarks, these effect sizes (ηp²
+with all data stored securely on encrypted devices accessible      = 0.28-0.29) represent large effects, indicating that dura-
+only to the research team. Post-experiment debriefing ses-         tion differences have practical significance for interpreting
+sions allowed participants to ask questions or raise concerns.     performance, with approximately 28–29% of the variance
+                                                                   in these measures attributable to SL duration alone. To
+Data collection and analysis                                       determine which specific durations had significant influ-
+                                                                   ences, we conducted post-hoc analyses using Tukey’s
+All interpretations were audio-recorded and transcribed            Honestly Significant Difference (HSD) test to control for
+for analysis. Two expert evaluators independently scored           Type I error across multiple comparisons. The results are
+the interpretations using predetermined criteria, achieving        presented in Table 2.
+strong inter-rater reliability (Cohen’s kappa = 0.85). Semi-
+structured interviews were conducted immediately after             Table 1 Results of one-way repeated measures ANOVA for interpret-
+each interpreting task to capture participants’ reflections on     ing performance
+their note-taking strategies and perceived challenges.             Source      df        MS         F         p            partial η²
+    The quantitative analysis focused on two primary measures:     OP          2, 58     156.42     22.23     < 0.001      0.28
+transformation rate (successfully decoded propositions per         MO          2, 58     148.76     22.33     < 0.001      0.29
+unit time) and transformation ratio (proportion of successfully    OP = Overall Performance; MO = Ratio of Misinterpreting and Omis-
+                                                                   sions
+decoded noted propositions) across the three SL duration con-
+ditions (80s, 140s, 200s). One-way repeated measures ANOVA
+                                                                   Table 2 Multiple comparisons using tukey’s HSD test for OP and MO
+was conducted to examine the effect of SL duration on inter-
+                                                                   Panel A: Overall Performance (OP)
+preting performance (α = 0.05), with descriptive statistics com-
+                                                                   Duration Pairs Mean Difference SE         p       95% CI
+puted to identify performance patterns across conditions.
+                                                                                                                     Lower Upper
+    Interview data underwent thematic analysis through cod-        80–140 s        0.12              0.024 < 0.001 0.08       0.17
+ing to identify patterns in note-taking strategies and chal-       80–200 s        0.23              0.026 < 0.001 0.18       0.28
+lenges across different SL durations. Interpretation errors        140–200 s       0.10              0.028 0.003     0.05     0.16
+and strategies observed in the transcripts were similarly          Panel B: Ratio of Misinterpreting and Omissions (MO)
+coded and analyzed. Expert evaluators’ comments were               Duration Pairs Mean Difference SE         p       95% CI
+analyzed to identify common challenges and effective strat-                                                          Lower Upper
+egies associated with each duration condition.                     80–140 s        0.13              0.025 < 0.001 0.09       0.18
+    This multi-instrument mixed-methods design with sup-           80–200 s        0.24              0.027 < 0.001 0.19       0.29
+plementary qualitative data enabled comprehensive exam-            140–200 s       0.10              0.026 0.002     0.05     0.16
+ination of both the quantitative impact of SL duration on          Positive mean differences indicate better performance for shorter
+                                                                   durations
+
+
+
+13
+Psychological Research (2026) 90:32                                                                                       Page 7 of 15 32
+
+
+   The post-hoc analysis reveals significant differences                  to 0.16 at 140s and 0.12 at 200s, representing a 57% over-
+between all pairs of durations for both measures. Notably,                all decline. The steepest decline occurred between 80s and
+the significance levels for comparisons between 80s and                   140s (43% decrease, p < .001), while the decline between
+longer durations (p < .001) were more pronounced than                     140s and 200s was more moderate (25% decrease, p = .003),
+between 140s and 200s (p = .003 for OP and p = .002 for                   confirming a non-linear pattern.
+MO), suggesting a non-linear performance decline with a                      A one-way repeated measures ANOVA confirmed
+steeper drop from 80s to 140s. These findings suggest that                that these differences were statistically significant (F(2,
+SL duration significantly impacts note-decoding effec-                    58) = 9.61, p < .001, ηp² = 0.24). Post-hoc comparisons using
+tiveness, with performance deteriorating as input length                  Tukey’s HSD test revealed significant differences between
+increases, particularly between short (80s) and medium                    all duration pairs: 80–140 s (Mean Difference = 0.12367,
+(140s) durations.                                                         p < .001), 80–200 s (Mean Difference = 0.22700, p < .001),
+                                                                          and 140–200 s (Mean Difference = 0.10333, p = .003). The
+Transformation rate and ratio patterns (RQ2)                              larger effect size between 80s and 140s compared to 140s
+                                                                          and 200s reflects a non-linear decline pattern.
+To examine the patterns of note-decoding efficiency across                   Individual performance analysis revealed both consis-
+different SL durations, we analyzed transformation rates and              tency and variability in response to increased duration.
+transformation ratios for all 30 participants. The former was             Twenty-six participants (86.7%) demonstrated monotonic
+calculated as the number of successfully decoded proposi-                 decline across all three durations, while four participants
+tions divided by total time (propositions per second), while              (13.3%) showed irregular patterns with performance fluc-
+the latter represented the proportion of noted propositions               tuations. These four participants, identified as “resilient per-
+that were successfully decoded. Figures 1 and 2 present the               formers” in subsequent analysis, exhibited distinct cognitive
+mean transformation rates and ratios across the three dura-               strategies that warrant further investigation. The range of
+tion conditions. Both measures showed consistent declin-                  transformation rates narrowed progressively: 0.08–0.34 at
+ing patterns as SL duration increased. Mean transformation                80s (range = 0.26), 0.05–0.30 at 140s (range = 0.25), and
+rates decreased from 0.28 propositions per second at 80s                  0.03–0.27 at 200s (range = 0.24). Notably, three participants
+                                                                          (10% of the sample) consistently maintained performance
+                                                                          in the top decile across all conditions, with transformation
+                                                                          rates of 0.30–0.34 at 80s, 0.26–0.30 at 140s, and 0.23–0.27
+                                                                          at 200s, representing performance approximately 2–3 stan-
+                                                                          dard deviations above the group mean. While these high-
+                                                                          performing participants also experienced performance
+                                                                          decline as duration increased (mean decline of 23% from
+                                                                          80s to 200s), their rate of decline was notably less steep
+                                                                          than the overall group average (57% decline), suggesting
+                                                                          potential individual differences in cognitive resilience or
+                                                                          note-taking strategies.
+Fig. 1 Mean transformation rate by source language duration. Note.           Figure 3 presents a comprehensive view of how multiple
+Points represent mean transformation rates at each duration level (80s,   key measures respond to duration increases. The standard-
+140s, 200s). Error bars represent ± 1 SE (N = 30)                         ized presentation reveals several important patterns: (1) all
+                                                                          performance measures show similar declining trajectories
+                                                                          with the steepest drops between 80s and 140s, (2) anxiety
+                                                                          follows an inverse pattern with accelerating decreases at
+                                                                          longer durations (indicating increasing anxiety levels), and
+                                                                          (3) the convergent pattern across performance measures
+                                                                          suggests a common underlying mechanism driving dura-
+                                                                          tion effects. Notably, the anxiety trajectory shows the steep-
+                                                                          est increase between 140s and 200s (M = 3.1 to M = 4.1,
+                                                                          Cohen’s d = 1.34), while performance measures show their
+                                                                          steepest decline between 80s and 140s (Cohen’s d = 1.15–
+Fig. 2 Mean transformation ratio by source language duration. Note.       1.24), suggesting that cognitive overload precedes peak
+Points represent mean transformation ratios at each duration level        anxiety responses. This temporal dissociation suggests that
+(80s, 140s, 200s). Error bars represent ± 1 SE (N = 30). All pairwise     performance deterioration may trigger subsequent anxiety
+comparisons were statistically significant (p < .01)
+
+
+                                                                                                                               13
+32 Page 8 of 15                                                                                                   Psychological Research (2026) 90:32
+
+Fig. 3 Comprehensive effects of
+source language duration on key
+performance and psychologi-
+cal measures. Note. This figure
+simultaneously displays four
+indicators: transformation rate
+(TR), overall performance (OP),
+transformation ratio (TRatio),
+and self-reported anxiety. TR,
+OP, and TRatio are presented as
+standardized z-scores; Anxiety is
+shown as raw scores (1–5). Error
+bars indicate ± 1 SE
+
+
+
+
+Table 3 Correlations between anxiety and performance across durations
+Duration               Anxiety                           Performance                       Correlation
+                       M               SD                M               SD                r                    p                    95% CI
+80s                    2.3             0.8               0.75            0.12              − 0.45               0.012                [-0.68, − 0.12]
+140s                   3.1             0.9               0.63            0.15              − 0.58               < 0.001              [-0.77, − 0.29]
+200s                   4.1             1.0               0.52            0.18              − 0.67               < 0.001              [-0.82, − 0.42]
+Anxiety was measured using a single-item 5-point Likert scale administered immediately after each task (“How anxious did you feel during
+this interpreting task?” 1 = Not anxious at all, 5 = Extremely anxious). Performance scores represent overall performance (correctly interpreted
+propositions / total source propositions). Higher anxiety scores indicate greater self-reported anxiety levels. All correlations significant at p < .05
+
+
+
+increases rather than anxiety directly causing performance                    140s (r = − .58, p < .001), and 200s (r = − .67, p < .001),
+decline.                                                                      aligning with Fig. 3’s observed delay in peak anxiety
+   These findings suggest that cognitive overload, rather                     response (Table 3).
+than anxiety, serves as the primary mechanism driving per-                       A repeated measures ANOVA confirmed signifi-
+formance decline with increased SL duration, with anxiety                     cant main effects of duration on both anxiety levels (F(2,
+emerging as a secondary response to cognitive strain.                         58) = 15.30, p < .001, ηp² = 0.35) and performance scores
+                                                                              (F(2, 58) = 10.70, p < .001, ηp² = 0.27). Post-hoc compari-
+Mediating factors in duration effects (RQ3)                                   sons using Tukey’s HSD test indicated that anxiety lev-
+                                                                              els increased significantly between each duration pair (all
+To identify factors potentially mediating the relationship                    p < .05). The cumulative increase from 80s to 200s was
+between SL duration and note-decoding effectiveness, we                       notable (Mean Difference = 1.8, SE = 0.22, p < .001), with
+examined participants’ self-reported anxiety levels, per-                     the largest single-step increase occurring between 140s and
+ceived difficulty, and segment length assessments through                     200s (Mean Difference = 1.0, SE = 0.18, p < .001).
+retrospective interviews.
+                                                                              Individual variations in anxiety-performance patterns
+Anxiety and performance relationship
+                                                                              While the overall sample demonstrated significant anxiety
+Correlation analyses revealed significant negative relation-                  increases and performance declines with longer durations,
+ships between self-reported anxiety levels and performance                    individual response patterns varied. Visual inspection of
+scores across all three durations. As duration increased,                     anxiety-performance trajectories and descriptive grouping
+both anxiety levels rose and the strength of the anxiety-                     based on median splits of anxiety change scores (80s to
+performance correlation intensified: 80s (r = − .45, p < .01),                200s) revealed three distinct response patterns. The largest
+
+
+
+13
+Psychological Research (2026) 90:32                                                                                               Page 9 of 15 32
+
+
+Table 4 Distribution of participants’ feedback across duration
+Duration         Perceived Difficulty (n = 30)                                   Perceived Segment (n = 30)
+                 A little difficult      Standard            Simple              Short            OK                   A little long       Long
+80s               1 (3.6%)                4 (14.3%)          23 (82.1%)          12 (40.0%)       11 (36.7%)            7 (23.3%)          0 (0%)
+140s             4 (13.3%)                8 (26.7%)          18 (60.0%)          0 (0%)           26 (86.7%)            4 (13.3%)          0 (0%)
+200s             3 (11.1%)               10 (37.0%)          14 (51.9%)          0 (0%)           13 (43.3%)           17 (56.7%)          0 (0%)
+For perceived difficulty: 80s (n = 28), 140s (n = 30), 200s (n = 27). For perceived segment length: all durations (n = 30). Eight participants indi-
+cated 140s was more difficult than 80s. Ten participants indicated 200s was more difficult than previous segments. Three participants indicated
+“not clear” for 200s difficulty. Percentages calculated based on valid responses
+
+
+group, “High-anxiety decliners” (n = 18, 60%), showed anx-                  formal ratings showed relatively stable or even decreasing
+iety increases exceeding 1.5 points on the 5-point scale and                difficulty perceptions (with 51.9% of valid responses rat-
+performance drops greater than 0.20 in overall performance.                 ing 200s as “Simple”), interview data revealed that notable
+“Moderate responders” (n = 8, 26.7%) exhibited anxiety                      proportions of participants (8 for 140s, 10 for 200s) experi-
+increases between 0.8 and 1.5 points and performance                        enced increased difficulty. This pattern suggests that partici-
+declines of 0.10–0.20. “Resilient performers” (n = 4, 13.3%)                pants may have employed different evaluative criteria when
+maintained anxiety increases below 0.8 points despite dura-                 providing formal ratings versus describing their experiences
+tion increases, corresponding to the irregular performance                  retrospectively, or that the formal rating scale may not have
+patterns noted in the Results section.                                      adequately captured the multidimensional nature of task dif-
+                                                                            ficulty in CI.
+Perceived difficulty and segment length
+                                                                            Qualitative patterns from retrospective interviews
+Table 4 presents the distribution of participants’ feedback
+regarding perceived difficulty and segment length appropri-                 Thematic analysis of post-task interviews (N = 30) follow-
+ateness across the three durations. For the 80s duration, the               ing Braun and Clarke’s (2006) framework identified three
+vast majority rated the segment as “Simple” (82.1%), with                   primary themes related to duration effects. To describe the
+perceptions of segment length relatively balanced between                   prevalence of each theme, we conducted frequency analysis
+“Short” (40.0%), “OK” (36.7%), and “A little long”                          by counting the number of participants who explicitly men-
+(23.3%). For the 140s duration, while 60.0% still rated dif-                tioned each theme in their interviews.
+ficulty as “Simple,” retrospective interviews revealed that 8                  First, anxiety and nervousness were explicitly mentioned
+participants found this segment more challenging than 80s,                  by 23 participants (76.7%) when discussing longer dura-
+despite their formal ratings. This discrepancy suggests that                tions, with representative comments including “I am very
+immediate difficulty ratings may not fully capture experi-                  nervous… from beginning, I feel stressful” (Participant 9)
+enced cognitive load. Regarding length, perceptions shifted                 and “when you tell me that this duration is over 3 minutes, I
+dramatically, with 86.7% rating it as “OK.” For the 200s                    feel… nervous and stressful” (Participant 7). These anxiety-
+duration (n = 27, excluding three “not clear” responses),                   related responses aligned with the quantitative anxiety data
+51.9% rated difficulty as “Simple,” yet interviews revealed                 presented in Table 3, providing qualitative validation of the
+that 10 participants experienced increased difficulty. For                  measured anxiety increases.
+segment length, 56.7% rated it “a little long,” indicating that                Second, cognitive overload symptoms were reported by
+over half found the duration challenging.                                   19 participants (63.3%), such as “my mind even is empty
+   Chi-square tests of independence were conducted to                       in seconds” (Participant 22) or “I just want to give up and
+examine the association between duration and participants’                  don’t want to take notes anymore” (Participant 21). These
+perceptions. For perceived difficulty, the analysis included                descriptions suggest that longer durations may exceed par-
+85 valid responses (28 at 80s, 30 at 140s, and 27 at 200s,                  ticipants’ working memory capacity, leading to breakdown
+excluding “not clear” responses and non-responses), reveal-                 in note-taking and decoding processes.
+ing a significant association (χ²(4, N = 85) = 18.45, p = .001).               Third, adaptation challenges were described by 12 par-
+For segment length appropriateness, the analysis included                   ticipants (40%), with some noting improved strategies
+all 90 responses (30 per duration), showing a significant                   over time while others experienced cumulative fatigue.
+association (χ²(4, N = 90) = 52.30, p < .001). All expected cell            For instance, Participant 15 stated: “At first I tried to write
+frequencies exceeded the minimum threshold of 5, satisfy-                   everything, but by the third part I realized I needed to be
+ing the assumptions for chi-square analysis.                                more selective.” Conversely, Participant 18 reported: “Each
+   The divergence between formal difficulty ratings and                     segment felt harder than the last because I was already tired
+retrospective interview responses warrants attention. While                 from the previous ones.”
+
+
+
+                                                                                                                                       13
+32 Page 10 of 15                                                                                Psychological Research (2026) 90:32
+
+
+   These qualitative findings provide rich contextual under-    (Mean Difference = 0.10, p = .003). Expressed as relative
+standing of the quantitative patterns observed in perfor-       declines, performance decreased by 43% between the first
+mance decline, anxiety increases, and individual variation      two durations but only 25% between the latter two. This pat-
+in response to duration increases.                              tern suggests a functional threshold around 80–140 s where
+                                                                note-decoding transitions from relying primarily on imme-
+                                                                diate working memory to requiring hierarchically structured
+Discussion                                                      external memory systems (i.e., well-organized notes).
+                                                                   This threshold aligns with working memory research on
+This study examined how source language (SL) duration           sustained information processing capacity (Cowan, 2001,
+affects note-decoding effectiveness in novice interpreters’     2022), which identifies similar temporal limits for maintain-
+consecutive interpreting (CI) while controlling for speech      ing and manipulating information without external support.
+rate and topic complexity. Across three training-relevant       The convergence between our empirically derived threshold
+durations (80s, 140s, 200s), we observed declines in trans-     and theoretical predictions from cognitive psychology sug-
+formation rate and ratio, with the steepest performance drop    gests that the 100–140 s range represents a transition point
+occurring between short and medium segments. These non-         where cognitive demands exceed novice interpreters’ avail-
+linear patterns, corroborated by increased anxiety levels and   able resources, triggering a qualitative shift in processing
+qualitative evidence of cognitive overload, refine our under-   strategies. By isolating duration as an independent variable
+standing of Phase Two processing in CI and offer pedagogi-      under controlled conditions, this finding extends previous
+cal implications for interpreter training.                      CI research beyond global performance measures, provid-
+                                                                ing phase-specific evidence of cognitive thresholds in the
+Theoretical implications: validating and refining               reformulation stage.
+Gile’s model                                                       While our results align with the “resource competition”
+                                                                logic central to Gile’s (2009) Effort Model, they suggest
+Our findings provide empirical support for Gile’s (2009)        two theoretical refinements. First, the non-linear decline
+tightrope hypothesis during CI’s reformulation stage (Phase     pattern implies a duration-sensitive threshold effect rather
+Two: CI = Rem + Read + P). By operationalizing “Read”           than a simple linear trade-off among competing efforts. This
+effort as note-decoding effectiveness (transformation ratio)    suggests that Gile’s model, while capturing the competi-
+and efficiency (transformation rate), we found that lon-        tive dynamics among Rem, Read, and P efforts, may ben-
+ger SL durations increase Remembering (Rem) demands             efit from incorporating threshold parameters that account
+through two mechanisms: greater information volumes and         for qualitative shifts in processing demands at key dura-
+extended temporal distance between encoding and decod-          tion points. Second, the strengthening correlation between
+ing. This increased Rem load constrains available cognitive     anxiety and performance at longer durations (80s: r = − .45;
+resources for both Reading (note-decoding) and Production       200s: r = − .67) indicates that resource availability is jointly
+(TL reformulation), manifesting as measurable performance       shaped by cognitive and affective factors. This interaction
+decline, a pattern consistent with neuroscientific evidence     suggests that the “total available resources” in Gile’s formu-
+showing that increased interpreting demands trigger height-     lation should be conceptualized as modulated by emotional
+ened brain activation that impairs performance efficiency       states, particularly under extended temporal demands that
+(Yan et al., 2024) and disrupt predictive processing strat-     exceed automatized processing capacity.
+egies that normally facilitate comprehension (Zhao et al.,
+2022).                                                          Understanding the non-linear decline
+   The notable effect sizes—28% of performance vari-
+ance (ηp² = 0.28) and 29% of error variance (ηp² = 0.29)        Two mechanisms explain the observed non-linear perfor-
+attributable to duration alone—establish SL duration as an      mance patterns. First, temporal distance and cue sufficiency
+important determinant of interpreting outcomes. This aligns     effects become more pronounced as duration increases.
+with previous research showing that speech rate and syn-        The temporal gap between encoding and decoding wid-
+tactic complexity similarly constrain cognitive processing      ens, increasing reliance on notes as external memory. The
+in comprehension tasks (Wingfield et al., 2003), suggest-       80s→140s decline suggests a qualitative shift in which
+ing that duration effects may be comparable in magnitude        elliptical, personalized notes effective for shorter segments
+to these well-established factors in speech processing. The     can no longer support efficient reconstruction without
+performance decline pattern was non-linear: the sharp drop      explicit macro-structure and cross-references. This finding
+from 80s to 140s (Mean Difference = 0.12, p < .001) con-        supports Ahrens and Orlando’s (2022) conceptualization
+trasted with the more gradual decline from 140s to 200s         that “good notes” externalize the discourse scaffold rather
+
+
+
+13
+Psychological Research (2026) 90:32                                                                           Page 11 of 15 32
+
+
+than transcribe content, demonstrating that note-decoding         showed monotonic decline, 13.3% exhibited non-monotonic
+effectiveness deteriorates disproportionately as duration         patterns, with some maintaining high performance across
+increases.                                                        durations. These individual differences align with research
+   Second, cognitive overload and affective factors inten-        showing that performance variations stem primarily from
+sify the decline pattern through interactive mechanisms.          knowledge structure and strategic differences rather than
+Longer segments encompass more propositional groupings            raw cognitive capacity (Feltovich et al., 2018).
+and cross-sentential relations that require hierarchical orga-       Resilient performers showed smaller performance
+nization in working memory. When notes fail to capture            decline from 80s to 200s (23% vs. 57% for the group over-
+these relations through clear hierarchy, reconstruction costs     all), suggesting that effective duration management strat-
+increase non-linearly (Ahrens & Orlando, 2022; Mellinger,         egies exist and can be taught through deliberate practice.
+2022), creating a compounded burden on Rem and Read               These individuals likely developed protective factors such
+that manifest as a steep decline around the middle duration.      as structured note-taking systems, automated encoding
+This cognitive burden is accompanied by increased anxi-           strategies, and emotion regulation skills that stabilize per-
+ety, which rose with duration (ηp² = 0.35) and correlated         formance under pressure. This pattern aligns with Ericsson
+more closely with performance at longer durations (80s:           and Kintsch’s (1995) theory of long-term working memory,
+r = − .45; 200s: r = − .67). The strengthening anxiety-perfor-    which posits that expert performers develop domain-specific
+mance correlation suggests that extended durations exceed         retrieval structures enabling rapid access to stored informa-
+novice interpreters’ pattern recognition capabilities, forcing    tion. These individuals bypass typical working memory
+reliance on analytical strategies that are more vulnerable to     capacity constraints through better memory organization in
+anxiety disruption (Eysenck et al., 2007). This pattern aligns    their domain (Ericsson, 2018), allowing them to maintain
+with recent findings by Gumul and Pérez-Luzardo Díaz              performance even under extended temporal demands.
+(2025), who found that under high cognitive load, inter-             The mechanisms underlying this resilience require fur-
+preters employ strategies primarily as coping mechanisms          ther investigation. Resilient performers may possess greater
+rather than for strategic enhancement, a distinction that         working memory capacity, more effective note-taking
+becomes increasingly pronounced as task demands escalate.         strategies, or stronger emotion regulation skills that buffer
+   Figure 3 shows a temporal dissociation in the trajecto-        against duration-induced decline. Alternatively, they may
+ries of performance indicators (TR, OP, TRatio) and anxi-         have developed more efficient resource allocation strate-
+ety across the three duration conditions. While performance       gies that remain effective across durations. Distinguishing
+measures show their steepest decline between 80s and 140s         between these mechanisms requires investigation of work-
+(Cohen’s d = 1.15–1.24), anxiety shows its largest increase       ing memory capacity, note-taking strategies, and anxiety
+between 140s and 200s (Cohen’s d = 1.34). This pattern sug-       regulation.
+gests that performance deterioration occurs earlier than peak
+anxiety, a finding with implications for training interventions   Positioning within existing literature
+targeting the 100–140 s threshold. The temporal lag between
+performance decline and peak anxiety indicates that cogni-        Our findings extend three research strands. First, within
+tive overload, rather than anxiety per se, serves as the pri-     Gile’s (2009) Effort Model framework, we provide valida-
+mary mechanism driving performance decline, with anxiety          tion of the Read component by demonstrating measurable,
+emerging as a secondary response to cognitive strain. Once        duration-sensitive effects under controlled conditions. The
+elevated, anxiety can further impair retrieval efficiency, nar-   performance decline supports the model’s resource compe-
+row attentional scope, and trigger conservative strategies        tition logic while revealing a non-linear threshold effect, a
+(Eysenck et al., 2007), potentially creating a feedback loop      steeper decline between 80s and 140s, followed by a more
+that compounds decoding difficulties. This cascade effect,        gradual decline from 140s to 200s. This pattern suggests
+where initial cognitive overload triggers anxiety, which then     that Read capacity exhibits a threshold beyond which per-
+amplifies cognitive constraints, suggests that interventions      formance degradation accelerates, a finding that refines
+targeting the 100–140 s threshold should address both cog-        our understanding of how resource competition operates in
+nitive load management and anxiety regulation to prevent          decoding.
+performance deterioration at extended durations.                      Second, while previous cognitive load research focused
+                                                                  on listening and note-taking (Dong & Li, 2020; Seeber,
+Individual differences and strategic resilience                   2011, 2013), our study documents a duration-induced
+                                                                  bottleneck at the decoding stage, completing the resource
+Analysis of individual differences revealed insights about        competition framework across all sequential phases of the
+strategic resilience. While most participants (86.7%)             CI process. By identifying decoding as a locus of duration
+
+
+
+                                                                                                                    13
+32 Page 12 of 15                                                                                Psychological Research (2026) 90:32
+
+
+effects, we extend CLT’s intrinsic/extraneous load distinc-      feedback on the mechanisms underlying performance
+tion to retrieval and reconstruction processes. As duration      decline. The strengthening anxiety-performance correlation
+increases, the intrinsic load of integrating noted and memo-     with longer durations suggests that training should include
+rized information increases non-linearly, while extrane-         extended segments (140s+) to familiarize students with the
+ous load increases due to limited discourse scaffolding in       cognitive demands of longer tasks.
+notes. The non-linear performance pattern reflects this com-        Given the large effect sizes observed (Cohen’s d = 1.15–
+pounding of intrinsic and extraneous loads at the 80–140 s       1.34), duration should be treated as a difficulty parameter
+threshold.                                                       in assessment contexts. Programs should establish duration
+   Third, within note-taking scholarship (Chen, 2017; Dam,       categories (≤ 90s short; 90–150 s medium; ≥180s long) and
+2021; Ghiselli, 2022; Gillies, 2017; Mellinger, 2022), our       report duration alongside performance scores to enable fair
+data support conceptualizing notes as elements of a dis-         benchmarking. Assessment protocols should recognize that
+tributed cognitive system that extends beyond individual         200s segments impose different cognitive demands than
+memory to encompass externalized, structured representa-         80s segments and establish duration-specific benchmarks
+tions. In this framework, note-taking effectiveness depends      or weight performance by duration category. Assessment
+on successful externalization of the discourse skeleton (the     should also incorporate anxiety measures to distinguish
+hierarchical structure of main ideas and their relationships),   anxiety-related decrements from cognitive capacity limi-
+not merely content transcription. Our findings demonstrate       tations. This distinction helps identify whether students
+that beyond the 80–140 s threshold, limited externaliza-         require cognitive strategy training or anxiety management
+tion of discourse structure leads to steep decoding costs.       support.
+This threshold effect provides evidence that notes function
+as integral cognitive processing components rather than          Limitations and future directions
+external storage devices (Chen, 2017; Zou & Guo, 2024).
+Interpreters who develop hierarchical note structures can        This study has several limitations that should be acknowl-
+maintain performance across extended durations by distrib-       edged. First, the fixed presentation order (80s→140s→200s)
+uting cognitive processing across memory and notes.              makes it difficult to fully separate duration effects from
+                                                                 order and fatigue effects. Although this ascending design
+Pedagogical and assessment implications                          reflects training progressions, performance changes may
+                                                                 reflect practice effects, expectancy violations, or cumulative
+Our findings suggest a duration progression for interpreter      fatigue rather than duration per se. Our indirect checks—
+training. The threshold between 80s and 140s suggests inter-     standardized inter-segment breaks, retrospective tiredness
+preter training should address the transition from shorter to    reports, and within-segment error comparisons—are sugges-
+longer segments through a three-stage progression: (1) mas-      tive but not conclusive. Future work should employ coun-
+tery of 60–90 s segments with basic note-taking techniques,      terbalanced designs or use mixed-effects models to control
+(2) focused practice at 100–140 s on hierarchical discourse      for order effects while preserving statistical power. Second,
+organization, and (3) training on 180s + segments. Training      our sample is limited to novice English-Chinese interpret-
+should emphasize targeted practice rather than accumulated       ers from a single institution with similar backgrounds. The
+experience. The resilient performers in our study demon-         unidirectional L2→L1 design may not reflect bidirectional
+strate that effective strategies can be taught through exer-     interpreting demands in professional settings. The gender
+cises targeting the mechanisms underlying performance            imbalance (96.7% female) constrains representativeness.
+decline. These include hierarchical note layout that external-   Cross-linguistic studies with different language pairs, sam-
+izes discourse structure, relational marking (cause, contrast,   ples from multiple institutions, and more balanced demo-
+sequence), and Read + Rem practice under time pressure.          graphics are needed. Third, retrospective interviews may
+These interventions address the discourse skeleton external-     introduce memory biases and social desirability effects and
+ization that our findings identify as critical for maintaining   may not capture cognitive dynamics in real time. While this
+performance across durations.                                    approach avoided disrupting performance, the discrepancies
+   Formative assessment should incorporate transformation        between formal difficulty ratings and interview data suggest
+rate (TR) and transformation ratio (TRatio) as diagnostic        that single-dimension scales inadequately capture interpret-
+metrics, paired with qualitative analysis of note structure.     ing difficulty’s multidimensional nature.
+Instructors should evaluate whether notes capture hierarchi-        Building on these limitations, several research directions
+cal organization of main ideas, whether cues are sufficiently    emerge. First is clarifying whether the 100–140 s thresh-
+specific for retrieval, and whether cross-page references        old is universal or context-specific. Does this threshold
+enable discourse continuity. This dual approach provides         hold across language pairs, directionalities (L1→L2 vs.
+
+
+
+13
+Psychological Research (2026) 90:32                                                                                                        Page 13 of 15 32
+
+
+L2→L1), proficiency levels, and cultural contexts? If the        range through note-structuring exercises and coordinated
+threshold is universal, it suggests a cognitive constraint; if   memory-decoding practice. Assessment should use dura-
+context-specific, it may reflect trainable strategies or lan-    tion-specific standards and report duration with scores,
+guage-specific factors. Answering this question requires         since longer segments create qualitative different cognitive
+cross-linguistic studies and longitudinal research tracking      demands. Importantly, since some interpreters perform well
+skill development from novice to expert levels. Second is        across durations, training should focus on teaching the spe-
+identifying what distinguishes resilient performers: superior    cific skills they use: how to organize discourse clearly in
+working memory capacity, more effective note-taking strat-       notes, mark relationships explicitly, and manage emotion
+egies, or better emotion regulation. Studies incorporating       under pressure.
+working memory assessments and analysis of note-taking              This study connects cognitive theory to empirical find-
+patterns could identify cognitive predictors of resilience.      ings about what happens when interpreters work with lon-
+Such findings would inform training interventions. Third,        ger segments. By identifying where note-decoding breaks
+intervention studies could test whether training reduces         down and why, it provides a foundation for improving train-
+duration-induced decline. For example, does training in          ing and assessment practices. As professional interpreting
+hierarchical note-structuring mitigate performance decline       often involves extended discourse, developing the ability
+at longer durations? Does anxiety management train-              to handle longer segments will remain important for inter-
+ing weaken the anxiety-performance correlation? These            preter competence.
+questions move from documenting the problem to testing
+solutions. Finally, future research should employ counter-       Acknowledgements Thanks to the anonymous reviewers and aca-
+                                                                 demic editors for their helpful comments.
+balanced designs to isolate duration effects from order and
+fatigue, while incorporating real-time process measures          Author contributions YW conducted the experiments, collected and
+(e.g., eye-tracking, think-aloud protocols) to complement        analyzed the data, and drafted the manuscript. DZ conceptualized and
+retrospective self-reports.                                      designed the study, supervised the research process, and revised the
+                                                                 manuscript for important intellectual content. YG assisted with data
+                                                                 collection and preliminary analysis. JC contributed to the methodology
+                                                                 design and statistical analysis. All authors reviewed and approved the
+Conclusion                                                       final version of the manuscript.
+
+This study demonstrates that source language duration sig-       Funding This research is supported by the Liaoning Provincial Social
+nificantly affects note-decoding effectiveness in consecu-       Science Fund Project (Project No. L25ZD049).
+tive interpreting. We tested novice interpreters with three
+                                                                 Data availability The datasets used in this study are available from the
+durations (80s, 140s, 200s) while controlling for speech rate    corresponding author upon reasonable request.
+and content, and found that performance declined non-lin-
+early: a sharp drop from 80s to 140s, then a more gradual        Declarations
+drop to 200s. At the same time, anxiety-performance cor-
+relations strengthened at longer durations. These results        Ethical approval Informed consent was obtained from all participants.
+support Gile’s Effort Model and clarify when capacity con-       The Ethics Committee of the School of Advanced Translation and In-
+                                                                 terpreting at Dalian University of Foreign Languages approved this
+straints become problematic in Phase Two of consecutive
+                                                                 study. This study was conducted in accordance with the Declaration
+interpreting.                                                    of Helsinki.
+   Three key contributions emerge from this work. First,
+we isolate duration as a difficulty parameter independent        Competing interests The authors declare no competing interests.
+of speech rate and content complexity. Second, we identify
+cognitive overload as the main mechanism driving perfor-         Open Access This article is licensed under a Creative Commons
+                                                                 Attribution 4.0 International License, which permits use, sharing,
+mance decline, with anxiety intensifying at longer durations.    adaptation, distribution and reproduction in any medium or format,
+Notably, this pattern suggests that performance deterioration    as long as you give appropriate credit to the original author(s) and the
+may precede anxiety responses rather than anxiety directly       source, provide a link to the Creative Commons licence, and indicate
+causing decline—a distinction relevant for training design.      if changes were made. The images or other third party material in this
+                                                                 article are included in the article’s Creative Commons licence, unless
+Third, we document individual differences in duration resil-     indicated otherwise in a credit line to the material. If material is not
+ience. Some interpreters maintain stable performance across      included in the article’s Creative Commons licence and your intended
+durations, indicating that effective strategies exist and can    use is not permitted by statutory regulation or exceeds the permitted
+be taught.                                                       use, you will need to obtain permission directly from the copyright
+                                                                 holder. To view a copy of this licence, visit ​h​t​t​p​​:​/​/​​c​r​e​a​​t​i​​v​e​c​​o​m​m​o​​n​s​.​​o​
+   For training and assessment, several implications fol-        r​g​​/​l​i​c​e​n​s​e​s​/​b​y​/​4​.​0​/.
+low. Programs should work explicitly on the 100–140 s
+
+
+
+                                                                                                                                                     13
+32 Page 14 of 15                                                                                                                                                                      Psychological Research (2026) 90:32
+
+
+References                                                                                                                    Ericsson, K. A., & Kintsch, W. (1995). Long-term working memory.
+                                                                                                                                   Psychological Review, 102(2), 211–245. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​3​7​​/​
+                                                                                                                                   0​0​​3​3​-​2​9​5​X​.​1​0​2​.​2​.​2​1​1
+Ahrens, B., & Orlando, M. (2022). Note-taking for consecutive con-
+                                                                                                                              Eysenck, M. W., Derakshan, N., Santos, R., & Calvo, M. G. (2007).
+     ference interpreting. In M. Albl-Mikasa & E. Tiselius (Eds.),
+                                                                                                                                   Anxiety and cognitive performance: Attentional control theory.
+     The Routledge handbook of conference interpreting (pp. 34–48).
+                                                                                                                                   Emotion, 7(2), 336–353. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​3​7​​/​1​5​​2​8​-​3​5​4​2​.​7​.​2​.​
+     Routledge.
+                                                                                                                                   3​3​6
+AIIC (2019). Glossary: Note-taking. ​h​t​t​p​​s​:​/​​/​a​i​i​​c​.​​o​r​g​​/​s​i​t​​e​/​w​​o​r​l​​d​/​c​​o​n​f​​e​r​
+                                                                                                                              Feltovich, P. J., Prietula, M. J., & Ericsson, K. A. (2018). Studies of
+     e​n​​c​e​​/​g​l​o​s​s​a​r​y
+                                                                                                                                   expertise from psychological perspectives: Historical foundations
+Barghout, A., Ruiz Rosendo, L., & Varela García, M. (2015). The
+                                                                                                                                   and recurrent themes. In K. A. Ericsson, R. R. Hoffman, A. Koz-
+     influence of speed on omissions in simultaneous interpretation:
+                                                                                                                                   belt, & A. M. Williams (Eds.), The Cambridge handbook of exper-
+     An experimental study. Babel: Revue Internationale De La Tra-
+                                                                                                                                   tise and expert performance (2nd ed., pp. 59–83). Cambridge
+     duction / International Journal of Translation, 61(3), 305–334. ​h​
+                                                                                                                                   University Press. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​7​​/​9​7​​8​1​3​1​6​4​8​0​7​4​8​.​0​0​6
+     t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​b​a​​b​e​l​.​6​1​.​3​.​0​1​b​a​r
+                                                                                                                              Flesch, R. (1948). A new readability yardstick. Journal of Applied Psy-
+Braun, V., & Clarke, V. (2006). Using thematic analysis in psychology.
+                                                                                                                                   chology, 32(3), 221–233.
+     Qualitative Research in Psychology, 3(2), 77–101. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​
+                                                                                                                              Gerver, D. (1976). Empirical studies of simultaneous interpretation: A
+     /​​1​0​.​1​​1​9​1​​/​1​4​​7​8​0​8​8​7​0​6​q​p​0​6​3​o​a
+                                                                                                                                   review and a model. In R. W. Brislin (Ed.), Translation: Applica-
+Cai, R., Dong, Y., Zhao, N., & Lin, J. (2015). Factors contributing to
+                                                                                                                                   tions and research (pp. 165–207). Gardner.
+     individual differences in the development of consecutive inter-
+                                                                                                                              Ghiselli, S. (2022). Working memory tasks in interpreting studies: A
+     preting competence for beginner student interpreters. The Inter-
+                                                                                                                                   meta-analysis. Translation Cognition & Behavior, 5(1), 50–83. ​h​
+     preter and Translator Trainer, 9(1), 104–120. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​
+                                                                                                                                   t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​t​c​​b​.​0​0​0​6​3​.​g​h​i
+     0​8​0​​/​1​7​​5​0​3​​9​9​X​​.​2​0​1​​5​.​​1​0​1​6​2​7​9
+                                                                                                                              Gile, D. (2009). Basic concepts and models for interpreter and trans-
+Chen, S. (2017). Note-taking in consecutive interpreting: New data
+                                                                                                                                   lator training. John Benjamins Publishing Company. ​h​t​t​p​s​:​/​/​d​o​i​.​
+     from pen recording. Translation & Interpreting, 9(1), 4–24. ​h​t​t​p​​s​
+                                                                                                                                   o​r​g​/​1​0​.​1​0​7​5​/​b​t​l​.​8​​​​
+     :​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​2​8​0​​7​/​t​​i​.​1​0​9​2​0​1​.​2​0​1​7​.​a​0​2
+                                                                                                                              Gillies, A. (2017). Note-taking for consecutive interpreting: A short
+Chen, S. (2022). The process and product of note-taking and consecu-
+                                                                                                                                   course. Routledge.
+     tive interpreting: Empirical data from professionals and students.
+                                                                                                                              Goldman-Eisler, F. (1972). Segmentation of input in simultaneous
+     Perspectives, 30(2), 258–274. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​8​0​​/​0​9​​0​7​6​​7​6​X​​
+                                                                                                                                   translation. Journal of Psycholinguistic Research, 1, 127–140. ​h​t​
+     .​2​0​2​​1​.​​1​9​0​9​6​2​6
+                                                                                                                                   t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​0​7​​/​B​F​​0​1​0​6​8​1​0​2
+Chen, T. (2023). The interplay between psychological well-being,
+                                                                                                                              González, M. A. (2012). The Language of consecutive interpreters’
+     stress, and burnout: Implications for translators and interpreters.
+                                                                                                                                   notes: Differences across levels of expertise. Interpreting, 14(1),
+     Heliyon, 9(8), e18589. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​h​e​l​​i​y​o​​n​.​2​0​​2​3​​.​e​1​
+                                                                                                                                   55–72. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​i​n​​t​p​.​1​4​.​1​.​0​3​a​b​u
+     8​5​8​9
+                                                                                                                              Gumul, E., & Pérez-Luzardo Díaz, J. (2025). Explicitation and cog-
+Chen, C., & Dong, Y. (2025). The influence of speech formulation and
+                                                                                                                                   nitive load in sight interpreting/translation (SiT): A study into
+     articulation on Language switch costs. International Journal of
+                                                                                                                                   explicitating behaviour of English-Spanish trainee interpreters.
+     Bilingualism, 29(1), 1–16. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​7​7​​/​1​3​​6​7​0​0​6​9​2​5​1​
+                                                                                                                                   The Interpreter and Translator Trainer, 1–19. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​
+     7​3​3​8​8​8
+                                                                                                                                   .​1​​0​8​0​​/​1​7​​5​0​3​​9​9​X​​.​2​0​2​​5​.​​2​5​6​8​2​8​5
+Chiang, Y. N. (2010). Foreign Language anxiety and student interpret-
+                                                                                                                              Hubscher-Davidson, S. (2020). Ethical stress in the translation and
+     ers’ learning outcomes: Implications for the theory and measure-
+                                                                                                                                   interpreting professions. In K. Koskinen & N. K. Pokorn (Eds.),
+     ment of interpretation learning anxiety. Meta, 55(3), 589–601. ​h​t​t​
+                                                                                                                                   The Routledge handbook of translation and ethics (pp. 415–430).
+     p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​7​​2​0​2​​/​0​4​​5​0​7​9​a​r
+                                                                                                                                   Routledge. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​4​​3​2​4​​/​9​7​​8​1​0​0​3​1​2​7​9​7​0​-​3​1
+Chou, I., Liu, K., & Zhao, N. (2021). Effects of directionality on inter-
+                                                                                                                              Jin, Y. (2010). Is working memory working in consecutive interpret-
+     preting performance: Evidence from interpreting between Chi-
+                                                                                                                                   ing? [Unpublished Doctoral Dissertation]. University of Edin-
+     nese and english by trainee interpreters. Frontiers in Psychology,
+                                                                                                                                   burgh. ​h​t​t​p​​:​/​/​​h​d​l​.​​h​a​​n​d​l​​e​.​n​e​​t​/​1​​8​4​2​​/​4​4​5​1
+     12, 781610. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​p​​s​y​g​.​2​0​2​1​.​7​8​1​6​1​0
+                                                                                                                              Kahneman, D. (1973). Attention and effort. Prentice-Hall.
+Cohen, J. (1988). Statistical power analysis for the behavioral sciences
+                                                                                                                              Korpal, P. (2017). Linguistic and psychological indicators of stress in
+     (2nd ed.). Routledge. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​4​​3​2​4​​/​9​7​​8​0​2​0​3​7​7​1​5​8​7
+                                                                                                                                   simultaneous interpreting. Adam Mickiewicz University.
+Cowan, N. (2001). The magical number 4 in short-term memory: A
+                                                                                                                              Korpal, P., & Mellinger, C. D. (2025). Interpreting and individual dif-
+     reconsideration of mental storage capacity. Behavioral and Brain
+                                                                                                                                   ferences. In C. D. Mellinger (Ed.), The Routledge handbook of
+     Sciences, 24(1), 87–114. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​7​​/​S​0​​1​4​0​5​2​5​X​0​1​0​
+                                                                                                                                   interpreting and cognition (pp. 357–372). Routledge. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​
+     0​3​9​2​2
+                                                                                                                                   o​​r​g​/​​1​0​.​4​​3​2​4​​/​9​7​​8​0​4​2​9​2​9​7​5​3​3
+Cowan, N. (2022). Working memory development: A 50-year assess-
+                                                                                                                              Lin, Y., Xu, D., & Liang, J. (2021). Differentiating interpreting types:
+     ment of research and underlying theories. Cognition, 224, 105075.​
+                                                                                                                                   Connecting complex networks to cognitive complexity. Frontiers
+     h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​c​o​g​​n​i​t​​i​o​n​.​​2​0​​2​2​.​1​0​5​0​7​5
+                                                                                                                                   in Psychology, 12, 590399. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​p​​s​y​g​.​2​0​2​1​.​5​
+Dam, H. V. (2021). From controversy to complexity: Replicating
+                                                                                                                                   9​0​3​9​9
+     research and extending the evidence on Language choice in note-
+                                                                                                                              Liu, Y., Luo, W., & Wang, X. (2023). Exploring the relationship
+     taking for consecutive interpreting. Interpreting, 23(2), 222–244.​
+                                                                                                                                   between students’ note-taking and interpreting quality: A case
+     h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​i​n​​t​p​.​0​0​0​6​2​.​d​a​m
+                                                                                                                                   study in the Chinese context. Frontiers in Education, 8, 1157509.​
+Dong, Y., & Li, P. (2020). Attentional control in interpreting: A model
+                                                                                                                                   h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​e​​d​u​c​.​2​0​2​3​.​1​1​5​7​5​0​9
+     of Language control and processing control. Bilingualism: Lan-
+                                                                                                                              Liu, H., Liu, Z., Yuan, M., & Chen, T. (2024). The effect of cognitive
+     guage and Cognition, 23(4), 716–728. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​7​​/​S​1​​
+                                                                                                                                   load on code-switching. International Journal of Bilingualism,
+     3​6​6​7​2​8​9​1​9​0​0​0​7​8​6
+                                                                                                                                   28(3), 513–530. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​7​7​​/​1​3​​6​7​0​0​6​9​2​3​1​1​7​0​1​4​2
+Ericsson, K. A. (2018). Superior working memory in experts. In K. A.
+                                                                                                                              Magnifico, C., & Defrancq, B. (2020). Norms and gender in simulta-
+     Ericsson, R. R. Hoffman, A. Kozbelt, & A. M. Williams (Eds.),
+                                                                                                                                   neous interpreting: A study of connective markers. Translation
+     The Cambridge handbook of expertise and expert performance
+                                                                                                                                   & Interpreting, 12(1), 1–15. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​2​8​0​​7​/​t​​i​.​1​1​2​2​0​1​.​
+     (2nd ed., pp. 696–713). Cambridge University Press.
+                                                                                                                                   2​0​2​0​.​a​0​1
+
+
+
+13
+Psychological Research (2026) 90:32                                                                                                                                                                          Page 15 of 15 32
+
+Mellinger, C. D. (2022). Cognitive behavior during consecutive inter-                                                   Wang, C. (2023). Strategies for note-taking in consecutive interpret-
+     preting: Describing the notetaking process. Translation & Inter-                                                       ing: A case study based on effort model. Lecture Notes on Lan-
+     preting, 14(2), 103–106. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​2​8​0​​7​/​t​​i​.​1​1​4​2​0​2​.​2​0​2​2​       guage and Literature, 6(2), A10. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​2​​3​9​7​​7​/​l​​a​n​g​l​.​
+     .​a​0​7                                                                                                                2​0​2​3​.​0​6​0​2​1​0
+Mellinger, C. D. (2023). Embedding, extending, and distributing                                                         Wen, H., & Dong, Y. (2019). How does interpreting experience
+     interpreter cognition with technology. In G. Corpas, Pastor, & B.                                                      enhance working memory and short-term memory: A meta-anal-
+     Defrancq (Eds.), Interpreting technologies: Current and future                                                         ysis. Journal of Cognitive Psychology, 31(8), 769–784. ​h​t​t​p​​s​:​/​​/​d​o​
+     trends (pp. 4125–4154). John Benjamins Publishing Company.                                                             i​​.​o​​r​g​/​​1​0​.​1​​0​8​0​​/​2​0​​4​4​5​​9​1​1​​.​2​0​1​​9​.​​1​6​7​4​8​5​7
+Mellinger, C. D., & Hanson, T. A. (2019). Meta-analyses of simul-                                                       Wingfield, A., Peelle, J. E., & Grossman, M. (2003). Speech rate and
+     taneous interpreting and working memory. Interpreting, 21(2),                                                          syntactic complexity as multiplicative factors in speech compre-
+     165–195. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​i​n​​t​p​.​0​0​0​2​6​.​m​e​l                          hension by young and older adults. Aging Neuropsychology and
+Mizuno, A. (2005). Process model for simultaneous interpreting and                                                          Cognition, 10(4), 310–322. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​6​​/​a​n​​e​c​.​1​0​.​4​.​3​1​
+     working memory. Meta, 50(2), 739–752. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​7​​2​0​2​​                           0​.​2​8​9​7​4
+     /​0​1​​1​0​1​5​a​r                                                                                                 Xu, H., & Liu, K. (2024). The impact of directionality on interpreters’
+Pöchhacker, F. (2022). Introducing interpreting studies. Routledge. ​h​t​t​                                                 syntactic processing: Insights from syntactic dependency relation
+     p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​4​​3​2​4​​/​9​7​​8​1​0​0​3​1​8​6​4​7​2                                            measures. Lingua, 308, 103778. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​l​i​n​g​u​a​.​
+Rojo López, A. M., & Muñoz Martín, R. (Eds.). (2025). Research                                                              2​0​2​4​.​1​0​3​7​7​8
+     methods in cognitive translation and interpreting studies. John                                                    Yan, H., Zhang, Y., Feng, Y., Li, Y., Zhang, Y., Lee, Y., Chen, M.,
+     Benjamins. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​r​m​​a​l​.​1​0                                      Shi, Z., Liang, Y., Hei, Y., & Duan, X. (2024). Assessing men-
+Seeber, K. G. (2011). Cognitive load in simultaneous interpreting:                                                          tal demand in consecutive interpreting: Insights from an fNIRS
+     Existing theories—New models. Interpreting, 13(2), 176–204. ​h​t​                                                      study. Acta Psychologica, 243, 104132. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​
+     t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​i​n​​t​p​.​1​3​.​2​.​0​2​s​e​e                                      j​.​​a​c​t​p​s​y​.​2​0​2​4​.​1​0​4​1​3​2
+Seeber, K. G. (2013). Cognitive load in simultaneous interpreting:                                                      Zhao, N., Chen, X., & Cai, Z. G. (2022). Planning ahead: Interpreters
+     Measures and methods. Target: International Journal on Trans-                                                          predict source Language in consecutive interpreting. Bilingual-
+     lation Studies, 25(1), 18–32. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​t​a​​r​g​e​t​.​2​5​.​1​.​        ism: Language and Cognition, 25(4), 588–602. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​
+     0​3​s​e​e                                                                                                              .​1​​0​1​7​​/​S​1​​3​6​6​7​2​8​9​2​1​0​0​1​0​9​7
+Seeber, K. G., & Kerzel, D. (2012). Cognitive load in simultaneous                                                      Zhou, J., & Dong, Y. (2024). Effects of note-taking on the accuracy
+     interpreting: Model Meets data. The International Journal of                                                           and fluency of consecutive interpreters’ immediate free recall of
+     Bilingualism, 16(2), 228–242. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​1​7​7​​/​1​3​​6​7​0​0​6​9​                source texts: A three-stage developmental study. Acta Psycholog-
+     1​1​4​0​2​9​8​2                                                                                                        ica, 248, 104359. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​1​6​​/​j​.​​a​c​t​p​s​y​.​2​0​2​4​.​1​0​4​3​5​9
+Setton, R. (2002). Pragmatic analysis as a methodology: A reply to                                                      Zou, D., & Guo, J. (2024). Parallel translation process in consecutive
+     gile’s review of Setton (1999). Target, 14(2), 353–360. ​h​t​t​p​​s​:​/​​/​d​o​                                        interpreting: Differences between beginning and advanced inter-
+     i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​t​a​​r​g​e​t​.​1​4​.​2​.​0​8​s​e​t                                                    preting students. Acta Psychologica, 248, 104358. ​h​t​t​p​s​:​​​/​​/​d​o​​i​.​o​​r​​g​​
+Setton, R., & Dawrant, A. (2016). Conference interpreting: A trainer’s                                                      /​​1​0​​.​1​0​​​1​​6​​/​j​.​a​c​t​​p​s​y​.​​2​0​2​4​.​1​0​4​3​5​8
+     guide. John Benjamins. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​1​​0​7​5​​/​b​t​​l​.​1​2​1
+Song, Q., Song, T., & Fei, X. (2023). Effects of executive functions on                                                 Publisher’s note Springer Nature remains neutral with regard to juris-
+     consecutive interpreting for Chinese-Japanese unbalanced bilin-                                                    dictional claims in published maps and institutional affiliations.
+     guals. Frontiers in Psychology, 14. ​h​t​t​p​​s​:​/​​/​d​o​i​​.​o​​r​g​/​​1​0​.​3​​3​8​9​​/​f​p​​s​y​g​
+     .​2​0​2​3​.​1​2​3​6​6​4​9
+
+
+
+
+                                                                                                                                                                                                                         13
+

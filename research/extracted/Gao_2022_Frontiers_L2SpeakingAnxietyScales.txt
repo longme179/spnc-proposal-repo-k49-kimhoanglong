@@ -1,0 +1,935 @@
+                                                                                                             TYPE Systematic Review
+                                                                                                             PUBLISHED 20 October 2022
+                                                                                                             DOI 10.3389/fpsyg.2022.972671
+
+
+
+
+                                           Scales assessing L2 speaking
+OPEN ACCESS                                anxiety: Development,
+                                           validation, and application
+EDITED BY
+Yining Zhang,
+Tsinghua University, China
+
+REVIEWED BY
+Xun Yan,                                   Jie Gao*
+University of Illinois at
+Urbana-Champaign, United States            College of Foreign Languages and Literature, Fudan University, Shanghai, China
+Jason Fan,
+The University of Melbourne, Australia
+
+*CORRESPONDENCE                            Through featuring a historical review of the L2 speaking assessment scales
+Jie Gao
+gao_jie@fudan.edu.cn                       applied in related studies, this paper targets at providing responses for the
+SPECIALTY SECTION
+                                           following three questions (a) How are the scales assessing L2 speaking anxiety
+This article was submitted to              developed and adapted in related research? (b) What are the frequently
+Educational Psychology,                    adopted methods for validating speaking anxiety scales? (c) How is L2 speaking
+a section of the journal
+Frontiers in Psychology                    anxiety represented and interpreted with a dynamic approach? Based on
+RECEIVED 18 June 2022
+                                           analyzing the development process of frequently-used scales for assessing
+ACCEPTED 14 September 2022                 test anxiety, foreign language classroom anxiety, and speaking anxiety, the
+PUBLISHED 20 October 2022                  author classiﬁed the scales into three categories: test-based scales measuring
+CITATION                                   speaking anxiety, classroom-based scales measuring speaking anxiety, and
+Gao J (2022) Scales assessing L2
+speaking anxiety: Development,             activity-based scales measuring L2 speaking anxiety. As for the scale validation
+validation, and application.               methods, Classical Testing Theory (CTT) and Rasch measurement were
+Front. Psychol. 13:972671.                 introduced as two major statistical paradigms for guaranteeing the reliability of
+doi: 10.3389/fpsyg.2022.972671
+                                           the scales. This paper also summarizes the emerging themes generalized from
+COPYRIGHT
+© 2022 Gao. This is an open-access         research focusing speaking anxiety assessment, where the dynamic approach
+article distributed under the terms of     is discussed as a guideline to interpret the relationship among anxiety, language
+the Creative Commons Attribution
+                                           performance, and other factors involved in language learning. This paper ends
+License (CC BY). The use, distribution
+or reproduction in other forums is         with highlighting possible directions for anxiety-related research in the future,
+permitted, provided the original           where technology intervention and the “positivity ratio” might become new
+author(s) and the copyright owner(s)
+are credited and that the original
+                                           attempts for pedagogical design.
+publication in this journal is cited, in
+accordance with accepted academic          KEYWORDS
+practice. No use, distribution or
+reproduction is permitted which does       anxiety assessment scales, L2 speaking anxiety, quantitative research methods, scale
+not comply with these terms.               development, scale validity
+
+
+
+                                           Introduction
+                                                During the language learning process of second language speakers, the relationship
+                                           between anxiety and their language performance has often been considered as a negative
+                                           one. As a subjective feeling filled with “tension, apprehension, nervousness, and worry
+                                           associated with an arousal of the autonomic nervous system” (Spielberger et al., 1983,
+                                           p. 1), anxiety has been identified as the reason for causing unsatisfying language
+                                           performance (Zhang, 2019), reducing language learners’ willingness to communicate
+                                           (Liu, 2018; Jiang and Dewaele, 2019), debilitating speakers’ abilities in demonstrating
+                                           critical thinking (Blume et al., 2010), and projecting a personal image that lacks
+                                           communicative confidence (Araki and Raphael, 2018; Mulyono and Saskia, 2021).
+
+
+
+
+Frontiers in Psychology                                          01                                                          frontiersin.org
+Gao                                                                                                              10.3389/fpsyg.2022.972671
+
+
+
+
+Language teachers and learners are endeavoring to search for                      “This new, emerging tradition emphasizes situating
+coping mechanisms to tackle anxiety, which has led to fruitful               anxiety among the multitude of interacting factors that affect
+research outcome in identifying the sources of anxiety, as well              language learning and development. Anxiety is continuously
+as explicating the relationship between anxiety and other factors            interacting with a number of other learner, situational,
+involved in language learning.                                               and other factors including linguistic abilities, physiological
+    The measurement of speaking anxiety, or the transformation               reactions, self-related appraisals, pragmatics, interpersonal
+of speaking anxiety to a quantitative variable, heavily relies on            relationships, specific topics being discussed, type of setting
+the use of assessment scales. An accurate estimation of the                  in which people are interacting, and so on.”
+anxiety perceived by L2 language learners not only presents
+solid data for further statistical analysis, but also reflects                Following the dynamic approach of interpreting Foreign
+researchers’ understanding of anxiety as an affective variable.          Language Anxiety (FLA), this paper navigates the scales that are
+This paper presents a narrative review of the scales used for            developed for measuring L2 speaking anxiety, which is closely
+assessing L2 speaking anxiety, and responds to the following             related to test anxiety and classroom learning anxiety. This
+research questions:                                                      paper also analyzes the methods for examining the validity and
+                                                                         reliability of scales measuring L2 speaking anxiety, and identifies
+  (a) How are the scales assessing L2 speaking anxiety                   themes emerging from research that applies L2 speaking
+      developed and adapted in related research?                         anxiety scales. In the last section of this paper, suggestions
+  (b) What are the frequently adopted methods for examining              are provided for the design and adoption of scales in the
+      the validity and reliability of speaking anxiety scales?           future, when language learning and communication are hugely
+  (c) How is L2 speaking anxiety represented and interpreted             intervened by online instructional methods and technologies in
+      with a dynamic approach?                                           diverse forms.
+
+     The development of scales assessing speaking anxiety
+was initiated with an explanation of anxiety as a general                Methods of article review
+concept. Commonly-used frameworks have categorized anxiety
+as trait anxiety and state anxiety (Spielberger, 1966; Scovel,               In response to the first question that examines the
+1978), or facilitating anxiety and debilitating anxiety (Alpert          development and adaptation of L2 speaking anxiety assessment
+and Haber, 1960). While trait anxiety remains constant                   scales, the author adopted a historical review approach and
+across different contexts, state anxiety varies with changes             started with investigating the scales that measure anxiety as a
+that occur to specific circumstances. Foreign Language                   general concept. L2 speaking anxiety, which occurs in language
+Anxiety (FLA), which encompasses L2 speaking anxiety,                    assessment situations as well as daily communication scenarios,
+is considered as a state-related anxiety that is situation               has been measured both in a testing environment and language
+specific. This “situation specific” property of FLA, which is            classrooms. For this reason, the focus points of investigation
+attributed to its persistency and multi-facetness (MacIntyre             also locate on scales in measurement of testing anxiety and
+and Gardner, 1991; MacIntyre, 1999, 2007; Horwitz, 2010)                 language learning anxiety in classrooms. Learners, however,
+has resulted in its frequent juxtaposition with test anxiety.            often experience speaking anxiety when participating in specific
+It is highly possible that the evaluation of learners’ language          activities, because L2 speaking has also been concretized by
+performance takes place in a testing environment. As was                 various pedagogical practices in language classrooms. The
+described by Pintrich and Schunk (2014, p. 265), test anxiety            synthesis of scales for assessing L2 speaking anxiety thus follows
+refers to “a set of phenomenological, physiological, and                 the outline of examining test-based scales measuring anxiety,
+behavioral responses” caused by the fear of negative outcome             classroom-based scales measuring anxiety, and activity-based
+or failure in evaluative situations such as examinations.                scales measuring anxiety. The literature cited, which represents
+The division between facilitating and debilitating anxiety,              the first group of studies in discussion of relevant assessment
+however, is dangerous and problematic according to Horwitz               scales, provides important content materials for scale revision
+(2017). Placing facilitating anxiety and debilitating anxiety            and adaptation in a broader range of research related to
+on the opposite end is eliminating the possible relatedness              speaking anxiety.
+and interaction between the two, which might lead to a                       To provide answers for the second and third research
+complete denial of the potential “positiveness” within certain           question, the author combed through the most recent
+types of anxieties. This interpretation of anxiety, or the               research with the keywords of “foreign language anxiety,” “L2
+confirmation of anxiety’s multi-facetness, resonates with                speaking anxiety,” “assessment scales,” and “scale reliability and
+MacIntyre’s (2017, p. 16) explanation for a dynamic approach to          validity”. The articles collected by the author have fulfilled the
+understanding anxiety:                                                   following requirements:
+
+
+
+
+Frontiers in Psychology                                             02                                                        frontiersin.org
+Gao                                                                                                                    10.3389/fpsyg.2022.972671
+
+
+
+
+  (1) L2 speaking anxiety is evaluated by scales as an individual            Test-based scales in evaluation of anxiety
+     dimension or a component embedded in FLA assessment.
+  (2) The articles have reported empirical research results                       Test-based scales measure anxiety as a situational concept, or
+     regarding L2 anxiety assessment.                                        more specifically, anxiety that occurs in a testing environment.
+  (3) The articles are published in peer-reviewed journals and               Sarason (1984) defined anxiety as “a complex state that includes
+     book chapters after the year of 2010.                                   cognitive, emotional, behavioral, and bodily reactions” (p. 931),
+                                                                             and specified the existence of test anxiety when the activities
+    As is shown in Table 1, a total number of 49 articles were               triggering anxiety take place in a context of academic evaluation.
+included in this literature review process. The author identified            A large amount of efforts have been spent in developing Test
+a list of topics from the studies based on the assessment                    Anxiety Scale (TAS) (Mandler and Sarason, 1952; Sarason,
+purposes of the scales, and grouped these topics into more                   1961, 1978, 1984). TAS consists of 39 true-or-false statements,
+overarching themes that summarize the functioning of scales in               which inquire respondents’ cognitive, emotional, and behavioral
+speaking anxiety research. Detailed interpretation of the themes             reactions. Sample items include “If I know I was going to take
+is presented in later sections of this paper, which embodies                 an intelligence test, I would worry a great deal when taking it”
+the dynamic approach in emphasis of speaking anxiety and its                 and “Thoughts of doing poorly interfere with my performance
+interaction with other factors.                                              on tests.” Anxiety, which is highly situational and individual,
+    The next section of this paper features a narrative review of            is interpreted as a cognitive response characterized by one’s
+the scales that were initially used for assessing anxiety, followed          feelings and doubts.
+by a documentation of L2 speaking anxiety scale development                       The difference between general anxiety and specific anxiety,
+and validation process. The section, “The application of L2                  or “the relative merits of situational specificity” has been
+speaking anxiety assessment scales with a dynamic approach,”                 mentioned in Alpert and Haber (1960, p. 208), which also
+explains the other themes identified from the articles at length             explained the components of Achievement Anxiety Test (AAT).
+and synthesizes the methods implemented to understand the                    The 19-item AAT scale is composed of a 10-item Facilitating
+role of anxiety in L2 learning.                                              Anxiety Scale (FAS) and a 9-item Debilitating Anxiety Scale
+                                                                             (DAS). Facilitating Anxiety Scale (FAS) foregrounds the positive
+                                                                             connection between anxiety and productivity (e.g., “I work
+                                                                             more efficiently under pressure, as when the task is very
+Scales for assessing L2 speaking                                             important.”), Debilitating Anxiety Scale (DAS), in contrast,
+anxiety                                                                      includes statements disclosing the negative influence of anxiety
+                                                                             on performance (e.g., “Nervousness while taking an exam or
+    In comparison to more fine-grained frameworks that                       test hinders me from doing well.”). Respondents need to make
+recognize anxiety of specific types, anxiety has been regarded               a decision between “Always” and “Never” while answering the
+as a manifestation of medical disorder, the assessment tools                 statements. In this study, specific anxiety scales have shown
+of which were designed from a pathological perspective. For                  to be more efficient predictors for respondents’ academic
+example, Spitzer et al. (2006) documented the development                    performance in comparison to general anxiety scales, which
+process of Generalized Anxiety Disorders (GAD) scale, which                  inspires the construction of scenario-based items in devising
+consists of items evaluating the feeling of nervousness, losing              anxiety assessment scales.
+control, over-worrying, and difficulty of relaxing through a                      Within the group of anxiety assessment scales, the Test
+4-point Likert scale.                                                        Anxiety Inventory (TAI) (Spielberger, 1980) has been used on
+    Scales assessing speaking anxiety have also witnessed a                  undergraduate students since the 1980s, the development of
+development trend that starts from measuring anxiety as                      which is inseparable from the contribution of TAS. The TAI
+a broader concept. The measurement of speaking anxiety,                      is a self-report scale consisting of 20 items with two subscales:
+however, is closely connected with the Foreign Language                      (a) the “worry” subscale, which contains statements describing
+Classroom Anxiety Scale (FLCAS) constructed by Horwitz et al.                behavioral patterns in relation to test anxiety, such as “I believe I
+(1986), which served as the foundation for a plethora of different           am going to fail the test.” (b) the “emotionality” subscale, which
+versions of speaking anxiety assessment scales. In addition,                 contains items stating physiological responses associated with
+foreign language speaking has been represented by specific                   test anxiety, such as “my heart beats faster when I am taking
+speech activities such as L2 pronunciation practices and L2                  a test”. TAI adopts a 4-point Likert scale for evaluation, which
+public speaking, which resulted in the compilation of more                   ranges from “1 = almost never” to “4 = almost always”. High
+detailed scales. This section of paper enlists a historical review of        scores indicate more intensive anxiety perceived by respondents.
+the scales frequently used for assessing speaking anxiety, which                  Based on the differentiation between state anxiety and
+would provide researchers with a wide range of options for                   trait anxiety, Spielberger et al. (1983) further categorized the
+investigating related research inquires.                                     State Trait Anxiety Inventory (STAI) as a 40-item self-report
+
+
+
+
+Frontiers in Psychology                                                 03                                                          frontiersin.org
+Gao                                                                                                                              10.3389/fpsyg.2022.972671
+
+
+
+
+TABLE 1 Articles reviewed in identiﬁcation of scales assessing L2 speaking anxiety.
+
+Theme                                                 Topic                                           No. of articles   Publication
+
+The validity and reliability of L2 speaking anxiety   L2 speaking anxiety scales development and             6          - Ali, 2016
+scales are examined through multiple statistical      validation                                                        - Ali, 2017
+procedures.                                                                                                             - Apple, 2013
+                                                                                                                        - Park, 2014
+                                                                                                                        - Taat et al., 2020
+                                                                                                                        - Yaikhong and Usaha, 2012
+L2 speaking anxiety scales are adopted to assess      The effects of English-medium instruction              8          - Chou, 2018
+pedagogical outcome.                                  and classroom pedagogies on FLA                                   - Galante, 2018
+                                                                                                                        - Kralova et al., 2017
+                                                                                                                        - Lee, 2016
+                                                                                                                        - Liu, 2021
+                                                                                                                        - Liu and Xiangming, 2019
+                                                                                                                        - Jin et al., 2021
+                                                                                                                        - Scida and Jones, 2017
+                                                      The effects of instructional technologies on          10          - Aldukhayel, 2022
+                                                      FLA                                                               - Bashori et al., 2022
+                                                                                                                        - Bárkányi, 2021
+                                                                                                                        - Chen and Hwang, 2020
+                                                                                                                        - Chen et al., 2022
+                                                                                                                        - Chen and Lee, 2011
+                                                                                                                        - Jebali, 2014
+                                                                                                                        - Pan et al., 2022
+                                                                                                                        - Xiangming et al., 2020
+                                                                                                                        - York et al., 2021
+                                                      The effects of assessment approaches on FLA            3          - Estaji and Farahanynia, 2019
+                                                                                                                        - Sohrabi and Ahmadi Safa, 2020
+                                                                                                                        - Zheng et al., 2021
+L2 speaking anxiety scales are adopted to unpack      Identification of factors contributing to              3          - Mak, 2011
+the relationship between anxiety and affective        anxiety                                                           - Öztürk and Gürbüz, 2013
+variables.                                                                                                              - Sun and Teng, 2021
+                                                      Interaction between FLA and Foreign                    4          - Chen et al., 2021
+                                                      Language Enjoyment (FLE)                                          - Dewaele and Alfawzan, 2018
+                                                                                                                        - Dewaele and MacIntyre, 2014
+                                                                                                                        - Jiang and Dewaele, 2019
+                                                      Relationship between FLA and other affective           7          - Baran-Łucarz, 2014
+                                                      variables (e.g., Willingness to Communicate,                      - Chung and Leung, 2016
+                                                      English learning motivation, and                                  - Dewaele and Dewaele, 2018
+                                                      self-confidence)                                                  - Liu, 2017
+                                                                                                                        - Liu and Huang, 2011
+                                                                                                                        - Tridinanti, 2018
+                                                                                                                        - Zhou et al., 2020
+                                                      Relationship between FLA and sociolinguistic           4          - Sevinc, 2018
+                                                      variables (e.g., gender, personal experience,                     - Sevinç and Dewaele, 2018
+                                                      language background, and immigrant status)                        - Thompson and Lee, 2012
+                                                                                                                        - Thompson and Lee, 2014
+L2 speaking anxiety scales are adopted to unpack      Relationship between FLA and L2 speaking               4          - Baran-Łucarz, 2011
+the relationship between anxiety and language         performance/L2 proficiency level                                  - Baran-Łucarz, 2013
+performance variables.                                                                                                  - Huang, 2018
+                                                                                                                        - Zheng and Cheng, 2018
+
+
+
+
+Frontiers in Psychology                                                              04                                                           frontiersin.org
+Gao                                                                                                               10.3389/fpsyg.2022.972671
+
+
+
+
+measurement tool. The scale also made use of a 4-point Likert             are associated with learners’ anxiety/confidence when speaking
+scale ranging from “1 = not at all” to “4 = very much so”.                English. These items were grouped as the English Speaking
+Two 20-item subscales are included in the inventory: (a) the              Anxiety Scale (ESAS) in related research. FLCAS has also been
+“state anxiety” subscale (STAI-S), representing the individual’s          translated into a variety of languages, including Hungarian
+anxiety level when he/she is answering the questionnaire. (b) the         (Tóth, 2007), Persian (Alidoost et al., 2013), Thai (Tanielian,
+“trait anxiety” subscale (STAI-T), representing the respondent’s          2014), and Arabic (Dewaele and Al-Saraj, 2015).
+overall anxiety level across a lengthy time span.
+    This collection of scales measuring anxiety, whether from
+a more general view or using detailed categorizing framework,
+laid the foundation of pinning down language learning as a                Activity-based scales in evaluation of L2
+situational specific activity. The anxiety assessment scales used         speaking anxiety
+for foreign language learning, or the research realm of Foreign
+Language Anxiety (FLA), will be introduced in the next section.               Another group of speaking anxiety scales capture language
+                                                                          learners’ perception for specific speaking activities, which
+                                                                          occur either in classrooms or during daily communication.
+                                                                          Communication-bound anxieties have been extensively
+Classroom-based scales in evaluation of                                   discussed in McCroskey (1970), where Personal Report for
+speaking anxiety                                                          Communication Apprehension (PRCA) was developed to
+                                                                          measure communication apprehension among individuals
+    To fulfill the purpose of assessing FLA, researchers have             across different age groups. As for college students, or
+developed scales to measure learners’ anxiety while using                 adult foreign language learners, the items of PRCA involve
+a specific language, or learning a foreign language in the                both interpersonal communication scenarios (e.g., making
+classroom. Gardner and Smythe (1975) used the French Class                a conversation with an acquaintance) and small group
+Anxiety Scale as a predictor for students’ intention to learn             communication (e.g., contributing to a small group discussion).
+French. In addition, Gardner et al. (1979) adopted an 8-item              A few items were also designed to evaluate communication
+instrument as the French Use Anxiety Scale to disentangle the             apprehension in public speaking contexts. The PRCA
+relationship among learners’ attitudes, motivation, as well as            questionnaire includes 20 items in total, and respondents
+their language proficiency level. Similar scales were also applied        were asked to use a 5-point Likert scale for assessment purposes.
+to examine learners’ anxiety for learning and testing in English              A dual conceptualization of L2 speaking anxiety was also
+(Clément et al., 1977, 1980) and Spanish (Muchnick and Wolfe,             advocated by Woodrow (2006), as speaking activities happen
+1982).                                                                    both within classrooms for pedagogical purposes and in daily life
+    From a broader perspective, foreign Language classroom                to fulfill communicative goals. Woodrow (2006) mentioned that
+anxiety, as was defined by Horwitz et al. (1986) as a                     speaking anxiety “has a debilitating effect on the performance
+“distinct complex of self-perceptions, beliefs, feelings and              of speakers of English as a second language” (p. 308). The
+behaviors related to classroom language teaching arising from             Second Language Speaking Anxiety Scale (SLSAS) constructed
+a uniqueness of the language learning process” (p. 128),                  in Woodrow (2006) thus adopts the classification scheme of “in-
+is measured by Foreign Language Classroom Anxiety Scale                   class anxiety” and “out-of-class anxiety”. SLSAS is composed of
+(FLCAS) developed by Horwitz et al. (1986). As for FLCAS, three           11 items of in-class anxiety, 11 items of out-of-class anxiety, and
+categories of performative anxieties were identified in relation          5 yes/no statements in description of the respondent’s general
+to foreign language anxiety, i.e., communication apprehension,            personality. Contexts related to in-class activities include giving
+test anxiety, and fear of negative evaluation. FLCAS consists             presentations and contributing to formal discussions, while
+of 33 items with a 5-point Likert scale ranging from “Strongly            stressors of out-of-class activities involve asking/answering
+Disagree” to “Strongly Agree”. Sample items include “In                   questions and starting conversations with L1 English speakers.
+language class, I can get so nervous I forget things I know,” “I              In addition to incorporating daily communication scenarios,
+don’t worry about making mistakes in language class,” and “I am           speaking anxiety scales are also represented by activities of more
+usually at ease during tests in my language class”.                       concrete forms. For example, Public Speaking Anxiety (PSA) has
+    FLCAS has played a pivotal role in the adaptation                     been recognized as a situation specific FLA overlapping with
+and construction of scales related to L2 speaking anxiety.                social anxiety. Efficient public speaking, as claimed by Lucas
+For example, Öztürk and Gürbüz (2013) designed the                        (2013), embodies “critical thinking, creative ideas, and logical
+Foreign Language Speaking Anxiety Questionnaire, where the                construction” and has become a prominent teaching component
+researchers selected 18 items from the 33 items of FLCAS. The             on the syllabus of college English oral communication courses.
+18 items were directly related to foreign language speaking               Personal Report of Public Speaking Anxiety (PRPSA) adapted
+anxiety. Also, Liu (2021) extracted 12 items from FLCAS, which            from McCroskey (1970) was used by Zheng et al. (2021) to
+
+
+
+
+Frontiers in Psychology                                              05                                                        frontiersin.org
+Gao                                                                                                              10.3389/fpsyg.2022.972671
+
+
+
+
+evaluate anxiety in connection to English public speaking.               been investigated through both Classical Testing Theory (CTT)
+PRFSA consists of 34 items with a 5-Likert scale. Sample items           approaches and probabilistic methods, the latter of which also
+are constructed based on public speaking scenarios, such as              formed an individual research strand in scale development
+“Although I am nervous just before starting an English public            and interpretation.
+speech, I soon settle down after starting and feel calm and                   From the perspective of Classical Testing Theory (CTT),
+comfortable” and “While giving an English public speech, I get           statistics in support of scale reliability and validity include
+so nervous I forget facts I really know.”                                Cronbach’s alpha, test-retest reliability, and the correlational
+     Public Speaking Anxiety (PSA) has also been measured as             results between the scale to be examined and other established
+one category of social anxiety through the lens of psychometric          assessment instruments. Other frequently-used statistical
+studies, where L1 speakers are recruited as participants. For            methods include Exploratory Factor Analysis and Confirmatory
+instance, the Public Speaking Anxiety Scale (PSAS) introduced            Factor Analysis, which are capable of extracting the dimensions
+by Bartholomay and Houlihan (2016) measures cognitive,                   represented by multiple items on the scale. For example,
+behavioral, and psychological anxiety based on the 3-component           Mak (2011) conducted Factor Analysis on FLCAS results
+anxiety model proposed in Lang (1971). The 17-item self-report           collected from Chinese L2 English speakers, which revealed
+assessment tool uses a five-point Likert scale to measure public         five factors in relation to students’ in-class speaking anxiety.
+speaking anxiety. Another set of scale is named as Personal              These five factors are explained as: “speech anxiety and fear
+Report of Confidence as Speaker (PRCS), or a 12 true or false            of negative evaluation,” “uncomfortableness when speaking
+items adapted from Gilkinson (1942).                                     with native speakers,” “negative attitudes toward the English
+     Apart from the scales designed in assessment of Public              classroom,” “negative self-evaluation,” and “fear of failing the
+Speaking Anxiety, pronunciation practices in language learning           class/consequences of personal failure”.
+classrooms are also the targets for L2 speaking anxiety                       Factor Analysis has also been used to examine newly-
+evaluation. Baran-Łucarz (2013) developed Phonetics Learning             developed scales. Yaikhong and Usaha (2012) constructed
+Anxiety Scale (PhLA) to assess the level of anxiety language             the Public Speaking Class Anxiety Scale (PSCAS), the Items
+learners experience during a phonetics course. Pronunciation             on which were drawn from existing scales that assess L2
+anxiety was clarified as a measurable dimension, which could             speaking anxiety. The researchers calculated Cronbach’s alpha
+be analyzed through self-perception of pronunciation, fear of            coefficient to test the internal consistency of PSCAS, and
+negative evaluation, and beliefs concerning the pronunciation            also used Factor Analysis to identify a list of components
+of the target language. The PhLA scale is a 44-item self-report          the new instrument contains. These statistics in combination
+questionnaire, in which a 6-point Likert scale is applied. The           have provided supporting evidence for the construct validity
+first part of PhLA includes 15 items that measure the general            of the newly-developed scale. Similar methods have been
+phonetics learning anxiety level, such as students’ attitudes            used to analyze the structures of speaking anxiety assessment
+toward the phonetics class and identification of the cognitive           scales adopted in diverse L1 contexts (Park, 2014; Ali,
+symptoms of anxiety (e.g., “I am so nervous that I can’t                 2016, 2017; Taat et al., 2020). The purpose of conducting
+hear the new sounds of word stress properly”). The second                Factor Analysis, however, is not restricted to examining the
+section of PhLA contains 20 items, which aim at assessing L2             questionnaire’s validity and reliability. As the dimensions
+learners’ concern of mistakes, oral performance apprehension,            presented by Factor Analysis vary across L2 English learners
+pronunciation self-image, pronunciation self-assessment, as              with different L1 backgrounds and in age groups, the
+well as test anxiety and learners’ beliefs of pronunciation              results have also helped researchers pinpoint the sources
+learning. Sample items for the second section include “I feel            of anxiety more accurately and explored for pedagogical
+more embarrassed committing a pronunciation mistake than                 implications accordingly.
+any other type of mistake” and “I think I sound ridiculous                    In parallel with statistical methods grounded on the Classical
+pronouncing English sounds and words the way they should                 Testing Theory (CTT), Rasch measurement has also been
+be pronounced”.                                                          adopted for scale interpretation as a probabilistic method. Item
+                                                                         analysis conducted within the CTT framework relies on the
+                                                                         assumption that the Likert scales used by individual participants
+Methods of examining the reliability                                     are interval in nature, where the distance between “1 = Strongly
+and validity of L2 speaking anxiety                                      Disagree” and “2 = Disagree” is equal to that between “3
+scales                                                                   = Agree” and “4 = Strongly Agree”. Rasch measurement,
+                                                                         however, transforms the Likert scales to logit scales. Both item
+    As a prerequisite for applying assessment tools in a reliable        difficulties and human factors are thus put into consideration
+and efficient manner, examining the reliability and validity of          for result interpretation.
+a scale is a necessary step for researchers to accomplish before              Multiple scales measuring learner anxiety have been
+reporting data analysis results. Speaking anxiety scales have            analyzed through Rasch modeling. For example, Apple
+
+
+
+
+Frontiers in Psychology                                             06                                                        frontiersin.org
+Gao                                                                                                                10.3389/fpsyg.2022.972671
+
+
+
+
+(2013) conducted Rasch analysis on FLCAS, which was                        Theme 1: Speaking anxiety scales in
+used among Japanese college students. According to                         assessment of pedagogical outcome
+Apple (2013, p. 21):
+                                                                               An important usage of speech anxiety scales is to examine
+           “Researchers can use Rasch analysis to take into account        the effects of a myriad of pedagogical designs in language
+      measurement error, item location, person location, and fit           teaching classrooms, which often bear the purpose of reducing
+      statistics to better determine the degree to which speaking          FLA. The instructional methods implemented in language
+      anxiety levels exist for individual students as well as to           classrooms, however, are usually housed within a certain
+      determine the degree to which speaking anxiety level                 pedagogical framework. For example, Lee (2016) examined
+      exists for individual students as well as to determine               the effectiveness of oral corrective feedback on international
+      which questionnaire items were the best indicators of                graduate students’ speaking anxiety. The categorization of
+      speaking anxiety.”                                                   corrective feedback forms the backbone of the study, where
+                                                                           learners received different formats of feedback from their
+    More recent studies featuring Rasch analysis of speaking
+                                                                           instructors. Anxiety is considered as an affective variable,
+anxiety scales include Lin et al. (2021), which examined the
+                                                                           with scales assessing learners’ anxiety level being the major
+psychometric properties of the self-reported Public Speaking
+                                                                           research instrument.
+Anxiety Scale (PSAS) introduced by Bartholomay and Houlihan
+                                                                               EFL speaking classes also witnessed the application of
+(2016). Lin et al. (2021) reported that although no systematic
+                                                                           the pedagogical approach that experiments with establishing a
+bias was detected in responses for age or gender, the PSAS
+                                                                           community of practice. In Kralova et al. (2017), the researchers
+demonstrated evidence of multidimensionality. The issue was
+                                                                           designed a psycho-socio training program to reduce the foreign
+resolved after splitting the scale into two discrete subscales:
+                                                                           language pronunciation anxiety of L2 English pre-service
+Emotional and Physiological. When scales are used among
+                                                                           teachers. The psycho-socio training program is composed of
+individuals with diverse backgrounds in L1, home culture,
+                                                                           interventional sessions that help pre-service teachers cope with
+or language proficiency level, Rasch analysis could help
+                                                                           anxiety by understanding their own pronunciation through
+explain the functioning of scales with sufficient details. The
+                                                                           other group members’ emotions and behaviors. The Foreign
+necessity of dividing questionnaires into different sections
+                                                                           Language Pronunciation Anxiety (FLPA) scale, which was
+or subscales is often brought into attention, which provides
+                                                                           adapted from both the Foreign Language Classroom Anxiety
+researchers with abundant opportunities to re-interpret anxiety,
+                                                                           Scale (Horwitz et al., 1986) and the Phonetics Learning
+the subconstructs of anxiety, and the interrelationship
+                                                                           Anxiety Scale (Baran-Łucarz, 2013), was used for evaluating
+among multiple dimensions that surfaced from the
+                                                                           participants’ English pronunciation anxiety level before and after
+same scale.
+                                                                           the intervention. FLPA includes 20 declarative statements to
+                                                                           probe into learners’ perceptions of their pronunciation, during
+                                                                           which the participants were asked to use a 6-point Likert scale to
+The application of L2 speaking                                             indicate the extent to which they agree/disagree.
+anxiety assessment scales with a                                               When situated in a classroom learning environment,
+dynamic approach                                                           anxiety has been researched through a variety of assessment
+                                                                           approaches. In Zheng et al. (2021), self-assessment and peer-
+     Scales measuring L2 speaking anxiety have been used for               assessment were arranged in different sequences before L2
+multiple purposes in studies related to language learning. A               learners completed delivering public speeches in English. The
+few themes could be identified from the state-of-art research              Personal Report of Public Speaking Anxiety (PRPSA) adapted
+listed in Table 1, which range from assessing pedagogical                  from McCroskey (1970) was used to monitor the change of
+outcome to explaining the relationship between speaking                    anxiety level among students, indicating that formative practices
+anxiety and variables concerning language performance.                     with self-assessment implemented first have efficiently reduced
+The evolvement of the dynamic approach to understanding                    the impact of speaking anxiety. Dynamic assessment, which
+anxiety has also led to novel explanations of its effects                  is characterized by scaffolded feedback and full recognition
+on foreign language learning. This section of paper maps                   of learners’ potentials, is also becoming a widely-accepted
+out a research outline regarding L2 speaking anxiety,                      assessment approach in identifying the change of anxiety
+which has been quantifies by different sets of scales. The                 level among L2 learners. Chen et al. (2022) illustrated that
+interpretation of the dynamic approach is also discussed,                  speech recognition system has alleviated L2 learners’ speaking
+which hopefully would offer new insights into linking anxiety              anxiety to a larger extent when used with the guidance of
+assessment results with pedagogical support provided in                    dynamic assessment. Also, dynamic assessment has been used
+language classes.                                                          to build a more socially constructive classroom environment
+
+
+
+
+Frontiers in Psychology                                               07                                                       frontiersin.org
+Gao                                                                                                                10.3389/fpsyg.2022.972671
+
+
+
+
+for EFL learners (Sohrabi and Ahmadi Safa, 2020). Estaji                   that speaking is the most anxiety provoking activity. However,
+and Farahanynia (2019), on the other hand, discussed the                   students’ anxiety level did not experience a significant drop
+effectiveness of more nuanced dynamic assessment approaches                after using the ASR application, implying that successful in-
+on L2 learners’ speaking anxiety, and explicated the differences           class implementation of web-based learning technology might
+between interactive and interventional dynamic assessment.                 need a larger amount of instructor guidance and technological
+     Another line of speaking anxiety research is stimulated by            support. The challenges encountered by L2 English learners
+a stronger presence of technology in classrooms and the global             through online communication have been discussed in a
+impact of the COVID-19 pandemic. As Aydin (2018) advocated,                number of studies focusing on instructional technology, where
+technology is not the only factor that is inducing debilitating or         Computer-Mediated Communication (CMC) is realized in
+facilitating anxiety over language learning. A dynamic approach            virtual classrooms through technological advancement at full
+is thus needed to comprehend the interrelationship among                   speed (e.g., video, chat, voice, and virtual technology) (Satar and
+technology, anxiety, and other language learning variables.                Özdener, 2008; Jebali, 2014; York et al., 2021; Aldukhayel, 2022).
+Multiple scales have thus been applied to quantify FLA caused
+by different reasons. In a virtual classroom equipped with
+instructional technology support, Xiangming et al. (2020)
+investigated the technological affordances of foreign language             Theme 2: Speaking anxiety scales in
+learners through observing their language performance scores               connection with affective variables: A
+as well as anxiety level fluctuation. In this study, the possible          dynamic approach
+influence caused by technology was examined by FLCAS in
+combination with Self-Recalled Anxiety Changes (SRAC). As                      As was mentioned in MacIntyre (2017), the interpretation
+a complementary assessment instrument to FLCAS, SRAC is                    of the connections between language learning anxiety and
+a 7-point Likert scale that records student evaluation of one              affective variables, such as attitudes, motivation, and Willingness
+single item at multiple time spots during a 16-week semester:              to Communicate (WTC), is undergoing a shift toward the
+“Please recall and record your learning anxiety level in week 1            dynamic approach. The relationship between anxiety and
+(or week 4 or week 7 or week 10)”. In a technology assisted                affective variable has been explored in Baran-Łucarz (2014),
+learning environment, the concerted use of FLCAS and scales                in which learners’ pronunciation anxiety was quantified and
+related to learning behaviors has presented language teachers              correlated with the measurement results for WTC. The study
+with informative results to devise strategies for handling anxiety.        suggested that higher pronunciation anxiety would lead to
+     In terms of instructional technologies, Chen and Hwang                lower WTC, and this pattern looms to be the most obvious
+(2020) researched the influence of flipped learning on EFL                 for L2 speakers at intermediate anxiety level. In Liu (2017),
+learners’ speaking anxiety. In the flipping classroom mode,                L2 Chinese college students’ speaking anxiety was also found
+students navigated through the learning materials at their                 to be negatively correlated with WTC. The negative impact of
+own pace, and adopted concept mapping as a strategy to                     speaking anxiety is urging language teachers to scaffold language
+organize their thoughts and ideas for classroom discussion. The            learning tasks and help L2 students familiarize with the target
+Second Language Speaking Anxiety Scale (SLSAS) developed                   language culture, which might curb the effects of anxiety on
+by Woodrow (2006) was used to assess EFL learners’ speaking                using L2 for communicative purposes.
+anxiety after using the mapping approach. Students’ ratings for                The dynamic approach to understanding anxiety, which is
+the anxiety were correlated with the measurement results for               also represented by the interplay of variables such as age, L1
+critical thinking awareness as well. Studies inspecting the effects        background, gender, and L2 proficiency level, has witnessed a
+of instructional technology also include Bárkányi (2021) and Pan           growing body of “moderator” research in explanation of the
+et al. (2022), in which the influence of Massive Open Online               negative impact caused by anxiety. Thompson and Lee (2014)’s
+Course (MOOC) and virtual interaction on EFL learners’ foreign             study found that language learners’ experience abroad and
+language speaking anxiety forms the major question.                        L2 proficiency were jointly related to their ratings of anxiety.
+     The involvement of technology in speaking pedagogy is                 Both Sevinc (2018) and Sevinç and Dewaele (2018) delved
+also manifested by the application of web-based software in                into the possible impact of immigration status and language
+classrooms. Bashori et al. (2022) tested whether web-based                 background on heritage language speaking anxiety. In addition,
+language learning might alleviate speaking anxiety, and invited            Chou (2018) examined the influence of full and partial English
+L2 English speakers to participate in two Automatic Speech                 Medium Instruction on L2 learner’s anxiety level. Students
+Recognition (ASR) experiments. L2 English learners responded               receiving partial English Medium Instruction exhibited higher
+to both Foreign Language Classroom Anxiety Speaking (FLCAS)                level of speaking anxiety and a lack of confidence. The pool
+(Horwitz et al., 1986) and Foreign Language Speaking Anxiety               of “moderator” factors is still expanding, which is enriched
+Scale (FLSAS) (Öztürk and Gürbüz, 2013). The level of FLSAS                by language learners’ individual background information and
+is higher than FLCAS, which corroborated with an assumption                personal learning experience.
+
+
+
+
+Frontiers in Psychology                                               08                                                        frontiersin.org
+Gao                                                                                                               10.3389/fpsyg.2022.972671
+
+
+
+
+     The dynamic interactions among all the factors are also               related studies. This trend frequently occurs when researchers
+symbolized by new perceptions of the relationship between                  are interpreting the relationship between speaking anxiety and
+anxiety and joy of language learning, or a re-conceptualization            learners’ language performance. Variables that are predictive of
+of facilitating anxiety and debilitating anxiety. In contrast with         language performance, such as students’ language proficiency
+FLCAS, Dewaele and MacIntyre (2014) developed the scale of                 level, their perceived language competence level, and language
+Foreign Language Enjoyment (FLE), which includes statements                test scores, are also added to research questions together
+inquiring learners’ attitudes toward a foreign language, the               with affective variables. As explicit indicators of students’
+atmosphere in classroom, and the friendliness of language                  learning achievement, both students’ academic performance and
+teachers. Results extracted from scales such as FLCAS and FLE              language performance have been used as variables displaying the
+are representative of the underlying constructs they measure,              influence of speaking anxiety. Botes et al. (2020) conducted a
+and the relationship between the scales reflects the dynamic               meta-analysis on the connection between FLCAS (Horwitz et al.,
+interaction among different dimensions involved. From a                    1986) and language learners’ academic achievement (i.e., general
+pedagogical perspective, however, high level of enjoyment, does            academic achievement, reading, writing, speaking, and listening
+not necessarily lead to a low level of anxiety. A “constructive            academic achievement). Results showed that FLCAS has a
+balance” (p. 262) needs to be maintained despite of the fact               moderate correlation with speaking academic achievement,
+that successful learners would report rating scores slightly higher        and the majority of studies indicated a negative correlation
+in enjoyment.                                                              between FLCAS and speaking achievement. Dikmen’s (2021)
+     To search for interpretations of the non-linear relationship          meta-analysis presented similar findings in terms of the negative
+between anxiety and joy, Dewaele and MacIntyre (2014)                      impact of FLA on learners’ performance, but also pointed out
+discussed the theory of positivity ratio by resorting to                   the “moderator” effect of types of anxiety. According to Dikmen
+Fredrickson (2013), who has suggested that the ratio of positive           (2021), listening anxiety decreased students’ EFL performance
+to negative emotions might be more prominent than the absence              the most.
+of negative emotion for predicting or evaluating L2 learners’                  In addition to meta-analysis, correlational analysis is one
+performance. In Dewaele and MacIntyre (2014), the ratio of                 of the most straightforward statistical procedures for analyzing
+positive to negative emotion in the most advanced group of                 the connection between anxiety and language performance
+learners is “approximately 2:1, then 11/2:1 in the intermediate            variables. Baran-Łucarz (2011), for example, examined L2
+group, and finally 1:1 in the group self-described as performing           English learners’ performance on a pronunciation test, along
+far below average.” The discussion was continued in Dewaele                with the learners’ self-assessment measures for pronunciation
+and Alfawzan (2018), as correlation results show that the                  and FLCAS. Results showed that perceived pronunciation level
+positive effects of FLE on L2 learners’ performance outweigh               is more strongly correlated with anxiety, which articulated
+the negative effects of FLCAS on L2 learners’ test performance.            the necessity of designing efficient self-assessment tasks in
+Furthermore, Chen et al. (2021) examined the interactions of               pronunciation courses for anxiety reduction. A supportive
+trait emotional intelligence (trait EI), foreign language anxiety          classroom with positive dynamics would be beneficial to
+(FLA), and foreign language enjoyment (FLE) in the foreign                 controlling students’ fear of making errors.
+language speaking classroom, where trait EI was found to be                    Statistical methods applied for analyzing anxiety also
+significantly interacting with both FLA and FLE. Investigation             include Structural Equation Modeling (SEM), the application
+of the connections between enjoyment and anxiety, as well as               of which is based on the abundant scale measurement results
+the involvement of other affective factors, reflects the influence         yielded by anxiety research. Chung and Leung (2016) inspected
+of dynamic approach on reconstructing the role of anxiety in               the structural relationship among English language learning
+language learning. The consideration of individual factors, such           motivation, foreign language speaking anxiety, perceived
+as studying abroad experiences, generational differences, and              English competence, willingness to communicate, English
+immigration status would also largely benefit the understanding            learning engagement, and motivational intensity among L2
+of L2 speaking anxiety, as learners’ reporting of anxiety level may        English speakers in Hong Kong. Anxiety is measured through
+differ across diverse backgrounds and everchanging contexts.               the Public Speaking Class Anxiety Scale (McCroskey, 1970;
+                                                                           Horwitz et al., 1986; Yaikhong and Usaha, 2012). Two significant
+                                                                           SEM models are established, with Model 1 recognizing that
+                                                                           both integrative and instrumental motivation are significant
+Theme 3: Speaking anxiety scales in                                        predictors of speaking anxiety. Speaking anxiety is also a
+connection with language performance                                       significant predictor of WTC. Model 2, however, illustrates
+factors: Statistical modeling                                              that WTC could also be significantly predicted by perceived
+                                                                           English competence.
+    In search of explanations for the interactions among                       Path analytical modeling was also used in Huang (2018),
+speaking anxiety and language performance factors, researchers             who collected the measurement results for four anxiety
+have also harnessed the explanatory power of statistics in                 assessment scales and the speaking score achieved by L2
+
+
+
+Frontiers in Psychology                                               09                                                      frontiersin.org
+Gao                                                                                                                10.3389/fpsyg.2022.972671
+
+
+
+
+learners at a large-scale standardized test. The study also aims          in which respondents’ cognitive and affective reactions toward
+at exploring the interactions occurring between all the scales            computerized tests were also assessed.
+and students’ speaking test scores. The four assessment scales
+included in this study are: The Trait Anxiety Inventory, the State          (2) The impact of pedagogical interventions on language
+Anxiety Inventory, the English Classroom Anxiety Scale adapted                  learners’ speaking anxiety
+from FLCAS, and the Text Anxiety Scale. Statistical analysis
+showed L2 learners’ speaking test performance is significantly                From the perspective of L1 speaking research, speaking
+impacted by trait anxiety and language anxiety. Both trait                anxiety is sometimes treated as a speech disorder. Technology
+anxiety and language anxiety are direct sources for state anxiety,        interventions such as Virtual Reality (VR) have been applied
+the latter of which is indirectly attributed to test anxiety.             to reduce anxiety through exposure therapy (Lindner et al.,
+    The broad selection of statistical methods in anxiety-                2021; Reeves et al., 2021), where speakers are placed in
+related research has carved out a space for chances of                    scenarios inducing anxiety and become strategically prepared
+data-mining. Unleashing the potential of statistical analysis,            for authentic communication. After Virtual Technology
+however, cannot be separated from an evolving understanding               exposure therapy (VRET) sessions, patients needed to finish
+of anxiety as a measurable construct and an appropriate use of            speaking tasks in contexts that stimulate daily conversation
+assessment scales. The development, validation, and application           environment. It is highly problematic to mix L2 speakers,
+of assessment instruments is thus of great importance for future          who are experiencing challenges of learning a new language,
+research, which will be further discussed in the conclusion               with L1 patients diagnosed with speech orders. The therapy
+section of this paper.                                                    sessions that are tentatively exploring for possible stressing
+                                                                          scenarios, however, might lend new ideas to the design of
+                                                                          L2 oral communication classes. For most of the times, the
+Concluding remarks                                                        renovation of pedagogical approaches and instructional design
+                                                                          has successfully reduced language learners’ anxiety level.
+    This paper presents a historical review of the scales                 Creating activities that integrate the theory of “positivity ratio”
+commonly used to assess L2 speaking anxiety, and discussed                would probably reveal the positive side of anxiety, which might
+the statistical methods applied for assuring the reliability and          be beneficial to students’ language performance.
+validity of scales. The dynamic approach to understanding
+anxiety, which has been reflected in recent studies published,
+is providing researchers with more diversified directions in              Limitations of the study
+configuring the relationship among anxiety, affective factors,
+and variables related to language learners’ performance.                      This review attempts to retrace the instruments that have
+In addition, the themes identified from anxiety-related                   largely contributed to the content development of scales
+research render some new thoughts about some future                       assessing L2 speaking anxiety. Scales such as Test Anxiety
+research questions:                                                       Scale (TAS), Generalized Anxiety Disorders (GAD) scale, Test
+                                                                          Anxiety Inventory (TAI), State Trait Anxiety Inventory (STAI),
+  (1) The impact of technology on language learners’                      and Foreign Language Classroom Anxiety Scale (FLCAS) have
+      speaking anxiety                                                    been described at length as highly relevant to the construction of
+                                                                          scales assessing L2 speaking anxiety. It is still possible, however,
+    While omnipresent technology is altering the landscape of             that the development of new scales has resorted to instruments
+language instruction, the complication caused by COVID-19                 that are beyond the literature surveyed in this paper.
+pandemic has led to a series of “unwanted” situations, such                   It also needs to be pointed out that the assessment of
+as limited opportunities for face-to-face contact, oral English           L2 speaking anxiety is often embedded in the measurement
+communication courses and tests “accidentally” transformed                of FLA in general. The interpretation of speaking anxiety,
+into an online format, as well as job interviews in English that          in this case, is in close connection with other types of
+are conducted through a chatting room in cyber space. Learners            anxiety (e.g., test anxiety, listening anxiety, writing anxiety).
+of English as a second language are thus coping with challenges           Within the 49 peer-reviewed articles selected by the author,
+both interpersonally and technologically, which might become              L2 speaking is a highlighted activity investigated by the
+the new norms for their future academic/professional career.              researchers. However, this review report would benefit
+The scales of assessing L2 speaking anxiety, in this case,                from examining scale development literature regarding
+could be used in tandem with questionnaires evaluating social             other language skills. Extending the scope of reviewed
+anxiety or technology anxiety to achieve a well-rounded                   articles can help provide more insightful suggestions for
+understanding of all the stressors. Technology-related/testing            compiling speaking anxiety assessment scales, which will better
+related scales include the Attitude Toward Computerized                   accommodate various research needs and multiple language
+Testing Scale (ATCAS) developed by Smith and Caputi (2004),               learning contexts.
+
+
+
+Frontiers in Psychology                                              10                                                         frontiersin.org
+Gao                                                                                                                                            10.3389/fpsyg.2022.972671
+
+
+
+
+Data availability statement                                                                 Municipal Education Committee and Shanghai Education
+                                                                                            Development Foundation.
+    The original contributions presented in the study are
+included in the article/supplementary material, further inquiries
+can be directed to the corresponding author.
+                                                                                            Conﬂict of interest
+                                                                                                The author declares that the research was conducted in the
+                                                                                            absence of any commercial or financial relationships that could
+Author contributions                                                                        be construed as a potential conflict of interest.
+
+   The author confirms being the sole contributor of this work
+and has approved it for publication.                                                        Publisher’s note
+                                                                                                All claims expressed in this article are solely those of the
+Funding                                                                                     authors and do not necessarily represent those of their affiliated
+                                                                                            organizations, or those of the publisher, the editors and the
+   This paper represents independent research funded                                        reviewers. Any product that may be evaluated in this article, or
+by the Chenguang Scholar Grant (Grant Number                                                claim that may be made by its manufacturer, is not guaranteed
+20CG04), which is jointly provided by the Shanghai                                          or endorsed by the publisher.
+
+
+
+References
+   Aldukhayel, D. (2022). Remote presentations: Making L2 presentations less                  Botes, E., Dewaele, J. M., and Greiff, S. (2020). The foreign language classroom
+stressful. Educ. Res. Int. 2022, 1–11. doi: 10.1155/2022/5353819                            anxiety scale and academic achievement: An overview of the prevailing literature
+                                                                                            and a meta-analysis. J. Psychol. Lang. Learn. 2, 26–56. doi: 10.52598/jpll/2/1/3
+  Ali, M. (2016). Confirmatory factor analysis of english language learning anxiety
+scale (ELLAS) in the Egyptian context. Int. Educ. E-J. 5, 1–11.                               Chen, C., Koong, C., and Liao, C. (2022). Influences of integrating dynamic
+                                                                                            assessment into a speech recognition learning design to support students’ English
+ Ali, M. (2017). English language anxiety: development and validation of a brief
+                                                                                            speaking skills, learning anxiety and cognitive load. Educ. Technol. Soc. 25, 1–14.
+measure. Int. J. Psychol. Educ. Stud. 4, 42–53. doi: 10.17220/ijpes.2017.02.005
+  Alidoost, Y., Mirchenari, N. A. N., and Mehr, S. H. (2013). The effects of anxiety          Chen, C., and Lee, T. (2011). Emotion recognition and communication
+on Iranian EFL learners’ performance on final achievement test in English classes           for reducing second-language speaking anxiety in a web-based one-to-
+of high schools. Int. J. Lang. Learn. Appl. Linguist. World 4, 284–292.                     one synchronous learning environment. Br. J. Educ. Technol. 42, 417–440.
+                                                                                            doi: 10.1111/j.1467-8535.2009.01035.x
+ Alpert, R., and Haber, R. (1960). Anxiety in academic achievement situations. J.
+Abnorm. Soc. Psychol. 61, 207–215. doi: 10.1037/h0045464                                      Chen, M., and Hwang, G. (2020). Effects of a concept mapping-based flipped
+                                                                                            learning approach on EFL students’ English speaking performance, critical
+  Apple, M. (2013). Using Rasch analysis to create and evaluate a measurement               thinking awareness and speaking anxiety. Br. J. Educ. Technol. 51, 817–834.
+instrument for foreign language classroom speaking anxiety. JALT Journal 35,                doi: 10.1111/bjet.12887
+5–28. doi: 10.37546/JALTJJ35.1-1
+                                                                                              Chen, Z., Zhang, P., Lin, Y., and Li, Y. (2021). Interactions of trait emotional
+  Araki, N., and Raphael, J. (2018). “Firing the imagination: Process drama as              intelligence, foreign language anxiety, and foreign language enjoyment in the
+pedagogy for “melting” EAP speaking anxiety and increasing Japanese university              foreign language speaking classroom. J. Multilinguist. Multicult. Dev. 18, 1–21.
+students’ confidence in speaking,” in Teaching English for Academic Purposes (EAP)          doi: 10.1080/01434632.2021.1890754
+in Japan. English Language Education, eds Ruegg, R. and Williams, C. (Singapore:
+Springer), 41–58. doi: 10.1007/978-981-10-8264-1_3                                            Chou, M. (2018). Speaking anxiety and strategy use for learning English as a
+                                                                                            foreign language in full and partial English-Medium Instruction contexts. TESOL
+  Aydin, S. (2018). Technology and foreign language anxiety: implications for
+                                                                                            Q. 52, 611–633. doi: 10.1002/tesq.455
+practice and future research. J. Lang. Linguist. Stud. 14, 193–211.
+                                                                                              Chung, W., and Leung, M. (2016). “The structural relationships between
+  Baran-Łucarz, M. (2011). The relationship between language anxiety and the
+                                                                                            foreign language speaking anxiety, perceived English competence, English learning
+actual and perceived levels of foreign language pronunciation. Stud. Second Lang.
+                                                                                            motivation, Willingness to Communicate, English learning engagement and
+Learn. Teach. 1, 491–514. doi: 10.14746/ssllt.2011.1.4.3
+                                                                                            motivational intensity in Hong Kong secondary students,” in Applied Psychology
+  Baran-Łucarz, M. (2013). Phonetics learning anxiety e results of a preliminary            Readings (Singapore: Springer), 147–169. doi: 10.1007/978-981-10-2796-3_11
+study. Res. Lang. 11, 57e79. doi: 10.2478/v10015-012-0005-9
+                                                                                               Clément, R., Gardner, R., and Smythe, P. (1977). Motivational variables in second
+  Baran-Łucarz, M. (2014). The link between pronunciation anxiety and                       language acquisition: a study of Francophones learning English. Can. J. Behav. Sci.
+Willingness to Communicate in the foreign-language classroom: the Polish EFL                9, 123–133. doi: 10.1037/h0081614
+context. Can. Modern Lang. Rev. 70, 445–473. doi: 10.3138/cmlr.2666
+                                                                                              Clément, R., Gardner, R., and Smythe, P. (1980). Social and individual factors in
+  Bárkányi, Z. (2021). Motivation, self-efficacy beliefs, and speaking anxiety in           second language acquisition. Can. J. Behav. Sci. 12, 293–302. doi: 10.1037/h0081081
+language MOOCs. ReCALL 33, 143–160. doi: 10.1017/S0958344021000033
+                                                                                               Dewaele, J., and Alfawzan, M. (2018). Does the effect of enjoyment outweigh
+  Bartholomay, E., and Houlihan, D. (2016). Public speaking anxiety scale:                  that of anxiety in foreign language performance? Stud. Second Lang. Learn. Teach.
+preliminary psychometric data and scale validation. Pers. Individ. Dif. 94, 211–215.        8, 21–45. doi: 10.14746/ssllt.2018.8.1.2
+doi: 10.1016/j.paid.2016.01.026
+                                                                                              Dewaele, J., and Dewaele, L. (2018). Learner-internal and learner-external
+  Bashori, M., van Hout, R., Strik, H., and Cucchiarini, C. (2022). Web-based               predictors of Willingness to Communicate in the FL Classroom. J. Eur. Second
+language learning and speaking anxiety. Comput. Assist. Lang. Learn. 35, 1058–              Lang. Assoc. 2, 24–37. doi: 10.22599/jesla.37
+1089. doi: 10.1080/09588221.2020.1770293
+                                                                                              Dewaele, J.-M., and Al-Saraj, T. (2015). Foreign language classroom
+  Blume, B., Dreher, G., and Baldwin, T. (2010). Examining the effects of                   anxiety of Arab learners of English: the effect of personality, linguistic and
+communication apprehension within assessment centres. J. Occup. Org. Psychol.               sociobiographical variables. Stud. Second Lang. Learn. Teach. 5, 205–230.
+83, 663–671. doi: 10.1348/096317909X463652                                                  doi: 10.14746/ssllt.2015.5.2.2
+
+
+
+
+Frontiers in Psychology                                                                11                                                                      frontiersin.org
+Gao                                                                                                                                                10.3389/fpsyg.2022.972671
+
+
+
+
+  Dewaele, J.-M., and MacIntyre, P. (2014). The two faces of Janus? Anxiety and                Liu, M., and Huang, W. (2011). An exploration of foreign language anxiety and
+enjoyment in the foreign language classroom. Stud. Second Lang. Learn. Teach. 4,             English learning motivation. Educ. Res. Int. 2011, 1–8. doi: 10.1155/2011/493167
+237–274. doi: 10.14746/ssllt.2014.4.2.5
+                                                                                               Liu, M., and Xiangming, L. (2019). Changes in and effects of anxiety on English
+  Dikmen, M. (2021). EFL learners foreign language learning anxiety and language             test performance in Chinese postgraduate EFL classrooms. Educ. Res. Int. 2019,
+performance: A meta-analysis study. Int. J. Contemp. Educ. Res. 8, 206–222.                  1–11. doi: 10.1155/2019/7213925
+doi: 10.33200/ijcer.908048
+                                                                                               Lucas, S. E. (2013). English public speaking and the cultivation of
+  Estaji, M., and Farahanynia, M. (2019). The immediate and delayed effect of                talents for Chinese college students. Chinese J. Appl. Linguist. 36, 163–182.
+dynamic assessment approaches on EFL learners’ oral narrative performance                    doi: 10.1515/cjal-2013-0011
+and anxiety. Educ. Assess. 24, 135–154. doi: 10.1080/10627197.2019.15
+                                                                                               MacIntyre, P. (2007). Willingness to communicate in the second language:
+78169
+                                                                                             understanding the decision to speak as a volitional process. Modern Lang. J. 91,
+  Fredrickson, B. (2013). Updated thinking on positivity ratios. Am. Psychol. 68,            564–576. doi: 10.1111/j.1540-4781.2007.00623.x
+814–822. doi: 10.1037/a0033584
+                                                                                               MacIntyre, P. D. (1999). “Language anxiety: a review of the research for language
+  Galante, A. (2018). Drama for L2 speaking and language anxiety: Evidence from              teachers,” in Affect in Foreign Language and Second Language Learning: A Practical
+Brazilian EFL learners. RELC J. 49, 273–289. doi: 10.1177/0033688217746205                   Guide to Creating a Low-Anxiety Classroom Atmosphere, ed D. J. Young (Boston,
+                                                                                             MA: McGraw-Hill), 24–45.
+  Gardner, R., and Smythe, P. (1975). Second Language Acquisition: A Social
+Psychological Approach. Research Bulletin No. 332, University of Western Ontario.              MacIntyre, P. D. (2017). “An overview of language anxiety research and
+                                                                                             trends in its development,” in New Insights Into Language Anxiety: Theory,
+  Gardner, R., Smythe, P., and Clément, R. (1979). Intensive second language
+                                                                                             Research and Educational Implications, eds C. Gkonou, M. Daubncy, and J.-M.
+study in a bicultural milieu: an investigation of attitudes, motivation and language
+                                                                                             Dewaele (Bristol, UK: Multilingual Matters), 11–30. doi: 10.21832/97817830977
+proficiency. Lang. Learn. 29, 305–320. doi: 10.1111/j.1467-1770.1979.tb01071.x
+                                                                                             22-003
+  Gilkinson, H. (1942). Social fears as reported by students in college speech
+                                                                                               MacIntyre, P. D., and Gardner, R. C. (1991). Methods and results in the study
+classes. Speech Monographs 9, 141–160. doi: 10.1080/03637754209390068
+                                                                                             of anxiety and language learning: a review of the literature. Lang. Learn. 4, 85117.
+  Horwitz, E. (2010). Foreign and second language anxiety. Lang. Teach. 43,                  doi: 10.1111/j.1467-1770.1991.tb00677.x
+154–167. doi: 10.1017/S026144480999036X
+                                                                                               Mak, B. (2011). An exploration of speaking-in-class anxiety with Chinese ESL
+  Horwitz, E. (2017). “On the misreading of Horwitz, Horwitz and Cope (1986)                 learners. System 39, 202–214. doi: 10.1016/j.system.2011.04.002
+and the need to balance anxiety research and the experiences of anxious language
+                                                                                               Mandler, G., and Sarason, S. (1952). A study of anxiety and learning. J. Abnorm.
+learners,” in New Insights into Language Anxiety: Theory, Research and Educational
+                                                                                             Soc. Psychol. 47, 166–173. doi: 10.1037/h0062855
+Implications, eds C. Gkonou, M. Daubncy, and J.-M. Dewaele (Bristol, UK:
+Multilingual Matters), 31–48. doi: 10.21832/9781783097722-004                                 McCroskey, J. (1970). Measures of communication-bound anxiety. Speech
+                                                                                             Monographs 37, 269–277. doi: 10.1080/03637757009375677
+  Horwitz, E. K., Horwitz, M. B., and Cope, J. (1986). Foreign language classroom
+anxiety. Modern Lang. J. 70, 125–132. doi: 10.1111/j.1540-4781.1986.tb05256.x                  Muchnick, A. G., and Wolfe, D. E. (1982). Attitudes and motivations
+                                                                                             of American students of Spanish. Can. Modern Lang. Rev. 38, 2622281.
+  Huang, H. (2018). Modeling the relationships between anxieties and
+                                                                                             doi: 10.3138/cmlr.38.2.262
+performance in second/foreign language speaking assessment. Learn. Individ.
+Differ. 63, 44–56. doi: 10.1016/j.lindif.2018.03.002                                           Mulyono, H., and Saskia, R. (2021). Affective variables contributing
+                                                                                             to Indonesian EFL students’ willingness to communicate within
+  Jebali, A. (2014). Does CMC Reduce Foreign Language Classroom Anxiety?
+                                                                                             face-to-face and digital environments. Cogent Educ. 8, 1911282.
+In Learning and Collaboration Technologies. Technology-Rich Environments for
+                                                                                             doi: 10.1080/2331186X.2021.1911282
+Learning and Collaboration, Vol. 8524, Lecture Notes in Computer Science (Cham:
+Springer International Publishing), 277–287. doi: 10.1007/978-3-319-07485-6_28                 Öztürk, G., and Gürbüz, N. (2013). The impact of gender on foreign
+                                                                                             language speaking anxiety and motivation. Procedia-Soc. Behav. Sci. 70, 654–665.
+  Jiang, Y., and Dewaele, J. M. (2019). How unique is the FL classroom
+                                                                                             doi: 10.1016/j.sbspro.2013.01.106
+enjoyment and anxiety of Chinese EFL earners? System 82, 13–25.
+doi: 10.1016/j.system.2019.02.017                                                              Pan, H., Xia, F., Kumar, T., Li, X., and Shamsy, A. (2022). Massive open online
+                                                                                             course versus flipped instruction: impacts on foreign language speaking anxiety,
+  Jin, Y., Dewaele, J., and MacIntyre, P. (2021). Reducing anxiety in the
+                                                                                             foreign language learning motivation, and learning attitude. Front. Psychol. 13,
+foreign language classroom: A positive psychology approach. System. 101, 102604.
+                                                                                             833616. doi: 10.3389/fpsyg.2022.833616
+doi: 10.1016/j.system.2021.102604
+                                                                                               Park, G. (2014). Factor analysis of the foreign language classroom anxiety scale
+  Kralova, Z., Skorvagova, E., Tirpakova, A., and Markechova, D. (2017). Reducing
+                                                                                             in Korean learners of English as a foreign language. Psychol. Rep. 115, 261–275.
+student teachers’ foreign language pronunciation anxiety through psycho-social
+                                                                                             doi: 10.2466/28.11.PR0.115c10z2
+training. System 65, 49–60. doi: 10.1016/j.system.2017.01.001
+                                                                                               Pintrich, P., and Schunk, D. (2014). Motivation in Education: Theory, Research
+  Lang, P. J. (1971). “The application of psychophysiological methods to the
+                                                                                             and Applications (4th Edn). Harlow, UK: Pearson Education.
+study of psycho- therapy ad behavior modification,” in Handbook of Psychotherapy
+and Behavior Change, eds A. E. Bergin, and S. L. Garfield (New York, NY:                       Reeves, R., Elliott, A., Curran, D., Dyer, K., and Hanna, D. (2021). 360◦
+Wiley), 75–125.                                                                              Video virtual reality exposure therapy for public speaking anxiety: a randomized
+                                                                                             controlled trial. J. Anxiety Disord. 83, 102451. doi: 10.1016/j.janxdis.2021.102451
+  Lee, E. (2016). Reducing international graduate students’ language
+anxiety through oral pronunciation corrections. System, 56, 78–95.                             Sarason, I. G. (1961). Test anxiety and the intellectual performance of college
+doi: 10.1016/j.system.2015.11.006                                                            students. J. Educ. Psychol. 52, 201–206. doi: 10.1037/h0049095
+  Lin, X., Lee, T., Man, R., Poon, S., and Fenwick, E. (2021). Rasch analysis reveals          Sarason, I. G. (1978). “The test anxiety scale: concept and research,” in Stress and
+multidimensionality in the public speaking anxiety scale. Health Serv. Outcomes              anxiety Vol. 5, eds C Spielberger and I. Sarason (New York, NY: John Wiley and
+Res. Methodol. doi: 10.1007/s10742-021-00265-5. [Epub ahead of print].                       Sons), 193–216.
+  Lindner, P., Dagöö, J., Hamilton, W., Miloff, A., Andersson, G., Schill, A.,                  Sarason, I. G. (1984). Stress, anxiety and cognitive interference: reactions to tests.
+et al. (2021). Virtual Reality exposure therapy for public speaking anxiety in               J. Pers. Soc. Psychol. 46, 929–938. doi: 10.1037/0022-3514.46.4.929
+routine care: a single-subject effectiveness trial. Cogn. Behav. Ther. 50, 67–87.
+                                                                                               Satar, H., and Özdener, N. (2008). The effects of synchronous CMC on speaking
+doi: 10.1080/16506073.2020.1795240
+                                                                                             proficiency and anxiety: text versus voice chat. Modern Lang. J. 92, 595–613.
+  Liu, M. (2017). Adult Chinese as a second language learners’ willingness                   doi: 10.1111/j.1540-4781.2008.00789.x
+to communicate in Chinese: effects of cultural, affective, and linguistic
+                                                                                               Scida, E., and Jones, J. (2017). The impact of contemplative practices on foreign
+variables. Psychol. Rep. 120, 423–442. doi: 10.1177/003329411769
+                                                                                             language anxiety and learning. Stud. Second Lang. Learn. Teach. 7, 573–599.
+2808
+                                                                                             Available online at: https://files.eric.ed.gov/fulltext/EJ1165600.pdf
+  Liu, M. (2018). Bilingual/,Mltilingual learners’ willingness to communicate
+                                                                                               Scovel, T. (1978). The effect of affect on foreign language
+in and anxiety on speaking Chinese and their associations with self-
+                                                                                             learning: a review of the anxiety research. Lang. Learn. 28, 129–142.
+rated proficiency in Chinese. Int. J. Biling. Educ. Biling. 21, 54–69.
+                                                                                             doi: 10.1111/j.1467-1770.1978.tb00309.x
+doi: 10.1080/13670050.2015.1127889
+                                                                                               Sevinc, Y. (2018). Language anxiety in the immigrant context: sweaty palms? The
+  Liu, M. (2021). Changes in and effects of TED talks on postgraduate students’
+                                                                                             International Journal of Bilingualism: Cross-disciplinary, Cross-linguistic Studies of
+English speaking performance and speaking anxiety. J. Lang. Educ. 7, 104–118.
+                                                                                             Language Behavior 22, 717–739. doi: 10.1177/1367006917690914
+doi: 10.17323/jle.2021.11632
+
+
+
+
+Frontiers in Psychology                                                                 12                                                                          frontiersin.org
+Gao                                                                                                                                            10.3389/fpsyg.2022.972671
+
+
+
+
+  Sevinç, Y., and Dewaele, J. (2018). Heritage language anxiety and majority                 Tóth, Z. (2007). “Predictors of foreign-language anxiety: Examining the
+language anxiety among Turkish immigrants in the Netherlands. The                          relationship between anxiety and other individual learner variables,” in UPRT 2007:
+International Journal of Bilingualism: Cross-disciplinary, Cross-linguistic                Empirical studies in English applied linguistics, eds J. Horváth and M. Nikolov (Pécs,
+Studies of Language Behavior 22, 159–179. doi: 10.1177/13670069166                         Hungary: Lingua Franca Csoport), 123–148.
+61635
+                                                                                             Tridinanti, G. (2018). The Correlation between speaking anxiety, self-
+  Smith, B., and Caputi, P. (2004). The development of the attitude                        confidence, and speaking achievement of undergraduate EFL students of private
+towards computerized assessment scale. J. Educ. Comput. Res. 31, 407–422.                  university in Palembang. Int. J. Educ. Literacy Stud. 6, 35–39. Available online at:
+doi: 10.2190/R6RV-PAQY-5RG8-2XGP                                                           https://files.eric.ed.gov/fulltext/EJ1201652.pdf
+  Sohrabi, S., and Ahmadi Safa, M. (2020). Group dynamic assessment and EFL                   Woodrow, L. (2006). Anxiety and speaking English as a second language. RELC
+learners’ oral production, motivation, and classroom anxiety. English Teach. Learn.        J. 37, 308–328. doi: 10.1177/0033688206071315
+44, 353–376. doi: 10.1007/s42321-020-00054-2
+                                                                                             Xiangming, L., Liu, M., and Zhang, C. (2020). Technological impact on language
+  Spielberger, C. (1966). Anxiety and Behaviour. New York, NY: Academic Press.             anxiety dynamic. Comput. Educ. 150, 103839. doi: 10.1016/j.compedu.2020.
+                                                                                           103839
+  Spielberger, C. (1980). Test Anxiety Inventory: Preliminary Professional Manual.
+Palo Alto, CA: Consulting Psychologist Press.                                                Yaikhong, K., and Usaha, S. (2012). A measure of EFL public speaking class
+                                                                                           anxiety: scale development and preliminary validation and reliability. English Lang.
+  Spielberger, C., Gorsuch, R., Lushene, R., Vagg, P., and Jacobs, G. (1983).
+                                                                                           Teach. 5, 23–35. doi: 10.5539/elt.v5n12p23
+Manual for the State-Trait Anxiety Inventory (Form Y). Palo Alto, CA: Consulting
+Psychologists Press.                                                                         York, J., Shibata, K., Tokutake, H., and Nakayama, H. (2021). Effect of SCMC on
+                                                                                           foreign language anxiety and learning experience: a comparison of voice, video,
+  Spitzer, R., Kroenke, K., Williams, J., and Löwe, B. (2006). A brief measure
+                                                                                           and VR-based oral interaction. ReCALL 33, 49–70. doi: 10.1017/S0958344020
+for assessing generalized anxiety disorder: the GAD-7. Arch. Intern. Med. 166,
+                                                                                           000154
+1092–1097. doi: 10.1001/archinte.166.10.1092
+                                                                                             Zhang, X. (2019). Foreign language anxiety and foreign language performance:
+  Sun, P., and Teng, L. (2021). Why so nervous? Revisiting the sources
+                                                                                           a meta- analysis. Modern Lang. J. 103, 763–781. doi: 10.1111/modl.
+of speech anxiety in Chinese as a second language. System 103, 102647.
+                                                                                           12590
+doi: 10.1016/j.system.2021.102647
+                                                                                             Zheng, C., Wang, L., and Chai, C. (2021). Self-assessment first or peer-
+   Taat, S., Samuel, M. S. G., Rasoolimanesh, S. M., and Ponniah, L. S. (2020).
+                                                                                           assessment first: effects of video-based formative practice on learners’ English
+Development and validation of Foreign Language Speaking Anxiety Scale in
+                                                                                           public speaking anxiety and performance. Comput. Assist. Lang. Learn.
+light of facilitative and debilitative anxiety. Appl. Linguist. Res. J. 4, 136–147.
+                                                                                           doi: 10.1080/09588221.2021.1946562. [Epub ahead of print].
+doi: 10.14744/alrj.2020.07830
+                                                                                             Zheng, Y., and Cheng, L. (2018). How does anxiety influence language
+ Tanielian, A. R. (2014). Foreign language anxiety in a new English program in
+                                                                                           performance? From the perspectives of foreign language classroom anxiety
+Thailand. Int. Educ. J.: Comp. Perspect. 13, 60–81.
+                                                                                           and cognitive test anxiety. Lang Test Asia. 8, 13. doi: 10.1186/s40468-018-
+  Thompson, A., and Lee, J. (2012). Anxiety and EFL: does multilingualism matter?          0065-4
+Int. J. Biling. Educ. Biling. 16, 730–749. doi: 10.1080/13670050.2012.713322
+                                                                                             Zhou, L., Xi, Y., and Lochtman, K. (2020). The relationship between
+  Thompson, A., and Lee, J. (2014). The impact of experience abroad and                    second language competence and willingness to communicate: The
+language proficiency on language learning anxiety. TESOL Q. 48, 252–274.                   moderating effect of foreign language anxiety. J. Multiling. Multicult. Develop.
+doi: 10.1002/tesq.125                                                                      doi: 10.1080/01434632.2020.1801697
+
+
+
+
+Frontiers in Psychology                                                               13                                                                       frontiersin.org
+

@@ -1,0 +1,470 @@
+                              International Journal of Comparative Literature & Translation Studies
+                                                                  ISSN: 2202-9451
+                                                                 www.ijclts.aiac.org.au
+
+
+
+A Pen-Eye-Voice Approach Towards The Process of Note-Taking and Consecutive
+Interpreting: An Experimental Design
+
+Sijia Chen*
+Department of Linguistics, Macquarie University, Australia
+Corresponding Author: Sijia Chen, E-mail: sijia.rachel.chen@gmail.com
+
+
+ ARTICLE INFO                            ABSTRACT
+
+Article history                          Interpreting is a cognitively demanding language-processing task. Investigating the process of
+Received: February 10, 2018              interpreting helps to explicate what happens inside the black box of interpreters’ minds, with
+Accepted: April 04, 2018                 implications on how the human mind processes language under taxing conditions. Since the
+Published: April 30, 2018                interpreting process involves multitasking, it is challenging to develop an experimental design to
+Volume: 6 Issue: 2                       investigate this process. In the case of consecutive interpreting (CI), it is particularly challenging
+                                         because different methods need to be applied to tap into the two phases of CI, which involve
+                                         different combinations of sub-tasks. This paper advocates the use of a triangulation of pen
+                                         recording, eye tracking and voice recording to investigate the process of note-taking and CI.
+Conflicts of interest: None
+Funding: None
+
+
+Keywords:
+Experimental Design,
+Consecutive Interpreting,
+Note-taking,
+Pen Recording,
+Eye Tracking,
+Voice Recording
+
+
+INTRODUCTION                                                           activity from both a cognitive and a linguistic point of view.
+Interpreting is an intriguing, challenging, and complex lan-           Similar to SI, it requires a high level of bilingual language
+guage-processing task. Ever since interpreting research be-            processing and challenges the interpreter’s cognitive system
+                                                                       by requiring multi-tasking under strict time constraints. But
+gan to be established as a field of study in its own right in
+                                                                       CI also introduces a new challenge: note-taking (note 1). In
+the mid-1970s (Pöchhacker, 2004, p. 81), there has been a
+                                                                       addition to listening to the source speech and producing a
+strong interest in uncovering what is happening in interpret-
+                                                                       target speech, CI requires the interpreter to perform the sub-
+ers’ minds while they perform this extraordinary task. Re-
+                                                                       tasks of note-writing and note-reading, making the process
+searchers with a background in psychology have attempted
+                                                                       of note-taking and CI a particularly interesting topic of re-
+to shed light on how the human mind processes language
+                                                                       search.
+under severe stress and while engaging in heavy multi-task-
+                                                                           A potentially important reason for the lack of research on
+ing by investigating the cognitive processes in interpreting           the process of CI is inadequate process-oriented methods in the
+(e.g. Barik, 1973; Christoffels, 2004; Christoffels & De               field of interpreting studies. This paper introduces an experi-
+Groot, 2004, 2005; De Groot, 1997; Gerver, 1974a, 1974b,               mental design to investigate note-taking and CI, with an aim
+1976; Goldman-Eisler, 1972; Köpke & Signorelli, 2012). Re-             to collect detailed data on both the process (the two CI phases)
+searchers from within the field of interpreting, in turn, have         and the product (the interpreting performance) of CI. The de-
+approached the topic from an inter-disciplinary perspective            sign triangulates pen recording (mainly targeting Phase I of
+that benefits from the theoretical and empirical findings in           CI), eye tracking (mainly targeting Phase II of CI) and voice
+the cognitive sciences (e.g. Lambert, 1988; Moser-Mercer,              recording (mainly targeting the interpreting performance).
+1997; Seeber, 2011, 2013; Shlesinger, 2000).
+    However, most of the process-oriented research approach-
+ing interpreting from a cognitive perspective focuses on si-           CI AND NOTE-TAKING
+multaneous interpreting (SI), while consecutive interpreting           CI was the first form of interpreting used at international
+(CI) is often neglected (Chen, 2017a). CI is an interesting            conferences and dominated the market in the first half of the
+
+
+Published by Australian International Academic Centre PTY.LTD.
+Copyright (c) the author(s). This is an open access article under CC BY license (https://creativecommons.org/licenses/by/4.0/)
+http://dx.doi.org/10.7575/aiac.ijclts.v.6n.2p.1
+2                                                                                                               IJCLTS 6(2):1-8
+
+
+20th century. It gradually gave way to SI, which was made           in the interpreting process. This has motivated subsequent
+possible by the development of electronic equipment, in             research to target more specific note-taking features and to
+multilateral and multilingual conference settings. However,         examine them empirically.
+CI remains the preferred mode in the context of “bilateral in-          Some of the most important variables investigated are:
+teractions with only two languages involved and in settings         the choice of form (e.g. Dai & Xu, 2007; Dam, 2004a), the
+where confidentiality, intimacy and directness of interaction       choice of language (e.g. Abuín González, 2012; Dai & Xu,
+are given priority over time efficiency”, such as high-lev-         2007; Dam, 2004a, 2004b; Szabó, 2006), and the relation
+el diplomatic encounters, business negotiations, ceremoni-          between note-taking and interpreting performance (e.g. Car-
+al speeches and press conferences (Dam, 2010, p. 76). CI            doen, 2013; Dai & Xu, 2007; Dam, 2007; Dam, Engberg, &
+remains an important component in most interpreter train-           Schjoldager, 2005). The choice of form refers to the choice
+ing programmes. Its significance is manifested in the large         between language and symbol, and the choice between ab-
+quantities of master’s theses on the subject (note 2). Even in      breviation and full word; the choice of language refers to the
+places where the market is largely dominated by SI, train-          choice between source and target language, and the choice
+ing in CI is believed to be a good way of preparing students        between native and non-native language (Dam, 2004a). The
+for SI (Gile, 2001). Furthermore, CI is frequently introduced       studies have contributed valuable empirical data for a deeper
+to language students as a way of reinforcing language skills        understanding of the topic. For example, there is a gener-
+(e.g. Henderson, 1976; Hill, 1979; Paneth, 1984).                   al preference for language over symbol (Dai & Xu, 2007;
+    Given the important role CI plays in the above contexts,        Dam, 2004a, 2004b; Lung, 2003), and a source language
+there exists a considerable limitation in the literature in that    dominance in the notes taken by student interpreters (Abuín
+process-oriented cognitive investigations have rarely been          González, 2012; Andres, 2002; Dai & Xu, 2007; Lim, 2010;
+carried out on CI. CI is an interesting activity from both a cog-   Lung, 2003). However, most of the studies are product ori-
+nitive and a linguistic point of view. Similar to SI, it requires   ented, which means that they only look at the final product of
+a high level of bilingual language processing and challenges        note-taking (the notes produced), without an in-depth analy-
+the interpreter’s cognitive system by requiring multi-tasking       sis of the interpreting process.
+under strict time constraints. But CI also introduces a new             Nevertheless, some studies have taken a process-oriented
+challenge: note-taking. In addition to listening to the source      approach to note-taking and CI, and two examples would
+speech and producing a target speech, CI requires the inter-        be Andres (2002) and Orlando (2011). Andres (2002) used
+preter to perform the tasks of note-writing and note-reading.       time-coded videos to analyse the time span between the mo-
+                                                                    ment a source speech unit was spoken and the moment it
+In Phase I of CI, interpreters listen to and analyse the source
+                                                                    was noted down. It was the first study to record the note-tak-
+speech, keep parts of the speech in their working memory,
+                                                                    ing process in detail. Orlando (2010) used the Livescribe
+and write down notes. In Phase II, interpreters read back
+                                                                    Smartpen to record the process of note-taking. The question-
+their notes, retrieve information from their working memory,
+                                                                    naire results he collected from students showed encourag-
+and produce a target speech. Both phases depend heavily on
+                                                                    ing potentials for the technology to be applied in teaching
+note-taking – this unique and distinctive feature of CI.
+                                                                    and learning. However, both methods that have been used
+    Note-taking has been a topic of interest in interpreting
+                                                                    have important limitations: video recording involves deter-
+research for over half a century (see Chen (2016) for a re-
+                                                                    mining the start of note-taking by manually checking the
+view). The well-developed volume of literature on consec-
+                                                                    video and its timestamp; the Smartpen does not report the
+utive note-taking started with a series of books and articles
+                                                                    moment-to-moment changes in pen position in fine details
+introducing various note-taking systems and principles.
+                                                                    (e.g. coordinates).
+They were published in different languages, each generat-               This paper attempts to revisit the topic of note-taking and
+ing a profound influence in its own country and some even           CI and propose an experimental design that could potentially
+reached beyond (e.g. Allioni, 1989; Becker, 1972; Gillies,          address some of the limitations with previous research. The
+2005; Gran, 1982; Ilg, 1988; Kirchhoff, 1979; Matyssek,             design combines product analysis with process investiga-
+1989; Rozan, 1956/2002). Recommendations were made on               tion, drawing on the conjoint approaches of pen recording,
+such skills as noting the idea and not the word, how to use         eye tracking and voice recording.
+symbols, how to use abbreviations, and how to note links,
+negations, and emphasis.
+    The note-taking systems seem to be well-developed,              A PEN-EYE-VOICE DESIGN
+but when it comes to teaching and learning note-taking              This paper introduces an exploratory design involving pen
+skills, both teachers and students find it challenging. A cou-      recording, eye tracking and voice recording with the purpose
+ple of studies (e.g. Alexieva, 1994; Gile, 1991) found that         of gaining further insights into the process of note-taking and
+note-taking diverted students’ attention and even led to a          CI. Pen recording is mainly targeting Phase I of CI, in which
+degradation in interpreting performance. Researchers who            interpreters listen to the source speech and write down notes.
+have approached the topic form cognitive and linguistic per-        Eye tracking is mainly targeting Phase II of CI, in which
+spectives (Kirchhoff, 1979; Kohn & Albl-Mikasa, 2002; Se-           interpreters read back their notes and produce a translated
+leskovitch, 1975) found that there was a concurrent storage         speech. Voice recording is mainly serving the purpose of re-
+of information in notes and in memory, and a competition for        cording the interpreting performance, while also document-
+cognitive resources between note-taking and other activities        ing a retrospection on the note-taking process.
+A Pen-Eye-Voice Approach Towards the Process of Note-Taking and Consecutive
+Interpreting: An Experimental Design                                                                                           3
+
+
+Pen Recording                                                    ear-pen span is a useful indicator of cognitive processing
+The apparatus used for pen recording was the Wacom Cin-          during note-taking.
+tiq 13HD (a 13-inch LCD tablet with a resolution set at
+1366×768 pixels) and the Wacom Pro Pen. The system was           Processing the pen data
+chosen because it aims to cater to graphic designers who
+                                                                 The software has many functions for displaying and analys-
+have very high requirements in terms of the precise control
+                                                                 ing the recorded pen data (Figure 2 is a screenshot of the
+of the pen on the tablet surface. It is ergonomically designed
+                                                                 software in the analysis mode). The most useful function
+to mimic natural writing and painting. Another reason for        for the current design is the “Word separation” tool, which
+choosing this system is because it is compatible with the        semi-automatically separates the written texts into words (in
+Eye and Pen software (note 3), one of the core software          the case of this design, note units). Although manual work
+products powering the experiment. The software piloted a         was required to correct the separations, this function allowed
+laptop computer which was linked to the pen recording ap-        very accurate data to be reported for each individual note
+paratus. The software carried out three tasks: controlling the   unit (e.g. start and end time, duration, distance, speed, etc.).
+experiment, collecting the pen data, and processing the pen      Labels could be created for each note unit so that qualitative
+data.                                                            data could be added to each note and exported for further
+                                                                 analysis. For example, for note unit no.13 (see bottom left of
+Controlling the experiment                                       Figure 2), texts 1 to 6 documented the form and language of
+                                                                 the note unit as well as its content, meaning, and correspond-
+The experiment and its procedures were programmed into           ing source speech unit. The labels indicated that this note
+the software, which then controlled the progress of the ex-      unit was language (“L” in Text 1), in English (“E” in Text 2),
+periment and interacted with the participant. For example,       and an abbreviation (“A” in Text 3). It contained three letters
+in Phase I of CI, when finishing one page of note-taking, the    “svs” (Text 4), meaning “services” (Text 5) and correspond-
+participant could use the pen to click on a button displayed     ing to the word “services” (Text 6) in the source speech. In
+on the tablet screen called “New Page” (Figure 1) and the
+software would create a new blank page for note-taking.
+The participant could use as many pages as needed. When
+the listening and note-writing phase was finished, the par-
+ticipant only needed to click a button called “Begin Inter-
+preting” (Figure 1) and the software would automatically
+turn to the first page of notes written by the participant.
+Then the participant could read back the notes and produce
+a target speech. In this phase, new buttons such as “Turn
+Page” (which turns to the next page of written notes) and
+“Next Part” (which plays the next segment of the source
+speech) would appear on the screen, so that the participant
+could interact with the software to navigate through the
+pages of written notes. The tablet screen would only react       Figure 1. A screenshot of the tablet in the recording mode
+to the tip of the digital pen, so the participant could write
+as naturally as possible and did not need to worry about
+triggering any buttons by touching the screen with their
+hands.
+
+
+Collecting the pen data
+The software collected the spatial and temporal data about
+the pen as it moved across the tablet surface. For example,
+data was recorded for each pen stroke in terms of the dis-
+tance (how far the pen travelled across the surface), dura-
+tion (for how long the pen was in touch with the tablet),
+and speed (how fast the pen was moving). Spatial data was
+reported in centimetres and temporal data was reported in
+milliseconds. The software also kept a session log for each
+trial, documenting the time every action took place during
+the recording (e.g. the source speech segment started play-
+ing, the participant started writing, etc.). This function was
+crucial for the calculation of one type of data, the ear-pen
+span, which is the time span between the moment a speech         Figure 2. A sample screenshot of the Eye and Pen software in the
+unit is heard and the moment it is written down in notes. The    analysis mode
+4                                                                                                              IJCLTS 6(2):1-8
+
+
+this way, the exported file contained both quantitative and       An AOI was drawn for each note unit and labelled accord-
+qualitative data (Figure 3).                                      ing to the note’s form and language (e.g., an English abbre-
+                                                                  viation). This allowed further analysis to be carried out when
+                                                                  comparing the eye movement data between two note-taking
+Eye Tracking
+                                                                  choices (e.g. the dwell time on Chinese vs English notes).
+The apparatus
+There were a few prerequisites for selecting the type of eye      Voice recording
+tracker to be used in this experimental design. First, the eye
+tracker needed to allow the interpreter to speak freely, thus     Voice recording during the interpreting process was collect-
+eliminating the use of eye trackers that require chin rests.      ed via the eye tracker (the audio files were extracted), and
+Second, the eye tracker needed to be usable in a handwriting      voice recording during retrospection was collected via a lap-
+situation. In particular, the eye camera(s) could not be masked   top computer. The voice data were used for several different
+by the participant’s forearms in movement. Head-mounted           purposes in this experimental design.
+eye trackers which are mounted directly on the participants           First and foremost, the interpreting performance was
+could meet these requirements. Third, for the comfort of the      recorded. The audio recordings were later transcribed and
+participant and ecological validity of the experiment, a light-   provided to a group of raters for evaluation. This generated
+weight eye tracker that could be attached to the participant      performance scores used for exploring the relationship be-
+easily was preferable.                                            tween note-taking and interpreting performance.
+    The eye tracker used in this design was the SensoMotoric          Second, voice recording was used during cued retrospec-
+Instruments (SMI) Eye Tracking Glasses 2 (ETG2). It is a          tion. Immediately after the interpreting tasks, the participants
+light-weight (47 g), head-mounted eye tracker in the shape        were provided with their notes for cued retrospection. They
+of a pair of glasses. The eye tracker uses dark pupil tracking.   were asked to provide as much information as they could
+It has a tracking accuracy of.5° over all distances and a sam-    remember about the note-taking process, including but not
+pling rate of 60 Hz. The eye tracker has a built-in high-defi-    limited to: what each note unit was; what it stood for; wheth-
+nition camera for scene recording. This camera recorded           er it was symbol or language, and if language, whether it
+both the video and the audio during the entire note-taking        was abbreviation or full word, Chinese or English. This is an
+and interpreting process. The SMI software iView ETG and          important step because note-taking in CI is highly individu-
+BeGaze were used with default settings for eye data record-       alised, and the handwriting of interpreters could sometimes
+ing and analysis respectively. The experiment took place in       be difficult for others to decipher.
+a sound-proof studio with constant artificial illumination to         Third, the source speech audio files were used together
+avoid any distractions or disruption to the recording of eye      with the session logs kept by the Eye and Pen software to
+data.                                                             calculate the ear-pen span, an important indicator of cogni-
+                                                                  tive processing.
+Semantic Gaze Mapping
+                                                                  Tasks
+Semantic Gaze Mapping is an analysis function of the soft-
+ware BeGaze. It can map gaze data from videos to static pic-      To make the data more generalizable, two CI tasks covering
+tures. The pages of notes taken by the interpreters were saved    both directions of interpreting (between Chinese and En-
+as pictures by the Eye and Pen software. These pictures were      glish) were designed to account for both the source/target
+imported into BeGaze and used as reference images. The gaze       language status and the native/non-native language status.
+data on the scene video (a video of what the participant saw      The two tasks, English to Chinese (E-C) and Chinese to En-
+during interpreting) were be mapped onto the reference imag-      glish (C-E), were carefully created through a series of proce-
+es. After all relevant eye data were mapped onto the images,      dures to control for variance.
+AOIs were drawn on the images instead of on the scene video,          First, two English scripts (on similar topics) were
+which could increase the accuracy and efficiency of analysis.     created by the author and edited by an experienced
+
+
+
+
+Figure 3. A sample data output of pen recording
+A Pen-Eye-Voice Approach Towards the Process of Note-Taking and Consecutive
+Interpreting: An Experimental Design                                                                                                  5
+
+
+university lecturer in Australia (a native English speak-          note units and to collect additional qualitative data for
+er) to make them: (1) as comparable as possible, and (2)           the interpretation of the results. The questionnaire was
+suitable to be read out loud and recorded as a speech. The         designed to collect such information as the participants’
+edited scripts were analysed using CPIDR, a computer               familiarity with the task topics, how they felt about using
+programme that could automatically determine the prop-             the digital pen and the eye tracker, and other feedback
+ositional idea density. The results show that they were            about the experiment.
+similar in terms of length (number of words and propo-
+sitions) and idea density. One of the scripts was used to
+                                                                   DATA AND ANALYSIS
+create the E-C task.
+    Second, the other script was translated by the author into     The main sources of data that were collected using the
+her A language (Chinese), and refined by two Chinese-speak-        designed experiment are summarised in Table 1. Because
+ing editors at a local Chinese radio station to make it suitable   note-taking in interpreting is a highly individualised activ-
+to be read out loud and recorded as a speech. This script was      ity, the number of note units produced in different cate-
+used to create the C-E task.                                       gories both within and between the interpreters differed.
+    Third, the edited English and Chinese scripts were re-         Wherever applicable, the data should be standardised by
+corded into audio by a native Australian English speaker           calculating the mean. For example, if the number of Chi-
+(the university lecturer) and a native Mandarin Chinese            nese notes written by a participant is n, then the ear-pen
+speaker (a radio personality) respectively. The recordings         span of Chinese notes (EPSc) of that participant is calcu-
+were carried out in professionally soundproofed rooms.             lated as:
+The speakers were required to record a natural speech with                   1
+steady pace. They were allowed to restart any sentence at          EPSC =      × (EPS1 + EPS2 + ... + EPSn )
+                                                                             n
+any time when needed. These false starts were later edited
+(see step four).                                                       The standardisation could create paired samples with the
+    Four, the recorded audio files were imported into Au-          same size. In this way, paired-samples t-tests can be used to
+dacity, a sound-editing programme, for further refinement          compare between the note-taking choices in different forms
+to address such issues as false starts, unfinished sentences,      (language vs. symbol; abbreviation vs. full word) and lan-
+and background noises (e.g. turning page). After edited, both      guages (Chinese vs. English). The Pearson’s correlation can
+tasks were about five minutes long and divided into three
+segments each.
+
+
+The Experimental Setup
+The digital tablet was linked to a laptop computer powered
+by the Eye and Pen software, which controlled the experi-
+ment procedures, interacted with the participant, and record-
+ed the pen data. The eye tracker (a pair of eye tracking glass-
+es) was linked to another laptop which recorded the eye data.
+The Eye and Pen software controlled the play of the sources
+speech and the eye tracker recorded the sound during the
+entire interpreting process, so the two pieces of data could
+be synchronised via the sound track. The experimental setup        Figure 4. The experimental set-up
+is shown in Figure 4.
+                                                                    Table 1. Data that can be collected using the experimental
+Procedures                                                          design in this paper
+The experiment took place in four main procedures: prac-            Source                 Data
+tice, task performance, retrospection and post-experiment           Pen recording          All written note units (including the
+questionnaire. The practice session was designed to fa-                                    form, language, content, meaning, and
+miliarise the participants with the experimental proce-                                    corresponding source speech unit)
+dures and the apparatus, especially the digital pen and                                    The distance, duration, speed and
+the eye tracker. The task performance session involved                                     ear‑pen span of all note units
+two CI tasks: C-E and E-C. The order of the tasks was               Eye tracking           Eye movement measures such as
+randomised so that about half of the participants start-                                   regression rate, first fixation duration,
+ed with the C-E task and the other half started with the                                   first‑pass dwell time, second‑pass
+E-C task. Rest was allowed between tasks if needed. The                                    dwell time, total dwell time, number of
+retrospection session was cued by the written notes and                                    fixations, number of revisits, average
+                                                                                           fixation duration, and skip rate
+participants were instructed to recall whatever they could
+remember about the note-taking process. This was main-              Voice recording        Interpreting performance and audio of
+ly designed to help the researcher accurately identify the                                 retrospection
+6                                                                                                           IJCLTS 6(2):1-8
+
+
+be used to explore the relation between note-taking choices           formation Network Bulletin (CIRIN Bulletin) at www.
+and interpreting performance.                                         cirinandgile.com.
+    A pilot and a main study using this design have been re-     3.   More detailed information about the software can be
+ported elsewhere (Chen, 2017b, 2017c). The studies show               found on http://eyeandpen.net/en/.
+that the ample empirical data collected during the experi-
+ment could reveal important traces of processing and efforts
+                                                                 REFERENCES
+in note-taking and CI. A unique array of indicators can be
+generated for estimating the physical, temporal and cogni-       Abuín González, M. (2012). The language of consecutive in-
+tive demands of note-writing and note-reading, indicators            terpreters’ notes: Differences across levels of expertise.
+that could be useful in future studies on related topics.            Interpreting, 14(1), 55–72. doi:10.1075/intp.14.1.03abu
+                                                                 Alexieva, B. (1994). On teaching note-taking in consecutive
+                                                                     interpreting. In C. Dollerup & A. Lindegaard (Eds.),
+DISCUSSION                                                           Teaching translation and interpreting 2: Insights, aims,
+This paper introduces an experimental design to cater to             visions (pp. 199–206). Amsterdam: John Benjamins.
+process research on note-taking and CI. CI is a special and      Allioni, S. (1989). Towards a grammar of consecutive inter-
+complicated language processing task which involves the              pretation. In L. Gran & J. M. Dodds (Eds.), The theoret-
+simultaneous sub-tasks of listening and writing in Phase             ical and practical aspects of teaching conference inter-
+I and reading and speaking in Phase II. Previous studies             pretation (pp. 191–197). Udine: Campanotto.
+have so far mainly focused on the product of note-tak-           Andres, D. (2002). Konsekutivdolmetschen und notation
+ing (written notes) and CI (the interpreting performance),           [Consecutive interpreting and note-taking]. Frankfurt:
+without investigating into the process. This design trian-           Peter Lang.
+gulates the methods of pen recording, eye tracking and           Barik, H. C. (1973). Simultaneous interpretation: Tempo-
+voice recording to allow for a combined analysis of pro-             ral and quantitative data. Language and Speech, 16(3),
+cess and product. Detailed data can be collected during              237–270. doi:10.1177/002383097301600307
+the process of note-taking and CI, particularly the pen          Becker, W. (1972). Notizentechnik [Note-taking]. Germer-
+movements (distance, duration and speed) and ear-pen                 sheim: BBK.
+span during note-writing, and the eye movements during           Cardoen, H. (2013). The effect of note-taking on target-text
+note-reading.                                                        fluency. In G. González Núñez, Y. Khaled, & T. Voinova
+    It has to be admitted that the design has several limita-        (Eds.), Emerging research in translation studies: Select-
+tions. First, there is a considerable amount of manual work          ed papers of the CETRA Research Summer School 2012
+involved in initial processing of the pen data (see section          (pp. 1–22). Leuven: CETRA.
+3.1.3) and the eye data (see section 3.2.2), as well as pre-      Chen, S. (2016). Note-taking in cvonsecutive interpret-
+paring the data for analysis (see section 4). Second, the dig-       ing: A review with special focus on Chinese-En-
+ital pen and tablet selected in this design for data accuracy        glish literature. The Journal of Specialised Transla-
+and precision are based on a sacrifice of ecological validity.       tion, 26, 151‑171.
+Other apparatus, for example, a digital pen with ink which       Chen, S. (2017a). The construct of cognitive load in inter-
+can write on real paper, can be used to increase the ecolog-         preting and its measurement. Perspectives, 25(4), 640-
+ical validity of the experiment, on condition that the data          657. doi:10.1080/0907676X.2016.1278026
+quality can be guaranteed. Third, the eye tracker selected in    Chen, S. (2017b). Note-taking in consecutive interpreting:
+this design for ecological validity and availability reasons         New data from pen recording. Translation and Inter-
+is a low speed one (records at 60 Hz). In addition, this eye         preting, 9(1), 4–23. doi:10.12807/ti.109201.2017.a02
+tracker is not supported by the Eye and Pen software, re-        Chen, S. (2017c). The process of note-taking and consecu-
+sulting in a post-hoc data synchronisation. Other eye track-         tive interpreting: Evidence from digital pen recording.
+ers could be explored to see if they perform better than the         Manuscript submitted for publication.
+selected one.                                                    Christoffels, I. K. (2004). Cognitive studies in simultaneous
+    The pen-eye-voice experimental design points out some            interpreting (Unpublished doctoral thesis), University
+future directions for interpreting research, especially pro-         of Amsterdam, Amsterdam.
+cess-oriented research, and potentially contributes to lan-      Christoffels, I. K., & De Groot, A. M. B. (2004). Compo-
+guage processing research in general. Hopefully researchers          nents of simultaneous interpreting: Comparing inter-
+could join the effort in using a triangulation of methods to         preting with shadowing and paraphrasing. Bilingualism:
+investigate into the intriguing and challenging topic of in-         Language and Cognition, 7(3), 227–240. doi:10.1017/
+terpreting.                                                          S1366728904001609
+                                                                 Christoffels, I. K., & De Groot, A. M. B. (2005). Simultane-
+                                                                     ous interpreting: A cognitive perspective. In J. F. Kroll
+END NOTES                                                            & A. M. B. De Groot (Eds.), Handbook of bilingualism:
+1.   In this paper, CI refers to long consecutive where sys-         Psycholinguistic approaches (pp. 454–479). New York:
+     tematic note-taking is used.                                    Oxford University Press.
+2.   Interested readers can find the theses reported in vari-    Dai, W., & Xu, H. (2007). 汉英交替传译过程中译员笔记
+     ous issues of the Conference Interpreting Research In-          特征实证研究——以职业受训译员和非职业译员为
+A Pen-Eye-Voice Approach Towards the Process of Note-Taking and Consecutive
+Interpreting: An Experimental Design                                                                                          7
+
+
+     例 [An empirical study of the features of interpreters’      Gran, L. (1982). L’annotazione grafica nell’interpretazione
+     notes in Chinese-English consecutive interpreting: The           consecutiva [Note-taking in consecutive interpreting].
+     examples of professionally trained and unprofessional            Trieste: Università degli Studi di Trieste.
+     interpreters]. Foreign Language Teaching and Research,      Henderson, J. A. (1976). Note-taking for consecutive inter-
+     39(2), 136‑144.                                                  preting. Babel, 22(3), 107-116.
+Dam, H. V. (2004a). Interpreters’ notes: On the choice of        Hill, J. K. (1979). Consecutive interpreting in advanced lan-
+     form and language. In G. Hansen, K. Malmkjær, & D.               guage work. Meta, 24(4), 442-450. doi:10.7202/003071ar
+     Gile (Eds.), Claims, changes and challenges in Transla-     Ilg, G. (1988). La prise de notes en interprétation consécutive.
+     tion Studies (pp. 251–261). Amsterdam: John Benjamins.           Une orientation générale [Note-taking in consecutive in-
+Dam, H. V. (2004b). Interpreters’ notes: On the choice                terpretation: A general approach]. Parallèles, 9, 9–13.
+     of language. Interpreting, 6(1), 3–17. doi:10.1075/         Kirchhoff, H. (1979). Die notationssprache als hilfsmittel
+     intp.6.1.03dam                                                   des konferenzdolmetschers im konsekutivvorgang [The
+Dam, H. V. (2007). What makes interpreters’ notes efficient?:         language of note-taking as a tool for the conference in-
+     Features of (non-)efficiency in interpreter’s notes for          terpreter in consecutive interpreting]. In W. Mair & E.
+     consecutive. In Y. Gambier, M. Shlesinger, & R. Stol-            Sallager (Eds.), Sprachtheorie und sprachpraxis [Lan-
+     ze (Eds.), Doubts and directions in Translation Studies:         guage theory and language practice] (pp. 121-133).
+     Selected contributions from the EST Congress, Lisbon             Tübingen: Gunter Narr.
+     2004 (pp. 183–197). Amsterdam: John Benjamins.              Kohn, K., & Albl-Mikasa, M. (2002). Note-taking in consec-
+Dam, H. V. (2010). Consecutive interpreting. In Y. Gam-               utive interpreting: On the reconstruction of an individu-
+     bier & L. van Doorslaer (Eds.), Handbook of transla-             alised language. Linguistica Antverpiensia, 1, 257-272.
+     tion studies: Volume 1 (pp. 75–79). Amsterdam: John         Köpke, B., & Signorelli, T. M. (2012). Methodological as-
+     Benjamins.                                                       pects of working memory assessment in simultaneous
+Dam, H. V., Engberg, J., & Schjoldager, A. (2005). Mod-               interpreters. International Journal of Bilingualism,
+     elling semantic networks on source and target texts in           16(2), 183-197. doi:10.1177/1367006911402981
+     consecutive interpreting: A contribution to the study       Lambert, S. (1988). Information processing among confer-
+     of interpreters’ notes. In H. V. Dam, J. Engberg, &              ence interpreters: A test of the depth-of-processing hy-
+     H. Gerzymisch-Arbogast (Eds.), Knowledge systems                 pothesis. Meta, 33(3), 377-387. doi:10.7202/003380ar
+     and translation (Vol. 7, pp. 227–254). Berlin: Mouton       Lim, H.-O. (2010). Doing a double take on note-taking. Fo-
+     de Gruyter.                                                      rum, 8(1), 161–179.
+De Groot, A. M. B. (1997). The cognitive study of translation    Lung, R. (2003). Taking “notes” seriously in the interpre-
+     and interpretation: Three approaches. In J. H. Danks, G.         tation classroom. In Á. Collados Aís, M. M. Fernández
+     M. Shreve, S. B. Fountain, & M. K. McBeath (Eds.),               Sánchez, & D. Gile (Eds.), La evaluación de la cali-
+     Cognitive processes in translation and interpreting              dad en interpretación: investigación [The evaluation
+     (pp. 25–56). London and New Delhi: Thousand Oaks.                of quality in interpretation: Research] (pp. 199–205).
+Gerver, D. (1974a). The effects of noise on the performance           Granada: Comares.
+     of simultaneous interpreters: Accuracy of performance.      Matyssek, H. (1989). Handbuch der notizentechnik für dol-
+     Acta Psychologica, 38(3), 159–167.                               metscher [Handbook of note-taking for interpreters].
+Gerver, D. (1974b). Simultaneous listening and speaking               Heidelberg: Julius Groos.
+     and retention of prose. Quarterly Journal of Experimen-     Moser-Mercer, B. (1997). Beyond curiosity: Can interpret-
+     tal Psychology, 26(3), 337–341.                                  ing research meet the challenge? In J. H. Danks, G. M.
+Gerver, D. (1976). Empirical studies of simultaneous inter-           Shreve, S. B. Fountain, & M. K. McBeath (Eds.), Cogni-
+     pretation: A review and a model. In R. B. W. Anderson            tive processes in translation and interpreting (pp. 176–
+     & R. W. Brislin (Eds.), Translation: Applications and            195). London and New Delhi: Thousand Oaks.
+     research (pp. 165–207). New York: Gardner Press.            Orlando, M. (2010). Digital pen technology and consecutive
+Gile, D. (1991). Prise de notes et attention en début d’ap-           interpreting: Another dimension in note-taking training
+     prentissage de l’interprétation consécutive–une expéri-          and assessment. The Interpreters’ Newsletter, 15, 71–86.
+     ence– démonstration de sensibilisation [Note-taking and     Orlando, M. (2011). Beyond pen and paper: Note-taking
+     attention at the beginning of consecutive interpreting           training and digital technology. In A. Arnall & U. Ozo-
+     learning –an experience–demonstration of awareness].             lins (Eds.), Proceedings of the “Synergies!” Biennial
+     Meta, 36(2–3), 431–439.                                          National Conference of the Australian Institute of Inter-
+Gile, D. (2001). The role of consecutive in interpreter train-        preters and Translators: AUSIT 2010 (pp. 76–85). New-
+     ing: A cognitive view. Retrieved 26 November 2016,               castle: Cambridge Scholars Publishing.
+     from AIIC http://aiic.net/page/377/                         Paneth, E. (1984). Training in note-taking (For interpreting).
+Gillies, A. (2005). Note-taking for consecutive interpreting:         In W. Wilss & G. Thome (Eds.), Die theorie des über-
+     A short course. Manchester and Kinderhook: St. Jerome.           setzens und ihr aufschlußwert für die übersetzungs- und
+Goldman-Eisler, F. (1972). Segmentation of input in simulta-          dolmetschdidaktik [The theory of translation and its
+     neous translation. Journal of Psycholinguistic Research,         value for translating-interpreting dichotomy] (pp. 326–
+     1(2), 127–140.                                                   332). Tübingen: Gunter Narr.
+8                                                                                                            IJCLTS 6(2):1-8
+
+
+Pöchhacker, F. (2004). Introducing interpreting studies.       Seleskovitch, D. (1975). Langage, langues et mémoire: étude
+    London and New York: Routledge.                                de la prise de notes en interprétation consécutive [Speech,
+Rozan, J.-F. o. (1956/2002). Note-taking in consecutive in-        language, and memory: A study of note-taking in consec-
+    terpreting (A. Gillies, Trans.). Cracow: Tertium Society       utive interpreting]. Paris: Minard Lettres Mod ernes.
+    for the Promotion of Language Studies.                     Shlesinger, M. (2000). Strategic allocation of working
+Seeber, K. G. (2011). Cognitive load in simultaneous inter-        memory and other attentional resources in simulta-
+    preting: Existing theories - new models. Interpreting,         neous interpreting (Doctoral dissertation), Bar-Ilan
+    13(2), 176–204. doi:10.1075/intp.13.2.02see                    University, Israel.
+Seeber, K. G. (2013). Cognitive load in simultaneous inter-    Szabó, C. (2006). Language choice in note-taking for con-
+    preting: Measures and methods. Target, 25(1), 18–32.           secutive interpreting. Interpreting, 8(2), 129–147.
+    doi:10.1075/target.25.1.03see                                  doi:10.1075/intp.8.2.02sza
+

@@ -1,0 +1,471 @@
+                                                                                                                                      BRIEF RESEARCH REPORT
+                                                                                                                                         published: 09 October 2020
+                                                                                                                                    doi: 10.3389/fpsyg.2020.570017
+
+
+
+
+                                            Influence of COVID-19 on the
+                                            Perception of Academic
+                                            Self-Efficacy, State Anxiety, and Trait
+                                            Anxiety in College Students
+                                            Inmaculada Alemany-Arrebola 1* , Gloria Rojas-Ruiz 2 , Juan Granda-Vera 3 and
+                                            Ángel Custodio Mingorance-Estrada 2
+                                            1
+                                             Department of Developmental and Educational Psychology, Universidad de Granada, Granada, Spain, 2 Department
+                                            of Didactics and School Organization, Universidad de Granada, Granada, Spain, 3 Department of Didactics of Musical,
+                                            Plastic and Body Expression, Universidad de Granada, Granada, Spain
+
+
+                                            The worldwide pandemic situation caused by coronavirus disease 2019 (COVID-19) has
+                                            led to a state of confinement of the population, which has caused, following consulted
+                                            research, an increase in stress. Faced with this situation, the Spanish university not
+                                            only had to adapt to the changes derived from the causes of the pandemic but
+                                            also had to face a new methodological model—e-learning teaching—for which not all
+                                            teachers and students were prepared. This could cause an increase in stress due to
+                           Edited by:       the uncertainty caused by this time of change. This research analyzes the relationship
+                Michael S. Dempsey,
+      Boston University, United States
+                                            between perceived self-efficacy in the confinement period and the level of trait anxiety
+                       Reviewed by:
+                                            (TA) and state anxiety (SA) during COVID-19. Four hundred twenty-seven students
+             Melissa Christine Davis,       from the University of Granada (Spain) participated in this study. The adaptation of
+     Edith Cowan University, Australia      two scales that measure perceived academic self-efficacy and anxiety (TA and SA) has
+             Nelly Lagos San Martín,
+       University of the Bío Bío, Chile     been applied. The results indicated that there was an inversely proportional relationship
+                 *Correspondence:           between anxiety and self-efficacy; men showed the highest perception of self-efficacy,
+        Inmaculada Alemany-Arrebola         while women had higher scores in TA and SA; the latter was accentuated in cases
+                    alemany@ugr.es
+                                            when a relative died. To conclude, students who show a higher level of anxiety (TA and
+                    Specialty section:      SA) express more negative emotions and also perceive themselves with less academic
+          This article was submitted to     self-efficacy. Therefore, a stressful situation (pandemic and confinement) together with
+              Educational Psychology,
+                a section of the journal
+                                            a critical event (illness and death of a relative/friend due to COVID-19) increases anxiety
+                Frontiers in Psychology     levels and influences the perception of academic self-efficacy.
+           Received: 05 June 2020
+                                            Keywords: COVID-19, perceived academic self-efficacy trait anxiety, state anxiety, higher education, health
+      Accepted: 10 September 2020           sciences
+        Published: 09 October 2020
+                               Citation:
+    Alemany-Arrebola I, Rojas-Ruiz G,       INTRODUCTION
+                      Granda-Vera J and
+       Mingorance-Estrada ÁC (2020)         March 2020 in Spain, the first period of the state of alarm caused by coronavirus disease 2019
+               Influence of COVID-19 on
+                                            (COVID-19) was declared. This led to the confinement of the population.
+            the Perception of Academic
+  Self-Efficacy, State Anxiety, and Trait
+                                               Among the containment measures adopted in the university field was the suspension of face-to-
+           Anxiety in College Students.     face educational activity. As a result, a more online-focused delivery of education was considered.
+             Front. Psychol. 11:570017.     This change affected more than 89.4% of higher education institutions in European countries,
+    doi: 10.3389/fpsyg.2020.570017          Argentina, and Russia (Marinoni et al., 2020). García-Peñalvo (2020) indicated that, although
+
+
+Frontiers in Psychology | www.frontiersin.org                                     1                                        October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                      Influence COVID-19 in College Students
+
+
+
+the digitization of the Spanish university began a decade ago, we         American College Health Association (2019), data indicated that
+have focused on face-to-face teaching. However, in this time of           26% of college students reported feeling very depressed compared
+isolation, it is necessary to integrate technology into classrooms        to 43% who indicated that they were overwhelmed by anxiety.
+(Mingorance et al., 2019). But any change generated many                  But in addition, the situation of isolation increased psychological
+uncertainties in the university context. Thus, not attending face-        pressure (Xiao, 2020); the symptoms persisted even after the
+to-face lessons made the American students worried, nervous,              confinement (Pfefferbaum and North, 2020).
+and anxious; therefore, 75% of them would like to go back to                  Regarding the psychological impact, Li et al. (2020) reported
+face-to-face interactions (Kelly, 2020).                                  that 28.8% of the Chinese respondents suffered anxiety symptoms
+    Confinement, fear of the unknown, and all these changes               from moderate to severe and 8.1% responded that they had stress
+caused by the health situation of COVID-19 have increased                 levels (from moderate to severe); Chinese and Canadian women
+negative emotions in the Peruvian population, which might harm            suffered from higher levels of stress, anxiety, and depression (Cao
+mental health (Huarcaya-Victoria, 2020). According to Ozamiz              et al., 2020; Taylor et al., 2020). In the same line, Vera-Villaroel
+et al. (2020), in their research within the Spanish population,           (2020) indicated that the stress generated by the global pandemic
+at the moment, it is difficult to know the psychological and              was related to anxiety, and women presented higher levels than
+emotional consequences of this situation, but it is evident               men (Gutiérrez-García and Landeros-Velázquez, 2018). During
+that they can lead to anxiety disorders, depression, stress, and          the COVID-19 crisis, 7% of the general Chinese population
+increased consumption of harmful substances (Asmundson and                suffered symptoms of depression (Kang et al., 2020), increasing
+Taylor, 2020; Ozamiz et al., 2020; Shigemura et al., 2020; Torales        anxiety, depression, and outrage (Dubey et al., 2020).
+et al., 2020; Valiente et al., 2020; Wang C. et al., 2020).                   Furthermore, anxiety is indirectly related to academic
+    Other investigations delved into the effects of infectious            performance and directly related to the perception of academic
+diseases, such as the research carried out by DiGiovanni et al.           self-efficacy (Gutiérrez-García and Landeros-Velázquez, 2018).
+(2004) about the severe acute respiratory syndrome (SARS) virus           Therefore, 29% of the Spanish university students with a high
+in Toronto, Li et al. (2011) about the H1N1 virus or influenza A          level of stress had low levels of self-efficacy (Navarro-Mateu et al.,
+in Chinese university students, Taylor et al. (2008) about equine         2020). In this line, anxiety was negatively related to academic self-
+influenza in the Australian population, and Tucci et al. (2017)           efficacy (Gutiérrez-García and Landeros-Velázquez, 2018) and
+about the Ebola virus in Occidental Africa and the Zika virus             positively to state anxiety (SA) in Nigerian university students
+in Brazil and Puerto Rico. They concluded that, during this               (Onyeizugbo, 2010).
+pandemic situation, the risk of psychological problems increased              On the other hand, the perceived academic self-efficacy in
+in the population. Due to the nature of the virus and the                 the academic environment and the performance of university
+fact that is very contagious, among other reasons, the general            students are factors that are positively related. This is stated
+Chinese population experienced these situations with an increase          by Colom (2012) and Ahmadi (2020) who found that Iranian
+in anxiety, depression, and other stress reactions (Wang Y. et al.,       students’ self-perceptions about their own ability and competence
+2020), incrementing psychological anguish if there was a loss of a        to perform a certain task is significantly associated with academic
+relative (Mohammed et al., 2015; Ho et al., 2020), results obtained       performance. A subsequent study confirmed the influence that
+in Chinese and Nigerian populations.                                      academic self-efficacy and emotions have on the academic success
+    The university environment is not exempt from all these               of university students. Thus, higher levels of positive emotionality
+factors. Focusing on the Science, Technology, Engineering and             were related to higher levels of success (De la Fuente et al., 2019).
+Mathematics (STEM) student body in the United States, these                   At the academic level, academic self-efficacy was related
+new circumstances originating from COVID-19 was joined to                 to performance and indirectly influenced academic aspirations
+the many demanding aspects of this educational stage, such as             (Ahmadi, 2020). In addition, the stress generated by the academic
+academic success (Hall and Sverdlik, 2016). Azad et al. (2017)            context (overload of tasks, pressure due to work, frequent
+and the American College Health Association (2019) reported               evaluations, and the pandemic situation, among others) could
+that, faced with the pandemic situation, Turkish and American             lower expectations of self-efficacy. Thus, 29% of students with
+university students, respectively, had a high risk of suffering           high levels of stress showed low levels of self-efficacy, concluding
+anxiety, depression, and panic attacks; these were the most               that there is an inversely proportional relationship (Navarro-
+common disorders. In addition, having someone close diagnosed             Mateu et al., 2020). These findings highlight the importance
+with COVID-19 increased the risk of higher anxiety levels in              of these variables for academic performance since those who
+Chinese population (Cao et al., 2020).                                    had great academic self-efficacy also presented more study
+    Furthermore, the university context is potentially stressful,         and cognitive tools that helped organize themselves better
+and the situation generated by COVID-19 could have a negative             (Delgado et al., 2019).
+impact on students. Although there is little research that analyzes           Some research indicated that there were no differences
+the impact of the pandemic on Chinese students and its influence          between women and men in academic self-efficacy (Rivera-
+on academic expectations, some studies concluded that 21.3%               Heredia et al., 2016; Hernández-Jácquer, 2018); however,
+of Medicine students showed mild anxiety, 2.7% moderate                   Narváez-Olmedo et al. (2018) concluded that it is men who
+anxiety, and 0.9% severe levels of anxiety. Having relatives or           showed the highest perception of academic self-efficacy.
+acquaintances infected with COVID-19 was a risk factor (Cao                   Academic self-efficacy is a variable to be considered in the
+et al., 2020). In the survey to college students conducted by the         university context, as it indicates students’ future goals according
+
+
+Frontiers in Psychology | www.frontiersin.org                         2                                    October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                        Influence COVID-19 in College Students
+
+
+
+to their abilities, such as achievement motivation, access to               state of alarm was declared due to COVID-19. For this
+scholarships, academic performance, or permanence in higher                 purpose, the delegates of the courses from the faculties of the
+education (Borzone, 2017). But, in this time of confinement,                University of Granada at the Melilla Campus (Spain) were
+when we have quickly moved from face-to-face teaching to                    contacted via e-mail. The questionnaires were uploaded to
+remote emergency teaching (Abreu, 2020), it was important                   the Google Form application (free access) with instructions
+to analyze whether this improvised change could affect the                  on how to complete it. Furthermore, students were asked to
+expectations of perceived self-efficacy of university students to           explicitly consent to participate in this experience willingly and
+achieve academic success, since students were not prepared.                 anonymously, following the indications given by the Committee
+    There is little research on the impact of the pandemic and              on Publication Ethics (COPE).
+its influence on levels of anxiety in university students, and                 The questionnaire, https://forms.gle/yP9vgWmAs7e8b6WE7,
+even less related to expectations of academic self-efficacy. For            consisted of three sections:
+this reason, the objective of this research is to analyze the
+relationship between perceived self-efficacy and trait anxiety (TA)            1. The sociodemographic data section collected information
+and SA, during the first moments of COVID-19, since it was an                     on age, ongoing studies, if he/she suffered/had suffered
+exceptional situation to learn how university students responded                  from COVID-19, and if any relative or friend suffered/had
+to critical situations (related to SA). In addition, the situation of             suffered from COVID-19 and if they had died of this cause.
+uncertainty and ignorance about the disease was high, generating               2. The “Adaptation of the Specific Perceived Self-Efficacy
+a great concern in the Spanish population and, more specifically,                 Scale in Confinement Situations by COVID-19 (ASPS-
+in university students, given the challenges they faced with the                  COVID-19)” Scale was based on the “Academic Situations
+closure of the university.                                                        Specific Perceived Self-Efficacy Scale” by García-Fernández
+    There were two hypotheses: (1) there is an inversely                          et al. (2010), consisting of 10 items, with a 4-point Likert-
+proportional relationship between academic self-perception and                    type response format that ranged from 1 (never) to 4
+TA and SA; and (2) the students are more sensitive to this                        (always). The minimum score was 10 and the maximum
+situation if they manifest higher TA and also if they or their                    was 40, with a reliability of 0.92. The objective was
+relatives and friends have suffered from COVID-19.                                to measure the expectations of self-efficacy in specific
+                                                                                  situations in the educational context in university students
+                                                                                  at the time of isolation due to the pandemic. Therefore, the
+MATERIALS AND METHODS                                                             text clarification “during the confinement due to COVID-
+                                                                                  19” was added to the items of the original scale, keeping the
+The design used in this research was a retrospective or ex                        original answer format, so the higher the score, the greater
+post facto study (Sharma, 2019) with a cross-sectional design                     the perceived academic self-efficacy.
+to collect data.                                                               3. The “Adaptation of the Trait Anxiety/State Anxiety Scale in
+                                                                                  Confinement Situations by COVID-19 (ATA/SA-COVID-
+Participants                                                                      19)” Scale was based on the Spanish adaptation of the
+The research was carried out in the Melilla Campus at the                         “State-Trait Anxiety Inventory (STAI)” by Spielberger et al.
+University of Granada (UGR) (Spain). For the selection of the                     (1982). The scale was composed of 20 items for the
+participating sample, a non-probability sampling was used, using                  Trait Anxiety Subscale (TA) and 20 for the State Anxiety
+the virtual snowball technique (Baltar and Gorjup, 2012).                         Subscale (SA). The response formats ranged from 0 (hardly
+    The selected sample consisted of 427 university students with                 ever) to 3 (almost always). The internal consistency indices
+an average age of 21.30 years (SD = 3.27), ranging 20 years,                      were 0.96 and 0.88, respectively. The ATA/SA-COVID-19
+minimum age is 18 and maximum age is 41. Eighty-four of the                       was made up of 54 items, 28 for TA and 26 for SA. The
+participants were men (19.7%), and 342 were women (80.1%).                        answer had a 4-point Likert-scale format that ranged from
+This percentage is a reflection of the feminization of the degrees                1 (not at all) to 4 (very often). The minimum score was
+in nursing and education sciences. A total of 52.3% (n = 227) of                  28 for TA and 26 for SA. Items were added and repeated
+participants were enrolled in the Faculty of Education and Sport                  in both scales to measure the influence of the pandemic
+Sciences, 37.6% (n = 160) were enrolled in the Faculty of Nursing,                on the emotional and motivational factors that might
+3.3% (n = 14) belonged to the Faculty of Social Sciences, and 5.9%                affect academic goals, such as Anger, Outrage, Boredom,
+(n = 25) studied master’s degrees.                                                Distraction, Discouragement, and Despondency. Positive
+    In addition, 1.6% (n = 7) of the students had suffered/were                   items scored inversely (TA: 2, 5, 7, 10, and 15; SA: 1, 2, 5, 8,
+suffering from COVID-19 compared to 98.4% (n = 420) who                           10, 11, 15, 16, 20, and 27), so that the higher the score, the
+answered no. In addition, 23.2% (n = 99) students affirmed that                   higher the anxiety level.
+a friend or a relative had suffered from COVID-19, and of these,
+10.8% (n = 46) died of it.                                                  Data Analysis
+                                                                            Statistical software SPSS 25.0 was used for conducting descriptive
+Measures and Procedure                                                      analysis of the data, ANOVA test, reliability statistics, and
+The questionnaires were administered online in March.                       multivariate analysis. Statistical significance was set at p < 0.05.
+This was the time of greatest uncertainty and when the                      Effect size was reported with Cohen’s.
+
+
+Frontiers in Psychology | www.frontiersin.org                           3                                    October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                                    Influence COVID-19 in College Students
+
+
+
+
+RESULTS                                                                                xNODECEASED = 13.52; t = −2.243; p < 0.05; dCOHEN = −0.708;
+                                                                                       rSIZEEFFECT = 0.334). The size effect was large.
+Table 1 showed the reliability and descriptive analyses of the                             Multivariate inferential analyses, using SA and TA as
+total score of the different scales used. As it can be observed,                       covariates and their influence on perceived self-efficacy,
+the reliability was very high in the three instruments used. In                        showed significant differences (F 2,426 = 7.57, p < 0.000;
+relation to the TA Subscale and in the SA Subscale of the ATA/SA-                      ηp2parcial = 0.035), which indicated that the higher the levels
+COVID-19, items 1, 5, 6, 13, and 18 and items 19, 21, 22,                              of TA and SA, the worse the perception of self-efficacy in
+and 24 were removed, respectively, as the corrected item–total                         academic performance.
+correlation was under 0.30. The two subscales were composed                                Regarding the second hypothesis, firstly, in the TA and SA
+of 24 items, with a very high inner consistency index, which was                       subscales, students were classified into three groups in such a
+measured with the Cronbach’s alpha.                                                    way that the first group, with a low level of anxiety, was the
+    In relation to the first hypothesis, the relationship between                      one that obtained average scores below the 20th percentile. The
+ASPS-COVID19 and the ATA/SA-COVID-19 subscales was                                     group with moderate anxiety level ranged from the 21st to the
+analyzed. The Pearson’s correlation coefficients indicated                             79th percentile. Last, the third group, with high anxiety levels,
+moderate and significant (p < 0.001) relationships between                             obtained means over the 80th percentile. These were the criteria
+the scales (Table 2), thus increasing anxiety-reduced perceived                        for the three scales. In Table 3, students are presented according
+academic self-efficacy.                                                                to their level of TA and SA.
+    Furthermore, in relation to the ASPS-COVID-19 scale,                                   In addition, the students who presented high scores on the TA
+students were classified into three groups: low perception                             Scale were selected (PC80 x̄ ≥ 76). They were a total of 89 (21.07%
+of academic self-efficacy (means below the 20th percentile,                            of the total sample). In this group, nine were men (10.1%) and 80
+x̄ ≤ 16), moderate level of self-efficacy (means between                               were women (89.9%), only two university students (one man and
+the 21st percentile to the 79th percentile, x̄ ≥ 17.00                                 one woman) had COVID19 (2.2%). Furthermore, 39 students
+to x̄ ≤ 26.00), and high level of academic self-efficacy                               had a relative or a friend who had suffered from the disease
+(x̄ ≥ 27.00). The data showed that the students with the                               (43.8%), of whom 11 died (12.4%). Of the 89 university students,
+lowest levels of self-efficacy were 99 (23.2%), of which 42                            79 (88.8%) also showed high levels of SA (PC80 x̄ ≥ 77) and
+(42.4%) presented very high levels of both TA and SA; 39                               10 (14.6%) moderate levels. Sixty-seven were women (83.8%)
+women and three men presented the highest level of SA. In                              and nine were men (16.2%); two of them had suffered from
+addition, one student had suffered from the disease, 19 had                            the disease. In relation to whether a relative/friend suffered/had
+a relative who had suffered from it, of whom five had died                             suffered from COVID-19, 35 answered yes and 12 reported they
+from COVID-19.                                                                         died of the virus.
+    The inferential analysis based on the sex variable showed                              In the analyses of the students (n = 427), TA and SA
+significant differences. Women showed lower levels of self-                            showed that the SA was high in this pandemic time during the
+efficacy than men (x̄MEN = 14.73; x̄WOMEN = 12.91; t = 3,295;                          confinement, the analyzed data showed significant differences,
+p < 0.005;dCOHEN = 0.717; rSIZEEFFECT = 0.337). The size effect                        increasing the SA in this pandemic time (TA = 63.74; SA = 66.55;
+was large. Regarding whether any relative had died, data indicated                     t = −7.212; p < 0.005; dCOHEN = −0.206; rSIZEEFFECT = −0.102);
+that the students who had lost a relative scored lower in the                          the size effect was medium. Although there were no significant
+perception of academic self-efficacy (xYES DECEASED = 11.69;                           differences, the SA was higher in the students who had a sick
+
+
+TABLE 1 | Descriptive statistics for the scales.
+
+                           Scales                                N         Mean        Standard deviation    Minimum        Maximum         Skewness            α
+
+ASPS-COVID19 10 items                       427                21.11       6.17              10.00             37.00            −0.019        0.914
+ATA/SA-COVID-19                 Trait Anxiety (TA) 28 items     427        54.84             11.04             29.00            80.00         −0.080         0.880
+                                State Anxiety (SA) 22 items     427        74.74             11.37             49.00            102.00        −0.008         0.863
+
+N, participants; α, Cronbach’s alpha. ASPS-COVID-19, Adaptation of the Specific Perceived Self-Efficacy Scale in Confinement Situations by COVID-19; ATA/SA-COVID-
+19, Adaptation of the Trait Anxiety/State Anxiety Scale in Confinement Situations by COVID-19.
+
+
+TABLE 2 | Correlation between scales.
+
+                                     Scales                                               ASPS-COVID-19                ATA-COVID-19               ASA-COVID-19
+
+                                ASPS-COVID19                                                     1                        −0.471                       −0.441
+
+ATA/SA-COVID-19                   Adaptation of Trait Anxiety (ATA-COVID-19)                  −0.471                        1                          0.774
+                                 Adaptation of State Anxiety (ASA-COVID-19)                   −0.441                      0.774                          1
+
+ASPS-COVID-19, Adaptation of the Specific Perceived Self-Efficacy Scale in Confinement Situations by COVID-19; ATA/SA-COVID-19, Adaptation of the Trait
+Anxiety/State Anxiety Scale in Confinement Situations by COVID-19.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                      4                                     October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                                         Influence COVID-19 in College Students
+
+
+
+TABLE 3 | Description of the students according to their level of TA and SA (N = 427).
+
+                                                                                                   Trait Anxiety (TA)                                          Total
+
+                                                                Low levels (PC < 20)              Medium levels PC < 21 a               High levels
+                                                                     x̄ ≤ 51.00                   PC > 79 x̄ ≥ 52; x̄ ≤ 75.00        PC > 80 x̄ ≥ 76.00
+
+State anxiety (SA)        Low levels (PC < 20) x̄ ≤ 57.00               N = 80                              N = 26                          N=3               N = 109
+                                                                        18.7%                                6.1%                           0.7%              25.5%
+                          Medium levels PC < 21 a                       N = 29                             N = 144                         N = 33             N = 109
+                          PC > 79 x̄ ≥ 58.00; x̄ ≤ 76.00
+                                                                         6.8%                               33.7%                           7.7%              48.2%
+                          High levels PC > 80 x̄ ≥ 77.00                 N=0                                N = 22                         N = 90             N = 109
+                                                                         0.0%                                5.2%                          21.1%              26.2%
+Total                     109                                            192                                 126                             427
+                          25.5%                                         45.0%                               29.5%                           100%
+
+PC, percentile; N, participants; x̄, mean.
+
+
+relative who died of COVID-19 (TA = 63.06; SA = 67.46;                                   aspirations (Ahmadi, 2020). In addition, the psychological
+t = −1.101; p > 0.05). The results of the students with high levels                      pressure of the confinement (Xiao, 2020) was joined to the
+of SA (n = 109) indicated that a 100% felt worried and nervous,                          academic demands, workload, and online evaluations that
+90.8% felt distressed, and 80% felt helpless in the situation.                           could negatively affect the perception of academic self-efficacy
+    Among the characteristics presented by the students with                             (Navarro-Mateu et al., 2020), generating higher levels of anxiety
+high levels of TA (n = 126) and in relation to their teaching-                           in university students (Huarcaya-Victoria, 2020). In addition,
+learning process, the data indicated that they were unfocused                            not attending classes due to the closure of universities was
+(91.1%), unmotivated (98.8%), and discouraged (100%) in the                              a factor of concern and anxiety (Kelly, 2020), since the
+situation they were experiencing (95%). In relation to how they                          work methodology changed (Abreu, 2020) when the students
+experienced the confinement, 91% felt angry, 85% outraged, and                           were not prepared.
+80% felt unhappy about the pandemic.                                                         As for the second hypothesis, there was a directly
+                                                                                         proportional relationship between TA and SA. The students
+                                                                                         with the highest TA also increased their level of SA
+DISCUSSION AND CONCLUSION                                                                during COVID-19. This might be due to the fact that the
+                                                                                         pandemic generated a stressful situation causing highly
+The objective of this research is to analyze the relationship                            negative emotions, mainly in students who had someone
+between perceived self-efficacy and TA and SA during the first                           close diagnosed with COVID-19 (Cao et al., 2020) and
+moments of COVID-19. With this objective, the “Academic                                  those who reported the death of a relative or a friend
+Situations Specific Perceived Self-Efficacy Scale” and “State-Trait                      (Mohammed et al., 2015; Ho et al., 2020). Thus, the data
+Anxiety Inventory (STAI)” questionnaires were adapted.                                   showed that students with high levels of SA indicated feeling
+   The reliability found in the ASPS-COVID-19 was similar to                             distressed and helpless in this situation, as reported by the
+that obtained by García-Fernández et al. (2010). In the same                             American College Health Association (2019).
+way, the ATA/SA-COVID-19 Subscales obtained high internal                                    Regarding the analyses of the sex variable, men showed a
+consistency indices similar to Fonseca-Pedrero et al. (2012).                            better perception of self-efficacy, data consistent with those
+   Regarding the first hypothesis, the data showed that there was                        found by Narváez-Olmedo et al. (2018). On the other hand,
+an inversely proportional relationship between the perception                            women presented higher levels of anxiety, as reflected by
+of academic self-efficacy and anxiety, both TA and SA, results                           Gutiérrez-García and Landeros-Velázquez (2018), Cao et al.
+in line with the research of Gutiérrez-García and Landeros-                              (2020), and Taylor et al. (2020). Their SA increased in stressful
+Velázquez (2018), Navarro-Mateu et al. (2020), and Colom                                 situations, such as the death of a relative (Ho et al., 2020),
+(2012). One explanation might be that anxiety is related to                              which directly affected the perception of self-efficacy; this result
+both cognitive and motivational and emotional processes. In                              coincided with Gutiérrez-García and Landeros-Velázquez (2018)
+this way, negative emotions such as tension about how students                           and De la Fuente et al. (2019) who came to the conclusion
+experienced the pandemic and a high level of concern could                               of the relationship between self-efficacy and emotionality.
+decrease the levels of achievement and self-efficacy (De la Fuente                       Gender differences in academic self-efficacy could be associated
+et al., 2019). But also, university students with high levels of                         with socialization processes and the perpetuation of gender
+anxiety showed high scores in demotivation, discouragement,                              stereotypes in young university students, learned within a
+and boredom, results in line with the research of Vancouver                              sociocultural context.
+(2018). These motivational characteristics could negatively affect                           Some limitations must be acknowledged: first, the type of
+the expectations of self-efficacy that, together with the demands                        sampling, but given the situation of confinement, it was the
+of the university context, could interfere with their academic                           only possibility to obtain data. These data were collected at the
+
+
+Frontiers in Psychology | www.frontiersin.org                                      5                                        October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                                            Influence COVID-19 in College Students
+
+
+
+beginning of the pandemic. The cross-sectional methodology                             ETHICS STATEMENT
+of this study was necessary and mandatory, but it has been
+compared with other investigations. For future studies, stratified                     Ethical review and approval was not required for the study
+non-probability sampling will be used and the number of                                on human participants in accordance with the local legislation
+participants will be increased. Secondly, SA and TA and                                and institutional requirements. Written informed consent for
+their relationship with the perception of academic self-efficacy                       participation was not required for this study in accordance with
+have been analyzed, but it is still necessary to include other                         the national legislation and the institutional requirements.
+complementary instruments, such as effects of changes in
+learning through academic performance (grades), resilience, self-
+concept, and cognitive-motivational factors that might affect                          AUTHOR CONTRIBUTIONS
+the variables studied. It will be necessary to continue working
+on the adaptation of the instrument used as well. Third, we                            IA-A contributed to the research conception and design, data
+did not analyze the effect of the methodological change and                            analysis and interpretation, statistical analysis, and critical
+how it affects TA and SA and the perception of academic self-                          revision of the manuscript for important intellectual content.
+efficacy in the e-learning model, so it should be studied in                           GR-R contributed to obtaining information, reading the
+subsequent investigations.                                                             manuscript, and critical revision of the manuscript for important
+    To conclude, students who show a higher level of anxiety                           intellectual content. JG-V contributed to obtaining information,
+(TA and SA) express more negative emotions and also perceive                           reading the manuscript, and critical revision of the manuscript
+themselves with less academic self-efficacy. Therefore, a stressful                    for important intellectual content. ÁM-E contributed to the
+situation (pandemic and confinement) together with a critical                          research conception and design, obtaining information, data
+event (illness and death of a relative/friend due to COVID-                            interpretation, reading the manuscript, and critical revision of
+19) increases anxiety levels and influences the perception of                          the manuscript for important intellectual content. All authors
+academic self-efficacy.                                                                contributed to the article and approved the submitted version.
+    Thus, students in exceptional situations increase their levels
+of anxiety and reduce their perception of academic self-efficacy
+that can put their permanence in higher education at risk.                             ACKNOWLEDGMENTS
+Therefore, it is necessary to follow up on university students after
+confinement in order to explore the causes of anxiety and the                          We are grateful to Ms. Ana Yara Postigo-Fuentes for her
+influence that COVID-19 had on their academic performance                              assistance with the English language.
+and on their permanence in university.
+
+                                                                                       SUPPLEMENTARY MATERIAL
+DATA AVAILABILITY STATEMENT
+                                                                                       The Supplementary Material for this article can be found
+The raw data supporting the conclusions of this article will be                        online at: https://www.frontiersin.org/articles/10.3389/fpsyg.
+made available by the authors, without undue reservation.                              2020.570017/full#supplementary-material
+
+
+REFERENCES                                                                             Cao, W., Fang, Z., Hou, G., Han, M., Xu, X., Dong, J., et al. (2020). The
+                                                                                          psychological impact of the COVID-19 epidemic on college students in China.
+Abreu, J. L. (2020). Times of Coronavirus: Online Education in Response to the            Psych. Res. 287:112934. doi: 10.1016/j.psychres.2020.112934
+   Crisis. Int. J. Good Consci. 15, 1–15.                                              Colom, R. (2012). Psicología de las diferencias individuales: Teoría y práctica.
+Ahmadi, S. (2020). Academic Self-Esteem, Academic Self-Efficacy and Academic              Madrid: Ediciones Pirámide.
+   Achievement: A Path Analysis. J. Foren. Psy. 5:155. doi: 10.35248/2475-319X.        De la Fuente, J., Martínez-Vicente, J. M., Peralta-Sánchez, F. J., Garzón-
+   19.5.155                                                                               Umerenkova, A., Vera, M. M., and Paoloni, P. (2019). Applying the SRL vs. ERL
+American College, and Health Association. (2019). American College Health                 Theory to the Knowledge of Achievement Emotions in Undergraduate University
+   Association- National College Health Assessment II: Reference Group Executive          Students. Front. Psychol. 10:2070. doi: 10.3389/fpsyg.2019.02070
+   Summary Spring 2019. Silver Spring, MD: American College Health                     Delgado, B., Martínez, M. C., Rodríguez, J., and Escortell, R. (2019). Academic
+   Association.                                                                           self-efficacy and emotional intelligence as factors associated with the academic
+Asmundson, G. J., and Taylor, S. (2020). Coronaphobia: Fear and the 2019-                 success of university students. Revista GPT 35, 1–15.
+   nCoV Outbreak. J. Anxiety Disord. 70, 102–196. doi: 10.1016/j.janxdis.2020.         DiGiovanni, C., Conley, J., Chiu, D., and Zaborski, J. (2004). Factors
+   102196                                                                                 influencing compliance with quarantine in Toronto during the 2003
+Azad, N., Shahid, A., Abbas, N., Shaheen, A., and Munir, N. (2017). Anxiety And           SARS outbreak. Biosecur. Bioter. 2, 265–272. doi: 10.1089/bsp.2004.
+   Depression In Medical Students Of A Private Medical College. J. Ayub. Med.             2.265
+   Coll. 29, 123–127.                                                                  Dubey, S., Biswas, P., Ghosh, R., Chatterjee, S., Dubey, M. J., Chatterjee, S., et al.
+Borzone, M. A. (2017). Self-efficacy and academic experiences with university             (2020). Psychosocial impact of COVID-19. Diabet. Metab. Syndr. 14, 779–788.
+   students. Acta Colombiana de Psicología 20, 266–274. doi: 10.14718/ACP.2017.           doi: 10.1016/j.dsx.2020.05.035
+   20.1.13                                                                             Fonseca-Pedrero, E., Paino, M., Sierra-Baigrie, S., Lemos-Giráldez, S., and Muñiz,
+Baltar, F., and Gorjup, M. T. (2012). Muestreo Mixto on line: Una aplicación en           J. (2012). Propiedades psicométricas del “Cuestionario de Ansiedad Estado-
+   poblaciones ocultas. Intang. Cap. 8, 123–149. doi: 10.3926/ic.294                      Rasgo” (STAI) en universitarios. Behav. Psychol. 20, 547–561.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                      6                                            October 2020 | Volume 11 | Article 570017
+Alemany-Arrebola et al.                                                                                                                Influence COVID-19 in College Students
+
+
+
+García-Fernández, J. M., Ingés, C. J., Torregrosa, M. S., Ruiz-Estenan, C., Díaz-          Pfefferbaum, B., and North, C. (2020). Mental Health and the Covid-19 Pandemic.
+    Herrero, A., Pérez-Fernández, E., et al. (2010). Psychometric properties of the           N Engl. J. Med. 7, 300–302. doi: 10.1056/NEJMp2008017
+    Academic Situations Specific Perceived Self-efficacy Scale in a Spanish students       Rivera-Heredia, M. E., Martínez-Fuentes, M., González-Betanzos, F., and Salazar-
+    sample of Compulsory Secondary Education. EJEP 3, 61–74. doi: 10.30552/ejep.              García, M. A. (2016). Self-Efficacy, Social Participation, and Perception
+    v3i1.51                                                                                   Regarding University Services by Sex. Rev. de Psicol. 25, 1–16. doi: 10.5354/
+García-Peñalvo, F. J. (2020). Reference model for virtual education at face-to-face           0719-0581.2017.44842
+    universities. Camp. Virt. 9, 41–56.                                                    Sharma, S. (2019). Experimental and Ex Post Facto Designs. Ph.D. Thesis, Paris:
+Gutiérrez-García, A. G., and Landeros-Velázquez, M. G. (2018). Academic Self-                 Horizons University.
+    efficacy and Anxiety, as a Critical Incident in Female and Male University             Shigemura, J., Ursano, R. J., Morganstein, J. C., Kurosawa, M., and Benedek, D. M.
+    Students. Rev. Costarric. de Psicol. 37, 1–25. doi: 10.22544/rcps.v37i01.01               (2020). Public responses to the novel 2019 coronavirus (2019-nCoV) in Japan:
+Hall, N. C., and Sverdlik, A. (2016). Encouraging realistic expectations in STEM              mental health consequences and target populations. Psych. Clin. Neurosci. 74,
+    students: paradoxical effects of a motivational intervention. Front. Psychol.             281–282. doi: 10.1111/pcn.12988
+    7:1109. doi: 10.3389/fpsyg.2016.01109                                                  Spielberger, C. D., Gorsuch, R. L., and Lushene, R. E. (1982). Manual STAI,
+Hernández-Jácquer, L. (2018). Perfil sociodemográfico y académico en estudiantes              Cuestionario de Ansiedad Estado Rasgo. Madrid: TEA Ediciones.
+    universitarios respecto a su autoeficacia académica percibida. Psicogente 21,          Taylor, M. R., Agho, K. E., Stevens, G. J., and Raphael, B. (2008). Factors influencing
+    35–49. doi: 10.17081/psico.21.39.2820                                                     psychological distress during a disease epidemic: Data from Australia’s first
+Ho, C. S., Chee, C. Y., and Ho, R. C. (2020). Mental health strategies to combat              outbreak of equine influenza. BMC Publ. Health 8:347. doi: 10.1186/1471-2458-
+    the psychological impact of COVID-19 beyond paranoia and panic. Ann. Acad.                8-347
+    Med. Singap. 49(3), 155–160.                                                           Taylor, S., Landry, C. A., Paluszek, M. M., Fergus, T. A., McKay, D., and
+Huarcaya-Victoria, J. (2020). Mental health considerations about the COVID-19                 Asmundsoon, G. J. (2020). COVID stress syndrome: Concept, structure, and
+    pandemic. Rev. Peru. Med. Exp. Salud Pública 37, 327–34 doi: 10.17843/rpmesp.             correlates. Depres. Anxiety 5, 1–9. doi: 10.1002/da.23071
+    2020.372.5419                                                                          Torales, J., O’Higgins, M., Castaldelli-Maia, J. M., and Ventriglio, A. (2020). The
+Kang, L., Li, Y., Hu, S., Chen, M., Yang, C., and Yang, B. (2020). The mental health          outbreak of COVID-19 coronavirus and its impact on global mental health. Int.
+    of medical workers in Wuhan, China dealing with the 2019 novel coronavirus.               J. Soc. Psych. 66(4), 317–320. doi: 10.1177/0020764020915212
+    Lancet Psych. 7:e14. doi: 10.1016/S2215-0366(20)30047-X                                Tucci, V., Moukaddam, N., Meadows, J., Shah, S., Galwankar, S. C., and Kapur,
+Kelly, K. (2020). Results from Top Hat’s COVID-19 Student Survey about Online                 G. B. (2017). The Forgotten Plague: Psychiatric Manifestations of Ebola, Zika,
+    Learning PhilonEdTech. Available online at: https://url2.cl/uFZiv (accessed July          and Emerging Infectious Diseases. J. Glob. Infect. Dis. 9, 151–156. doi: 10.4103/
+    3, 2020).                                                                                 jgid.jgid_66_17
+Li, H. Y., Cao, H., Leung, D. Y., and Mak, Y. W. (2020). The Psychological Impacts         Valiente, C., Vázquez, C., Peinado, V., Contreras, A., and Trucharte, A. (2020).
+    of a COVID-19 Outbreak on College Students in China: A Longitudinal Study.                Estudio nacional representativo de las respuestas de los ciudadanos de España
+    Int. J. Environ. Res. Publ. Health 17:3933. doi: 10.3390/ijerph17113933                   ante la crisis del COVID-19: respuestas psicológicas. Available online at: https:
+Li, J., Chen, S., Zhu, L., and Zhang, W. (2011). Investigation of knowledge of                //n9.cl/pi7n (accessed May 15, 2020).
+    prevention and control and psychological anxiety about H1N1 influenza among            Vancouver, J. B. (2018). “Self-efficacy’s role in unifying self-regulation theories,”
+    college students in a university. Zhengzhou. Modern Prev. Med. 38, 3036–3042.             in Advances in motivation science, ed. A. J. Elliot (Cambridge, MA: Academic
+Marinoni, G., Van’t Land, H., and Jensen, T. (2020). The impact of COVID-19 on                Press), 203–230 doi: 10.1016/bs.adms.2018.01.005
+    Higher Education around the world. IAU Global Survey Report UNESCO.                    Vera-Villaroel, P. (2020). Psychology and COVID-19: an analysis from the basic
+Mingorance, ÁC., Vera, J., Rojas, G., and Alemany, I. (2019). Flipped                         psychological processes. Cuadernos de Neuropsicol. 14, 10–18. doi: 10.7714/
+    Classroom to Improve University Student Centered Learning and                             CNPS/14.1.201
+    Academic Performance. Soc. Sci. 8, 1–14. doi: 10.3390/socsci81                         Wang, C., Pan, R., Wan, X., Tan, Y., and Xu, L. (2020). Immediate psychological
+    10315                                                                                     responses and associated factors during the initial stage of the 2019 coronavirus
+Mohammed, A., Sheikh, T. L., Gidado, S., Poggensee, G., Nguku, P., Olayinka,                  disease (COVID-19) epidemic among the general population in China. Int. J.
+    A., et al. (2015). An evaluation of psychological distress and social support             Environ. Res. Publ. Health 17, 17–29. doi: 10.3390/ijerph17051729
+    of survivors and contacts of Ebola virus disease infection and their relatives         Wang, Y., Di, Y., Ye, J., and Wei, W. (2020). Study on the Public Psychological
+    in Lagos, Nigeria: A cross sectional study-2014. BMC Publ. Health 15:824.                 States and Its Related Factors During the Outbreak of Coronavirus Disease
+    doi: 10.1186/s12889-015-2167-6                                                            2019 (COVID-19) in Some Regions of China. Psychol. Health Med. 30, 1–10.
+Narváez-Olmedo, G., Posso-Yépez, M., Guzmán-Flores, F., and Valencia-Gordillo,                doi: 10.1080/13548506.2020.1746817
+    S. (2018). Autoeficacia académica: un factor determinante para el ajuste               Xiao, C. (2020). A novel approach of consultation on 2019 novel coronavirus
+    académico en la vida universitaria. SATHIRI 13, 59–69. doi: 10.32645/13906925.            (COVID-19)-Related psychological and mental problems: structured letter
+    755                                                                                       therapy. Psych. Inv. 17, 175–176. doi: 10.30773/pi.2020.0047
+Navarro-Mateu, D., Alonso-Larza, L., Gómez-Domínguez, M. T., Prado-Gascó, V.,
+    and Valero-Moreno, S. (2020). I’m Not Good for Anything and That’s Why I’m             Conflict of Interest: The authors declare that the research was conducted in the
+    Stressed: Analysis of the Effect of Self-Efficacy and Emotional Intelligence on        absence of any commercial or financial relationships that could be construed as a
+    Student Stress Using SEM and QCA. Front. Psychol. 11:295. doi: 10.3389/fpsyg.          potential conflict of interest.
+    2020.00295
+Onyeizugbo, E. U. (2010). Auto-eficacia, sexo y rasgo de ansiedad como                     Copyright © 2020 Alemany-Arrebola, Rojas-Ruiz, Granda-Vera and Mingorance-
+    moderadores de la ansiedad ante exámenes. Electr. J. Res. Educat. Psychol. 8,          Estrada. This is an open-access article distributed under the terms of the Creative
+    299–312. doi: 10.25115/ejrep.v8i20.1377                                                Commons Attribution License (CC BY). The use, distribution or reproduction in
+Ozamiz, N., Dosil, M., Picaza, N., and Idoiaga, N. (2020). Stress, anxiety, and            other forums is permitted, provided the original author(s) and the copyright owner(s)
+    depression levels in the initial stage of the COVID-19 outbreak in a population        are credited and that the original publication in this journal is cited, in accordance
+    sample in the northern Spain. Cad. Saúde Públ. 36:e00054020. doi: 10.1590/             with accepted academic practice. No use, distribution or reproduction is permitted
+    0102-311X00054020                                                                      which does not comply with these terms.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                          7                                            October 2020 | Volume 11 | Article 570017
+

@@ -1,0 +1,1119 @@
+                                                                                                                                            ORIGINAL RESEARCH
+                                                                                                                                      published: 16 November 2017
+                                                                                                                                     doi: 10.3389/fpsyg.2017.01997
+
+
+
+
+                                            Development and Validation of Two
+                                            Instruments Measuring Intrinsic,
+                                            Extraneous, and Germane Cognitive
+                                            Load
+                                            Melina Klepsch 1* , Florian Schmitz 2 and Tina Seufert 1
+                                            1
+                                              Department Learning and Instruction, Institute of Psychology and Education, Ulm University, Ulm, Germany, 2 Department
+                                            Individual Differences and Psychological Assessment, Institute of Psychology and Education, Ulm University, Ulm, Germany
+
+
+                                            Cognitive Load Theory is one of the most powerful research frameworks in educational
+                                            research. Beside theoretical discussions about the conceptual parts of cognitive load,
+                                            the main challenge within this framework is that there is still no measurement instrument
+                                            for the different aspects of cognitive load, namely intrinsic, extraneous, and germane
+                                            cognitive load. Hence, the goal of this paper is to develop a differentiated measurement
+                                            of cognitive load. In Study 1 (N = 97), we developed and analyzed two strategies to
+                                            measure cognitive load in a differentiated way: (1) Informed rating: We trained learners
+                                            in differentiating the concepts of cognitive load, so that they could rate them in an
+                                            informed way. They were asked then to rate 24 different learning situations or learning
+                          Edited by:        materials related to either high or low intrinsic, extraneous, or germane load. (2) Naïve
+                Douglas F. Kauffman,
+Boston University School of Medicine,       rating: For this type of rating of cognitive load we developed a questionnaire with two to
+                       United States        three items for each type of load. With this questionnaire, the same learning situations
+                      Reviewed by:          had to be rated. In the second study (N = between 65 and 95 for each task), we
+         Emily Grossnickle Peterson,
+   American University, United States
+                                            improved the instrument for the naïve rating. For each study, we analyzed whether the
+                     Ludmila Nunes,         instruments are reliable and valid, for Study 1, we also checked for comparability of the
+    Purdue University, United States        two measurement strategies. In Study 2, we conducted a simultaneous scenario based
+                  *Correspondence:          factor analysis. The informed rating seems to be a promising strategy to assess the
+                       Melina Klepsch
+           melina.klepsch@uni-ulm.de        different aspects of cognitive load, but it seems not economic and feasible for larger
+                                            studies and a standardized training would be necessary. The improved version of the
+                   Specialty section:
+                                            naïve rating turned out to be a useful, feasible, and reliable instrument. Ongoing studies
+         This article was submitted to
+             Educational Psychology,        analyze the conceptual validity of this measurement with up to now promising results.
+               a section of the journal
+                                            Keywords: Cognitive Load Theory, differentiated measurement, instructional design, multimedia research,
+               Frontiers in Psychology
+                                            multimedia design principles
+            Received: 12 July 2017
+        Accepted: 31 October 2017
+      Published: 16 November 2017
+                                            INTRODUCTION AND THEORETICAL BACKGROUND
+                             Citation:
+Klepsch M, Schmitz F and Seufert T          One of the most powerful and most debated frameworks in educational research during the last few
+  (2017) Development and Validation         decades has been Cognitive Load Theory (CLT; Sweller and Chandler, 1991; Sweller, 2010a), which
+        of Two Instruments Measuring
+                                            is extensively used for evaluating learning environments or interpreting empirical results. However,
+  Intrinsic, Extraneous, and Germane
+                       Cognitive Load.
+                                            the absence of an adequate measure of cognitive load has been criticized (Moreno, 2010). The vast
+               Front. Psychol. 8:1997.      majority of studies on multimedia learning assess cognitive load by using a single item to assess
+      doi: 10.3389/fpsyg.2017.01997         perceived invested mental effort (Paas, 1992). Some other studies used objective techniques, such
+
+
+Frontiers in Psychology | www.frontiersin.org                                     1                                         November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                            Differentiated Measurement of Cognitive Load
+
+
+
+as dual task measures (e.g., Brünken et al., 2004), or physiological       learners do not have to process (too) many unrelated elements in
+parameters (e.g., heart rate: Paas and van Merriënboer, 1994;              working memory. A typical example is an expert in chess who can
+eye blink parameters: Goldstein et al., 1992). All these measures          build meaningful chunks instead of memorizing many unrelated
+show different strengths and weaknesses as will be discussed               elements. According to these two factors, two approaches to
+below. However, until now there has been no instrument that                manipulate or reduce ICL, have been empirically tested: (1)
+allows measuring the three types of load differentially, namely            The segmenting principle (Mayer and Moreno, 2010) aims at
+intrinsic (ICL), extraneous (ECL), and germane cognitive load              reducing element interactivity by presenting information step by
+(GCL) (Brünken et al., 2010; Moreno and Park, 2010). Such a                step, which helps learners with insufficient prior knowledge to
+differentiated measure would help to improve our understanding             organize the incoming information. So with each step, they gain
+of which aspect of the learning task requires cognitive resources          more prior knowledge and are able to better link the incoming
+to gain insight into the learning processes and the effects of             information of the next step. The segmentation into steps is a
+instructional design.                                                      matter of design and can be done by presenting information
+                                                                           in parts, for example on different sheets or in the formatting
+Cognitive Load Theory (CLT)                                                of paragraphs. This describes why segmenting may also reduce
+In a learning situation, information must be processed in                  ECL. (2) The pretraining principle (Mayer, 2005a) reduces ICL
+working memory and stored in long-term memory. One of the                  by providing the learner with information about the content
+main assumptions of CLT is that working memory is limited                  before starting with the learning material. Increasing the learner’s
+in capacity, when processing information, as well as in time,              prior knowledge supports the integration of new information.
+when it comes to holding information (Paas et al., 2010). The              In general, it is difficult to substantially reduce intrinsic load
+second assumption of CLT is that long-term memory is virtually             without altering the learning objectives. It is usually not possible
+unlimited (Sweller et al., 1998), and, according to schema theory,         to reduce information or complexity without altering the task
+knowledge is organized and retained in the form of schemata                itself by skipping something. When students have to understand
+(Rumelhart, 1981).                                                         a specific issue, they must face all the relevant ideas and their
+   The merit of CLT is to make prescriptions for instructional             inherent structure. Therefore, only altering the task itself, e.g., by
+design that reflect these specific characteristics of human                adding or deleting information or having learners with different
+cognitive architecture. Following these prescriptions, successful          levels of prior knowledge, results in a real variation of ICL and not
+instruction should allow learners to manage working memory                 a “virtual” reduction of ICL because of design effects. As one may
+load and, hence, to learn successfully. For a long time, CLT               notice, trying to change ICL can easily end up in also changing
+differentiated three independent sources of memory load, namely            ECL. Hence, most instructional designers do not concentrate
+ICL, ECL, and GCL (e.g., Sweller et al., 1998). While intrinsic load       on what must be learned but on how to present the necessary
+arises from the number of interrelated elements of the learning            information and therefore, on ECL.
+task, extraneous load is caused by the additional requirements                 Extraneous cognitive load is caused by the instructional design
+that are produced by suboptimal instructional design and are not           of the learning material. Whenever the learner must invest
+directly linked to the task. The third source of memory load is            mental resources into processes that are not relevant for the
+germane load, which “reflects the effort that contributes to the           task itself, like searching for or repressing information, we call
+construction of schemas” (Sweller et al., 1998, p. 259). All three         them extraneous processes. Consequently, ECL is reduced when
+aspects will be described in the following paragraphs as they              necessary processes, such as imagery or linking information, is
+inspired the construction of the developed instruments.                    facilitated by design. This means that the designer of the learning
+   Intrinsic cognitive load (Sweller, 1994; Sweller and Chandler,          material can manipulate ECL in a relatively easy way.
+1994) is the load resulting from the inherent complexity of the                Hence, many researchers addressed the question of how to
+learning task. This load type depends on two different factors             reduce ECL in a reasonable way. They found vast empirical
+(Moreno and Park, 2010), the element interactivity of the task and         evidence for such effects, also called multimedia design
+the learner’s prior knowledge. (1) Element interactivity (Chandler         principles. A few of the principles, which we refer to in the
+and Sweller, 1996) corresponds to the number of elements that              following studies, are included herein. (1) The multimedia
+the learner must simultaneously process in working memory                  principle (Mayer, 2001; Fletcher and Tobias, 2005): numerous
+while dealing with the task. Low element interactivity, therefore,         empirical findings show that learners perform better when
+means that a learner can process the elements sequentially                 learning from a combination of text and pictures rather than
+as there is only minimal reference between the elements,                   from pictures alone. Nevertheless, there are some boundary
+whereas tasks with high element interactivity comprise elements            conditions to this principle, as described in a variety of other
+that are highly interlinked and must, therefore, be processed              principles (e.g., the redundancy principle: Sweller and Chandler,
+simultaneously (Sweller, 2010b). The intrinsic load in language            1994 or the coherence principle: see below). (2) The modality
+learning is, for example, low when you have to repeat unrelated            principle (Mayer and Moreno, 2003; Low and Sweller, 2005;
+vocabularies instead of constructing sentences by using the                Mayer, 2005a): According to this principle it is better to present a
+correct grammar. (2) The prior knowledge of the learner plays a            text auditorily, not visually, when combined with a picture. While
+fundamental role as new information can be linked with existing            printed text combined with a picture requires visual resources,
+schemata (Gerjets et al., 2004). Hence, the information that               the auditory text uses the phonological system of working
+must be processed is more comprehensive and well structured so             memory (Baddeley, 2003). Since this system is independent
+
+
+Frontiers in Psychology | www.frontiersin.org                          2                                      November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                             Differentiated Measurement of Cognitive Load
+
+
+
+from the visual system, the learner can process text and picture             therefore productive, or those that are extraneous, and therefore
+simultaneously, which helps to integrate the two sources. So,                unproductive. Hence, a new definition of germane load is that it
+working memory capacity is used more effectively, and an                     “refers to the working memory resources available to deal with
+overload of the visual capacity is prevented. (3) The coherence              the element interactivity associated with ICL” (Sweller, 2010b,
+principle (Mayer and Moreno, 2010): This principle recommends                p. 126). From a theoretical point of view, this clarification is
+leaving out all decorative information in multimedia learning                helpful and necessary. From a measurement point of view, it
+environments that does not contribute to the learning task itself.           is nevertheless relevant to understand all loading aspects in a
+For example, decorative pictures may be motivating, but they                 learning situation: the resources required by the task or those
+distract attention and need to be disregarded as they are not                resources available that are deliberately devoted by the learner.
+relevant for learning (as a connected concept, see also seductive            Therefore, we address all aspects of cognitive load: the intrinsic
+details effect: Rey, 2012). (4) The split attention effect (Ayres            and productive aspects, including the given intrinsic element
+and Sweller, 2005): Split attention occurs when learners are                 interactivity and the devoted germane resources, to understand
+forced to mentally integrate separated sources of information                these interactions and the extraneous and unproductive load.
+that could be better presented in an integrated way. This effect             Given the three-partite nature of cognitive load, ICL, ECL, and
+is also known as the spatial contiguity principle (Mayer and                 GCL all need to be considered, as all of them are important and
+Moreno, 2010), which occurs when learners benefit from a spatial             noteworthy when generating and designing learning material.
+integration, e.g., when text information is presented within                 However, to date, there has been no instrument that allows for
+instead of beside a picture. The integration could also take place           the assessment of all three types of load in a differentiated way.
+timely (temporal contiguity principle: Mayer and Moreno, 2010),
+so text information accompanying dynamic pictures like video                 Cognitive Load Measurement
+or animation should be presented simultaneously instead of                   Many researchers stated that measuring cognitive load is one
+delayed. The integrated, or simultaneous, presentation facilitates           of the persistent challenges in educational research (Mayer
+synchronous mental processing and, hence, the integration of                 and Moreno, 2002; Brünken et al., 2003, 2010; Schnotz and
+information.                                                                 Kürschner, 2007; de Jong, 2010; Moreno, 2010). It has even
+   Overall, there are many ways to optimize instructional design             been questioned whether it is a “mission impossible” (Brünken
+to reduce ECL (for more principles/effects, see Mayer, 2005b;                et al., 2010) facing the measurement approaches at hand.
+Sweller, 2010a). With the freed-up resources, learners could                 Those approaches that use either subjective ratings or objective
+invest more effort into in-depth learning processes.                         measures, such as dual-task performance, are directly addressing
+   Germane cognitive load, the third type of cognitive load,                 load, e.g., by asking learners to rate their perceived mental
+results from activities required of a learner that facilitate learning       load, or indirectly by using indicators that are connected to
+and contribute to transfer performance, helping to build correct             load, such as performance measures. Moreover, they are either
+mental models (Paas et al., 2003a). Such activities could be,                online and measure constantly or repeatedly during the learning
+for example, taking notes during reading a text, coming up                   process or offline and measure retrospectively. All these measures
+with memory hooks to remember something, or explaining                       show strengths and weaknesses (see Brünken et al., 2003,
+the learned content to someone else. Therefore, high germane                 2010). In the following pages, we will describe and briefly
+load indicates that learners are engaged and direct their mental             discuss the most common measurement approaches: (1) self-
+resources to learning processes. Researchers also addressed the              report measures, (2) dual-task measures, and (3) measures of
+question of how to foster this type of load (e.g., Paas and van Gog,         physiological parameters.
+2006) and described several design principles. In the following
+studies, we refer to the self-explanation effect (VanLehn et al.,            Self-report Measures
+1992) for varying GCL. This effect indicates that learners who               The most popular scale for measuring cognitive load is a rating
+explain learning material to themselves achieve a higher learning            scale developed by Paas (1992). This scale is a modified version
+outcome. They actively link the new information with existing                of a scale by Bratfisch et al. (1972), which was constructed to
+schemata and, hence, invest in deeper learning processes. In our             measure task difficulty. In fact, the scale used by Paas consists of
+studies, we used different approaches to induce self-explanation.            one item, and participants are asked to use a 9-point Likert scale
+We, for example, asked learners to engage in different learning              for their responses, ranging from very, very low mental effort (1)
+activities, e.g., to formulate titles to text paragraphs, to find            to very, very high mental effort (9). The exact wording of the
+examples to a topic, or to sum up a topic in their own words.                item is not published in the article, but it is similar to ratings
+Other strategies have been to engage memory strategies through               used by many other researchers (for an overview, see Paas et al.,
+prompts (Berthold et al., 2007, 2009).                                       2003b). Typical item wordings: “I invested . . . mental effort” or
+   The given descriptions make it obvious that germane load is               “my invested mental effort was . . ..” The scale is usually designed
+highly dependent on intrinsic load. Moreover, learners are only              as a 5- to 9-point Likert scale. While one-item scales appear to
+able to devote germane resources if the amount of extraneous                 be economic at first glance, they are generally problematic from
+load is not exceeding their working memory capacity. Hence,                  a psychometric perspective. There is no way to tease apart true
+germane load is also linked to extraneous load. Therefore, an                variance from measurement error. This is a problem discussed in
+attempt was made to refine CLT and conceptually differentiate                short by van Gog and Paas (2008). They complain about different
+those aspects of load that are either intrinsic to the task, and             wordings, different labels, and an inconsistent scale range. The
+
+
+Frontiers in Psychology | www.frontiersin.org                            3                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                              Differentiated Measurement of Cognitive Load
+
+
+
+fact that introspective ratings are not highly reliable has been              Merriënboer, 1994), pupil dilation (van Gerven et al., 2004),
+demonstrated by the study of van Gog et al. (2011), where                     and electroencephalography measures (Antonenko et al., 2010).
+overall retrospective measures of load were generally higher than             There are also some less common ones, such as measuring
+the mean of several measures during learning. Learners adjust                 hormone levels (Wilson and Eggemeier, 1991) or using fMRI
+their ratings with respect to situational parameters, and they use            measures (Whelan, 2007). However, it is difficult to tell what
+subjective internal standards to evaluate their current load state,           triggered the physiological processes and, hence, to interpret the
+if they even possess the ability of introspection.                            data (Brünken et al., 2010). Moreover, the measures are usually
+    More importantly, one item cannot distinguish between the                 intrusive and less economic, and the problem is again that it is
+various sources of load postulated in CLT. In fact, sources of load           impossible to tell if ICL, ECL, or GCL is being measured.
+have been inferred from the combination of task performance
+with rated mental effort in some previous studies: If learning                Measuring Cognitive Load in a
+outcome is low, despite highly rated mental effort, this is                   Differentiated Way
+interpreted as resulting from inappropriate affordances of the                A major shortcoming of the previously discussed approaches
+learning materials (i.e., extraneous load). But, high task difficulty         is that they only assess the overall amount of experienced
+(intrinsic load) offers a plausible explanation too. However, such            load and do not distinguish between intrinsic, germane, or
+inferences from outcome likely result in a circular argument                  extraneous load. This limits their usefulness in instructional
+(Kalyuga, 2011; Kirschner et al., 2011) and should be avoided.                design and multimedia learning research that build on the
+    A second frequently used measurement technique is a one-                  differentiated CLT. To overcome this limitation, some researchers
+item rating of task difficulty (DeLeeuw and Mayer, 2008; for an               have developed questionnaires to measure cognitive load in a
+overview, see van Gog and Paas, 2008 or Brünken et al., 2010).                differentiated way.
+Overall, its limitations are the same as for the mental-effort rating.            Several researchers (e.g., Gerjets et al., 2006; Zumbach and
+For a broader overview on studies using one-item subjective                   Mohraz, 2008) used variations of the NASA Task Load Index
+cognitive load measures, also see Paas et al. (2003b).                        (Hart and Staveland, 1988) in an attempt to measure cognitive
+    For self-report measures that measure different aspects of CLT            load in a differentiated way. However, the wordings of those
+see section “Measuring Cognitive Load in a Differentiated Way”.               variations are not always well documented. Also, the study of
+                                                                              Naismith et al. (2015), in which they compare their questionnaire
+Dual-Task Measures                                                            called cognitive load component (CLC) with the NASA-TLX
+Cognitive load measures using the dual-task paradigm require                  also does not provide sufficient information on the items and
+a learner to perform two tasks simultaneously. It is assumed                  scales.
+that performance for the second task drops when the primary                       Cierniak et al. (2009) and Cierniak (2011) used three items
+task, i.e., the learning task, becomes more loading. There are                to represent ICL, ECL, and GCL. In their studies, they found
+two possible ways to conduct dual-task measures. (1) On the                   significant matches between performance data and measured
+one hand, it is possible to measure accuracy and response times               cognitive load. They asked for “difficulty of the learning content”
+in an observation task that needs to be carried out during the                (adopted from Ayres, 2006) to represent ICL, “difficulty to
+performance of the learning task (e.g., Brünken et al., 2002).                learn with the material” (adopted from Kalyuga et al., 1998) to
+(2) On the other hand, a concurrent second task needs to be                   represent ECL, and “concentration during learning” (adopted
+performed during learning (e.g., Park and Brünken, 2011). This,               from Salomon, 1984) to represent GCL. However, they didn’t test
+for example, could be tapping your feet in a given rhythm as                  their questions with a wide variety of learning material to validate
+constant as possible. Increasing load in the first task could then            their scale.
+be measured by impairments of the secondary tasks. Dual-task                      Swaak and de Jong (2001) used a measurement scale called
+measures of load have the advantage of being objective, and they              SOS to measures participants’ cognitive load during learning
+mirror the whole learning process so you can gather rich data.                in a simulation environment about electrical circuits. In a
+However, the most obvious disadvantage is the intrusiveness of                first version, they used three items to measure difficulty of
+such techniques; they disturb the learning process and impose                 the subject, difficulty of working with the operating system,
+load by themselves. Besides it is a matter of resources: Learners             and usability of support tools. It was not explicitly specified
+with high working memory capacity might not be as loaded                      which item refers to which type of load. All three items
+by a secondary task as learners with low working memory                       had to be answered on a scale ranging from “extremely
+capacity. This would always result in the need to control                     easy” (0) to “extremely difficult” (100). They did not find
+the prerequisites of learners associated with working memory.                 differences in cognitive load in their study between the
+Another disadvantage is, as already mentioned for the subjective              experimental groups. An adapted and extended version of the
+ratings, that it is also not possible to identify the type of load that       SOS scale was used by Eysink et al. (2009) in multimedia
+is measured.                                                                  learning arrangements. ICL was measured by asking for the
+                                                                              perceived difficulty of the domain. ECL was measured using
+Measures of Physiological Parameters                                          three items asking for accessibility of information (collect all
+A wide range of physiological parameters have been used                       needed information), design (distinguishing important from
+as indicators for cognitive load. The most commonly                           unimportant information), and navigation (working with the
+used physiological parameters are heart rate (Paas and van                    learning environment). GCL was measured by asking for
+
+
+Frontiers in Psychology | www.frontiersin.org                             4                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                            Differentiated Measurement of Cognitive Load
+
+
+
+the difficulty of understanding the simulation. They found                  we conducted two experimental studies. In our first study, we
+differences for all three types of cognitive load, but they were not        were interested in the comparability and quality of the two
+theoretically linked or discussed regarding the learning outcome,           instruments. In the second study—with an additional pilot-
+i.e., productive or unproductive aspects.                                   study—we focused on the refinement of the questionnaire for the
+    One of the most recent approaches to measure cognitive load             naïve rating and, hence, on developing a new, economic, domain-
+differentially that has attracted attention in the field is a scale         independent, and especially differentiated measure of cognitive
+by Leppink et al. (2013). They developed a questionnaire for                load.
+complex knowledge domains consisting of 10 items, which were
+tested in the domain of statistics. The questionnaire included
+three items on ICL that asked about the complexity of the                   STUDY 1
+topics, formulas, and concepts of the activity. It included three
+items on ECL that refer to the instruction and/or explanations              This first study was conducted to compare the two approaches
+given during the activity and asked, e.g., about ineffectivity. For         to measure cognitive load, the informed rating and the
+GCL four items were included that referred to enhancement of                questionnaire for a rating without prior knowledge about the
+understanding of the topics, formulas, concepts, and definitions.           concepts of load, which we, therefore, call a naïve rating. We
+One of the GCL items particularly referred to the understanding             could have used a learning scenario in which learners carry out
+of statistics. According to the authors, the term statistics could be       a learning task and rate their experienced load in this situation
+replaced by any other knowledge domain. They found promising                afterward, as most other researchers have chosen to do (e.g.,
+results and tried to replicate their findings in another set of             Cierniak et al., 2009; Leppink et al., 2013). To evaluate whether
+experiments (Leppink et al., 2014). In Study 1, they replicated             our instruments could detect differences—in the amount of load
+the factor structure in a similar context (statistics education) but        and in the type of load—in multiple different learning situations,
+within a different context (language learning). Even if they had to         we used descriptions of hypothetical learning situations (verbally
+adopt the items to fit the different domains, they found the three          or in pictorial form via screenshots). Each scenario had to be
+factors to be robust. In Study 2, they again adopted the items              evaluated by means of the respective questionnaires. Therefore,
+to fit the domain and added three more items explicitly asking              learning situations and load rating were hypothetical. However,
+for “invested mental effort” on the three types of load. In their           one strength of this approach was that it allowed us to cross-
+studies, they were missing a positive correlation between items             validate our measures in various settings and to compare our
+that are supposed to measure GCL and learning outcomes as                   two instruments for several ratings. Additionally, we analyzed the
+along with a substantial correlation between the “old” items and            reliability of our scales.
+the new one. As a conclusion, according to Sweller et al. (2011),
+they only approved the measurement of intrinsic and extraneous              Methods and Materials
+load as being meaningful.                                                   Participants and Design
+    Based on these previous attempts to measure cognitive load              The participants in Study 1 included 97 computer science or
+differentially, we developed and evaluated self-report measures             psychology students from a German university in their first or
+that tap the different aspects of cognitive load in a differentiated        third semester. No other demographic data were assessed. Each
+way. We decided on a self-reported measure of load due                      participant was randomly assigned to the informed rating group
+to its economy and flexibility. Our goal was to develop a                   (n = 48) or the naïve rating group (n = 49). Dependent variables
+reliable domain-unspecific questionnaire that could be validated            were ICL, ECL, and GCL for each task, either measured by the
+and used in various learning situations. Whereas measures of                informed or naïve questionnaire.
+ECL and ICL within our questionnaire should evaluate the
+inherent complexity and the design of the learning material as              Procedure
+it was perceived by the learner (based on his prior knowledge               At the beginning, all participants were informed about the
+and expertise and his prerequisites for different instructional             procedure and signed an informed consent, and participants were
+designs) during learning, measures of GCL should focus on                   aware that they could withdraw their data at any point in the
+the additional investment of cognitive processes into learning              study. Afterward, each participant was randomly assigned to one
+(triggered through elements that learning material contains, e.g.,          of the two groups: (1) The informed rating group, which got
+prompts). The most straightforward way to address this challenge            an introduction to CLT, as described later, to be able to rate the
+was to develop a self-report questionnaire—which we will refer              following tasks in an informed way, and (2) the naïve rating
+to as naïve rating in the following. Items would reflect all three          group, whose members did not get any previous information
+aspects of cognitive load. We additionally followed another path,           about CLT but started directly with the evaluation tasks. The
+in which we qualified students to understand and differentiate              evaluation tasks, as described below, were small learning tasks or
+the three aspects of cognitive load—we will refer to this as an             scenarios which had to be conducted. Participants also were asked
+informed rating in the future. The questionnaire in this case               to write down the correct answer, if possible. After each task, each
+asked, without paraphrasing, to rate the intrinsic, extraneous, and         participant filled out either the informed rating questionnaire or
+germane load for each learning scenario.                                    the naïve rating questionnaire, both described below. Altogether,
+    To analyze whether the two approaches to measure cognitive              the study took about 90 min for the informed rating group and
+load in a differentiated way are reliable, valid, and comparable,           60 min for the naïve rating group.
+
+
+Frontiers in Psychology | www.frontiersin.org                           5                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                           Differentiated Measurement of Cognitive Load
+
+
+
+
+Evaluation Tasks                                                           training, we handed out a written summary of the three types
+For this experimental study, we developed 24 learning tasks or             of cognitive load. This little booklet was allowed during rating,
+scenarios grouped in five different domains (language learning,            so our participants were able to look up the types of load during
+biology, mathematics, technology, and didactics). In Study 1,              rating if they did not feel confident with the concepts of load. The
+tasks within each domain varied in only one aspect of cognitive            developed questionnaire for informed rating directly targets the
+load (ICL, ECL, or GCL), following from theoretical accounts of            three types of load. Therefore, we developed three items, which
+CLT, empirical results of cognitive load related studies, or the           read as follows: (1) “During this task, ICL was. . .,” (2) “During
+above-mentioned multimedia design principles. All evaluation               this task, ECL was. . .,” and (3) “During this task, GCL was. . ..”
+tasks are displayed in Supplementary Table S1. It should be                As a fourth question, the informed rating questionnaire included
+mentioned that we quickly noticed that the implementation of               a question about the overall mental load during the learning
+a variation of one type of load did not affect another type of             situation that was adopted from Paas (1992). All items had to be
+load. Learners had to rate all three types of cognitive load for           rated on a 7-point Likert scale from “very low” to “very high.”
+all these tasks/scenarios. Here are some examples of variation:
+(1) For ICL, learners had to rate cognitive load for a task                Naïve rating
+where the element-interactivity had been varied, e.g., “the day            The other group of participants was not informed about
+after tomorrow will be Saturday. Which day was yesterday?”                 the concept of cognitive load and, therefore, rated the same
+which was supposed to be rated with lower ICL scores versus                learning situations in a naïve way by completing the self-report
+“3 days after yesterday was Friday. Which day will be 5 days               questionnaire. This first version comprised two questions related
+before tomorrow?” where the ICL should be rated higher. In the             to ICL, three related to ECL, and another two items related to
+vocabulary tasks, we used, for example, languages with different           GCL. All items had to be rated on 7-point Likert scales from
+inherent complexity. (2) For extraneous load, we showed learning           “completely wrong” to “absolutely right.” As an eighth question,
+environments with an integrated format of text and picture                 the naïve rating included the same question as the informed
+(lower ECL) versus a separated format (higher ECL). Another                rating about the overall mental load during the learning situation.
+variation we used was material with (high extraneous load) or              All items for the naïve rating are shown in Table 1. The items of
+without seductive details (low extraneous load). (3) For germane           the questionnaire were developed in German and were translated
+load, we asked participants to rate different instructional settings       into English for this paper. An advantage of this approach is that
+that should either induce GCL, like “every 20 min a teacher                it does not require an introduction into CLT. However, the aim
+gives you time to think of examples you can find for the topic”            was to find items that are very clear, so participants would easily
+versus tasks without such an activation. Nevertheless, learners            understand the questions; also, the questions needed to be clearly
+had to rate all three types of load after conducting each task to          related with the respective sources of cognitive load.
+examine whether the ratings in fact only differed with respect
+to the theoretically assumed type of load. Everyone was also               Data Analysis
+asked to write down the correct answer for the given learning              Reliability was analyzed separately for both instruments. To this
+task. For the learning scenarios used for variations of GCL                end, we calculated internal consistency for each of the 24 tasks.
+which had to be merely imagined, nothing had to be written                 For the informed rating, there was only one item per load type.
+down.                                                                      Consequently, we analyzed whether the three load types form
+                                                                           one single construct, or—as we would expect—three separable
+Cognitive Load Measures                                                    constructs, i.e., internal consistency of all three items together
+Informed rating                                                            should be rather low. To report this data, a meta-analysis of
+If learners know what these load types are and in which way                coefficient alpha based on formulas presented by Rodriguez and
+they differ, they should be able to rate the three types of                Maeda (2006) has been conducted, which allows us to conduct
+cognitive load correctly. Thus, we first developed an introduction         a mean of several given alphas based on sampling distribution.
+into CLT. The introduction included information about CLT                  For the naïve ratings, there were several items for each load type,
+itself, working memory, and types of load. It was presented                and internal consistency could be computed for the items of
+as a lecture using PowerPoint slides. The lecture ended with               each scale (separately for each task), and this was predicted to
+a few examples, showing how variations of the three types of               be high. Again, to report this data in an aggregated way, the
+load could be implemented in typical learning materials. These             before-mentioned weighted mean was conducted to generalize
+examples were different from the tasks to be rated. The design             Cronbach’s alpha. For the naïve rating, we also calculated internal
+principles and domains used were sometimes overlapping, but                consistency for all seven items and aggregated them.
+the tasks themselves were completely new to the participants                  Validity was analyzed by comparing the learners’ ratings with
+to prevent replicating information from the lecture. The aim               the theoretically predicted outcome, i.e., whether the participants
+was to qualify the participants to detect the three types of load          rated the specific loads as either low or high, according to our
+and in which ways they are interrelated and how they can be                intended task design. Therefore, tasks with differing load levels
+differentiated from each other. The whole training, including              should be rated significantly different in the amount of this
+a discussion, lasted about 30 min. Afterward the training, the             specific load. This means, e.g., all tasks developed to induce low
+participants might not be experts, but they should be able to              intrinsic load should be rated significantly lower than all tasks
+rate cognitive load differentially in an informed way. After the           developed to induce high intrinsic load.
+
+
+Frontiers in Psychology | www.frontiersin.org                          6                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                                     Differentiated Measurement of Cognitive Load
+
+
+
+TABLE 1 | Items of the first version of the naïve rating questionnaire.
+
+Type of load        Item - German                                                                      Item - English
+
+ICL                 Bei der Aufgabe musste man viele Dinge gleichzeitig im Kopf                        For this task, many things needed to be kept in mind simultaneously.
+                    bearbeiten.
+ICL                 Diese Aufgabe war sehr komplex.                                                    This task was very complex.
+GCL                 Bei dieser Aufgabe musste ich selbst ganz aktiv nachdenken.                        For this task, I had to highly engage myself.
+GCL                 Bei dieser Aufgabe musste ich intensiv überlegen, wie einzelne Dinge               For this task, I had to think intensively what things meant.
+                    gemeint sind.
+ECL                 Bei dieser Aufgabe ist es mühsam, die wichtigsten Informationen zu                 During this task, it was exhausting to find the important information.
+                    erkennen.
+ECL                 Die Darstellung bei dieser Aufgabe ist ungünstig, um wirklich etwas zu             The design of this task was very inconvenient for learning.
+                    lernen.
+ECL                 Bei dieser Aufgabe ist es schwer, die zentralen Inhalte miteinander in             During this task, it was difficult to recognize and link the crucial
+                    Verbindung zu bringen.                                                             information.
+
+ICL, intrinsic cognitive load; ECL, extraneous cognitive load; GCL, germane cognitive load.
+
+
+
+   To compare the two instruments, we compared means by a                                      naïve rating showed an aggregated α of 0.86, which was way
+t-test. This should reveal, whether there are significant differences                          higher than expected.
+between the scales for ICL, ECL, and GCL of the informed                                           A mixed ANOVA for each type of load was used to compare the
+and naïve ratings. We expected the two ratings not to differ                                   two questionnaires (naïve vs. informed rating – between subjects)
+and followed a conservative approach, when we decided that we                                  and to validate if the rated amount of load between high and low
+accept the ratings not to be significantly different if p > 0.201 .                            load tasks differs for both questionnaires in general (low vs. high
+   Comparability and validity will be analyzed by means of a                                   load tasks – within subjects). We also calculated contrasts for each
+mixed analysis of variance (ANOVA) for each type of load.                                      questionnaire between high and low load tasks and contrasts for
+   Finally, relations with the established global load measure                                 the differing amount of load between the two instruments.
+by Paas (1992) were investigated. Each participant in the                                          For ICL (see Figure 1A and Table 2), we found a main
+informed and the naïve rating group also filled out this                                       effect for the amount of load [F(1,89) = 490.23, p < 0.001,
+scale for each task. For the informed rating, we correlated                                    η2 = 0.85]. Theoretically low ICL tasks (M = 1.80, SD = 0.64)
+the three items separately for the mental effort item. For                                     have been rated significantly lower than theoretically high ICL
+the naïve rating, we correlated our three load-type scales                                     tasks (M = 4.29, SD = 1.09) with both instruments. Concerning
+for the mental effort item. We predicted moderate to high                                      the validity of the two instruments, respectively, we also found
+correlations, as mental effort should be rated high whenever                                   a significant difference between low and high load ratings for
+a task implies a high load—irrespective of which load type—                                    each instrument [informed rating: F(1,89) = 293.32, p < 0.001,
+and should be low whenever a task is designed to result in                                     η2 = 0.77; naïve rating: F(1,89) = 199.96, p < 0.001, η2 = 0.69].
+low load. Therefore, for both ratings we also report correlations                              For comparability, no main effect, i.e., no significant difference
+of the sum of the three load ratings with the mental effort                                    between the two approaches, has been found [F(1,89) = 1.18,
+rating.                                                                                        p = 0.28, η2 = 0.01]. Contrasts support this result [low ICL
+                                                                                               tasks: F(1,89) = 0.79, p = 0.38, η2 = 0.01; high ICL tasks:
+Results                                                                                        F(1,89) = 3.81, p = 0.05, η2 = 0.04]. An interaction effect could
+The reliability of the informed rating test depended on tasks.                                 be found [F(1,89) = 6.13, p < 0.05, η2 = 0.06] because the
+For each task, we analyzed the internal consistency of the ICL,                                informed raters rated more extreme than the naïve raters.
+ECL, and GCL item. As expected, reliability was low for all the                                    For ECL (see Figure 1B and Table 2), we also found a main
+tasks. Reliability generalization of Cronbach’s α resulted in a low                            effect for the amount of load [F(1,95) = 275.91, p < 0.001,
+α = 0.25, as expected due to the different aspects of load which                               η2 = 0.74]. Theoretically low ECL tasks (M = 2.91, SD = 1.02)
+we measured with the three items.                                                              have been rated significantly lower than theoretically high ECL
+    For the naïve rating, we first conducted the reliability test for                          tasks (M = 4.69, SD = 0.96) across instruments. Contrasts
+the two, respectively, three items for each load type for each                                 reveal the same results for each questionnaire [informed
+task. The aggregated alphas that we obtained though reliability                                rating: F(1,95) = 174.60, p < 0.001, η2 = 0.65; naïve rating:
+generalization have been as expected: For ICL α = 0.86, for ECL                                F(1,95) = 105.32, p < 0.001, η2 = 0.53]. For comparability, a
+α = 0.80, and for GCL α = 0.80. The internal consistency between                               main effect has been found [F(1,95) = 8.32, p < 0.05, η2 = 0.08]:
+all ICL, ECL, and GCL items (seven items) for each task in the                                 the informed raters reported higher ECL ratings (low ECL tasks:
+                                                                                               M = 3.03, SD = 1.06; high ECL tasks: M = 5.05, SD = 0.86) than
+                                                                                               the naïve raters (low ECL tasks: M = 2.79, SD = 0.98; high ECL
+1
+ As the logic of classical significance testing is inverted when testing for the absence       tasks: M = 4.34, SD = 0.93). Contrasts revealed no significantly
+of differences, we adopted a more conservative criterion. Thereby, we sought to
+reduce a possible beta error, i.e., assuming no differences despite there are some in          different ratings between the questionnaires for theoretically
+reality.                                                                                       low ECL tasks [F(1,95) = 1.30, p = 0.26, η2 = 0.01] but
+
+
+Frontiers in Psychology | www.frontiersin.org                                              7                                            November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                    Differentiated Measurement of Cognitive Load
+
+
+
+                                                                                    (M = 3.67, SD = 1.68) have been rated significantly lower than
+                                                                                    theoretically high GCL tasks (M = 4.88, SD = 1.13). The same
+                                                                                    pattern could be found for the informed rating [F(1,88) = 105.84,
+                                                                                    p < 0.001, η2 = 0.55]. For the naïve rating, no significant
+                                                                                    difference between theoretically high and low GCL tasks was
+                                                                                    found [F(1,88) = 0.04, p = 0.84, η2 < 0.001]. For comparability,
+                                                                                    we found a main effect [F(1,88) = 18.02, p < 0.001, η2 = 0.17].
+                                                                                    The rating of theoretically low load tasks differed between
+                                                                                    questionnaires [F(1,88) = 58.66, p < 0.001 η2 = 0.40] as did the
+                                                                                    rating for theoretically high load tasks [F(1,88) = 4.82, p < 0.05,
+                                                                                    η2 = 0.05]. The informed group rated much more sophisticated
+                                                                                    (low GCL tasks: M = 2.57, SD = 1.29; high GCL tasks: M = 5.14,
+                                                                                    SD = 1.13), whereas the naïve ratings are on a high level for low
+                                                                                    GCL tasks (M = 4.68, SD = 1.32) and high GCL tasks (M = 4.88,
+                                                                                    SD = 1.10). Again, a significant interaction effect can be found
+                                                                                    [F(1,88) = 57.35, p < 0.001, η2 = 0.40].
+                                                                                        Concerning the question of whether the differentiated items
+                                                                                    (informed rating), respectively, scales (naïve rating) fit to ratings
+                                                                                    on the overall mental-effort item correlations for each task were
+                                                                                    conducted. Also, the sum of the items/scales and their correlation
+                                                                                    with the global load measure by Paas (1992) were calculated.
+                                                                                        We found substantial correlations for almost all ratings of
+                                                                                    the informed group: For tasks where ICL was varied, we found
+                                                                                    correlations between the intrinsic-load rating and the mental-
+                                                                                    effort item of r between 0.41 and 0.68 for the respective tasks. If
+                                                                                    ECL was varied, we found correlations between the extraneous-
+                                                                                    load rating and the mental-effort item of r between 0.32 and 0.60.
+                                                                                    The germane-load rating correlated with the mental-effort item
+                                                                                    with r between 0.32 and 0.41 in those tasks where GLC has been
+                                                                                    varied. When adding together the ratings for ICL, ECL, and GCL
+                                                                                    of the informed raters as a sum and correlating it with the mental-
+                                                                                    effort item for each task, we got correlations of r between 0.32 and
+                                                                                    0.69.
+                                                                                        For the naïve rating concerning tasks where ICL was varied
+                                                                                    the correlations of the intrinsic-load rating with the mental-effort
+                                                                                    item resulted in r between 0.47 and 0.81. The correlations of the
+                                                                                    extraneous-load rating with the mental-effort item was r between
+                                                                                    0.36 and 0.68 for tasks where ECL was varied. When GCL was
+                                                                                    varied, we found correlations of the germane-load rating and
+                                                                                    the mental-effort item of r between 0.51 and 0.77. Again, when
+                                                                                    adding together the ratings for ICL, ECL, and GCL of the naïve
+                                                                                    raters as a sum and correlating it with the mental effort item for
+                                                                                    each task, we got correlations of r between 0.46 and 0.85.
+
+                                                                                    Discussion
+                                                                                    We analyzed and compared two different approaches to measure
+                                                                                    the three conceptual parts of cognitive load differentially
+  FIGURE 1 | Subjective ratings of the informed and naïve raters for ICL (A),       concerning their validity, i.e., their power to confirm theoretically
+  ECL (B), and GCL (C) for corresponding theoretical low or high load tasks.        predicted ratings and their reliability.
+                                                                                       Our results first provide evidence that the informed rating
+                                                                                    seems to be a valid method of measuring cognitive load in a
+different ratings for theoretically high ECL tasks [F(1,95) = 14.92,                differentiated way. Participants were able to rate the amount
+p < 0.001, η2 = 0.14]. The interaction effect is also significant                   of different aspects of cognitive load as intended by the design
+[F(1,95) = 4.72, p < 0.05, η2 = 0.05].                                              and in line with the theoretical predictions. The fact that the
+   For GCL (see Figure 1C and Table 2), we again found a                            overall reliability was very low suggests that learners perceive
+main effect for the amount of load [F(1,88) = 53.24, p < 0.001,                     different levels of load for the three distinct parts of load;
+η2 = 0.38]. Again, in general, theoretically low GCL load tasks                     ICL, ECL, and GCL. This is not surprising, given that the
+
+
+Frontiers in Psychology | www.frontiersin.org                                   8                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                           Differentiated Measurement of Cognitive Load
+
+
+
+TABLE 2 | Means (M) and standard deviations (SD) for subjective ratings of the informed and naïve raters for ICL, ECL, and GCL for corresponding theoretical low or
+high load tasks.
+
+Type of load                                                         Informed raters                                                  Naïve raters
+
+                                                    Low load tasks                      High load tasks              Low load tasks                  High load tasks
+
+ICL                          M (SD)                    1.74 (0.53)                        4.52 (0.95)                   1.86 (0.73)                      4.08 (1.18)
+ECL                          M (SD)                    3.02 (1.06)                        5.05 (0.86)                   2.79 (0.98)                      4.34 (0.93)
+GCL                          M (SD)                    2.57 (1.29)                        5.15 (1.13)                   4.68 (1.32)                      4.88 (1.10)
+
+ICL, intrinsic cognitive load; ECL, extraneous cognitive load; GCL, germane cognitive load.
+
+
+three types of load are clearly distinguished in theory (Moreno                         our second study, we focused on improving the naïve ratings
+and Park, 2010). Nevertheless, we should analyze reliability of                         measure. Given that the items for ICL and ECL functioned
+this measure with other reliability parameters, such as retest-                         well, we focused on improving the measurement of GCL and to
+reliability or split half-tests in future studies. Furthermore,                         analyze again the validity and reliability of our questionnaire.
+as the learners could differentiate between the three types of
+load and as the independence of the three types seem to be
+sufficiently given, we argue that an overall measure without                            STUDY 2
+differentiating these parts, like the often-used mental-effort
+scale, is not adequate. To further improve our informed rating,                         Based on the results of the first study, we adhered to the approach
+better standardization of the instruction may be indicated.                             to measure cognitive load differentially with a questionnaire that
+In our case, it was a spoken lecture. A more standardized                               can be answered by naïve raters without explicit knowledge of
+version of the introduction could instead be given independently                        the concepts of CLT. In the second study, our aim was to develop
+from a personal instructor in either written form with a                                and evaluate a questionnaire that should be able to differentiate
+booklet or an interactive e-learning environment. This learning                         between all three aspects of cognitive load. As the germane-load
+environment should again address all concepts of CLT and                                items in the previous questionnaire showed unsatisfying results
+contrast learning material with different parameter values of ICL,                      for validity, we concentrated on redesigning these items first in
+ECL, and GCL.                                                                           a pilot study and afterward evaluated the overall questionnaire
+    The naïve rating instrument showed satisfying internal                              again in our second study, which was conducted as an online
+consistency for all three aspects of cognitive load. The scales                         study to facilitate collecting a larger sample.
+were also valid for ICL and ECL, but not for GCL. While
+informed ratings scored germane load of the task as induced,                            Pilot Study for Redesigning the
+this was not the case for the naïve rating. Learners failed to                          Germane-Load Items
+differentiate between theoretically predicted low and high levels                       To develop new, valid, and reliable items to specifically measure
+of germane load. Especially problematic was that the naïve ratings                      GCL, we conducted a pilot study where nine newly developed
+for theoretically low GCL tasks were extremely high. Therefore,                         items for germane load were generated and tested as described
+the current items should be revised to increase the validity of the                     in Study 1. We designed eight tasks with learning scenarios that
+germane-load scale. It could be speculated that the wording of                          can be expected to either result in high germane load or not.
+the current items was ambiguous so learners understood them                             As an example, to induce GCL, we used prompts to activate
+differently. We should also keep in mind that the informed                              learning strategies, such as asking them to write a summary of
+raters could detect differences in load levels more clearly. The                        the given text or prompting them to produce a memory hook.
+questionnaire also allowed us to differentiate between high and                         After conducting each task, learners rated the nine new items on a
+low load levels, albeit it appeared not as sensitive in the present                     7-point-Likert-scale (from absolutely wrong to absolutely right).
+form.                                                                                   Twenty-seven participants took part in the pilot.
+    In this study, we designed tasks that should differ in the                              Validity was tested by inspecting which of the newly generated
+level of one type of load specifically. However, we cannot design                       items could discriminate between low and high load tasks. A
+tasks that mirror an exact amount of a special load type. Hence,                        t-test was conducted to this end. This revealed that six out of
+we cannot qualify the absolute accuracy of the learners’ ratings.                       nine items differentiated well between high and low germane-
+Moreover, in a naturalistic learning setting all three types of load                    load tasks (d between 0.36 and 1.68 for each item). As we
+can always be qualified as either high or low. In future research,                      wanted at least two, but at most only three, items to be in the
+real learning tasks should be employed instead of hypothetical                          final version of the questionnaire, we decided to pick items that
+ones. Second, all three types of load should be rated for each task                     reflected a wide range of possible influences on GCL, that are
+based on theoretical assumptions. Finally, larger samples can be                        suitable for a large variety of learning situations, and have a
+recommended for the development of a questionnaire.                                     sufficient effect size: (1) “I made an effort, not only to understand
+    Overall, the measure using informed ratings worked arguably                         several details, but to understand the overall context,” which
+well. However, this strategy is not very economic, and, therefore,                      reflects understanding of the overall context [t(26) = 4.75,
+difficult to put into practice in educational research. Hence, in                       p < 0.001, d = 0.94]. (2) “My point while dealing with the
+
+
+Frontiers in Psychology | www.frontiersin.org                                       9                                         November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                                 Differentiated Measurement of Cognitive Load
+
+
+
+task was to understand everything correctly” to reflect effort of                         in the study or not (2 rater, Krippendorf ’s α = 0.91). In the
+understanding everything correctly [t(26) = 5.31, p < 0.001,                              end, we decided on 17 different tasks, belonging to five different
+d = 0.88]. (3) “The learning task consisted of elements supporting                        learning or problem-solving domains (vocabulary, biography,
+my comprehension of the task” to reflect stimuli for deeper                               figure matching, biology, programming). For each topic, two to
+processing by supporting elements within the learning material                            five tasks, varying ICL, ECL, and GCL (theoretically low versus
+[t(26) = 6.17, p < 0.001, d = 1.68]. The last item, which                                 high), were used (see Supplementary Figure S1 for details). In
+targeted supporting elements, is important for studies using                              the vocabulary tasks, as an example, learners always had to learn
+worked examples, prompts for learning strategies, or similar                              three Swedish words. In one task, we used words that were similar
+elements that should enhance germane load. Consequently,                                  to their German counterpart (low ICL), included unnecessary
+this item may not be fitting for each learning situation but                              information and formatting (high ECL), but no activation was
+is rather important if germane load is varied on purpose.                                 included (low GCL). In another task we used difficult words
+Original wording of the items in German can be found in                                   (high ICL), included memory hooks for two words and asked
+Table 3.                                                                                  learners to come up with a memory hook for the third word (high
+   The final questionnaire for Study 2 comprised the two items                            GCL), but did not include unnecessary information or formatting
+for ICL and the three items for ECL already used in Study                                 (low ECL).
+1. Additionally, the three novel items for GCL were included.
+All used items (German wording and English translations) are                              Participants
+presented in Table 3.                                                                     Between 65 and 95 participants completed each learning task and
+                                                                                          rated it. All of them were students of a German university with a
+Methods and Materials                                                                     major in psychology or computer science in their first or second
+Learning Tasks                                                                            semester. No other demographic data has been assessed.
+For this experimental study, we created different learning tasks,
+which were presented online. Unlike in Study 1 (where each                                Procedure
+task was designed to vary or induce only one cognitive load                               At the beginning, all participants were informed about the
+type), each task varied ICL, ECL, and GCL to simulate more                                procedure and signed an informed consent through an online
+realistic learning situations. The variations were instantiated as                        form. As participation was voluntary, participants had the chance
+follows: (a) For ICL, we varied element interactivity of a task.                          to withdraw their data at any point in the study. All learning tasks
+(b) For ECL, we presented, for example, learning environments                             where presented online; learners could, therefore, participate in
+with an integrated format of text and picture versus a separated                          this study without coming to a lab. After each task, learners
+format or just added non-relevant information. (c) For GCL,                               posted their answers to the given question or their solution to
+we showed learning tasks, which should either induce germane                              the given problem and rated their perceived cognitive load with
+load by activating deeper learning processes versus tasks without                         two items on ICL, three items on ECL, and three items on GCL.
+such an activation. Experts in a pilot test have validated this                           All items had to be answered on a 7-point Likert scale (ranging
+classification: They had to rate for each task whether the three                          from absolutely wrong to absolutely right). The learning tasks
+types of load would be high or low. Additionally, they were asked                         were presented in partly random order. For some tasks, it was
+if the tasks are useful as evaluation tasks and should end up                             necessary to keep a specific order; otherwise the previous tasks
+
+
+TABLE 3 | Items of the second version of the naïve rating questionnaire.
+
+Type of load       Item - German                                                                   Item - English
+
+ICL                Bei der Aufgabe musste man viele Dinge gleichzeitig im Kopf                     For this task, many things needed to be kept in mind simultaneously.
+                   bearbeiten.
+ICL                Diese Aufgabe war sehr komplex.                                                 This task was very complex.
+GCL                Ich habe mich angestrengt, mir nicht nur einzelne Dinge zu merken,              I made an effort, not only to understand several details, but to
+                   sondern auch den Gesamtzusammenhang zu verstehen.                               understand the overall context.
+GCL                Es ging mir beim Bearbeiten der Lerneinheit darum, alles richtig zu             My point while dealing with the task was to understand everything
+                   verstehen.                                                                      correct.
+GCL∗               Die Lerneinheit enthielt Elemente, die mich unterstützten, den Lernstoff        The learning task consisted of elements supporting my comprehension
+                   besser zu verstehen.                                                            of the task.
+ECL                Bei dieser Aufgabe ist es mühsam, die wichtigsten Informationen zu              During this task, it was exhausting to find the important information.
+                   erkennen.
+ECL                Die Darstellung bei dieser Aufgabe ist ungünstig, um wirklich etwas zu          The design of this task was very inconvenient for learning.
+                   lernen.
+ECL                Bei dieser Aufgabe ist es schwer, die zentralen Inhalte miteinander in          During this task, it was difficult to recognize and link the crucial
+                   Verbindung zu bringen.                                                          information.
+
+ICL, intrinsic cognitive load; ECL, extraneous cognitive load; GCL, germane cognitive load. ∗ Item only useful if GCL is varied on purpose in a given learning material (e.g.,
+through prompts).
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                        10                                             November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                        Differentiated Measurement of Cognitive Load
+
+
+
+
+  FIGURE 2 | Models for running the simultaneous scenario based factor analysis.
+
+
+
+would be a worked example for the preceding ones. For solving                           for all load items. Model 2 represents the theoretical assumptions
+all tasks, participants needed about 45 min. Unfortunately, some                        of three inter-related types of cognitive load and, therefore,
+participants did not conduct all tasks (65 out of 95 participants                       suggests a three-factor model with separable but related cognitive
+completed all tasks).                                                                   load factors. Model 3a to 3c test if any of the latent relations
+                                                                                        between the three factors can be constrained to zero. Model 4
+Data Analysis                                                                           represents the revised perspective on cognitive load discussed by
+Again, we checked reliability in terms of internal consistency                          Kalyuga (2011) or Sweller et al. (2011): First, there is a productive
+per task for each type of cognitive load and reported this data                         load, comprising aspects of intrinsic and germane load, and
+in an aggregated way. The germane-load scale was analyzed                               second, there is an extraneous or unproductive load. Model 4
+with a three-item version and a two-item version, where the                             corresponds with this theoretical perspective: The ECL factor
+item for instructional support to enhance germane load within                           accounts for variance in ECL items. A broad GCL+ICL factor
+the learning task was taken out, as corresponding instructional                         accounts for variance in both, GCL and ICL items. A nested ICL
+means are not always inherent in each learning environment. If                          factor accounts for the ICL-specific variance in ICL items (i.e.,
+Cronbach’s alpha for the three-item GCL scale is not sufficient,                        technically, an ICL method specific factor). Adequate model fit
+all following analysis will be conducted with the two-item scale                        is indicated by a low chi-square (χ2 ) value, a high Tucker-Lewis
+for GCL. Validity was analyzed like in Study 1 by testing whether                       index (TLI ≥ 0.95), a high comparative fit index (CFI ≥ 0.95), and
+the rating of the learners reflected the theoretical assumptions                        a low root-mean-square error of approximation (RMSEA ≤ 0.05).
+for each task. A confirmatory factor analysis simultaneously                            Additionally, the Akaike information criterion (AIC) was used as
+conducted across all tasks was used to test the structure of the                        a model comparison index: The model yielding the lowest AIC is
+developed questionnaire. The models, which have been tested, are                        preferred in terms of close model fit and parsimony of the model
+shown in Figure 2. Model 1 assumes one unitary factor accounts                          relative to competing models.
+
+
+Frontiers in Psychology | www.frontiersin.org                                      11                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                  Differentiated Measurement of Cognitive Load
+
+
+
+
+Results
+To analyze reliability of the three cognitive load subscales
+we calculated the internal consistency for each task. Reliability
+generalization showed that the mean Cronbach’s α was 0.81 for
+the ICL scale, α = 0.86 for the ECL scale, and α = 0.67 for the
+GCL scale with three items. If the item that asked for instructional
+elements that support comprehension has been excluded, the
+remaining two-item scale for GCL resulted in an aggregated α
+of 0.85. If we only look at tasks that induce GCL through special
+elements in the learning material (e.g., prompts) the three-item
+version revealed an aggregated α of 0.70, as a result of more
+variance in the items for measuring GCL. Therefore, all following
+analysis were conducted using the two-item scale for GCL.
+   Validity was analyzed by comparing the ratings of the learners
+with the theoretically predicted outcomes, as we designed all
+17 tasks to be related to high or low ICL, ECL, and GCL.
+Replicating results obtained in study 1, we found significantly
+different ratings for the low versus high load groups of tasks for
+each type of load [ICL: t(76) = 7.85, p < 0.001, d = 0.73; ECL:
+t(89) = 7.28, p < 0.001, d = 0.94; GCL: t(76) = 3.39, p < 0.01,
+d = 0.35]. Thereby, all scales were able to differentiate as expected
+(see Figure 3 and Table 4).
+   As a next step, to get a closer look at the structure of the
+developed questionnaire, we conducted a confirmatory factor
+analysis with multiple groups. Model fits of all models can be
+found in Table 5. Overall, Model 2, representing the traditional
+view of three types of cognitive load, had the best fit. Conversely,
+Model 1 revealed the worst fit. Model 3a to 3c were inferior
+to Model 2. Model 4, with the recently discussed only two
+types of load, does reveal a decent fit. However, due to model
+complexity, i.e., the number of parameters to be estimated, the
+model comparison index AIC suggested Model 2 having the
+preferred fit. In conclusion, Model 2 was found to offer the
+best solution, thereby supporting three inter-related factors of
+cognitive load.
+
+
+Discussion
+Study 2 showed that the naïve rating with our questionnaire
+seems to be a promising way of assessing cognitive load. The
+two scales on ICL and ECL again showed satisfying reliability
+and validity scores, as previously shown in Study 1. After
+substitution of the GCL items, this scale also appeared to be
+sensitive as intended. Cronbach’s alpha was only moderate for
+the three-item version on germane load, when including one
+item for implemented instructional means to support learners’
+activities. Internal consistency could be improved if this item
+were removed. However, this specific item (“The learning                      FIGURE 3 | Subjective ratings of the naïve raters for ICL (A), ECL (B), and
+task consisted of elements supporting my comprehension                        GCL (C) for corresponding theoretical low or high load tasks.
+of the task.”) is appealing because of its face validity for
+learning material including worked examples or prompts.
+Leppink et al. (2014) discuss a similar problem, as their
+original four items focus on the influence of the carried-out                variations in various testing tasks especially leads us to the
+activity. Adding one item, for invested mental effort considerably           conclusion that the questionnaire can be broadly used in
+decreased internal consistency. Overall, the questionnaire had               multimedia learning research.
+considerably good item and scale characteristics. The sensitivity               Concerning the question of how many load types should
+of the scales to detect the theoretically implemented load                   be captured, our confirmatory factor analysis suggested
+
+
+Frontiers in Psychology | www.frontiersin.org                           12                                           November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                          Differentiated Measurement of Cognitive Load
+
+
+
+TABLE 4 | Means (M) and standard deviations (SD) for subjective ratings of the            a questionnaire with several items that directly measures the
+naïve raters for ICL, ECL, and GCL for corresponding theoretical low or high load
+                                                                                          constitutional parts of cognitive load, i.e., ICL, ECL, and GCL.
+tasks.
+                                                                                             The differentiation can first be of interest to better
+Type of load                                            Naïve raters                      understand individual learning processes. When learners with
+                                                                                          different prerequisites, such as prior knowledge, memory
+                                       Low load tasks             High load tasks         capacity, learning strategies, etc., deal with the same learning
+ICL                    M (SD)             3.24 (0.80)                  3.82 (0.78)        task, this might lead to different levels of different types
+ECL                    M (SD)             3.27 (0.83)                  4.13 (0.99)        of load during learning. Following, a differential approach
+GCL                    M (SD)             3.44 (0.80)                  3.75 (1.01)        might elect the sources of cognitive load and in addition
+                                                                                          predict learning outcome via regression analysis. Especially for
+ICL, intrinsic cognitive load; ECL, extraneous cognitive load; GCL, germane
+cognitive load.                                                                           comparisons of experts and novices, it can be fruitful to better
+                                                                                          understand their specific use of resources and their perception
+                                                                                          of loading sources. Furthermore, expertise reversal effects could
+that the traditional view of three interrelated types of                                  be more easily explained and ascribed to specific types of
+cognitive load factors offers the best fit for our self-report                            load.
+questionnaire. However, a competing model based on                                           Second, the differentiated measurement can also be of great
+the current view on CLT with only two factors (and an                                     use to better understand the effects of instructional means that
+additional item-specific method factor) followed closely, and                             are not yet fully understood theoretically, like the effects of
+revealed decent fit as well. Nevertheless, we prefer GCL to                               desirable difficulties. From a cognitive load point of view, one
+be considered as a separable factor because the scale was                                 might expect that difficulties should lead to worse learning
+shown to reflect variation of a germane-load variation in the                             outcomes, but they actually can even enhance learning. On which
+generated cognitive tasks. These items are especially important                           type of load this fostering effect can be attributed is not yet
+whenever learners are activated on purpose by instructional                               clear but could be answered when using a differentiated load
+means. As many studies aim at analyzing such activating                                   questionnaire.
+instructions, like using prompts or desirable difficulties,                                  We do not want to engage in the theoretical discussion of
+it seems of high value to measure whether learners really                                 how many load types we should consider from a theoretical
+follow these instructions and actually engage in the learning                             point of view. Instead, we argue that for measuring cognitive
+process.                                                                                  load, it can be fruitful to measure ICL, ECL, and GCL
+                                                                                          differentiated, even if the nature of germane load was questioned
+                                                                                          (Schnotz and Kürschner, 2007; de Jong, 2010; Moreno, 2010).
+GENERAL DISCUSSION                                                                        Therefore, Ayres (2011), Kalyuga (2011), and Sweller et al.
+                                                                                          (2011) suggest rethinking the concept of GCL: It is argued
+The goal of our two studies was to develop a reliable,                                    that GCL, other than ICL or ECL, is not imposed by the
+valid, and practicable instrument to measure cognitive                                    learning material. Rather, they think that there are germane
+load in a differentiated way. The current extensively used                                resources needed in working memory that need to be allocated
+method to measure cognitive load with only one item                                       to deal with the intrinsic load resulting from the learning
+asking for “invested mental effort” (Paas, 1992) is from a                                material. There is no statement made by Sweller et al. (2011),
+methodological view not sufficient. Furthermore, the resulting                            if it is possible to allocate much more germane resources
+problem of not knowing which aspect of load really was                                    than necessary to deal with the materials’ ICL. These allocated
+enhanced and afterward inferring the possible source of                                   germane resources can be used for schema acquisition and
+load in relation to learning outcomes is in our view also not                             deeper understanding and additionally for elaboration and
+satisfying.                                                                               connections to prior knowledge. When thinking to an end,
+                                                                                          they are nothing other than GCL according to the traditional
+Benefits of Measuring Load Differentially                                                 view (Moreno and Park, 2010) of load. However, one likes
+With the developed questionnaire, we try to overcome the                                  to name them, we end up measuring three types of cognitive
+problem of inferring the source of cognitive load by using                                load. In fact, this is our approach: we try to measure all
+
+
+TABLE 5 | Fit indices for competing structural models of cognitive load.
+
+                            χ2                    df                       p                    TLI             CFI                 RMSEA                     AIC
+
+Model 1                 1709.152                 238                   <0.001                  0.418            0.612                0.071                2,185.152
+Model 2                  335.106                 221                   <0.001                  0.951            0.970                0.021                 845.106
+Model 3a                 613.961                 238                   <0.001                  0.851            0.901                0.036                1,089.961
+Model 3b                 406.207                 238                   <0.001                  0.933            0.956                0.024                 882.207
+Model 3c                 593.886                 238                   <0.001                  0.859            0.906                0.035                1,069.886
+Model 4                  283.891                 187                   <0.001                  0.951            0.974                0.021                 861.891
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                        13                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                              Differentiated Measurement of Cognitive Load
+
+
+
+processes that could require working memory resources and                     various researchers (e.g., Moreno and Park, 2010; Sweller, 2010a).
+lead to cognitive load in some way as they are theoretically                  Based on the results of Study 1, we state that the concepts of
+modeled in papers on CLT (e.g., Moreno and Park, 2010; Sweller,               intrinsic and extraneous load are easy to operationalize through
+2010a). This means that load resulting from the complexity                    different items. However, Study 1 also showed us that this does
+of the learning material (especially element interactivity), load             not apply to the concept of GCL, mainly because of the different
+managed though prior knowledge, load as an effect of the                      possibility of understanding the items. Therefore, the pilot study
+instructional design, which could either be unproductive (e.g.,               for Study 2 used a bottom-up approach in a first step: nine
+split attention) or productive (e.g., prompts), and resources                 items were generated from experts. The aim was to cover various
+invested by the learner resulting in load. For all these aspects,             aspects of germane processes and find items that could be easily
+items were created and analyzed with respect to their individual              understood by learners. As a second step, we then extracted the
+factor structure. The evaluated models in Study 2 revealed                    three best-fitting items that operationalize influences on GCL by
+that the model with three types of load (Model 2) and the                     analyzing reliability and whether they differentiated well between
+model with two types of load with the germane-load items                      tasks that were theoretically meant to induce either low or
+as a part of the intrinsic-load scale (Model 4) do not differ                 high levels of GCL. At this point, our recommendation for the
+that much, only with Model 2 resulting in minimal better                      GCL item “The learning task consisted of elements supporting
+model fit. Hence, from a theoretical point of view, the results               my comprehension of the task” would be that it should be
+provide evidence for both approaches, from a measurement                      included based on the learning material used (whether there is
+point of view the three-partite model seems to be more                        instructional support for investing germane resources or not) and
+adequate, especially when considering the reliability and validity            a test on reliability of the items on germane load to eventually
+results.                                                                      exclude this item at the end of your study. We expect reliability to
+                                                                              be good if a variation of GCL is applied on purpose in at least one
+Strengths and Weaknesses of Our                                               group of learners in an experiment. Otherwise, reliability might
+Measures                                                                      be low, but it should be good if the item is excluded. Further
+Overall, the results of the presented studies imply that it is                analysis on this point is in progress.
+possible to measure cognitive load reliably and valid in a                        With the newly developed differentiated questionnaire, we
+differentiated way. The informed rating from Study 1 especially               have to ask ourselves about the added value with respect to
+seems to be a promising instrument to assess the different aspects            other existing differentiated scales, like the one from Leppink
+of cognitive load. The downside of the informed rating strategy is            et al. (2013, 2014). Their differentiated questionnaire, in contrast
+that an introduction into CLT needs to be given to learners and               to ours, is especially useful if you can clearly detect the most
+study participants beforehand. This might result in a loss of test            relevant concepts within your learning tasks, e.g., the main terms
+efficiency in a situation where the research objective is focused on          in a statistics course or a geography text. In their approach,
+testing the functionality of, e.g., a training on learning strategies.        those concepts are needed for rephrasing their items to fit the
+However, the method of informed rating might be an adequate                   material and to analyze the load resulting from understanding
+instrument for analyzing cognitive aspects of instructional design            these concepts. Our questionnaire is not that specific to the
+of learning material and provide a promising alternative method               learning content and, therefore, only needs adoption based on
+to access the different load types occurring during working                   the material you use, e.g., text, video, or podcast. For instance,
+with a specific learning material. Additionally, a combination                if participants watch a learning video, it may be more appropriate
+of informed and naïve rating would be a very interesting and                  to speak of “During watching this video, it was exhausting to
+promising way. The informed rating might be used in an early                  find the important information” (instead of “During this task, it
+stage of learning material development. The ratings of informed               was exhausting to find the important information”). Therefore,
+experts or semi-experts, who got a standardized introduction,                 the questionnaire is easy to apply and fits to each content,
+approve that the material is varying the intended type of load. As            especially for short interventions like they are, e.g., analyzed in
+a next step, the naïve rating can be applied to assess the learner’s          Mayers widely used multimedia learning materials (e.g., Mayer
+actual cognitive load during the learning process.                            and Anderson, 1991, 1992; Mayer, 1997). Leppink et al. (2013)
+    The naïve rating’s advantage is that it is easier to utilize and          by themselves state that they developed the questionnaire to
+does not need as much time and cognitive investment, as no                    be used within complex knowledge domains. We developed
+introduction to cognitive load is needed. The developed items                 our questionnaire to fit a wide variety of domains and studies.
+are easy to understand and fast to answer and can be used in                  For longer interventions, complex learning materials, or longer
+a variety of research projects in the field of instructional design           learning times, we recommend using our questionnaire multiple
+and multimedia learning. As already mentioned, an adaption                    times. This might also overcome the problem of overestimation
+to the situation can be useful. From a methodological point of                of load as already mentioned and discussed by van Gog et al.
+view, we must state that we did not test a huge variety of items,             (2011). We suggest using the questionnaire after well-selected
+as is common when designing a questionnaire. This results in                  points of time during the learning process, as it might be more
+our top-down approach in developing our items, as mentioned                   meaningful when it is related to distinct parts of the learning
+above. All items reflect theoretical aspects of the different types           material instead of using it after, e.g., every 10 min. We consider
+of load. Our items were developed and carefully worded based                  our questionnaire to be short enough to not interrupt learning
+on given definitions and descriptions of types of load through                unnecessarily.
+
+
+Frontiers in Psychology | www.frontiersin.org                            14                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                              Differentiated Measurement of Cognitive Load
+
+
+
+   The general problem remains that cognitive-load ratings                    learning outcomes. Only when taking all aspects of load into
+are nevertheless self-reported measures. Learners need to be                  account, can one understand the whole picture. Leppink et al.
+aware of their current state of cognitive resources and task                  (2014) decided to drop their scale on GCL because they did not
+demands. Regarding this, it could be interesting to add ratings of            find an acceptable correlation between learning outcome and
+metacognitive skills to better understand learners’ abilities to self-        invested germane load. In our view, this positive relation is not
+evaluate themselves. Such skills would comprise metacognitive                 per se to be expected as the interplay between different load
+knowledge of one’s own memory system or of task demands                       types; the overall amount of load and especially the individual
+and in addition the ability to monitor the learning progress                  skills affect whether enhanced germane processes really are
+during learning (Flavell, 1979). Based on their observations of the           successful.
+learning process learners who are skillful self-regulators might                 Another study using the presented naïve questionnaire was
+then also decide to adopt their learning behavior (Zimmerman,                 conducted by Rogers et al. (2014). They investigated the different
+1989). This naturally could influence learners perceived cognitive            systems for learning piano. The developed system, P.I.A.N.O.,
+load. Consequently, a better understanding of learners’ self-                 with its novel roll notation directly onto the piano keys,
+regulatory skills could enlighten the interplay between learners’             should avoid split attention and motivate learners through fast
+dynamic experiences of load and their self-regulatory activities              learning success. It resulted in the most accurate performance
+during learning as was recently discussed in a special issue on               while playing a piece of music compared to a group using
+cognitive load and self-regulation (for an overview see de Bruin              a standard sheet notation and a group using the software
+and Van Merriënboer, 2017).                                                   Synthesia to learn the piece of music. The projected roll
+                                                                              notation also reduced perceived intrinsic load significantly and
+First Evidence of Validity and Future                                         the therefore avoided split attention also reduced extraneous
+Directions                                                                    load. The novel roll notation also resulted in significant higher
+From a methodological point of view, we must state, that                      germane load, than in the group with the standard sheet notation.
+the tasks we used to impose the different types of load for                   In a user experience test, they also found P.I.A.N.O. to be
+validation have been of short duration and were embedded in                   ranked highest among their tested systems. Based on GCL
+an artificial learning context. Therefore, we started to evaluate             ratings and the measured user experience, Rogers et al. (2014)
+the questionnaire with a study program where we explicitly                    assume a motivational factor to be relevant. Motivation is also
+varied ICL, ECL, and GCL in real learning settings with greater               stated as important to learning and cognitive load by Zander
+samples. This approach additionally has the advantage that                    (2010). Zander shows that motivational prerequisites of learners
+learning outcomes can be derived. Overall, with these studies                 influence cognitive load: If a learner is motivated, allocation of
+we aim to prove the validity of our instrument. Again, for the                resources in working memory to deal with ICL, ECL, and GCL
+design of these studies, we used a highly systematic approach with            is appropriate for task difficulty. If a learner is not motivated,
+varying domains in which only one type of load is addressed to                fewer resources are allocated to deal with cognitive load. If
+be varied on purpose. ICL should be varied especially in terms of             resources are limited already through insufficient motivation,
+element interactivity, whereas ECL variations should be covering              ICL and ECL might block all available resources, so nothing
+a wide variety of multimedia principles. For GCL, a variation of              more is left for GCL. Unfortunately, Zander tried, but wasn’t
+instructional help through, e.g., prompts, should be considered.              successful, in measuring cognitive load in a differentiated way.
+Also, variations covering motivation and personal involvement                 A replication of her study with our naïve rating would be
+seem to be of value to better understand the interplay of                     a great possibility to get more insights into the relationship
+motivational or affective states and cognitive load. First results            between cognitive load and the motivational prerequisites of
+are promising in terms of a good sensitivity of our instrument                learners.
+regarding the intended load variations—in type and level—as the                  What’s next? For further analyses and improvement, the naïve
+two following studies demonstrate.                                            rating questionnaire will be implemented and tested in different
+   A study of Seufert et al. (2016) already used our questionnaire            learning situations and with a variation of multimedia effects
+in an experiment on increasing disfluency levels. Their main                  and domains as mentioned above. This should provide further
+result was that slightly to medium levels of disfluency can foster            evidence that our questionnaire is sensitive to different variations
+learning compared to a fluent text, but that learning outcome gets            of different load types and, therefore, valid. With such a reliable,
+worse when disfluency gets too intense. With respect to cognitive             valid, and easy-to-use measure, which is used in many different
+load, they found no effects on intrinsic load as expected. However,           studies with many different learning tasks and learner types, we
+extraneous load was on a medium level for all disfluency groups,              should be able to learn more about the nature of cognitive load
+despite the group with the highest level of disfluency, which has             during learning and hence to theoretically improve CLT in the
+been rated as highly loading extraneously. Germane load, which                long run.
+was called engagement in their study, on the other hand, increases
+steadily with increasing disfluency and remains high even on the
+highest disfluency level. Nevertheless, this engagement on the                ETHICS STATEMENT
+highest disfluency level does not pay off, as extraneous load is
+also too high. This is especially interesting as germane load—                This study was exempt from an ethic committee approval due to
+against theoretical assumptions—in this case, is related to low               the recommendations of the German Research Association: All
+
+
+Frontiers in Psychology | www.frontiersin.org                            15                                     November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                                      Differentiated Measurement of Cognitive Load
+
+
+
+subjects were in no risk out of physical or emotional pressure,                               MK and FS analyzed and interpreted the data. MK drafted
+we fully informed all subjects about the goals and process of this                            the work, which was revised critically by FS and TS. All
+study and none of the subjects were patients, minors or persons                               authors provided approval of the final submitted version of
+with disabilities. In all studies participation was voluntary and all                         the manuscript and agree to be accountable for all aspects of
+subjects signed a written informed consent and were aware that                                the work in ensuring that questions related to the accuracy or
+they had the chance to withdraw their data at any point of the                                integrity of any part of the work are appropriately investigated
+study.                                                                                        and resolved.
+
+
+AUTHOR CONTRIBUTIONS                                                                          SUPPLEMENTARY MATERIAL
+MK and TS contributed to the conception and design of the                                     The Supplementary Material for this article can be found
+studies. MK developed the used material and questionnaires and                                online at: https://www.frontiersin.org/articles/10.3389/fpsyg.
+led data collection for all studies. TS revised the questionnaires.                           2017.01997/full#supplementary-material
+
+
+REFERENCES                                                                                       in germane cognitive load? Comput. Hum. Behav. 25, 315–324. doi: 10.1016/j.
+                                                                                                 chb.2008.12.020
+Antonenko, P. D., Paas, F., Grabner, R., and van Gog, T. (2010). Using                        de Bruin, A. B. H., and van Merriënboer, J. J. G. (2017). Bridging cognitive load and
+   electroencephalography to measure cognitive load. Educ. Psychol. Rev. 22,                     self-regulated learning research: a complementary approach to contemporary
+   425–438. doi: 10.1007/s10648-010-9130-y                                                       issues in educational research. Learn. Instr. 51, 1–9. doi: 10.1016/j.learninstruc.
+Ayres, P. (2006). Using subjective measures to detect variations of intrinsic                    2017.06.001
+   cognitive load within problems. Learn. Instr. 16, 389–400. doi: 10.1016/j.                 de Jong, T. (2010). Cognitive load theory, educational research, and instructional
+   learninstruc.2006.09.001                                                                      design: some food for thought. Instr. Sci. 38, 105–134. doi: 10.1007/s11251-009-
+Ayres, P. (2011). “Rethinking germane cognitive load,” in Proceedings of the EARLI               9110-0
+   Conference 2011 "Education for a Global Networked Society": Book of Abstracts              DeLeeuw, K. E., and Mayer, R. E. (2008). A comparison of three measures of
+   and Extended Summaries, ed. European Association for Research on Learning                     cognitive load: evidence for separable measures of intrinsic, extraneous, and
+   and Instruction (Exeter: University of Exeter), 1768–1770.                                    germane load. J. Educ. Psychol. 100, 223–234. doi: 10.1037/0022-0663.100.1.223
+Ayres, P., and Sweller, J. (2005). “The split-attention principle in multimedia               Eysink, T. H. S., de Jong, T., Berthold, K., Kolloffel, B., Opfermann, M., and
+   learning,” in The Cambridge Handbook of Multimedia Learning, ed. R. E. Mayer                  Wouters, P. (2009). Learner performance in multimedia learning arrangements.
+   (Cambridge, NY: Cambridge University Press), 135–146.                                         an analysis across instructional approaches. Am. Educ. Res. J. 46, 1107–1149.
+Baddeley, A. D. (2003). Working memory: looking back and looking forward. Nat.                   doi: 10.3102/0002831209340235
+   Rev. Neurosci. 4, 829–839. doi: 10.1038/nrn1201                                            Flavell, J. H. (1979). Metacognition and cognitive monitoring: a new area of
+Berthold, K., Eysink, T. H. S., and Renkl, A. (2009). Assisting self-explanation                 cognitive–developmental inquiry. Am. Psychol. 34, 906–911. doi: 10.1037/0003-
+   prompts are more effective than open prompts when learning with                               066X.34.10.906
+   multiple representations. Instr. Sci. 37, 345–363. doi: 10.1007/s11251-008-                Fletcher, J. D., and Tobias, S. (2005). “The multimedia principle,” in The Cambridge
+   9051-z                                                                                        Handbook of Multimedia Learning, ed. R. E. Mayer (Cambridge: Cambridge
+Berthold, K., Nückles, M., and Renkl, A. (2007). Do learning protocols support                   University Press), 117–134.
+   learning strategies and outcomes? The role of cognitive and metacognitive                  Gerjets, P., Scheiter, K., and Catrambone, R. (2004). Designing instructional
+   prompts. Learn. Instr. 17, 564–577. doi: 10.1016/j.learninstruc.2007.                         examples to reduce intrinsic cognitive load: molar versus modular presentation
+   09.007                                                                                        of solution procedures. Instr. Sci. 32, 33–58. doi: 10.1023/B:TRUC.0000021809.
+Bratfisch, O., Borg, G., and Dornic, S. (1972). Perceived Item-difficulty in Three               10236.71
+   Tests of Intellectual Performance Capacity. Report No. 29. Stockholm: Institute            Gerjets, P., Scheiter, K., and Catrambone, R. (2006). Can learning from molar and
+   of Applied Psychology.                                                                        modular worked examples be enhanced by providing instructional explanations
+Brünken, R., Plass, J. L., and Leutner, D. (2003). Direct measurement of                         and prompting self-explanations? Learn. Instr. 16, 104–121. doi: 10.1016/j.
+   cognitive load in multimedia learning. Educ. Psychol. 38, 53–61. doi: 10.1207/                learninstruc.2006.02.007
+   S15326985EP3801_7                                                                          Goldstein, R., Bauer, L. O., and Stern, J. A. (1992). Effect of task difficulty and
+Brünken, R., Plass, J. L., and Leutner, D. (2004). Assessment of cognitive load in               interstimulus interval on blink parameters. Int. J. Psychophysiol. 13, 111–117.
+   multimedia learning with dual-task methodology: auditory load and modality                    doi: 10.1016/0167-8760(92)90050-L
+   effects. Instr. Sci. 32, 115–132.                                                          Hart, S. G., and Staveland, L. E. (1988). “Development of NASA-TLX (task
+Brünken, R., Seufert, T., and Paas, F. G. W. C. (2010). “Measuring cognitive load,” in           load index): results of empirical and theoretical research,” in Human Mental
+   Cognitive Load Theory, eds J. L. Plass, R. Moreno, and R. Brünken (Cambridge:                 Workload, eds N. Meshkati and P. A. Hancock ( Amsterdam: Elsevier),
+   Cambridge University Press), 181–202.                                                         139–183.
+Brünken, R., Steinbacher, S., Plass, J. L., and Leutner, D. (2002). Assessment                Kalyuga, S. (2011). Cognitive load theory: how many types of load does it really
+   of cognitive load in multimedia learning using dual-task methodology. Exp.                    need? Educ. Psychol. Rev. 23, 1–19. doi: 10.1007/s10648-010-9150-7
+   Psychol. 49, 109–119. doi: 10.1027//1618-3169.49.2.109                                     Kalyuga, S., Chandler, P., and Sweller, J. (1998). Levels of expertise and
+Chandler, P., and Sweller, J. (1996). Cognitive load while learning to use a                     instructional design. Hum. Factors 40, 1–17. doi: 10.1518/00187209877948
+   computer program. Appl. Cogn. Psychol. 10, 151–170. doi: 10.1002/(SICI)1099-                  0587
+   0720(199604)10:2<151::AID-ACP380>3.0.CO;2-U                                                Kirschner, P. A., Ayres, P., and Chandler, P. (2011). Contemporary cognitive load
+Cierniak, G. (2011). Facilitating and Inhibiting Learning by the Spatial Contiguity              theory research: the good, the bad and the ugly. Comput. Hum. Behav. 27,
+   of Text and Graphic: How Does Cognitive Load Mediate the Split-Attention                      99–105. doi: 10.1016/j.chb.2010.06.025
+   and Expertise Reversal Effect? Ph.D. dissertation, Eberhard Karls Universität              Leppink, J., Paas, F. G. W. C., van der Vleuten, C. P. M., van Gog, T.,
+   Tübingen, Tübingen.                                                                           and van Merriënboer, J. J. G. (2013). Development of an instrument for
+Cierniak, G., Scheiter, K., and Gerjets, P. (2009). Explaining the split-attention               measuring different types of cognitive load. Behav. Res. Methods 45, 1058–1072.
+   effect: is the reduction of extraneous cognitive load accompanied by an increase              doi: 10.3758/s13428-013-0334-1
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                            16                                             November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                                    Differentiated Measurement of Cognitive Load
+
+
+
+Leppink, J., Paas, F. G. W. C., van Gog, T., van der Vleuten, C. P. M., and van             Rodriguez, M. C., and Maeda, Y. (2006). Meta-analysis of coefficient alpha. Psychol.
+   Merriënboer, J. J. G. (2014). Effects of pairs of problems and examples on                  Methods 11, 306–322. doi: 10.1037/1082-989X.11.3.306
+   task performance and different types of cognitive load. Learn. Instr. 30, 32–42.         Rogers, K., Röhlig, A., Weing, M., Gugenheimer, J., Könings, B., Klepsch, M.,
+   doi: 10.1016/j.learninstruc.2013.12.001                                                     et al. (2014). “P.I.A.N.O,” in ITS ’14 Proceedings of the Ninth ACM
+Low, R., and Sweller, J. (2005). “The modality principle in multimedia learning,” in           International Conference on Interactive Tabletops and Surfaces, eds R.
+   The Cambridge Handbook of Multimedia Learning, ed. R. E. Mayer (Cambridge,                  Dachselt, N. Graham, K. Hornbæk, and M. Nacenta (New York, NY: ACM),
+   NY: Cambridge University Press), 147–158.                                                   149–158.
+Mayer, R. E. (1997). Multimedia learning. Are we asking the right questions?. Educ.         Rumelhart, D. E. (1981). “Schemata: the building blocks of cognition,” in
+   Psychol. 32, 1–19. doi: 10.1207/s15326985ep3201_1                                           Comprehension and Teaching: Research Reviews, ed. J. T. Guthrie (Newark, DE:
+Mayer, R. E. (2001). Multimedia Learning. Cambridge, NY: Cambridge University                  International Reading Assn), 3–26.
+   Press.                                                                                   Salomon, G. (1984). Television is "easy" and print is "tough": the differential
+Mayer, R. E. (2005a). “Principles for managing essential processing in multimedia              investment of mental effort in learning as a function of perceptions
+   learning: segmenting, pretraining, and modality principles,” in The Cambridge               and attributions. J. Educ. Psychol. 76, 647–658. doi: 10.1037/0022-0663.76.
+   Handbook of Multimedia Learning, ed. R. E. Mayer (Cambridge, NY: Cambridge                  4.647
+   University Press), 169–182.                                                              Schnotz, W., and Kürschner, C. (2007). A reconsideration of cognitive load theory.
+Mayer, R. E. (ed.) (2005b). The Cambridge Handbook of Multimedia Learning.                     Educ. Psychol. Rev. 19, 469–508. doi: 10.1007/s10648-007-9053-4
+   Cambridge: Cambridge University Press.                                                   Seufert, T., Wagner, F., and Westphal, J. (2016). The effects of different levels of
+Mayer, R. E., and Anderson, R. B. (1991). Animations need narrations: an                       disfluency on learning outcomes and cognitive load. Instr. Sci. 45, 221–238.
+   experimental test of a dual-coding hypothesis. J. Educ. Psychol. 83, 484–490.               doi: 10.1007/s11251-016-9387-8
+   doi: 10.1037/0022-0663.83.4.484                                                          Swaak, J., and de Jong, T. (2001). Learner vs. System control in using online support
+Mayer, R. E., and Anderson, R. B. (1992). The instructive animation: helping                   for simulation-based discovery learning. Learn. Environ. Res. 4, 217–241.
+   students build connections between words and pictures in multimedia learning.               doi: 10.1023/A:1014434804876
+   J. Educ. Psychol. 84, 444–452. doi: 10.1037/0022-0663.84.4.444                           Sweller, J. (1994). Cognitive load theory, learning difficulty, and
+Mayer, R. E., and Moreno, R. (2002). Aids to computer-based multimedia learning.               instructional design. Learn. Instr. 4, 295–312. doi: 10.1016/0959-4752(94)
+   Learn. Instr. 12, 107–119. doi: 10.1016/S0959-4752(01)00018-4                               90003-5
+Mayer, R. E., and Moreno, R. (2003). Nine ways to reduce cognitive load in                  Sweller, J. (2010a). “Cognitive load theory: recent theoretical advances,” in
+   multimedia learning. Educ. Psychol. 38, 43–52. doi: 10.1207/S15326985EP                     Cognitive Load Theory, eds J. L. Plass, R. Moreno, and R. Brünken (Cambridge:
+   3801_6                                                                                      Cambridge University Press), 29–47.
+Mayer, R. E., and Moreno, R. (2010). “Techniques that reduce extraneous cognitive           Sweller, J. (2010b). Element interactivity and intrinsic, extraneous, and germane
+   load and manage intrinsic cognitive load during multimedia learning,” in                    cognitive load. Educ. Psychol. Rev. 22, 123–138. doi: 10.1007/s10648-010-
+   Cognitive Load Theory, eds J. L. Plass, R. Moreno, and R. Brünken (Cambridge,               9128-5
+   NY: Cambridge University Press), 131–152.                                                Sweller, J., Ayres, P., and Kalyuga, S. (2011). Cognitive Load Theory. New York, NY:
+Moreno, R. (2010). Cognitive load theory: more food for thought. Instr. Sci. 38,               Springer.
+   135–141. doi: 10.1007/s11251-009-9122-9                                                  Sweller, J., and Chandler, P. (1991). Evidence for cognitive load theory. Cogn. Instr.
+Moreno, R., and Park, B. (2010). “Cognitive load theory: historical development                8, 351–362. doi: 10.1207/s1532690xci0804_5
+   and relation to other theories,” in Cognitive Load Theory, eds J. L. Plass,              Sweller, J., and Chandler, P. (1994). Why some material is difficult to learn. Cogn.
+   R. Moreno, and R. Brünken (Cambridge, NY: Cambridge University Press),                      Instr. 12, 185–233. doi: 10.1207/s1532690xci1203_1
+   9–28.                                                                                    Sweller, J., van Merriënboer, J. J. G., and Paas, F. G. W. C. (1998). Cognitive
+Naismith, L. M., Cheung, J. J. H., Ringsted, C., and Cavalcanti, R. B.                         architecture and instructional design. Educ. Psychol. Rev. 10, 251–296.
+   (2015). Limitations of subjective cognitive load measures in simulation-based               doi: 10.1023/A:1022193728205
+   procedural training. Med. Educ. 49, 805–814. doi: 10.1111/medu.12732                     van Gerven, P. W. M., Paas, F. G. W. C., van Merriënboer, J. J. G.,
+Paas, F., Renkl, A., and Sweller, J. (2003a). Cognitive load theory and                        and Schmidt, H. G. (2004). Memory load and the cognitive pupillary
+   instructional design: recent developments. Educ. Psychol. 38, 1–4. doi: 10.1207/            response in aging. Psychophysiology 41, 167–174. doi: 10.1111/j.1469-8986.2003.
+   S15326985EP3801_1                                                                           00148.x
+Paas, F., Tuovinen, J. E., Tabbers, H., and van Gerven, P. W. M. (2003b). Cognitive         van Gog, T., Kirschner, F., Kester, L., and Paas, F. (2011). “When to
+   load measurement as a means to advance cognitive load theory. Educ. Psychol.                measure cognitive load with mental effort rating scales,” in Proceedings of
+   38, 63–71. doi: 10.1207/S15326985EP3801_8                                                   the EARLI Conference 2011 "Education for a Global Networked Society":
+Paas, F. G. W. C. (1992). Training strategies for attaining transfer of problem-               Book of Abstracts and Extended Summaries, ed. European Association
+   solving skill in statistics: a cognitive-load approach. J. Educ. Psychol. 84,               for Research on Learning and Instruction (Exeter: University of Exeter),
+   429–434. doi: 10.1037/0022-0663.84.4.429                                                    1056–1057.
+Paas, F. G. W. C., and van Gog, T. (2006). Optimising worked example instruction:           van Gog, T., and Paas, F. G. W. C. (2008). Instructional efficiency: revisiting
+   different ways to increase germane cognitive load. Learn. Instr. 16, 87–91.                 the original construct in educational research. Educ. Psychol. 43, 16–26.
+   doi: 10.1016/j.learninstruc.2006.02.004                                                     doi: 10.1080/00461520701756248
+Paas, F. G. W. C., van Gog, T., and Sweller, J. (2010). Cognitive load                      VanLehn, K., Jones, R. M., and Chi, M. T. (1992). A model of the self-explanation
+   theory: new conceptualizations, specifications, and integrated research                     effect. J. Learn. Sci. 2, 1–59. doi: 10.1207/s15327809jls0201_1
+   perspectives. Educ. Psychol. Rev. 22, 115–121. doi: 10.1007/s10648-010-                  Whelan, R. R. (2007). Neuroimaging of cognitive load in instructional
+   9133-8                                                                                      multimedia. Educ. Res. Rev. 2, 1–12. doi: 10.1016/j.edurev.2006.
+Paas, F. G. W. C., and van Merriënboer, J. J. G. (1994). Variability of worked                 11.001
+   examples and transfer of geometrical problem-solving skills: a cognitive-load            Wilson, G. F., and Eggemeier, F. T. (1991). “Physiological measures of workload
+   approach. J. Educ. Psychol. 86, 122–133. doi: 10.1037/0022-0663.86.1.122                    in multi-task environments,” in Multiple-Task Performance, ed. D. L. Damos
+Park, B., and Brünken, R. (2011). “The rhythm task - a new method for measuring                (Washington, DC: Taylor & Francis), 329–360.
+   cognitive load,” in Proceedings of the EARLI Conference 2011 "Education for              Zander, S. (2010). Motivationale Lernervoraussetzungen in der Cognitive Load
+   a Global Networked Society": Book of Abstracts and Extended Summaries,                      Theory [Motivational Prerequisites of Learners in Cognitive Load Theory]. Berlin:
+   ed. European Association for Research on Learning and Instruction (Exeter:                  Logos-Verl.
+   University of Exeter), 1059–1060.                                                        Zimmerman, B. J. (1989). “Models of self-regulated learning and academic
+Rey, G. D. (2012). A review of research and a meta-analysis of the                             achievement,” in Self-Regulated Learning and Academic Achievement,
+   seductive detail effect. Educ. Res. Rev. 7, 216–237. doi: 10.1016/j.edurev.2012.            eds B. J. Zimmerman and D. H. Schunk (New York, NY: Springer),
+   05.003                                                                                      1–25.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                          17                                             November 2017 | Volume 8 | Article 1997
+Klepsch et al.                                                                                                             Differentiated Measurement of Cognitive Load
+
+
+
+Zumbach, J., and Mohraz, M. (2008). Cognitive load in hypermedia reading                Copyright © 2017 Klepsch, Schmitz and Seufert. This is an open-access article
+  comprehension. Influence of text type and linearity. Comput. Hum. Behav. 24,          distributed under the terms of the Creative Commons Attribution License (CC BY).
+  875–887. doi: 10.1016/j.chb.2007.02.015                                               The use, distribution or reproduction in other forums is permitted, provided
+                                                                                        the original author(s) or licensor are credited and that the original publication
+Conflict of Interest Statement: The authors declare that the research was               in this journal is cited, in accordance with accepted academic practice. No
+conducted in the absence of any commercial or financial relationships that could        use, distribution or reproduction is permitted which does not comply with these
+be construed as a potential conflict of interest.                                       terms.
+
+
+
+
+Frontiers in Psychology | www.frontiersin.org                                      18                                           November 2017 | Volume 8 | Article 1997
+

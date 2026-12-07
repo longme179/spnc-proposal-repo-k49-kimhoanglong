@@ -1,0 +1,555 @@
+Cognitive, Affective, & Behavioral Neuroscience
+2009, 9 (3), 314-322
+doi:10.3758/CABN.9.3.314
+
+
+
+
+                  Probing the attentional control theory in social
+                       anxiety: An emotional saccade task
+                                  MATTHIAS J. WIESER, PAUL PAULI, AND ANDREAS MÜHLBERGER
+                                               University of Würzburg, Würzburg, Germany
+
+                Volitional attentional control has been found to rely on prefrontal neuronal circuits. According to the atten-
+             tional control theory of anxiety, impairment in the volitional control of attention is a prominent feature in anxiety
+             disorders. The present study investigated this assumption in socially anxious individuals using an emotional
+             saccade task with facial expressions (happy, angry, fearful, sad, neutral). The gaze behavior of participants
+             was recorded during the emotional saccade task, in which participants performed either pro- or antisaccades in
+             response to peripherally presented facial expressions. The results show that socially anxious persons have dif-
+             ficulties in inhibiting themselves to reflexively attend to facial expressions: They made more erratic prosaccades
+             to all facial expressions when an antisaccade was required. Thus, these findings indicate impaired attentional
+             control in social anxiety. Overall, the present study shows a deficit of socially anxious individuals in attentional
+             control—for example, in inhibiting the reflexive orienting to neutral as well as to emotional facial expressions.
+             This result may be due to a dysfunction in the prefrontal areas being involved in attentional control.
+
+
+
+   In anxiety disorders, there is a great deal of research in            tion is made on the basis of the distinction between two
+support of an association between anxiety and increased                  attentional systems and the disruption of the balance be-
+attentional bias toward threatening stimuli (e.g., angry                 tween these two systems: the goal-oriented (involved in
+faces in social anxiety)—a phenomenon that is called                     top-down control, influenced by current goals) and the
+hypervigilance for threat (for an extensive review, see                  stimulus-driven (involved in bottom-up control, influ-
+Bar-Haim, Lamy, Pergamin, Bakermans-Kranenburg, &                        enced by salience of environmental input) systems. The
+van Ijzendoorn, 2007). This attentional bias might be due                former system is similar and functionally equivalent to the
+to a lack of voluntary control over attention allocation.                anterior attentional system that was proposed by Posner
+Accordingly, anxious persons might be impaired to in-                    and Petersen (1990), which is assumed to be located in
+hibit the reflexive orienting to threatening stimuli by voli-            the prefrontal cortex. The latter is similar to the posterior
+tion. In recent neuroimaging studies, it has been shown                  attentional system that was also proposed by Posner and
+that anxiety selectively facilitates the early processing of             Petersen, which is located in temporo-parietal and ventral
+threat stimuli and enhances distractibility toward task-                 frontal areas of the brain. These two systems are generally
+irrelevant stimuli. This bias in threat processing is as-                thought to interact in their functioning (Pashler, Johnston,
+sociated with enhanced amygdala activity and reduced                     & Ruthruff, 2001), whereas in anxiety disorders it is as-
+activity in prefrontal cortical areas (especially the dorsal             sumed that there is an imbalance that is due to an increase
+lateral prefrontal cortex [DLPFC] and the ventral lat-                   of the influence of stimulus-driven over goal-directed
+eral prefrontal cortex [VLPFC]), which are involved in                   processes. Such an imbalance reduces inhibitory control
+top-down regulation of attention (Bishop, 2007; Bishop,                  of attention toward task-irrelevant stimuli, especially in a
+Duncan, Brett, & Lawrence, 2004). According to Bishop,                   situation including salient or conspicuous distractors.
+this reduced recruitment of prefrontal areas indicates a                    The antisaccade task is a well-established research
+diminished ability in highly anxious individuals to recruit              tool to investigate executive functions such as the voli-
+these areas to augment attentional control.                              tional control of attention in humans (see, e.g., Broerse,
+   From a cognitive point of view, M. W. Eysenck and col-                Crawford, & den Boer, 2001). During this task, a fixa-
+leagues (M. W. Eysenck, Derakshan, Santos, & Calvo,                      tion point is presented. Afterward, peripheral cues are
+2007) put forward the attentional control theory of anxi-                randomly presented to the left or right of the fixation.
+ety. According to this theory, it is assumed that anxious                Subjects are instructed to look either on the peripheral
+individuals show impairments in the efficient function-                  cue (prosaccade) or straight at its mirror-image posi-
+ing of the goal-directed attentional system, which leads                 tion, which means at the opposite direction (antisac-
+to an increased extent to which processing is influenced                 cade) (Hallett, 1978). Because of the reflexive-response
+by the stimulus-driven attentional system. This assump-                  (stimulus-driven) character of prosaccades triggered by
+
+
+                                        A. Mühlberger, muehlberger@psychologie.uni-wuerzburg.de
+
+
+
+
+© 2009 The Psychonomic Society, Inc.                                 314
+                                                                             ANTISACCADES IN SOCIAL ANXIETY            315
+
+the onset of a peripheral stimulus, they are not likely to    stimuli might lead to a reduced volitional inhibition of
+be under the control of executive functions. In contrast,     reflexive orienting toward them.
+antisaccades require two processes: first, the inhibition        Indeed, recent studies have found evidence for fear-
+of a prosaccade, and second, the volitional programming       relevant emotional content influencing ocular motor be-
+of a saccade in the opposite direction (Bell, Everling, &     havior during visual search in spider-phobic participants
+Munoz, 2000). Subjects make errors in the antisaccade         (Gerdes, Alpers, & Pauli, 2008; Miltner, Krieschel, Hecht,
+task—for example, looking at the peripheral stimulus          Trippe, & Weiss, 2004; Rinck & Becker, 2006). In all of
+involuntarily, despite being told to look at the opposite     these studies, phobic patients were distracted from ongo-
+location (prosaccade error). Several groups of psychi-        ing tasks by abruptly appearing task-irrelevant (phobic)
+atric and neurological patients show increased error          cues, which is in line with the predictions of the atten-
+rates in the antisaccade task as compared with healthy        tional control theory. Additionally, Gerdes and colleagues
+subjects (Everling & Fischer, 1998; Hutton & Ettinger,        showed cue generalization: Erroneous fixation of the dis-
+2006; Reuter & Kathmann, 2004). These increased error         tractor stimulus was more pronounced in spider-phobic
+rates are usually interpreted as an “inhibition deficit”      patients—even if these distractor stimuli contained flow-
+(e.g., Crawford, Bennett, Lekwuwa, Shaunak, & Deakin,         ers, mushrooms, or empty circles. Recently, the atten-
+2002; Everling & Fischer, 1998).                              tion control theory was tested in trait anxiety using the
+   In a recent neuroimaging study, Ettinger et al. (2008)     antisaccade task (Derakshan, Ansari, Hansard, Shoker, &
+identified the neural substrates of attentional control in    Eysenck, 2009). Using facial expressions, it was found
+an antisaccade paradigm. They found enhanced activation       that high-anxious individuals showed longer antisaccade
+in the supramarginal gyrus, the DLPFC, and the VPFLC          latencies than did low-anxious individuals; furthermore,
+when participants successfully performed antisaccades.        this effect was greater for threatening than for happy or
+These activations are interpreted as being involved in the    neutral faces. However, groups did not differ in terms of
+cognitive control and inhibition of the reflexive prosac-     error rate in the antisaccade task.
+cades. As was mentioned previously, such areas are also          In social phobia, the emotional expressions in a human
+considered to play a substantial role in the top-down modu-   face are regarded to be of special relevance. Numerous
+lation of emotional processing in anxiety (Bishop, 2007).     studies have shown that social-phobic individuals tend to
+   The antisaccade task has been used to investigate the      judge all facial expressions as being more negative (see,
+conflicts between reflexive and volitional behavioral re-     e.g., Coles, Heimberg, & Schofield, 2008), that they scan
+sponses in a variety of psychiatric disorders, including      faces with a different pattern of eye movements (Horley,
+depression, anxiety disorders, and attention deficit hyper-   Williams, Gonsalvez, & Gordon, 2003), that they show
+activity disorder (ADHD). All of these studies used neu-      attentional biases for negative and positive emotional ex-
+tral stimuli, which do not attract attention by their mean-   pressions (e.g., Garner, Mogg, & Bradley, 2006b; Wieser,
+ing but by their mere appearance. In a recent study, it was   Pauli, Weyers, Alpers, & Mühlberger, 2009), and that they
+found that depressed or anxious participants’ accuracy in     show enhanced visual attention to angry faces (Kolassa,
+performance was less enhanced by reward contingencies         Kolassa, Musial, & Miltner, 2007; Kolassa & Miltner,
+than was that of healthy controls (Jazbec, McClure, Har-      2006; Mühlberger et al., 2009). Moreover, socially anx-
+din, Pine, & Ernst, 2005). ADHD patients were found to        ious individuals seem to exhibit a general hypervigilance
+be impaired in performing correct antisaccades, indicat-      for facial expressions (Kolassa et al., 2007). These results
+ing impaired executive functioning (Klein, Raschke, &         are accompanied by neuroimaging studies that have re-
+Brandenbusch, 2003).                                          vealed that socially anxious individuals—in comparison
+   Since the antisaccade performance reflects the ability     with controls—showed enhanced activations in emotional
+to volitionally inhibit automatic processes—for example,      and face-specific areas (amygdala, insula, superior tempo-
+to overwrite bottom-up processes by top-down control—         ral sulcus) in response to facial expressions (happy, angry,
+performance seems to be particularly modulated by emo-        fearful, and neutral) (Birbaumer et al., 1998; Gentili et al.,
+tionally significant stimuli such as emotional pictures or    2008; Straube, Mentzel, & Miltner, 2005). These results
+emotional facial expressions (Kissler & Keil, 2008). Thus,    show that in socially anxious individuals, facial expres-
+an emotional adaption of this task might be a promising       sions per se lead to strong activations in areas related
+tool for investigating how emotional pictures capture at-     to emotional responses. As the findings of Gentili et al.
+tention and consequently have an impact on basic saccadic     showed, this is also accompanied by a decreased activation
+reactions (Kissler & Keil, 2008). In the Kissler and Keil     in prefrontal areas, which points at weakened attentional
+study, it was found that more antisaccade errors toward       control and might be the reason for hypervigilance and ab-
+emotional (pleasant and unpleasant) than toward neutral       normal scanning of faces in social anxiety.
+IAPS pictures were made, which may lead to the conclu-           To sum up, there is evidence that socially anxious indi-
+sion that emotional stimuli have a considerable impact        viduals lack the volitional inhibition of automatic orient-
+on saccadic reactions. This may be even more prominent        ing to task-irrelevant stimuli such as emotional faces, or
+in clinical populations, as was mentioned previously. Es-     even faces in general. From a neurobiological perspec-
+pecially in anxiety disorders, a high impact of emotional     tive, the involvement of a neural network associated with
+(i.e., threatening) stimuli on gaze behavior is to be ex-     face and emotion processing is considered to be critical
+pected. According to the attentional control theory, these    in the development and maintenance of attentional dys-
+316      WIESER, PAULI, AND MÜHLBERGER
+
+functions in social phobia. This neural architecture in-              cial anxiety, and the predictions of the attentional control
+cludes the responses in a threat-detection module that                theory, we expected high socially anxious participants to
+signifies the amygdala response to the visual presenta-               make more errors and to show longer latencies in response
+tion of threat, and the interaction of this system with areas         to angry facial expressions in the antisaccade task, in con-
+generally involved in visual attention (extrastriate areas)           trast with shorter latencies in response to angry faces in
+and attentional control (anterior cingulate cortex [ACC],             the prosaccade task. Because of the findings of enhanced
+DLPFC, and VLPFC). Because of the assumed involve-                    visual attention to other facial expressions in social pho-
+ment of these prefrontal structures in potential regulation           bia, we also expected to find influences on the antisac-
+processes in emotion processing and in attentional control            cade performance. Altogether, the present study aimed
+as measured by correct antisaccade performance, the anti-             at a further elucidation of attentional processes and their
+saccade task seems to be an excellent tool to investigate             volitional control in social anxiety.
+the prefrontal-limbic emotional network, even without
+measuring underlying brain functions directly. Doing this                                           METHOD
+might shed further light on the attentional dysfunctions in
+social phobia, the meaning of facial expressions in social            Participants
+phobia, and the underlying neural architecture.                          A total of 180 students of the University of Würzburg were
+   The antisaccade task has been used to investigate the              screened for social anxiety by means of the German version of the
+conflicts between reflexive and volitional behavioral re-             Brief Fear of Negative Evaluation Scale (BFNE; Leary, 1983). Per-
+                                                                      sons within the lowest 20% (referred to as “low socially anxious,”
+sponses in a variety of psychiatric disorders. All of these           LSA) scores, the highest 20% (referred to as “high socially anxious,”
+studies used neutral stimuli that do not attract attention            HSA) scores, or in the range from 40% to 60% (medium socially
+by their meaning but by their mere appearance. Because                anxious, referred to as “controls”) were invited to take part in the
+of the fact that incorrect responses and saccade latencies            study. Since men as well as women were recruited and differences
+during the antisaccade task reflect the ability to volition-          in mean sum scores were to be expected (Turk et al., 1998), these
+ally inhibit automatic processes, these measures seem to              distributions were made separately for each sex. The cut-offs for
+                                                                      women were below 33.0 for LSA, between 38.0 and 42.0 for con-
+be particularly modulated by emotionally and motivation-
+                                                                      trols, and above 46.0 for HSA; the cut-offs for men were below 27.8
+ally significant stimuli such as emotional pictures or emo-           for LSA, between 32.8 and 39.0 for controls, and above 41.0 for
+tional facial expressions (Kissler & Keil, 2008).                     HSA. Before the experimental tasks, the participants completed the
+   The present study examined the attentional processes               German version of the Social Phobia and Anxiety Inventory (SPAI;
+in socially anxious persons in response to emotional fa-              Fydrich, 2002; Turner, Beidel, Dancu, & Stanley, 1989), the BFNE
+cial expressions by means of eyetracking in an emotional              once more, the German version of the State–Trait Anxiety Inven-
+saccade task. Because threatening (i.e., angry) as well               tory (STAI; Laux, Glanzmann, Schaffner, & Spielberger, 1981;
+                                                                      Spielberger, Gorsuch, & Lushene, 1970), the German version of
+as other negative facial expressions are supposed to be               the Positive and Negative Affect Scale (PANAS; Krohne, Egloff,
+meaningful for socially anxious persons, sad and fearful              Kohlmann, & Tausch, 1996; Watson, Clark, & Tellegen, 1988), the
+facial expressions were included in this study in addition            German version of the Eysenck Personality Questionnaire (EPQ–
+to angry, happy, and neutral expressions.                             RK; H. J. Eysenck & S. B. G. Eysenck, 1991; Ruch, 1999), and a
+   As was previously shown in several antisaccade task                questionnaire on sociodemographic variables.
+studies, we expected to replicate the findings of prolonged              Altogether, 21 LSA, 20 control, and 21 HSA participants com-
+                                                                      pleted the experimental session. The participants’ ages ranged from
+latencies of correct antisaccades in comparison with cor-             19 to 42 years, and 49 (80.1%) of them were female. Men and women
+rect prosaccades, along with a higher error rate in the anti-         were equally distributed to the three groups of social anxiety [O2(2,
+saccade than in the prosaccade task. On the basis of the              N  61) 1, p  .99]. Mean age and mean questionnaire scores of the
+literature on attentional biases toward facial stimuli in so-         three groups are shown in Table 1. The three groups differed (as was
+
+
+                                                              Table 1
+                                                   Characteristics for Each Group
+                                                   LSA             Controls                HSA
+                        Variable             M            SD     M        SD         M            SD    F(2,58)      p
+                SPAI                        54.9         18.9   65.6     21.8       83.7         28.8     7.7      .001
+                BFNE                        28.6          5.1   38.1       5.1      46.5          6.4    51.8      .001
+                STAI-trait                  34.3          6.4   37.9       7.1      49.0         10.4    18.7      .001
+                STAI-state                  34.7          4.8   35.1       5.3      41.0          8.5     6.2      .004
+                PANAS–PA                    25.9          7.2   25.0       6.8      24.2          6.9     0.3      .755
+                PANAS–NA                    11.0          2.1   11.3       1.3      13.9          4.1     7.1      .002
+                EPQ (psychoticism)           3.8          1.7    2.8       1.3       3.2          2.4     1.5      .230
+                EPQ (neuroticism)            3.1          1.8    4.3       2.6       7.1          2.8    14.3      .001
+                EPQ (extraversion)           8.7          3.1    9.0       3.0       7.2          3.2     2.0      .143
+                EPQ (social desirability)    1.8          1.5    1.7       1.7       1.7          1.8     0.2      .979
+                Age                         23.0          5.1   22.2       2.3      21.9          2.0     0.7      .545
+                Note—Male to female gender ratio  4:16 for low-social-anxiety (LSA) group, 4:17 for controls, and 4:16
+                for high-social-anxiety (HSA) group. SPAI, Social Phobia and Anxiety Inventory; BFNE, Brief Fear of
+                Negative Evaluation Scale; STAI, State–Trait Anxiety Inventory; PANAS, Positive and Negative Affect Scale
+                (PA, positive affect; NA, negative affect); EPQ, Eysenck Personality Questionnaire (short form).
+                                                                                            ANTISACCADES IN SOCIAL ANXIETY                    317
+
+expected) in their scores of social anxiety as measured by the SPAI           In the experimental task, participants had to perform a pro- and
+[F(2,58)  8.9, p .001, h 2p  .25] and the BFNE [F(2,58)  51.5,          an antisaccade task in response to the facial expressions. At first, a
+p .001, h 2p  .65], and in trait anxiety as measured by the STAI-trait    fixation cross was presented (500 msec), followed by the instruction
+part [F(2,58)  18.7, p .001, h 2p  .40]. Furthermore, the groups re-     (500 msec) to perform a prosaccade (“Hin!” [“Toward!”]) or an anti-
+ported different levels of actual anxiety as measured by the STAI-state    saccade (“Weg!” [“Away!”]) to or away from the appearing picture.
+part [F(2,58)  6.3, p  .004, h 2p  .19]. No differences were found in   Afterward, the facial expressions were presented for 1,000 msec in
+the positive subscales of the PANAS ( p  .50) or in mean age ( p         the left or the right peripheral field of vision without gap. The center
+.50), whereas significant effects were found for the PANAS subscale        of the picture was located 8.9 cm to the left or right of the fixation
+of negative affect [F(2,58)  6.4, p  .003, h 2p  .19]. Furthermore,     cross (10.1º of visual angle). Pictures were 13.6 cm high and 10 cm
+groups differed significantly in their levels of neuroticism [F(2,58)     wide (15.2º and 11.3º of visual angle, respectively). The 60 facial
+14.7, p .001, h 2p  .34], as measured by the EPQ. None of the 61          expressions were presented once on the right side and once on the
+final participants had either psychiatric or neurological disorders, and   left side, which means that there were 120 trials in total. The pictures
+they reported normal or corrected-to-normal vision. All of them gave       were presented on a dark gray background on a 17-in. monitor that
+their informed consent and received course credits or a payment of         had a resolution of 1,024  768 pixels. Instructions were balanced
+€12 for their participation. The protocol for the study was approved       concerning picture content and location (left vs. right). The presen-
+by the ethics committee of the Deutsche Gesellschaft für Psychologie       tation order was random for each participant.
+(German Association of Psychology).                                           After the tasks, the participants viewed each facial expression
+                                                                           once again and were asked to rate each picture on 9-point Likert
+Stimulus Materials and Apparatus                                           scales referring to arousal and valence. Scales ranged from 1  very
+   Facial expressions of anger, joy, sadness, and fear, along with         unpleasant to 9  very pleasant for the valence rating, and from 1 
+corresponding neutral facial expressions, served as visual stimuli.        not arousing at all to 9  very arousing for the arousal ratings.
+These facial expressions were created by using Poser 5 animation              During the task, the participants’ eye movements were monitored
+software (Curious Labs, Santa Cruz, CA). This software allows cre-         continuously by a remote eyetracking recording system (iView X
+ating computer-generated facial expressions, in an easy and con-           Hi-Speed, SensoMotoric Instruments, Berlin, Germany). Eye-
+trolled way. Spencer-Smith et al. (2001) offered a software extension      movement measures were based on the corneal reflection caused
+to manipulate action units separately according to the facial action       by an infrared light source (energy 3.5 mW/cm2 at a distance of
+coding system (Ekman & Friesen, 1978). Notably, Spencer-Smith              100 cm). Movements of the right pupil were recorded continuously
+et al. could show that ratings of quality and the intensity of the ava-    at 240 Hz while subjects were performing the task. The eyetracking
+tars’ emotional expressions were comparable to human expressions           system included a chin- and forehead rest to minimize head move-
+from the Pictures of Facial Affect (Ekman & Friesen, 1976). The            ments and to ensure a distance of 50 cm between the participant’s
+emotional facial expressions were created out of a prototype female        eyes and the center of the display screen. Before each experiment,
+and male face (for details, see Spencer-Smith et al., 2001). Each          a standardized calibration procedure for eye movements was per-
+emotional expression was combined with six different styles (hair-         formed by asking the participant to focus on 13 yellow crosshairs
+styles and hair colors) for the female and the male faces, so that alto-   inserted on the screen’s display space in random order. Within an
+gether, 60 different stimuli were created (5 emotional expressions        experimental trial, the facial expressions were presented only when
+6 types  2 sexes; for examples, see Figure 1).                            the subject focused exactly on the fixation cross, ensuring that
+
+
+
+
+   Figure 1. Examples of the five facial expressions. Female faces are in the upper row; male faces are in the lower row. Facial expres-
+sions from left to right: fearful, angry, happy, neutral, and sad.
+318        WIESER, PAULI, AND MÜHLBERGER
+
+the initial position of the retina was controlled across all partici-                                                    RESULTS
+pants during each trial. This was achieved by defining a circular
+area with a diameter of 1 cm around the center of the fixation              Error Rates
+cross. The presentation of the pictures started only when the par-
+                                                                               Error rates were higher for the antisaccade task than for
+ticipants’ gaze matched the spatial coordinates of this circle for at
+least 500 msec.                                                             the prosaccade task [F(1,58)  71.2, p .001, h2p  .55].
+                                                                            In addition, groups differed in their error rates [F(2,58) 
+Procedure                                                                   3.1, p  .050, h2p  .10], but this effect was expressed
+   After arriving at the laboratory, participants completed the in-         differently in the two tasks, as the significant interaction
+formed consent form and the questionnaires described previously.            of task  group indicates [F(2,58)  5.5, p  .005, h2p 
+Then, they were comfortably seated in a chair in front of the moni-         .16] (see Figure 2).
+tor. Head movements were restrained by the chin and forehead rest.
+Afterward, participants were instructed to follow the instructions             To follow up this interaction, separate ANOVAs for each
+presented on the screen. In the first part of the experiment, after the     task were conducted. In the prosaccade task, there were no
+13-point calibration procedure, participants performed a free view-         differences found in error rates between the three groups.
+ing task while watching two simultaneously presented faces. The re-         However, in the antisaccade task, the error rate differed
+sults of this task are reported elsewhere. Then, after another 13-point     between the groups, as the significant main effect group
+calibration procedure, the experimental session started with practice       revealed [F(1,58)  4.6, p  .014, h2p  .14]. Post hoc
+trials of the saccade task (altogether 10 trials) in which the pro- and
+the antisaccade task was explained. When participants reported that
+                                                                            comparisons between the groups (Bonferroni adjusted)
+they had understood the task and the experimenter had confirmed             showed that the HSA group made significantly more er-
+this by visual inspection of the task performance, the experimental         rors than did the controls ( p  .011), whereas there were
+session was continued with 120 trials of the pro- and antisaccade           no differences found in the performance between the
+task. Each trial started with a fixation cross that had to be fixated for   HSA and LSA groups, and the LSA group and controls,
+at least 500 msec. Afterward, the instructions “towards” and “away”         respectively ( ps  .37). Error rates were modulated by
+appeared for 500 msec just above the fixation cross, followed by the
+                                                                            emotion neither in the three groups nor overall, as the non-
+target picture appearing without a gap for 1 sec at the left or right
+from the center of the screen. Finally, the participants were asked to      significant three-way interaction (task  group  emo-
+perform the rating procedure.                                               tion) and two-way interaction (emotion  task) revealed
+                                                                            [F(8,232) 1, p  .70, h2p  .02, and F(4,232) 1, p 
+Data Analysis                                                               .41, h2p  .02, respectively]. Error rates in the three groups
+   The purpose-written software package Begaze (SMI, Berlin) was            in each experimental condition are given in Table 2.
+used for the analysis of eye movement data. For the saccade task, two
+parameters were calculated to assess task performance: the rates of
+errors in pro- and antisaccades and the latencies of correct pro- and       Latencies of Correct Pro- and Antisaccades
+antisaccades. The error rates in antisaccades (i.e., erratic prosac-           As was expected, the latencies were significantly shorter
+cades) are regarded as an index of a lack of volitional inhibition          for the prosaccades than for the antisaccades [F(1,58) 
+of reflexive attention (Hutton & Ettinger, 2006). The detection of          157.6, p .001, hp2  .73]. However, this effect was further
+saccades was based on the criteria of minimum amplitude (1.5º)              qualified by an interaction with the emotional content of the
+and minimum velocity (30º/sec). Saccades with an onset shorter              pictures (task  emotion) [F(4,232)  6.7, GG–e  .40,
+than 80 msec after the appearance of the target were not consid-
+ered as triggered by the stimulus and were therefore classified as
+                                                                            p  .004, hp2  .10]. Post hoc ANOVAs were conducted for
+anticipatory saccades (Reuter, Jäger, Bottlender, & Kathmann,               each task separately. They revealed that this interaction was
+2007). Antisaccade errors (erratic prosaccades) were counted when           due to a significant main effect of emotion in the prosaccade
+the participant performed a primary saccade with an amplitude 3º
+toward the target picture (on antisaccade trials); prosaccadic errors
+were counted when participants performed a primary saccade in                                                35
+the opposite direction of the peripheral target picture. Latencies of                                             LSA
+
+
+
+
+                                                                            % Mean Saccade Errors to Faces
+antisaccades and prosaccades were determined relative to the stimu-                                               Controls
+                                                                                                             30
+                                                                                                                  HSA
+lus picture onset. Trials containing anticipatory saccades, recording
+artifacts, or blinks were excluded from analysis. Percentages of re-                                         25
+flexive prosaccades and of antisaccades were computed relative to
+the number of valid trials in each participant. Mean error rates and                                         20
+latencies were afterward analyzed by repeated measures ANOVAs,
+with group as the between-subjects factor (3: LSA vs. controls vs.                                           15
+HSA), and with task (2: prosaccade vs. antisaccade) and emotion
+(5: angry vs. happy vs. fearful vs. sad vs. neutral facial expression)                                       10
+as within-subjects factors.
+   Affective ratings were also analyzed by repeated measures                                                  5
+ANOVAs with group as the between-subjects factor (3: LSA vs.
+controls vs. HSA) and emotion (5: angry vs. happy vs. fearful vs.
+                                                                                                              0
+sad vs. neutral) as the within-subjects factor.1
+                                                                                                                      Prosaccade          Antisaccade
+   For all analyses, the ( level was set to 5%. If necessary, the
+Greenhouse– Geisser correction for violations of sphericity was                                                                    Task
+used and the Greenhouse–Geisser epsilon (GG–e) is reported. Sig-
+nificant interactions were followed up with ANOVAs and post hoc               Figure 2. Mean percentage of errors in the pro- and antisaccade
+t tests using Bonferroni adjustment of ( level. Furthermore, for all        task collapsed over all facial expressions in the low-social-anxiety
+analyses, effect sizes are reported as h 2p.                                (LSA), control, and high-social-anxiety (HSA) groups.
+                                                                                        ANTISACCADES IN SOCIAL ANXIETY             319
+
+                                                           Table 2
+                    Mean Error Rates (in Percentages) and Standard Deviations for Pro- and Antisaccades in
+                                Response to Facial Expressions for Each of the Three Groups
+                                                Prosaccade                                    Antisaccade
+                                       LSA       Controls       HSA              LSA            Controls        HSA
+               Facial Expression   M      SD     M     SD     M    SD          M        SD     M      SD      M     SD
+                    Fearful        3.6   12.2    2.9   4.2    1.8  3.8        18.4     20.7   12.1   10.1    25.3  23.0
+                    Angry          5.6   11.8    3.5   6.2    3.0  6.2        18.5     22.2   12.6     9.5   29.8  22.9
+                    Happy          7.0   10.7    1.7   3.6    1.7  3.5        18.2     20.1   11.7     9.1   21.3  18.4
+                    Sad            5.9   10.2    3.0   7.1    3.9  5.9        23.7     29.2   12.5   11.7    25.7  23.1
+                    Neutral        4.7   13.5    2.4   4.6    2.7  4.2        12.6     15.1    9.5   10.5    25.1  22.3
+               Note—LSA, low-social-anxiety group; HSA, high-social-anxiety group.
+
+
+
+task [F(4,240)  12.2, p .001, hp2  .17]. Simple contrasts                                       DISCUSSION
+showed that all participants had shortened latencies for pro-
+saccades in response to fearful (M  222.2 msec, SD                    To our knowledge, the present study is the first to ex-
+79.6) as compared with angry (M  245.4, SD  85.9),                 amine the predictions of the attentional control theory in
+happy (M  244.4, SD  88.6), sad (M  246.2, SD                    social anxiety by means of an emotional saccade task.
+89.7), and neutral (M  249.9, SD  91.6) facial expres-             Overall, the results from other standard saccade tasks
+sions (all contrasts, F  23, p .001). For the antisaccade           could be replicated with prolonged latencies of correct
+task, this main effect of emotion was marginally significant         antisaccades in comparison with latencies of correct pro-
+[F(4,240)  2.4, p  .061, hp2  .05]. There was a tendency          saccades and with more errors in the antisaccade task
+toward prolonged latencies for fearful (M  320.5, SD               than in the prosaccade task. Furthermore, the present
+127.5) as compared with angry (M  292.1, SD  97.3),                results showed overall prolonged latencies for correct
+happy (M  295.4, SD  94.9), sad (M  299.2, SD                    antisaccades and shortened latencies for correct prosac-
+90.0), and neutral (M  292.5, SD  90.8) facial expres-             cades in response to fearful faces, which indicates that
+sions (all contrasts, F  2.5, p .089).                              these facial expressions may attract attention in all par-
+   No group differences were found for latencies of correct          ticipants regardless of social anxiety. Thus, fearful ex-
+pro- and antisaccades (see Table 3). Neither the two-way             pressions seem to be very powerful in attracting attention
+interaction of group  task nor the two-way interaction of           and hard to avoid voluntarily in humans. This finding
+group  emotion approached significance [F(2,58) 1,                  is in line with those of neuroimaging studies showing
+p  .50, h2p  .02, and F(8,232) 1, p  .67, h2p  .03,              the most powerful, most consistent, and quickest brain
+respectively].                                                       activations in fear-related structures, such as the amyg-
+                                                                     dala, in response to fearful facial expressions (Killgore
+Controlling for Effects of General State and                         & Yurgelun-Todd, 2005; Stein, Goldin, Sareen, Zorrilla,
+Trait Anxiety (ANCOVA)                                               & Brown, 2002; Straube, Kolassa, Glauer, Mentzel, &
+   Because the groups differed in their scores on the Spiel-         Miltner, 2004).
+berger scales of state and trait anxiety, all the statistical           Interestingly, during the antisaccade task, high socially
+analyses of eye movement data were repeated using these              anxious participants showed more errors in response to
+individual scores as covariates. By showing the same sig-            all facial expressions. As a consequence, a more general
+nificant group  task interaction in error rates [F(2,56)           phenomenon of attention-control-related deficit in social
+6.1, p  .004, hp2  .18], the findings from the ANCOVAs             anxiety may account for these findings. The data probably
+corroborated those from the ANOVAs. Thus, the effect may             indicate a lowered executive functioning and attentional
+not have been due to actual and trait anxiety, but might be          control in response to facial expressions. However, it is
+explained by the amount of social anxiety in the groups.             important to note that in the present study this deficit is
+
+
+                                                           Table 3
+                  Mean Latencies (in Milliseconds) and Standard Deviations for Correct Pro- and Antisaccades
+                               in Response to Facial Expressions for Each of the Three Groups
+                                             Prosaccade                                             Antisaccade
+                               LSA            Controls           HSA                 LSA             Controls           HSA
+       Facial Expression    M       SD        M       SD      M         SD      M          SD       M        SD      M      SD
+           Fearful         219.3    86.8    233.6    79.7    213.0     74.3    340.4      225.1    311.9    102.4   309.6   80.1
+           Angry           247.5    90.9    251.1    89.3    237.3     80.7    277.7       99.4    303.9    101.1   294.2   94.1
+           Happy           240.7    92.7    250.4    86.5    241.8     90.9    281.1      104.1    305.2     95.1   299.4   88.1
+           Sad             249.8   105.0    252.2    83.4    236.3     83.2    287.5       96.7    306.4     94.4   303.2   81.4
+           Neutral         260.1   107.9    249.6    77.7    240.1     91.1    286.7       93.1    303.9     94.4   286.3   88.3
+       Note—LSA, low-social-anxiety group; HSA, high-social-anxiety group.
+320      WIESER, PAULI, AND MÜHLBERGER
+
+not due to higher state or trait anxiety of the high socially   in socially anxious individuals (Garner, Mogg, & Bradley,
+anxious participants, as the additional analyses using these    2006a; Moser, Duval, & Simons, 2006; Wieser et al.,
+anxiety scores as covariates revealed.                          2009). As Gentili et al. (2008) showed, this preferential
+   Neuroimaging studies have indeed suggested that              processing of facial expressions in social phobia is also
+anxiety is associated with reduced top-down control             accompanied by a decreased activation in prefrontal areas,
+over threat-related distractors (Bishop et al., 2004). Par-     which points at weakened volitional attentional control
+ticipants with high-state anxiety showed less activity in       and might be the reason for hypervigilance and abnormal
+the anterior cingulate cortex and prefrontal cortex in ex-      scanning of faces in social anxiety. Altogether, these find-
+pectance of threat-related distractors (fearful faces) than     ings are consistent with our results of an overall impaired
+did low-anxious persons. The authors interpreted this           inhibition of the probably prepotent orienting response to
+reduced recruitment of brain areas, which seem to be as-        social stimuli indicated by the heightened error rate in the
+sociated with cognitive control (Carter et al., 1998; Mac-      antisaccade task in socially anxious individuals.
+Donald, Cohen, Stenger, & Carter, 2000), as an index of            There are various ways in which future research might ad-
+disrupted attentional control over threat-related informa-      dress the limitations of the present investigation. Although
+tion in anxiety. The antisaccade performance is consid-         significant effects were not observed in the performance
+ered to depend on the ability to adequately maintain the        parameters, the inclusion of a low socially anxious sample
+task instruction while inhibiting the reflexive response        based on the lowest 10% of a questionnaire may be critical,
+to the task-irrelevant stimuli (Hutton & Ettinger, 2006).       since this sample may include low-motivated individuals.
+The relevant brain areas include the anterior cingulate         Also, because of the missing nonsocial control stimulus in
+and the prefrontal cortex (Ettinger et al., 2008; Müri          our present study, future research has to show whether the
+et al., 1998; O’Driscoll et al., 1995). Thus, the deficits      deficit in high socially anxious participants is a general def-
+in antisaccade performance found in the present study           icit in attention control or whether it is specific concerning
+support the notion that socially anxious persons show           facial stimuli. Consequently, future research should include
+deficits in their cognitive control of attention. Note, how-    nonsocial stimuli such as scrambled faces or houses. Fur-
+ever, that in this standard antisaccade task the process of     thermore, it has to be shown whether high socially anxious
+response inhibition and volitional response generation          persons perform worse in any cognitive task or whether
+are likely to occur simultaneously (Massen, 2004). Thus,        these deficits are specific in tasks requiring attentional
+the temporal dissociation of the inhibition of the prepo-       control and the recruitment of prefrontal areas. This might
+tent response on the one hand, and the generation of a          already be achieved to some extent in a delayed pro- or anti-
+volitional saccadic response on the other hand, cannot be       saccade task (Reuter & Kathmann, 2004) in which, on the
+tested. Recently, it has been shown that in a delayed anti-     one hand, the inhibition of unwanted responses, and on the
+saccade task, which introduces a temporal gap between           other hand, the generation of a volitional response (Pierrot-
+the presentation of the target and an auditory signal to        Deseilligny, Rivaud, Gaymard, & Agid, 1991) can be dis-
+perform the antisaccade, prefrontal areas (VLPFC and            sociated. Furthermore, the attentional control in response to
+DLPFC) showed comparable activations in both phases             facial expressions has to be investigated in clinically diag-
+of the task (Ettinger et al., 2008). This finding points at a   nosed patients with social phobia.
+more general role of these areas in the volitional control         To sum up, the present study is the first to investigate
+of eye movements.                                               attentional control in socially anxious participants in re-
+   In another recent study on the effects of anxiety on task    sponse to facial expressions by means of the antisaccade
+switching, a lack of anxiety-related effects on saccade         task. Our findings go in line with previous neuroimag-
+accuracy was observed (Ansari, Derakshan, & Richards,           ing results (Gentili et al., 2008) by showing a diminished
+2008). This observation was interpreted as a reduced ef-        volitional inhibition of prepotent responses to facial ex-
+ficiency (the amount of processing resources needed to          pressions in socially anxious participants. The emotional
+perform the task) in anxiety, whereas effectiveness (the        saccade task seems to be an excellent research tool for
+competence in doing the task) seemed to be spared. In           further investigations of the attentional control theory in
+our present study, however, the opposite pattern was ob-        both anxiety and other mood disorders.
+served: a diminished effectiveness in terms of more errors
+in high socially anxious people, but no group differences                                AUTHOR NOTE
+in the efficiency in terms of latencies of correct pro- and        We thank Anne Springmann and Christian Baumann for their help
+antisaccades. Whereas the stimulus used by Ansari and           in data collection. This work was supported by Grant MU2299-1/2 by
+colleagues had no emotional relevance itself (dots), the        the Deutsche Forschungsgemeinschaft (DFG). Address correspondence
+display of a human face might have a special salience           to A. Mühlberger, Department of Psychology, Biological Psychology,
+                                                                Clinical Psychology, and Psychotherapy, University of Würzburg, Mar-
+for socially anxious persons regardless of the emotional        cusstr. 9-11, D-97070 Würzburg, Germany (e-mail: muehlberger@
+expression. Using electrocortical measures, it has been         psychologie.uni-wuerzburg.de).
+shown that faces per se may be attended more by socially
+anxious individuals and social phobic patients, as overall                                REFERENCES
+enlarged P100 amplitudes to faces has indicated (Kolassa
+                                                                Ansari, T. L., Derakshan, N., & Richards, A. (2008). Effects of anxi-
+& Miltner, 2006; Mühlberger et al., 2009). Furthermore,           ety on task switching: Evidence from the mixed antisaccade task. Cog-
+it has been shown that not only angry facial expressions          nitive, Affective, & Behavioral Neuroscience, 8, 229-238.
+seem to attract attention and lead to elaborated processing     Bar-Haim, Y., Lamy, D., Pergamin, L., Bakermans-Kranenburg,
+                                                                                                ANTISACCADES IN SOCIAL ANXIETY                      321
+
+  M. J., & van Ijzendoorn, M. H. (2007). Threat-related attentional             Cognitive control under contingencies in anxious and depressed ado-
+  bias in anxious and nonanxious individuals: A meta-analytic study.            lescents: An antisaccade task. Biological Psychiatry, 58, 632-639.
+  Psychological Bulletin, 133, 1-24.                                          Killgore, W. D., & Yurgelun-Todd, D. A. (2005). Social anxiety pre-
+Bell, A. H., Everling, S., & Munoz, D. P. (2000). Influence of stimulus         dicts amygdala activation in adolescents viewing fearful faces. Neuro-
+  eccentricity and direction on characteristics of pro- and antisaccades in     Report, 16, 1671-1675.
+  non-human primates. Journal of Neurophysiology, 84, 2595-2604.              Kissler, J., & Keil, A. (2008). Look–don’t look! How emotional pic-
+Birbaumer, N., Grodd, W., Diedrich, O., Klose, U., Erb, M.,                     tures affect pro- and anti-saccades. Experimental Brain Research,
+  Lotze, M., et al. (1998). f MRI reveals amygdala activation to                188, 215-222.
+  human faces in social phobics. NeuroReport, 9, 1223-1226.                   Klein, C. H., Raschke, A., & Brandenbusch, A. (2003). Develop-
+Bishop, S. J. (2007). Neurocognitive mechanisms of anxiety: An integra-         ment of pro- and antisaccades in children with attention-deficit hy-
+  tive account. Trends in Cognitive Sciences, 11, 307-316.                      peractivity disorder (ADHD) and healthy controls. Psychophysiology,
+Bishop, S. J., Duncan, J., Brett, M., & Lawrence, A. D. (2004). Pre-            40, 17-28.
+  frontal cortical function and anxiety: Controlling attention to threat-     Kolassa, I.-T., Kolassa, S., Musial, F., & Miltner, W. H. R. (2007).
+  related stimuli. Nature Neuroscience, 7, 184-188.                             Event-related potentials to schematic faces in social phobia. Cognition
+Broerse, A., Crawford, T. J., & den Boer, J. A. (2001). Parsing cog-            & Emotion, 21, 1721-1744.
+  nition in schizophrenia using saccadic eye movements: A selective           Kolassa, I.-T., & Miltner, W. H. R. (2006). Psychophysiological cor-
+  overview. Neuropsychologia, 39, 742-756.                                      relates of face processing in social phobia. Brain Research, 1118,
+Carter, C. S., Braver, T. S., Barch, D. M., Botvinick, M. M.,                   130-141.
+  Noll, D., & Cohen, J. D. (1998). Anterior cingulate cortex, error           Krohne, H. W., Egloff, B., Kohlmann, C.-W., & Tausch, A. (1996).
+  detection, and the online monitoring of performance. Science, 280,            Untersuchungen mit einer deutschen Version der “Positive and Nega-
+  747-749.                                                                      tive Affect Schedule” (PANAS). Diagnostica, 42, 139-156.
+Coles, M. E., Heimberg, R. G., & Schofield, C. A. (2008). Interpreta-         Laux, L., Glanzmann, P., Schaffner, P., & Spielberger, C. D.
+  tion of facial expressions and social anxiety: Specificity and source of      (1981). Das State-Trait-Angstinventar. Weinheim: Beltz Test.
+  biases. Cognition & Emotion, 22, 1159-1173.                                 Leary, M. R. (1983). A brief version of the fear of negative evaluation
+Crawford, T. J., Bennett, D., Lekwuwa, G., Shaunak, S., &                       scale. Personality & Social Psychology Bulletin, 9, 371-375.
+  Deakin, J. F. (2002). Cognition and the inhibitory control of saccades      MacDonald, A. W., Cohen, J. D., Stenger, V. A., & Carter, C. S.
+  in schizophrenia and Parkinson’s disease. Progress in Brain Research,         (2000). Dissociating the role of the dorsolateral prefrontal and anterior
+  140, 449-466.                                                                 cingulate cortex in cognitive control. Science, 288, 1835-1838.
+Derakshan, N., Ansari, T. L., Hansard, M., Shoker, L., & Eysenck,             Massen, C. (2004). Parallel programming of exogenous and endogenous
+  M. W. (2009). Anxiety, inhibition, efficiency, and effectiveness. Ex-         components in the antisaccade task. Quarterly Journal of Experimen-
+  perimental Psychology, 56, 48-55.                                             tal Psychology, 57A, 475-498.
+Ekman, P., & Friesen, W. V. (1976). Pictures of facial affect. Palo Alto,     Miltner, W. H. R., Krieschel, S., Hecht, H., Trippe, R., & Weiss, T.
+  CA: Consulting Psychologists Press.                                           (2004). Eye movements and behavioral responses to threatening and
+Ekman, P., & Friesen, W. V. (1978). Facial action coding system: In-            nonthreatening stimuli during visual search in phobic and nonphobic
+  vestigator’s guide Part I. Palo Alto, CA: Consulting Psychologists            subjects. Emotion, 4, 323-339.
+  Press.                                                                      Moser, J. S., Duval, E., & Simons, R. F. (2006). Friend, foe, or I don’t
+Ettinger, U., ffytche, D. H., Kumari, V., Kathmann, N., Reu-                    know? Electrophysiological evidence of enhanced processing of neu-
+  ter, B., Zelaya, F., & Williams, S. C. R. (2008). Decomposing the             tral facial expressions in social phobia [Abstract]. Psychophysiology,
+  neural correlates of antisaccade eye movements using event-related            43, S69.
+  fMRI. Cerebral Cortex, 18, 1148-1159.                                       Mühlberger, A., Wieser, M. J., Herrmann, M. J., Weyers, P.,
+Everling, S., & Fischer, B. (1998). The antisaccade: A review of basic          Tröger, C., & Pauli, P. (2009). Early cortical processing of natural
+  research and clinical studies. Neuropsychologia, 36, 885-899.                 and artificial emotional faces differs between lower and higher so-
+Eysenck, H. J., & Eysenck, S. B. G. (1991). Manual of the Eysenck               cially anxious persons. Journal of Neural Transmission, 116, 735-746.
+  Personality Scales (EPS adult). London: Hodder and Stoughton.                 doi:10.1007/s00702-008-0108-6
+Eysenck, M. W., Derakshan, N., Santos, R., & Calvo, M. G. (2007).             Müri, R. M., Heid, O., Nirkko, A. C., Ozdoba, C., Felblinger, J.,
+  Anxiety and cognitive performance: Attentional control theory. Emo-           Schroth, G., & Hess, C. W. (1998). Functional organization of sac-
+  tion, 7, 336-353.                                                             cades and antisaccades in the frontal lobe in humans: A study with
+Fydrich, T. (2002). SPAI—Soziale Phobie und Angst Inventar. In                  echo planar functional magnetic resonance imaging. Journal of Neu-
+  E. Brähler, J. Schumacher, & B. Strauß (Eds.), Diagnostische Ver-             rology, Neurosurgery, & Psychiatry, 65, 374-377.
+  fahren in der Psychotherapie (pp. 335-338). Göttingen: Hogrefe.             O’Driscoll, G. A., Alpert, N. M., Matthysse, S. W., Levy, D. L.,
+Garner, M., Mogg, K., & Bradley, B. P. (2006a). Fear-relevant se-               Rauch, S. L., & Holzman, P. S. (1995). Functional neuroanatomy
+  lective associations and social anxiety: Absence of a positive bias.          of antisaccade eye movements investigated with positron emission
+  Behaviour Research & Therapy, 44, 201-217.                                    tomography. Proceedings of the National Academy of Sciences, 92,
+Garner, M., Mogg, K., & Bradley, B. P. (2006b). Orienting and main-             925-929.
+  tenance of gaze to facial expressions in social anxiety. Journal of Ab-     Pashler, H., Johnston, J. C., & Ruthruff, E. (2001). Attention and
+  normal Psychology, 115, 760-770.                                              performance. Annual Review of Psychology, 52, 629-651.
+Gentili, C., Gobbini, M. I., Ricciardi, E., Vanello, N., Pietrini, P.,        Pierrot-Deseilligny, C., Rivaud, S., Gaymard, B., & Agid, Y.
+  Haxby, J. V., & Guazzelli, M. (2008). Differential modulation of              (1991). Cortical control of reflexive visually-guided saccades. Brain,
+  neural activity throughout the distributed neural system for face per-        114, 1473-1485.
+  ception in patients with social phobia and healthy subjects. Brain Re-      Posner, M. I., & Petersen, S. E. (1990). The attention system of the
+  search Bulletin, 77, 286-292.                                                 human brain. Annual Review of Neuroscience, 13, 25-42.
+Gerdes, A. B. M., Alpers, G. W., & Pauli, P. (2008). When spiders ap-         Reuter, B., Jäger, M., Bottlender, R., & Kathmann, N. (2007).
+  pear suddenly: Spider-phobic patients are distracted by task-irrelevant       Impaired action control in schizophrenia: The role of volitional sac-
+  spiders. Behaviour Research & Therapy, 46, 174-187.                           cade initiation. Neuropsychologia, 45, 1840-1848.
+Hallett, P. E. (1978). Primary and secondary saccades to goals defined        Reuter, B., & Kathmann, N. (2004). Using saccade tasks as a tool to
+  by instructions. Vision Research, 18, 1279-1296.                              analyze executive dysfunctions in schizophrenia. Acta Psychologica,
+Horley, K., Williams, L. M., Gonsalvez, C., & Gordon, E. (2003).                115, 255-269.
+  Social phobics do not see eye to eye: A visual scanpath study of emo-       Rinck, M., & Becker, E. S. (2006). Spider fearful individuals attend to
+  tional expression processing. Journal of Anxiety Disorders, 17, 33-44.        threat, then quickly avoid it: Evidence from eye movements. Journal
+Hutton, S. B., & Ettinger, U. (2006). The antisaccade task as a re-             of Abnormal Psychology, 115, 231-238.
+  search tool in psychopathology: A critical review. Psychophysiology,        Ruch, W. (1999). Die revidierte Fassung des Eysenck Personality Ques-
+  43, 302-313.                                                                  tionnaire und die Konstruktion des deutschen (EPQ-R bzw. EPQ-RK)
+Jazbec, S., McClure, E., Hardin, M., Pine, D. S., & Ernst, M. (2005).           [The Eysenck Personality Questionnaire–Revised and the construction
+322        WIESER, PAULI, AND MÜHLBERGER
+
+  of the German standard and short versions (EPQ-R and EPQ-RK)].               validation of brief measures of positive and negative affect: The PANAS
+  Zeitschrift für Differentielle und Diagnostische Psychologie, 20, 1-24.      scales. Journal of Personality & Social Psychology, 54, 1063-1070.
+Spencer-Smith, J., Wild, H., Innes-Ker, A. H., Townsend, J.,                  Wieser, M. J., Pauli, P., Weyers, P., Alpers, G. W., & Mühlberger, A.
+  Duffy, C., Edwards, C., et al. (2001). Making faces: Creating                (2009). Fear of negative evaluation and the hypervigilance-avoidance
+  three-dimensional parameterized models of facial expression. Behav-          hypothesis: An eye-tracking study. Journal of Neural Transmission,
+  ior Research Methods, Instruments, & Computers, 33, 115-123.                 116, 717-723. doi:10.1007/s00702-008-0101-0
+Spielberger, C. D., Gorsuch, R. L., & Lushene, R. E. (1970). State–
+  Trait Anxiety Inventory. Palo Alto, CA: Consulting Psychologists                                             NOTE
+  Press.
+Stein, M. B., Goldin, P. R., Sareen, J., Zorrilla, L. T. E., & Brown,            1. The results of the ratings are presented in a more detailed way else-
+  G. G. (2002). Increased amygdala activation to angry and contemptu-         where, as yet unpublished. Altogether, faces were rated as was expected:
+  ous faces in generalized social phobia. Archives of General Psychia-        For the valence ratings, there was a significant main effect of emotion
+  try, 59, 1027-1034.                                                         [F(4,228)  488.3, GG–e  .58, p .001, hp2  .90]. Simple contrast
+Straube, T., Kolassa, I. T., Glauer, M., Mentzel, H. J., & Miltner,           analyses with neutral faces as a reference category revealed that negative
+  W. H. (2004). Effect of task conditions on brain responses to threat-       facial expressions were rated as more negative than were neutral and happy
+  ening faces in social phobics: An event-related functional magnetic         faces (all ps .001), and happy faces were rated as more positive than
+  resonance imaging study. Biological Psychiatry, 56, 921-930.                neutral ones ( p .001). Groups differed in their overall ratings of the fa-
+Straube, T., Mentzel, H. J., & Miltner, W. H. R. (2005). Common               cial expressions [F(2,57)  3.8, p  .03, hp2  .12]. Post hoc comparisons
+  and distinct brain activation to threat and safety signals in social pho-   revealed that this effect was due to a significant difference between HSA
+  bia. Neuropsychobiology, 52, 163-168.                                       and LSA only ( p  .03) (Bonferroni adjusted). Thus, the HSA group rated
+Turk, C. L., Heimberg, R. G., Orsillo, S. M., Holt, C. S., Gitow, A.,         facial expressions regardless of emotion as more negative than did the
+  Street, L. L., et al. (1998). An investigation of gender differences in     LSA group. Regarding the arousal ratings, the expected significant effect
+  social phobia. Journal of Anxiety Disorders, 12, 209-223.                   of emotion occurred [F(4,228)  64.4, GG-e  .60, p .001, hp2  .53].
+Turner, S. M., Beidel, D. C., Dancu, C. V., & Stanley, M. A. (1989).          Simple contrast analyses showed that all emotional facial expressions were
+  An empirically derived inventory to measure social fears and anxiety:       rated as more arousing than the neutral ones (all ps .001).
+  The Social Phobia and Anxiety Inventory (SPAI). Psychological As-
+  sessment, 1, 35-40.                                                                         (Manuscript received August 22, 2008;
+Watson, D., Clark, L. A., & Tellegen, A. (1988). Development and                        revision accepted for publication March 21, 2009.)
+

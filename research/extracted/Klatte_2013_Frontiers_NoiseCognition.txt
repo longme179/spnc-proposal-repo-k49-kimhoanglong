@@ -1,0 +1,410 @@
+                                                                                                                    MINI REVIEW ARTICLE
+                                                                                                                            published: 30 August 2013
+                                                                                                                       doi: 10.3389/fpsyg.2013.00578
+
+
+
+Does noise affect learning? A short review on noise effects
+on cognitive performance in children
+Maria Klatte *, Kirstin Bergström and Thomas Lachmann
+Center for Cognitive Science, Cognitive and Developmental Psychology Laboratory, University of Kaiserslautern, Kaiserslautern, Germany
+
+
+
+Edited by:                              The present paper provides an overview of research concerning both acute and chronic
+Nicole Wetzel, University of Leipzig,   effects of exposure to noise on children’s cognitive performance. Experimental studies
+Germany
+                                        addressing the impact of acute exposure showed negative effects on speech perception
+Reviewed by:
+                                        and listening comprehension. These effects are more pronounced in children as compared
+Patrik Sörqvist, University of Gävle,
+Sweden                                  to adults. Children with language or attention disorders and second-language learners are
+Emily M. Elliott, Louisiana State       still more impaired than age-matched controls. Noise-induced disruption was also found for
+University, USA                         non-auditory tasks, i.e., serial recall of visually presented lists and reading. The impact of
+*Correspondence:                        chronic exposure to noise was examined in quasi-experimental studies. Indoor noise and
+Maria Klatte, Department of
+                                        reverberation in classroom settings were found to be associated with poorer performance
+Psychology, Cognitive and
+Developmental Psychology                of the children in verbal tasks. Regarding chronic exposure to aircraft noise, studies
+Laboratory, University of               consistently found that high exposure is associated with lower reading performance. Even
+Kaiserslautern,                         though the reported effects are usually small in magnitude, and confounding variables
+Erwin-Schroedinger-Strasse 57,
+67663 Kaiserslautern, Germany
+                                        were not always sufficiently controlled, policy makers responsible for noise abatement
+e-mail: klatte@rhrk.uni-kl.de           should be aware of the potential impact of environmental noise on children’s development.
+                                        Keywords: noise, cognitive performance, cognitive development, children, speech perception, listening
+                                        comprehension, irrelevant sound effect, classroom acoustics
+
+
+
+
+In everyday life, cognitive tasks are often performed in the pres-               Werner, 2007). However, with maskers that vary over time, i.e.,
+ence of task-irrelevant environmental noise. Accordingly, numer-                 with trial-by-trial variation of the maskers’ spectral composition
+ous studies on noise effects on performance have been conducted                  (Oh et al., 2001; Hall et al., 2005; Leibold and Neff, 2007) or
+since the middle of the 20th century (for reviews see Hellbrück                  with fluctuating maskers such as single-talker speech (Wightman
+and Liebl, 2007; Szalma and Hancock, 2011), showing that—                        and Kistler, 2005), adult-like performance is usually not reached
+depending on characteristics of sounds and tasks—noise of low                    before the age of 10 years. Furthermore, children are less able than
+to moderate intensity may in fact evoke substantial impairments                  adults to make use of spectro-temporal and spatial cues for sep-
+in performance.                                                                  aration of signal and noise (Wightman et al., 2003; Hall et al.,
+   Most of these studies were conducted with adults. The                         2005). These findings demonstrate that children are especially
+present review, however, will focus on studies including children.               prone to informational masking, i.e., masking that goes beyond
+Children are especially vulnerable to harmful effects of environ-                energetic masking predicted by filter models of the auditory
+mental noise, as cognitive functions are less automatized and thus               periphery.
+more prone to disruption. We will report findings concerning                        Studies identified a range of linguistic and cognitive factors to
+effects of acute noise on performance in concurrent auditory and                 be responsible for children’s difficulties with speech perception in
+non-auditory tasks, as well as effects of chronic noise on children’s            noise: concerning the former, children are less able than adults
+cognitive development.                                                           to use stored phonological knowledge to reconstruct degraded
+                                                                                 speech input. This holds for the level of individual phonemes, as
+EFFECTS OF ACUTE NOISE ON CHILDREN’S PERFORMANCE                                 children’s phoneme categories are less well specified than adults’
+IN AUDITORY TASKS                                                                (Hazan and Barrett, 2000), but also for the lexical level since
+Psychoacoustic studies have consistently shown that children’s                   children’s phonological word representations are more holistic
+speech perception is more impaired than adults’ by unfavorable                   and less segmented into phoneme units. Therefore the prob-
+listening conditions. The ability to recognize speech under con-                 ability of successfully matching incomplete speech input with
+ditions of noise or noise combined with reverberation improves                   stored long-term representations is reduced (Nittrouer, 1996;
+until the teenage years (Johnson, 2000; Wightman and Kistler,                    Metsala, 1997; Mayo et al., 2003). In addition, young children
+2005; Talarico et al., 2007; Neuman et al., 2010). With sta-                     are less able than older children and adults to make use of
+tionary noise makers, signal-to-noise ratios (SNRs) have to be                   contextual cues to reconstruct noise-masked words presented
+5–7 dB higher for young children when compared to adults in                      in sentential context (Elliott, 1979). Concerning attention, chil-
+order to achieve comparable levels of identification of speech                   dren’s immature auditory selective attention skills contribute
+or nonspeech signals, with adult-like performance reached at                     to their difficulties with speech-in-noise perception. Children’s
+about 6 years of age (Schneider et al., 1989; Fallon et al., 2000;               susceptibility to informational masking has been attributed to
+
+
+
+www.frontiersin.org                                                                                                     August 2013 | Volume 4 | Article 578 | 1
+Klatte et al.                                                                                                           Effects of noise on children
+
+
+
+
+deficits in focusing attention on auditory channels centered on           The issue of classroom acoustics has thus gained much inter-
+signal frequencies, while ignoring nonsignal channels (Wightman           est during the past decades. Studies simulating classroom-like
+and Kistler, 2005). Behavioral and ERP measures from dichotic             conditions of noise and reverberation reported severe impair-
+listening paradigms provide evidence that auditory selective              ments in children’s listening performance (Yacullo and Hawkins,
+attention improves throughout entire childhood (Doyle, 1973;              1987; Jamieson et al., 2004; Bradley and Sato, 2008; Klatte et al.,
+Pearson and Lane, 1991; Coch et al., 2005; Wightman et al., 2010;         2010a; Neuman et al., 2010; Valente et al., 2012). But even though
+Gomes et al., 2012).                                                      international and national standards concerning ambient noise
+    Owing to the mediating role of linguistic competence and              levels and reverberation in classrooms were developed in the past
+selective attention, children with language or attention disorders        decades, many classrooms still do not fit the needs of young
+are still more impaired than normally developing children by              listeners (Bradley and Sato, 2008; Klatte et al., 2010b).
+noise in speech perception tasks (Geffner et al., 1996; Ziegler et al.,
+2005, 2009). A stronger noise effect is also evident for children         EFFECTS OF ACUTE NOISE ON CHILDREN’S PERFORMANCE
+tested in their second language when compared to native children          IN NONAUDITORY TASKS
+(Crandell and Smaldino, 1996). Studies with adults revealed that          Concerning tasks that do not involve auditory targets, studies
+even skilled non-native listeners, whose performance in quiet is          with adults have consistently shown that especially short-term
+comparable to that of native listeners, are outperformed by native        memory is sensitive to negative effects of noise. Immediate serial
+listeners under conditions of noise or noise combined with rever-         recall of visually presented verbal items is reliably impaired by
+beration (Rogers et al., 2006; for review see Lecumberri et al.,          task-irrelevant sounds (for reviews see Hughes and Jones, 2001;
+2010).                                                                    Beaman, 2005; Schlittmeier et al., 2012). Impairments occur with
+    Studies reviewed so far focused on simple tasks requiring             single talker speech and non-speech sounds such as tones or
+identification of isolated speech targets in noise. However, listen-      instrumental music, but not with continuous broadband noise or
+ing in everyday situations, e.g., in classrooms, goes far beyond          babble noise. This so-called irrelevant sound effect (ISE) occurs
+identification of single words or syllables. Effective listening in       reliably even with low-intensity sounds, with meaningless speech
+these situations requires semantic and syntactic processing of            (e.g., speech in a language unknown to participants), and when
+complex oral information while developing a coherent mental               sound presentation is confined to a rehearsal phase after encod-
+model of the story meaning (Kintsch, 1988). Thus, the question            ing of the list items. However, the ISE magnitude is determined
+arises how noise affects performance in complex listening tasks.          by inherent properties of the irrelevant sound. Recall perfor-
+Studies addressing this topic revealed noise-induced decrements           mance is specifically impaired by sounds with a changing-state
+in adults’ memory for paired associates, sequences of unrelated           characteristic, i.e., by auditory streams which consist of distinct
+words, sentences, or discourse, even with SNRs allowing per-              auditory–perceptive objects that vary consecutively. For example,
+fect or near-perfect identification of the speech targets (Rabbitt,       irrelevant sounds consisting of different syllables or tones evoke
+1968; Pichora-Fuller et al., 1995; Murphy et al., 2000; Ljung             an ISE, whereas steady state sounds, e.g., continuous broadband
+et al., 2009). Only a few studies in this field included children.        noise or repetitions of single syllables or tones, have a minor or
+Klatte et al. (2010a) used a listening task requiring execution           no effect.
+of complex oral instructions and found substantial decrements                 Different theories have been proposed concerning the under-
+due to single-talker speech and classroom noise in elementary             lying mechanisms of ISE evocation. Some of these assume that
+school children. Adults were less affected. Valente et al. (2012)         irrelevant sounds have automatic access to working memory,
+reported significant impairments in discourse comprehension               causing specific interference with the retention of cues to serial
+in 8- to 12-year-olds due to broadband noise combined with                order (Jones et al., 1995) or—in case of speech—with the reten-
+reverberation. The noise effects found in these studies could             tion of phonological codes (Salamé and Baddeley, 1982; Neath,
+not be attributed to impaired identification. A possible expla-           2000). Other accounts attribute the ISE to the attentional burden
+nation is that identification of degraded speech requires extra           caused by the necessity to ignore the sounds (Elliott, 2002).
+resources which are then unavailable for encoding, storage, and               Several studies found the ISE in elementary school children
+processing of the information (McCoy et al., 2005). In addition,          (Elliott, 2002; Elliott and Cowan, 2005; Klatte et al., 2007, 2010b;
+age-related improvements in attentional control (e.g., Davidson           Elliott and Briganti, 2012), three of which including different age
+et al., 2006) may contribute to children’s difficulties when per-         groups in order to learn about the role of attention in ISE evoca-
+forming listening tasks in the presence of noise. Children are less       tion by analyzing developmental change. Elliott (2002) reported
+able than adults to ignore irrelevant sounds, and thus are more           a dramatic increase in the magnitude of the ISE on serial recall of
+susceptible to sound-induced disruption in both auditory and              visually presented digits with decreasing age. Performance drop
+non-auditory tasks. We will return to this point in the following         relative to quiet was 39% in the second-graders, as opposed to
+section.                                                                  11% in the adults. The age effect was interpreted as evidence for a
+    To summarize, the reviewed studies document that children             dominant role of attentional control in ISE evocation. In a recent
+need more favorable listening conditions than adults for decod-           study of this group (Elliott and Briganti, 2012), the age effect was
+ing and processing of oral information [but see Söderlund et al.          replicated—albeit smaller in magnitude—but other experiments
+(2007, 2010) for contrasting findings in inattentive children].           in the series yielded convincing evidence against the attentional
+This has practical implications for the acoustical design of class-       account of the ISE. Klatte et al. (2010b) used serial recall of com-
+rooms, since effective listening is a linchpin of school learning.        mon nouns presented pictorially and found detrimental effects
+
+
+
+Frontiers in Psychology | Developmental Psychology                                                          August 2013 | Volume 4 | Article 578 | 2
+Klatte et al.                                                                                                       Effects of noise on children
+
+
+
+
+due to background speech which did not differ in magnitude            showing that meaningful speech evokes stronger impairments
+between first-grade children and adults. These and other find-        than meaningless speech in school-related verbal tasks involv-
+ings (Hughes et al., 2007, 2012; Röer et al., 2011) suggest that      ing reading (Jones et al., 1990; Oswald et al., 2000; Bell et al.,
+two separate mechanisms contribute to noise-induced impair-           2008) or story writing (Sörqvist et al., 2012). According to the
+ments in serial recall. On the one hand, irrelevant sounds with       interference-by-process-account (Marsh et al., 2009), meaningful
+a changing state characteristic automatically interfere with main-    speech automatically evokes semantic processes which compete
+tenance of item or order information in short-term memory. This       with the semantic processes involved in the task. As transporta-
+mechanism is the dominant source of disruption in the standard        tion noise does not evoke such processes, its effect on reading
+ISE paradigm, and seems to be adult-like in first-graders. On the     found in some, but not all studies, is presumably due to a more
+other hand, irrelevant sounds may capture attention. The impact       general attention-capture process. In line with this argument,
+of attention capture depends on characteristics of the sound, and     Sörqvist (2010) provided evidence that the participants’ atten-
+on the attentional abilities of the participants. Auditory events     tional abilities have a stronger impact on disruption evoked by
+that are salient (e.g., of personal significance, such as one’s own   transportation noise when compared to meaningful speech. Note,
+name), unexpected (e.g., slamming of a door), or deviant from         however, that category membership (e.g., transportation noise vs.
+the recent auditory context (e.g., change in voice in a speech        speech) is not sufficient to predict whether or not a sound will
+stream) have a strong potential to capture attention. Children        evoke distraction. As outlined earlier, the potential of a sound to
+are more susceptible to sound-induced distraction due to limited      capture attention depends on characteristics such as salience, pre-
+attentional control. Accordingly, in Klatte et al. (2010b), first-    dictability, and deviance from the recent auditory context. Thus,
+graders were also impaired by a mixture of nonverbal classroom        in addition to its specific effects on semantic processing and serial
+sounds, whereas older children and adults were unaffected.            recall, speech noise containing such features is able to act as dis-
+    Outside the realm of research on ISE, studies addressed effects   tractor (Hughes et al., 2012). On the other hand, transportation
+of moderate-intensity environmental noise on children’s perfor-       noise lacking such features has no effect on performance (Klatte
+mance in academic tasks. Early studies in this field provided         et al., 2007).
+little support for noise-induced impairments (Kassinove, 1972;
+Johansson, 1983). More recent results are inconsistent. Dockrell      CHRONIC EFFECTS OF NOISE ON CHILDREN’S COGNITIVE
+and Shield (2006) analyzed effects of babble and babble mixed         DEVELOPMENT
+with traffic sounds on third-graders performance in tests assess-     In view of the harmful effects of acute noise, the question arises
+ing reading, spelling, arithmetic, and attention. For all tests,      whether enduring exposure to environmental noise may cause
+overall scores were lower with babble noise when compared to          persisting deficits in children’s cognitive development. Research
+quiet. Contrary to prediction, however, reading and spelling was      in this field focused on indoor noise at school and aircraft noise.
+even better in the babble plus traffic noise condition when com-      Concerning the former, studies yielded evidence for chronic
+pared to quiet and babble, and error rates in the attention test      effects on children’s reading and prereading skills (Maxwell and
+were higher in quiet when compared to both noise conditions.          Evans, 2000; Shield and Dockrell, 2008; Klatte et al., 2010c).
+These results are difficult to interpret as children were not ran-    Concerning aircraft noise, mixed results were reported with
+domly assigned to noise conditions and instead were tested in         respect to chronic effects on children’s attention (Stansfeld et al.,
+their original class settings. As only two classes were assigned to   2005; van Kempen et al., 2010; Belojevic et al., 2012) and mem-
+each noise condition and class membership is known to affect          ory (Haines et al., 2001; Matheson et al., 2010), but exposure to
+academic performance (e.g., Kyriakides et al., 2009), a-priori        aircraft noise was consistently associated with lower reading per-
+group differences in the dependent variables cannot be ruled out.     formance (see for review, Clark and Sörqvist, 2012). However,
+    A number of studies investigated the effects of background        some of these studies are difficult to interpret due to method-
+speech and transportation noise on delayed memory for texts           ological limitations. For example, cognitive abilities were usually
+in teenagers. Participants read prose paragraphs under differ-        measured in the children’s regular classrooms, but acute noise lev-
+ent noise conditions and were later tested for prose memory in        els were not always controlled. Thus, testing was done in noisy
+silence. Recall performance was impaired by meaningful speech         conditions for the exposed and in quiet conditions for the non-
+(Hygge et al., 2003; Boman, 2004; Sörqvist, 2010), but not by         exposed children, resulting in confound of acute and chronic
+meaningless speech (Hygge, 2003). Concerning transportation           exposure (e.g., Seabi et al., 2012). In addition, aircraft noise has
+noise, results are inconsistent. Hygge (2003) found impairments       been found to be associated with socioeconomic status (SES)
+due to aircraft noise during encoding. Sörqvist (2010) used a         which in turn is strongly related to children’s reading abilities.
+within-subjects design and found no effect of aircraft noise, but     Thus, insufficient control of SES variables in early studies may
+severe impairments due to meaningful speech. Hygge et al. (2003)      have lead to an overestimation of the noise effect (Haines et al.,
+and Hygge (2003) found impairments due to road traffic noise          2002).
+while Boman (2004) did not. Ljung et al. (2009) used a direct             The hitherto most comprehensive study in this field, the cross-
+measure of online reading comprehension and found no effect of        sectional RANCH (road-traffic and aircraft noise exposure and
+road traffic noise and meaningful speech on 12- to 13-year olds’      children’s cognition and health) study (Stansfeld et al., 2005)
+comprehension scores.                                                 included children (N = 2844) living in the vicinity of huge inter-
+    Thus, all except one of the studies found impairments due         national airports in the UK, the Netherlands, and Spain. Whereas
+to meaningful speech. This is in line with studies with adults,       prior studies confined to comparisons of highly exposed and
+
+
+
+www.frontiersin.org                                                                                     August 2013 | Volume 4 | Article 578 | 3
+Klatte et al.                                                                                                                                      Effects of noise on children
+
+
+
+
+non- exposed children, noise exposure in the RANCH study was                             revealed alterations in the cortical responses to speech sounds
+included as continuous variable, aiming to reveal the noise levels                       in individuals with a long-term exposure to occupational noise
+at which the harmful effects on children’s cognition begin. With                         (Brattico et al., 2005).
+SES being controlled, the authors found no effect of aircraft noise
+exposure on sustained attention, working memory, and delayed                             CONCLUSIONS
+recall of orally presented stories, but a linear exposure–effect                         The reviewed studies document harmful effects of noise on chil-
+relationship between aircraft noise and decreasing reading com-                          dren’s learning. Children are much more impaired than adults by
+prehension. This effect is often cited as evidence for a causal role                     noise in tasks involving speech perception and listening compre-
+of aircraft noise in reading impairment. What is often unreported                        hension. Non-auditory tasks such as short-term memory, reading
+in the secondary literature is, however, that there was another                          and writing are also impaired by noise. Depending on the nature
+exposure–effect relationship, revealing enhanced performance in                          of the tasks and sounds, these impairments may result from spe-
+episodic memory with increasing exposure to road traffic noise.                          cific interference with perceptual and cognitive processes involved
+This counter-intuitive finding remains unexplained.                                      in the focal task, and/or from a more general attention capture
+   Concerning the underlying mechanisms of chronic noise                                 process.
+effects, some authors proposed that enduring exposure to noise                               Concerning chronic effects, despite inconsistencies within and
+in early childhood affects the development of basic language                             across studies, the available evidence indicates that enduring
+functions which are of special importance in reading acquisition                         exposure to environmental noise may affect children’s cognitive
+(Evans and Maxwell, 1997; Maxwell and Evans, 2000; Klatte et al.,                        development. Even though the reported effects are usually small
+2010c). This is a reasonable argument in view of, on the one                             in magnitude, they have to be taken seriously in view of possible
+hand, the vulnerability of children’s speech perception and short-                       long-term effects and the accumulation of risk factors in noise-
+term memory for disruption due to acute noise, and on the other                          exposed children (Evans, 2004). Obviously, the findings reported
+hand, the important role of these functions in reading acquisition                       in this review have practical implications for the acoustical design
+(Baddeley et al., 1998; Steinbrink and Klatte, 2008; Ziegler et al.,                     of schools, for the placement of schools in the vicinity of airports,
+2009). In line with this argument, electrophysiological studies                          and for the policy of noise abatement.
+
+
+REFERENCES                                      occupational noise alters the cortical       Child Psychol. 15, 100–115. doi:           Fallon, M., Trehub, S. E., and Schneider,
+Baddeley, A., Gathercole, S., and               organization of sound processing.            10.1016/0022-0965(73)90134-3                   B. A. (2000). Children’s percep-
+   Papagno, C. (1998). The phono-               Clin. Neurophysiol. 116, 190–203.        Elliott, E. M. (2002). The irrelevant-             tion of speech in multitalker babble.
+   logical loop as a language learning          doi: 10.1016/j.clinph.2004.07.030            speech effect        and     children:         J. Acoust. Soc. Am. 108, 3023–3029.
+   device. Psychol. Rev. 105, 158–173.       Clark, C., and Sörqvist, P. (2012).             theoretical implications of devel-             doi: 10.1121/1.1323233
+   doi: 10.1037/0033-295X.105.1.158             A 3 year update on the influ-                opmental change. Mem. Cognit.              Geffner, D., Lucker, J. R., and Koch,
+Beaman, C. P. (2005). Auditory dis-             ence of noise on performance and             30, 478–487. doi: 10.3758/BF0319               W. (1996). Evaluation of audi-
+   traction from low-intensity noise:           behavior. Noise Health 14, 292–296.          4948                                           tory discrimination in children with
+   a review of the consequences for             doi: 10.4103/1463-1741.104896            Elliott, E. M., and Briganti, A.                   ADD and without ADD. Child
+   learning and workplace environ-           Coch, D., Sanders, L. D., and Neville,          M. (2012). Investigating the                   Psychiatry Hum. Dev. 26, 169–180.
+   ments. Appl. Cogn. Psychol. 19,              H. J. (2005). An event-related               role of attentional resources                  doi: 10.1007/BF02353358
+   1041–1064. doi: 10.1002/acp.1134             potential study of selective auditory        in the irrelevant speech effect.           Gomes, H., Duff, M., Ramos, M.,
+Bell, R., Buchner, A., and Mund,                attention in children and adults.            Acta Psychol. 140, 64–74. doi:                 Molholm, S., Foxe, J. J., and
+   I. (2008). Age-related differ-               J. Cogn. Neurosci. 17, 605–622. doi:         10.1016/j.actpsy.2012.02.009                   Halperin, J. (2012). Auditory selec-
+   ences in irrelevant-speech effects.          10.1162/0898929053467631                 Elliott, E. M., and Cowan, N. (2005).              tive attention and processing
+   Psychol. Aging 23, 377–391. doi:          Crandell, C. C., and Smaldino, J. J.            Coherence of the irrelevant-                   in children with attention-
+   10.1037/0882-7974.23.2.377                   (1996). Speech perception in noise           sound effect: individual profiles of           deficit/hyperactivity       disorder.
+Belojevic, G., Evans, G. W., Paunovic,          by children for whom english is a            short-term memory and suscepti-                Clin. Neurophysiol. 123, 293–302.
+   K., and Jakovljevic, B. (2012). Traffic      second language. Am. J. Audiol. 5,           bility to task-irrelevant materials.           doi: 10.1016/j.clinph.2011.07.030
+   noise and executive functioning              47–51.                                       Mem. Cognit. 33, 664–675. doi:             Haines, M. M., Stansfeld, S. A., Head,
+   in urban primary school children:         Davidson, M., Amso, D., Anderson,               10.3758/BF03195333                             J., and Job, R. (2002). Multilevel
+   the moderating role of gender.               L., and Diamond, A. (2006).              Elliott, L. L. (1979). Performance of              modelling of aircraft noise on
+   J. Environ. Psychol. 32, 337–341. doi:       Development of cognitive control             children aged 9 to 17 years on                 performance tests in schools
+   10.1016/j.jenvp.2012.05.005                  and executive functions from 4 to            a test of speech intelligibility in            around Heathrow Airport London.
+Boman, E. (2004). The effects of                13 years: evidence from manipula-            noise using sentence material with             J. Epidemiol. Community Health 56,
+   noise and gender on children’s               tions of memory, inhibition, and             controlled word predictability.                139–144. doi: 10.1136/jech.56.2.139
+   episodic and semantic memory.                task switching. Neuropsychologia             J. Acoust. Soc. Am. 66, 651. doi:          Haines, M. M., Stansfeld, S. A., Job,
+   Scand. J. Psychol. 45, 407–416.              44, 2037–2078. doi: 10.1016/j.               10.1121/1.383691                               R. F., Berglund, B., and Head,
+   doi:       10.1111/j.1467-9450.2004.         neuropsychologia.2006.02.006             Evans, G. W. (2004). The envi-                     J. (2001). Chronic aircraft noise
+   00422.x                                   Dockrell, J. E., and Shield, B. M.              ronment of childhood poverty.                  exposure, stress responses, mental
+Bradley, J. S., and Sato, H. (2008).            (2006). Acoustical barriers in class-        Am. Psychol. 59, 77–92. doi:                   health and cognitive performance in
+   The intelligibility of speech in             rooms: the impact of noise on                10.1037/0003-066X.59.2.77                      school children. Psychol. Med. 31,
+   elementary school classrooms.                performance in the classroom. Br.        Evans, G., and Maxwell, L. (1997).                 265–277.
+   J. Acoust. Soc. Am. 123, 2078–2086.          Educ. Res. J. 32, 509–525. doi:              Chronic noise exposure and reading         Hall, J. W., Buss, E., and Grose,
+   doi: 10.1121/1.2839285                       10.1080/01411920600635494                    deficits: the mediating effects of lan-        J. H. (2005). Informational mask-
+Brattico, E., Kujala, T., Tervaniemi, M.,    Doyle, A.-B. (1973). Listening to               guage acquisition. Environ. Behav.             ing release in children and adults.
+   Alku, P., Ambrosi, L. and Monitillo          distraction: a developmental study           29, 638–656. doi: 10.1177/001391               J. Acoust. Soc. Am. 118, 1605–1613.
+   V. (2005). Long-term exposure to             of selective attention. J. Exp.              6597295003                                     doi: 10.1121/1.1992675
+
+
+
+
+Frontiers in Psychology | Developmental Psychology                                                                                     August 2013 | Volume 4 | Article 578 | 4
+Klatte et al.                                                                                                                                    Effects of noise on children
+
+
+
+
+Hazan, V., and Barrett, S. (2000).             information in serial short-term          and irrelevant speech on children’s            adults. Ear Hear. 31, 336–344. doi:
+   The development of phonemic cat-            memory. J. Exp. Psychol. Learn.           reading and mathematical perfor-               10.1097/AUD.0b013e3181d3d514
+   egorization in children aged 6–             Mem. Cogn. 21, 1008–1018. doi:            mance. Noise Health 11, 194–198.            Nittrouer, S. (1996). The relation
+   12. J. Phonetics 28, 377–396. doi:          10.1037/0278-7393.21.4.1008               doi: 10.4103/1463-1741.56212                   between         speech         perception
+   10.1006/jpho.2000.0121                   Jones, D. M., Miles, C., and Page, J.     Ljung, R., Sörqvist, P., Kjellberg, A.,           and phonemic awareness: evi-
+Hellbrück, J., and Liebl, A. (2007).           (1990). Disruption of proofread-          and Green, A. (2009). Poor lis-                dence from low-SES children
+   “Effects of noise on cognitive              ing by irrelevant speech: effects         tening conditions impair memory                and children with chronic OM.
+   performance: an overview and                of attention, arousal or memory?          for intelligible lectures: implications        J. Speech Lang. Hear. Res. 39,
+   resent results,” in Recent Topics in        Appl. Cogn. Psychol. 4, 89–108. doi:      for acoustic classroom standards.              1059–1070.
+   Environmental Psychoacoustics, ed S.        10.1002/acp.2350040203                    Build. Acoust. 16, 257–265. doi:            Oh, E. L., Wightman, F., and Lutfi,
+   Kuwano (Osaka: University Press),        Kassinove, H. (1972). Effects of mean-       10.1260/135101009789877031                     R. A. (2001). Children’s detection
+   153–184.                                    ingful auditory stimulation on         Marsh, J. E., Hughes, R. W., and                  of pure-tone signals with ran-
+Hughes, R., and Jones, D. M. (2001).           children’s scholastic performance.        Jones, D. M. (2009). Interference              dom multitone maskers. J. Acoust.
+   The intrusiveness of sound: labora-         J. Educ. Psychol. 63, 526–530. doi:       by process, not content, deter-                Soc. Am. 109, 2888–2895. doi:
+   tory findings and their implications        10.1037/h0033747                          mines semantic auditory distrac-               10.1121/1.1371764
+   for noise abatement. Noise Health 4,     Kintsch, W. (1988). The role of knowl-       tion. Cognition 110, 23–38. doi:            Oswald, C. J. P., Tremblay, S., and Jones,
+   51–70.                                      edge in discourse comprehension:          10.1016/j.cognition.2008.08.003                D. M. (2000). Disruption of com-
+Hughes, R., Vachon, F., and Jones, D.          a construction-integration model.      Matheson, M., Clark, C., van Martin, R.           prehension by the meaning of irrel-
+   M. (2007). Disruption of short-             Psychol. Rev. 95, 163–182. doi:           K. E., Haines, M., Lopez Barrio, I.,           evant sound. Memory 8, 345–350.
+   term memory by changing and                 10.1037/0033-295X.95.2.163                Hygge, S., et al. (2010). The effects          doi: 10.1080/09658210050117762
+   deviant sounds: support for a            Klatte, M., Lachmann, T., and Meis, M.       of road traffic and aircraft noise          Pearson, D. A., and Lane, D. M.
+   duplex-mechanism account of                 (2010a). Effects of noise and rever-      exposure on children’s episodic                (1991). Auditory attention switch-
+   auditory distraction. J. Exp. Psychol.      beration on speech perception and         memory: the RANCH Project.                     ing: a developmental study. J. Exp.
+   Learn. Mem. Cogn. 33, 1050–1061.            listening comprehension of children       Noise Health 12, 244–254. doi:                 Child Psychol. 51, 320–334. doi:
+   doi: 10.1037/0278-7393.33.6.1050            and adults in a classroom-like set-       10.4103/1463-1741.70503                        10.1016/0022-0965(91)90039-U
+Hughes, R., Hurlstone, M., Marsh,              ting. Noise Health 12, 270. doi:       Maxwell, L. E., and Evans, G. W.               Pichora-Fuller, M. K., Schneider, B.
+   J., Vachon, F., and Jones, D. M.            10.4103/1463-1741.70506                   (2000). The effects of noise on pre-           A., and Daneman, M. (1995). How
+   (2012). Cognitive control of audi-       Klatte, M., Lachmann, T., Schlittmeier,      school children’s pre-reading skills.          young and old adults listen to
+   tory distraction. impact of task dif-       S., and Hellbrück, J. (2010b).            J. Environ. Psychol. 20, 91–97. doi:           and remember speech in noise.
+   ficulty, foreknowledge, and working         The irrelevant sound effect in            10.1006/jevp.1999.0144                         J. Acoust. Soc. Am. 97, 593–608. doi:
+   memory capacity supports duplex-            short-term memory: is there            Mayo, C., Scobbie, J. M., Hewlett, N.,            10.1121/1.412282
+   mechanism account. J. Exp. Psychol.         developmental change? Eur. J.             and Waters, D. (2003). The influ-           Rabbitt, P. M. A. (1968). Channel-
+   Hum. Percept. Perform. 39, 539–553.         Cogn. Psychol. 22, 1168–1191. doi:        ence of phonemic awareness devel-              capacity,        intelligibility     and
+   doi: 10.1037/a0029064                       10.1080/09541440903378250                 opment on acoustic cue weighting               immediate         memory.         Q.    J.
+Hygge, S. (2003). Classroom experi-         Klatte, M., Hellbrück, J., Seidel, J.,       strategies in children’s speech per-           Exp. Psychol. 20, 241–248. doi:
+   ments on the effects of different           and Leistner, P. (2010c). Effects         ception. J. Speech Lang. Hear. Res.            10.1080/14640746808400158
+   noise sources and sound levels on           of classroom acoustics on perfor-         46, 1184–1196. doi: 10.1044/1092-           Röer, J. P., Bell, R., Dentale, S., and
+   long-term recall and recognition in         mance and well-being in elemen-           4388(2003/092)                                 Buchner, A. (2011). The role
+   children. Appl. Cogn. Psychol. 17,          tary school children: a field study.   McCoy, S. L., Tun, P. A., Cox, L.                 of habituation and attentional
+   895–914. doi: 10.1002/acp.926               Environ. Behav. 42, 659–692. doi:         C., Colangelo, M., Stewart, R.                 orienting in the disruption of
+Hygge, S., Boman, E., and Enmarker,            10.1177/0013916509336813                  A., and Wingfield, A. (2005).                  short-term memory performance.
+   I. (2003). The effects of road           Klatte, M., Meis, M., Sukowski, H.,          Hearing loss and perceptual effort:            Mem. Cognit. 39, 839–850. doi:
+   traffic noise and meaningful irrel-         and Schick, A. (2007). Effects of         downstream effects on older                    10.3758/s13421-010-0070-z
+   evant speech on different memory            irrelevant speech and traffic noise       adults’ memory for speech. Q.               Rogers, C. L., Lister, J. J., Febo, D.
+   systems. Scand. J. Psychol. 44,             on speech perception and cogni-           J. Exp. Psychol. A 58, 22–33. doi:             M., Besing, J. M., and Abrams,
+   13–21. doi: 10.1111/1467-9450.              tive performance in elementary            10.1080/02724980443000151                      H. B. (2006). Effects of bilin-
+   00316                                       school children. Noise Health 9,       Metsala, J. L. (1997). An examination             gualism, noise, and reverberation
+Jamieson, D. G., Kranjc, G., Yu, K.,           64–74. doi: 10.4103/1463-1741.            of word frequency and neighbor-                on speech perception by listen-
+   and Hodgetts, W. E. (2004). Speech          36982                                     hood density in the development                ers with normal hearing. Appl.
+   intelligibility of young school-         Kyriakides, L., Creemers, B., and            of     spoken-word          recognition.       Psycholinguist. 27, 465–485. doi:
+   aged children in the presence of            Antoniou, P. (2009). Teacher              Mem. Cognit. 25, 47–56. doi:                   10.1017/S014271640606036X
+   real-life classroom noise. J. Am.           behaviour and student outcomes:           10.3758/BF03197284                          Salamé, P., and Baddeley, A. (1982).
+   Acad. Audiol. 15, 508–517. doi:             suggestions for research on teacher    Murphy, D. R., Craik, F. I. M., Li,               Disruption of short-term memory
+   10.3766/jaaa.15.7.5                         training and professional develop-        K. Z. H., and Schneider, B. A.                 by unattended speech: implications
+Johansson, C. R. (1983). Effects of            ment. Teach. Teach. Educ. 25, 12–23.      (2000). Comparing the effects of               for the structure of working mem-
+   low intensity, continuous and               doi: 10.1016/j.tate.2008.06.001           aging and background noise of                  ory. J. Verbal Learn. Verbal Behav.
+   intermittent noise on mental per-        Lecumberri, M. L. G., Cooke, M.,             short-term memory performance.                 21, 150–164. doi: 10.1016/S0022-
+   formance and writing pressure of            and Cutler, A. (2010). Non-native         Psychol. Aging 15, 323–334. doi:               5371(82)90521-7
+   children with different intelligence        speech perception in adverse              10.1037/0882-7974.15.2.323                  Schlittmeier, S. J., Weißgerber, T.,
+   and personality characteristics.            conditions: a review. Speech           Neath, I. (2000). Modeling the effects            Kerber, S., Fastl, H., and Hellbrück,
+   Ergonomics 26, 275–288. doi:                Commun. 52, 864–886. doi:                 of irrelevant speech on memory.                J. (2012). Algorithmic modeling of
+   10.1080/00140138308963341                   10.1016/j.specom.2010.08.014              Psychon. Bull. Rev. 7, 403–423. doi:           the irrelevant sound effect (ISE)
+Johnson, C. E. (2000). Children’s           Leibold, L. J., and Neff, D. L. (2007).      10.3758/BF03214356                             by the hearing sensation fluc-
+   phoneme identification in rever-            Effects of masker-spectral variabil-   Neuman, A. C., Wroblewski, M.,                    tuation strength. Atten. Percept.
+   beration and noise. J. Speech Lang.         ity and masker fringes in children        Hajicek, J., and Rubinstein,                   Psychophys. 74, 194–203. doi:
+   Hear. Res. 43, 144–157.                     and adults. J. Acoust. Soc. Am. 121,      A. (2010). Combined effects                    10.3758/s13414-011-0230-7
+Jones, D., Farrand, P., Stuart, G.,            3666–3676. doi: 10.1121/1.2723664         of noise and reverberation on               Schneider, B. A., Trehub, S. E.,
+   and Morris, N. (1995). Functional        Ljung, R., Sörqvist, P., and Hygge,          speech recognition performance                 Morrongiello, B. A., and Thorpe, L.
+   equivalence of verbal and spatial           S. (2009). Effects of traffic noise       of normal-hearing children and                 A. (1989). Developmental changes
+
+
+
+
+www.frontiersin.org                                                                                                                 August 2013 | Volume 4 | Article 578 | 5
+Klatte et al.                                                                                                                                     Effects of noise on children
+
+
+
+
+   in masked thresholds. J. Acoust.             of background speech. Scand.                 Neurobehavioral        effects      of       U.S.A. 102, 14110–14115. doi:
+   Soc. Am. 86, 1733–1742. doi:                 J. Psychol. 53, 97–102. doi:                 transportation noise in primary              10.1073/pnas.0504446102
+   10.1121/1.398604                             10.1111/j.1467-9450.2011.00936.x             schoolchildren: a cross-sectional         Ziegler, J. C., Pech-Georgel, C., George,
+Seabi, J., Cockcroft, K., Goldschagg,       Stansfeld, S. A., Berglund, B., Clark,           study. Environ. Health 9, 2–13. doi:         F., and Lorenzi, C. (2009). Speech-
+   P., and Greyling, M. (2012). The             C., Lopez-Barrio, I., Fischer, P.,           10.1186/1476-069X-9-25                       perception-in-noise deficits in
+   impact of aircraft noise exposure            Öhrström, E., et al. (2005). Aircraft     Werner, L. A. (2007). Issues in                 dyslexia. Dev. Sci. 12, 732–745. doi:
+   on South African children’s read-            and road traffic noise and chil-             human auditory development.                  10.1111/j.1467-7687.2009.00817.x
+   ing comprehension: the moder-                dren’s cognition and health: a               J. Commun. Disord. 40, 275–283.
+   ating effect of home language.               cross-national study. Lancet 365,            doi: 10.1016/j.jcomdis.2007.03.004        Conflict of Interest Statement: The
+   Noise Health 14, 244–252. doi:               1942–1949. doi: 10.1016/S0140-            Wightman, F. L., Callahan, M. R.,            authors declare that the research
+   10.4103/1463-1741.102963                     6736(05)66660-3                              Lutfi, R. A., Kistler, D. J., and         was conducted in the absence of any
+Shield, B. M., and Dockrell, J. E.          Steinbrink, C., and Klatte, M. (2008).           Oh, E. (2003). Children’s detection       commercial or financial relationships
+   (2008). The effects of environmen-           Phonological working memory in               of pure-tone signals: informational       that could be construed as a potential
+   tal and classroom noise on the               German children with poor reading            masking with contralateral maskers.       conflict of interest.
+   academic attainments of primary              and spelling abilities. Dyslexia 14,         J. Acoust. Soc. Am. 113, 3297. doi:
+   school children. J. Acoust. Soc. Am.         271–290. doi: 10.1002/dys.357                10.1121/1.1570443                         Received: 14 May 2013; accepted: 12
+   123, 133–144. doi: 10.1121/1.281         Szalma, J. L., and Hancock, P. A.             Wightman, F. L., and Kistler, D. J.          August 2013; published online: 30 August
+   2596                                         (2011). Noise effects on human per-          (2005). Informational masking of          2013.
+Söderlund, G., Sikström, S., and Smart,         formance: a meta-analytic synthe-            speech in children: effects of ipsi-      Citation: Klatte M, Bergström K and
+   A. (2007). Listen to the noise:              sis. Psychol. Bull. 137, 682–707. doi:       lateral and contralateral distracters.    Lachmann T (2013) Does noise affect
+   noise is beneficial for cognitive            10.1037/a0023987                             J. Acoust. Soc. Am. 118, 3164–3176.       learning? A short review on noise effects
+   performance in ADHD. J. Child            Talarico, M., Abdilla, G., Aliferis, M.,         doi: 10.1121/1.2082567                    on cognitive performance in children.
+   Psychol. Psychiatry 48, 840–847. doi:        Balazic, I., Giaprakis, I., Stefanakis,   Wightman, F. L., Kistler, D. J., and         Front. Psychol. 4:578. doi: 10.3389/fpsyg.
+   10.1111/j.1469-7610.2007.01749.x             T., et al. (2007). Effect of age and         O’Bryan, A. (2010). Individual            2013.00578
+Söderlund, G., Sikström, S., Loftesnes,         cognition on childhood speech                differences and age effects in a          This article was submitted to
+   J., and Sonuga-Barke, E. (2010). The         in noise perception abilities.               dichotic informational masking            Developmental Psychology, a section
+   effects of background white noise            Audiol. Neurotol. 12, 13–19. doi:            paradigm. J. Acoust. Soc. Am.             of the journal Frontiers in Psychology.
+   on memory performance in inat-               10.1159/000096153                            128, 270–279. doi: 10.1121/1.343          Copyright © 2013 Klatte, Bergström
+   tentive school children. Behav. Brain    Valente, D. L., Plevinsky, H. M., Franco,        6536                                      and Lachmann. This is an open-access
+   Funct. 6, 55. doi: 10.1186/1744-             J. M., Heinrichs-Graham, E. C., and       Yacullo, W. S., and Hawkins, D.              article distributed under the terms of the
+   9081-6-55                                    Lewis, D. E. (2012). Experimental            B. (1987). Speech recognition             Creative Commons Attribution License
+Sörqvist, P. (2010). Effects of aircraft        investigation of the effects of the          in noise and reverberation by             (CC BY). The use, distribution or repro-
+   noise and speech on prose mem-               acoustical conditions in a simu-             school-age children. Audiology 26,        duction in other forums is permitted,
+   ory: what role for working mem-              lated classroom on speech recog-             235–246. doi: 10.3109/00206098709         provided the original author(s) or licen-
+   ory capacity? J. Environ. Psychol. 30,       nition and learning in children.             081552                                    sor are credited and that the original
+   112–118. doi: 10.1016/j.jenvp.2009.          J. Acoust. Soc. Am. 131, 232–246.         Ziegler, J. C., Pech-Georgel, C., George,    publication in this journal is cited, in
+   11.004                                       doi: 10.1121/1.3662059                       F., Alario, F., and Lorenzi, C.           accordance with accepted academic prac-
+Sörqvist, P., Nöstl, A., and Halin,         van Kempen, E., van Kamp, I.,                    (2005). Deficits in speech per-           tice. No use, distribution or reproduction
+   N. (2012). Disruption of writ-               Lebret, E., Lammers, J., Emmen,              ception predict language learning         is permitted which does not comply with
+   ing processes by the semanticity             H., and Stansfeld, S. (2010).                impairment. Proc. Natl. Acad. Sci.        these terms.
+
+
+
+
+Frontiers in Psychology | Developmental Psychology                                                                                    August 2013 | Volume 4 | Article 578 | 6
+

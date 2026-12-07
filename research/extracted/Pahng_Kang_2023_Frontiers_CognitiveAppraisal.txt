@@ -1,0 +1,673 @@
+                                                                                                                        TYPE Conceptual Analysis
+                                                                                                                        PUBLISHED   25 April 2023
+                                                                                                                        DOI 10.3389/fpsyg.2023.1079244
+
+
+
+
+                                                    Voice vs. silence: the role of
+OPEN ACCESS                                         cognitive appraisal of and
+EDITED BY
+Naveed Saif,
+University of Lakki Marwat, Pakistan
+                                                    emotional response to stressors
+REVIEWED BY
+Catarina Morais,                                    Phoebe Haemin Pahng1 and Sung Mo Kang2*
+University of Porto, Portugal                       1
+                                                      Business Management, James Madison University, Harrisonburg, VA, United States, 2 Economics and
+Khairul Anuar Mohammad Shah,
+                                                    Business Department, Cornell College, Mount Vernon, IA, United States
+University of Science Malaysia (USM), Malaysia
+*CORRESPONDENCE
+Sung Mo Kang
+  skang@cornellcollege.edu
+                                                    Stress is in the nature of work, employees, teams, and organizations. Some
+RECEIVED 25 October 2022
+                                                    speak up under stress, whereas others keep silent. Given that employee voice
+ACCEPTED 04 April 2023
+PUBLISHED 25 April 2023                             has long been recognized to enhance high-quality decisions and organizational
+CITATION                                            effectiveness, understanding conditions under which employees practice voice
+Pahng PH and Kang SM (2023) Voice vs.               is important. In this article, we combine appraisal theory, prospect theory,
+silence: the role of cognitive appraisal of and
+emotional response to stressors.                    and threat-rigidity thesis so as to enrich our understanding of the relationship
+Front. Psychol. 14:1079244.                         between stressors and voice. In so doing, our theory paper integrates threat-
+doi: 10.3389/fpsyg.2023.1079244
+                                                    rigidity thesis, prospect theory, and appraisal theory on the basis of the interaction
+COPYRIGHT
+                                                    between cognition and emotion, and it explores the detailed cognition-emotion-
+© 2023 Pahng and Kang. This is an
+open-access article distributed under the terms     behavior (voice) relationship.
+of the Creative Commons Attribution License
+(CC BY). The use, distribution or reproduction
+in other forums is permitted, provided the          KEYWORDS
+original author(s) and the copyright owner(s)       stressor, employee voice, appraisal, emotion, prospect theory, threat-rigidity
+are credited and that the original publication in
+this journal is cited, in accordance with
+accepted academic practice. No use,
+distribution or reproduction is permitted which
+does not comply with these terms.
+
+
+                                                    1. Introduction
+                                                        Why and when would some employees speak up in response to workplace stressors,
+                                                    whereas others stay silent? Here, stressors refer to agents/conditions that require sustained
+                                                    cognitive, emotional, and/or physical attention (De Jonge and Dormann, 2006); and
+                                                    speaking up (i.e., voice) refers to “any attempt at all to change, rather than escape from an
+                                                    objectionable state of affairs” (Hirschman, 1970, p.30). Given that employee voice has long
+                                                    been recognized to enhance high-quality decisions and organizational effectiveness (Burris,
+                                                    2012; Morrison, 2014; Chamberlin et al., 2017), understanding the conditions under which
+                                                    employees practice voice has been considered important in the literature. To this point, a
+                                                    wide range of key conditions of employee voice has been empirically identified, such as
+                                                    psychological safety (e.g., Liang et al., 2012), a supportive climate to encourage speaking up
+                                                    (e.g., Frazier and Fainshmidt, 2012; Wang and Hsieh, 2013), and high quality of exchange
+                                                    relationship with leaders (e.g., Detert and Burris, 2007; Detert and Treviño, 2010).
+                                                        Despite the rapid progress in voice research through understanding the antecedents
+                                                    of employee voice (for reviews and meta-analytic evidence, see Morrison, 2011, 2014;
+                                                    Chamberlin et al., 2017), the relationship between stressors and voice remains unclear (e.g.,
+                                                    Xia et al., 2020). This can be due to the oversimplification of the relationship by assuming that
+                                                    individuals in stressful situations respond similarly. For example, Ng and Feldman (2012)
+                                                    argue that employees are less likely to speak up under job and social stressors in order to
+                                                    protect and retain personal resources (e.g., time, energy, and attention).
+                                                        However, cognitive and emotional responses to a stressor, not the stressor itself,
+                                                    constitute a reality that may affect an individual’s subsequent behavior (Lewin, 1936). On
+
+
+
+Frontiers in Psychology                                                     01                                                             frontiersin.org
+Pahng and Kang                                                                                                            10.3389/fpsyg.2023.1079244
+
+
+
+
+the one hand, prospect theorists (e.g., Kahneman and Tversky,                  2. Stressor-voice association
+1979) would argue that workplace stressors are positively associated
+with employee voice, as individuals perceiving the potential
+                                                                               2.1. Stressors
+losses are more risk-seeking (i.e., employee voice) than those
+perceiving the potential gains. On the other hand, proponents
+                                                                                    Stressors are defined as conditions or environmental events of
+of threat-rigidity perspective (e.g., Staw et al., 1981) would
+                                                                               threats, challenges, and demands that require sustained cognitive,
+contend that workplace stressors are negatively associated with
+                                                                               emotional, and/or physical attention (De Jonge and Dormann,
+employee voice, since individuals perceiving threats exhibit rigidity,
+                                                                               2006). Stressors are different from stress, which is oftentimes
+or rigid/avoidance behaviors by freezing information processing
+                                                                               conceptualized as an interactive process between an individual
+and constraining challenging decision-making or behaviors. To
+                                                                               and threats, challenges, and constraints of their environment
+explain such seemingly contradictory predictions of the association            (i.e., stressors) that causes a change in mental or physical health
+between stressors and voice, we maintain that considering the                  (Folkman and Lazarus, 1985; Ganster and Rosen, 2013). That is,
+impact of individuals’ cognitive and emotional responses to                    stress is an outcome of stressors. As the focus of this article is to
+stressors on voice is essential, as reactions to stressors may vary            examine different responses to a condition that requires cognitive,
+by individual. In so doing, we explore prospect theory, threat                 emotional, and/or physical attention, this study assumes stressor as
+rigidity theory, and appraisal theory to address the stressor-voice            a pre-condition to cognitive and emotional response.
+relationship.                                                                       According to Ng and Feldman (2012), three types of stressors
+     Accordingly, studying cognitive and emotional responses to                exist-job stressors, social stressors, and organizational stressors-
+stressors is important in understanding stressor-voice relationship.           depending on the sources of those stressors. Job stressors refer
+Yet, studies regarding the impact of cognition and emotion on                  to attributes of the work itself that require sustained cognitive,
+the stressor-voice relationship are relatively rare. Only two studies          emotional, or physical effort on the part of employees (De
+(Zhang et al., 2014; Long et al., 2015) investigated the impact                Jonge and Dormann, 2006). Examples of job stressors include
+of appraisal of stressors (i.e., cognition) on voice. Also, relatively         time pressures, high levels of responsibility, and perceptions of
+few studies have investigated the association between emotion and              lack of job challenge (Cavanaugh et al., 2000; Ng and Feldman,
+voice (e.g., Ashford et al., 1998; Grant, 2013). The results, yet, do          2012). Social stressors refer to interpersonal relationships that
+not directly address the issue of why and when stressors positively            require sustained cognitive, emotional, or physical effort on the
+or negatively affect voice. The purpose of this study, then, is to             part of employees (De Jonge and Dormann, 2006). Examples of
+explore the relationship between stressor and voice. Here, we argue            social stressors include strained relationships with supervisors,
+that individual differences in cognitive and emotional response to             supervisor interactional unfairness, and strained relationships
+stressors account for differences in whether employees decide to               with coworkers (Ng and Feldman, 2012). Organizational stressors
+speak up or not.                                                               refer to stimuli in the broader organizational environment that
+     For this purpose, the article contributes to existing theories            demand sustained cognitive, emotional, or physical effort on the
+as well as organizational behavior literature. First, it contributes           part of employees (De Jonge and Dormann, 2006). Examples of
+to employee voice literature. This paper can be a response to                  organizational stressors include organizational politics, breaches
+Crant’s (2000) call for examining the role of cognitive processes              of promises or expectations, distributive/procedural unfairness,
+in decisions to engage in proactive behavior (i.e., employee voice).           lack of organizational support, and lack of organizational
+Yet, this paper moves a step forward and considers emotional                   communication (Ng and Feldman, 2012).
+responses and cognitive appraisals to predict voice. Thus, this study               The consequences of stressors in workplace have been studied
+contributes to employee voice literature by clarifying why the effect          by many scholars, such as employee performance and well-
+of stressors on employee voice varies and understanding how to                 being outcomes (Rodell and Judge, 2009; Rosen et al., 2020).
+encourage employee voice to increase organizational effectiveness.             Such relationships have been dominantly explained through
+Second, this article contributes to the existing appraisal theory. One         the challenge and hindrance stressor framework introduced by
+of the main criticism regarding appraisal theory is that it lacks              Cavanaugh et al. (2000). Challenge stressor refers to the perception
+explicit theories pertaining to the expected appraisal-emotion-                of a stressor as having potential for growth, mastery, and/or
+behavior association (e.g., Zhan, 2020). Drawing on threat-rigidity            gain; whereas hindrance stressor refers to the perception of a
+thesis and prospect theory, this paper addresses the concern and               stressor as having potential for harm or loss (Folkman and Lazarus,
+predicts how cognition and emotion can separately or interactively             1985). In general, challenge stressors are positively and significantly
+shape behaviors of individuals. Finally, this article has a theoretical        associated with performance, whereas hindrance stressors are
+contribution as it integrates threat-rigidity perspective and prospect         negatively and significantly associated with performance (Lepine
+theory. That is, a potential contradiction between prospect theory             et al., 2005).
+and threat-rigidity perspective discussed above may be resolved by
+considering different combinations of appraisals and emotions (see
+Figure 1).                                                                     2.2. Voice
+     In the remainder of the article, this study reviews extant
+literature regarding stress-voice relationship, provides a theoretical             Employees differ in their subsequent behaviors following
+framework for this study, develops our propositions on the basis               stressors-some may engage in proactive behavior, while others
+of prospect theory and threat-rigidity perspective, and discusses              may not. Proactive employees act in advance rather than react,
+future directions regarding our suggested model.                               and take actions to change themselves and/or the situation
+
+
+Frontiers in Psychology                                                   02                                                            frontiersin.org
+Pahng and Kang                                                                                                         10.3389/fpsyg.2023.1079244
+
+
+
+
+(Grant and Ashford, 2008; Lebel, 2017). Speaking up to those who             tendency to act rigidly (i.e., threat rigidity) under stressful
+are able to change the situation, selling issues to top management,          conditions. In other words, based on threat-rigidity perspective,
+taking charge or initiative by introducing new policies, procedures,         individuals in the face of adversity or threats stop considering
+or practices, and seeking feedback about performance and job                 challenging behaviors or something new to change or improve
+status are common forms of proactive behavior studied in the                 current situations since they feel more comfortable maintaining
+field of organizational behavior (Crant, 2000; Morrison, 2014). This         the status quo and try to converse diminishing resources. Such an
+study particularly focuses on voice, which refers to “informal and           argument is supported by Chattopadhyay et al. (2001) as they found
+discretionary communication by an employee of ideas, suggestions,            that organizational actions tend to be internally directed under
+concerns, information about problems, or opinions about work-                threat (loss) conditions. Because two countervailing arguments can
+related issues to persons who might be able to take appropriate              be made in regard to stressors-voice association, it is important
+action, with the intent to bring about improvement or change” (Van           to investigate the theoretical nature of the association, which
+Dyne and LePine, 1998; Morrison, 2014, p. 174). The employee                 potentially resolves the paradox.
+voice is also conceptualized as a constituent of job performance                 However, research examining how stressors are related to voice
+as it represents the most challenging form of citizenship behavior           has been limited, and what little has been done has reported
+(Zhang et al., 2014). In addition, according to Zhang et al. (2014),         mixed results (e.g., Long et al., 2015). Pertaining to stressors-
+stressor-job performance relationship requires more nuanced                  voice association, Ng and Feldman (2012) conducted a meta-
+examination as the association may differ by the operationalization          analytic study, and found support for the negative association
+of job performance. Hence, we focus on voice behavior as one of              between work stressors and voice. Although the authors, indeed,
+job performance.                                                             extended our knowledge regarding the stressor-voice relationship,
+     Employee voice entails general actions pertaining to proactive          several limitations to this study require further examination of the
+behavior such as identifying opportunities to improve things,                relationship. That is, the authors used conservation of resource
+challenging the status quo, and creating favorable conditions                theory (Hobfoll, 1989) in predicting the direction of the association,
+(Morrison, 2011). However, despite such a constructive motive,               and they argued that this theory could predict both positive and
+employee voice inherently accompanies social risks since it can              negative association between stressor and voice. This indicates
+seem like challenges to a leader or organization (Burris, 2012; Fast         that conservation of resource theory may be limited in predicting
+et al., 2014), and voicer can be viewed or labeled negatively (e.g.,         stressor-voice relations. Further, they conceptualize a stressor
+a complainer or troublemaker) (Milliken et al., 2003; Morrison,              as a negative condition (e.g., lack of job autonomy, strained
+2011). Accordingly, voice entails a risk of going beyond the job             relationships with supervisors, distributive unfairness), when, in
+requirements as well as going beyond what management wants                   reality, a stressor can be appraised as a positive condition (e.g.,
+their employees to do (Frese and Fay, 2001; Parker et al., 2006).            an opportunity for gain) as well (e.g., Cavanaugh et al., 2000).
+Although employee voice is inherent risk-taking behavior, it can             Thus, this study provides an alternative theoretical framework (i.e.,
+also bring many benefits to individuals, teams, and organizations.           prospect theory and threat rigidity thesis) to explain both positive
+For example, certain types of voice have been significantly                  and negative associations between stressor and voice.
+associated with positive performance evaluation, liking, attribution
+of prosocial behavior, and so on (Whiting et al., 2008; Morrison,
+2014). In addition, empirical evidence suggests that groups and              3. Theoretical framework
+organizations perform better and have increased learning and less
+turnover when employees express ideas, opinions, and concerns
+                                                                                 In situations that are highly ambiguous, appraisal of stressors
+(Spencer, 1986; De Dreu and West, 2001; Van Dyne et al., 2003;
+                                                                             as well as emotional responses to stressors can differ by employees
+Morrison, 2014; Chamberlin et al., 2017).
+                                                                             (Folkman and Lazarus, 1985). This is due to the difficulty in
+                                                                             evaluating the likely outcomes pertaining to stressors (Folkman
+                                                                             and Lazarus, 1985). First, some employees may appraise stressors
+2.3. Stressors and voice                                                     as an opportunity, whereas others may appraise them as a threat
+                                                                             (e.g., Cavanaugh et al., 2000). Second, some employees may
+     The stressor-voice association is important to investigate              feel fear under stressors; whereas others may feel hope under
+because there are reasons to expect both positive and negative               stressors (Folkman and Lazarus, 1985; Lebel, 2017). Lazarus (1993)
+relationships between these two constructs (Ng and Feldman,                  maintains that such appraisals and emotions can affect behaviors
+2012). On the one hand, prospect theorists (e.g., Kahneman and               differently. For example, threat appraisals and negative emotions
+Tversky, 1979; Tversky and Kahneman, 1992; Rieger and Wang,                  can be related to avoidance behavior (Lazarus, 1993). Based on
+2006) would argue that workplace stressors are positively associated         previous literature (e.g., Campbell and Jones, 2002; Gomes et al.,
+with employee voice, because employees are loss averse. More                 2017), we argue that cognitive and emotional responses to stressor,
+specifically, prospect theory argues that individuals tend to be             not the stressor itself, affect voice.
+averse to risks when facing gains but to seek risks when facing                  Given that stressors may be perceived differently by employees,
+losses. Indeed, Seo et al. (2010) found support that loss (appraisal)        and that employees may feel different emotions regarding those
+is related to risk-taking behavior.                                          stressors, we use prospect theory and threat-rigidity perspective
+     On the other hand, proponents of threat-rigidity perspective            so as to link stressors and voice with the following reasons.
+(e.g., Staw et al., 1981) would contend that workplace stressors             First, both threat-rigidity perspective and prospect theory are
+are negatively associated with employee voice, because employees’            closely related to cognitive appraisal of and emotional response to
+
+
+Frontiers in Psychology                                                 03                                                           frontiersin.org
+Pahng and Kang                                                                                                                     10.3389/fpsyg.2023.1079244
+
+
+
+
+                                                                                                   Emotional Response
+                                                                                   Feeling of Fear                    Feeling of Hope
+
+                                                                           Low Voice/ Prospect Theory            High Voice/ Threat-Rigidity
+                                     Opportunity for Gain
+                 Cognitive                                                       risk aversion                        opportunity: fight
+                 Appraisal                                                    Low Voice/ Threat-Rigidity         High Voice/ Prospect Theory
+                                        Threat for Loss
+                                                                                    threat: flee                        risk seeking
+
+   FIGURE 1
+   Cognitive and emotional response to stressors.
+
+
+
+
+TABLE 1 Summary/comparison of appraisal theory, threat rigidity, and                      to Staw et al. (1981), the underlying mechanisms of this argument
+prospect theory.
+                                                                                          are the restriction of information processing and constriction
+              Appraisal      Threat-         Prospect theory                              in control. That is, a stressor may result in restriction of
+              theory         rigidity thesis (Kahneman and                                information processing, like a reduction in the number of
+              (Folkman and (Staw et al.,     Tversky, 1976)                               channels used in decision-making. Further, stressors may result
+              Lazarus, 1985) 1981)                                                        in a constriction of control, like power being concentrated in
+Level of      Individual           Individual, group,     Individual                      higher levels of a hierarchy. Together, these mechanisms affect
+analysis                           organizational
+                                                                                          employees to act rigidly when they experience stressors. On
+Cognition     Threat/opportunity   Threat                 Loss/gain framing               the other hand, prospect theory (Tversky and Kahneman, 1992)
+              appraisal
+                                                                                          mainly suggests that employees, when they appraise a stressor
+Emotion       Threat emotions       Anxiety               Displeasure/pleasure            as a threat, tend to take more risks. According to Holmes et al.
+              (e.g., fear, anxiety,
+                                                                                          (2011), the main mechanism behind this argument is individual’s
+              worry)/
+              Opportunity
+                                                                                          tendency to be loss averse. Specifically, when employees appraise
+              emotions (e.g., hope,                                                       a stressor as a threat, they feel that they have nothing to lose,
+              eagerness,                                                                  which then leads them to become risk-seekers. Hence, on the
+              confidence)
+                                                                                          basis of threat-rigidity perspective and prospect theory, both
+Mechanism Coping                   Constriction of        Loss aversion                   positive and negative associations between stressors and voice can
+                                   control, restriction
+                                                                                          be predicted.
+                                   in information
+                                   processing
+                                                                                               Such a potential paradox, however, can be resolved when
+                                                                                          cognition and emotion as well as the interaction between the
+Outcome       Threat-avoidance     Threat: flee/          Loss: risk-seeking
+                                   Opportunity: fight     Gain: risk-aversion
+                                                                                          two, are taken into consideration. Here, we argue that threat-
+                                                                                          rigidity perspective can better predict stressor-voice association
+                                                                                          when cognition and emotion are aligned, whereas prospect theory
+                                                                                          can better predict stressor-voice association when cognition and
+stressors, as both approaches consider appraisal and emotion in                           emotion are not aligned. According to appraisal theory (Folkman
+predicting behavior. That is, both theories predict proactive/risk-                       and Lazarus, 1985), threat appraisals are linked to threat emotions
+taking behavior on the basis of cognition and emotion, although                           (i.e., fear, anxiety, and worry), while opportunity appraisals
+both views seem to emphasize cognition. In discussing threat-
+                                                                                          are linked to opportunity emotions (i.e., hope, eagerness, and
+rigidity, Staw et al. (1981) provided examples of cognitive appraisals
+                                                                                          confidence). Although the threat-rigidity perspective does not
+(e.g., perception of stress) as well as emotional responses (e.g.,
+                                                                                          explicitly discuss cognition-emotion alignment, it seems to work
+anxiety) that affect rigid behaviors. In discussing prospect theory,
+                                                                                          similarly to appraisal theory as a mechanism that mediates stressors
+Tversky and Kahneman (1981) elaborated on how emotional
+                                                                                          and voice, and the predicted outcomes are similar to that of
+responses (i.e., displeasure) interact with cognitive appraisals (i.e.,
+                                                                                          appraisal theory. That is, both appraisal theory and threat-rigidity
+gain or loss) to predict individuals’ risk-taking behavior. Second,
+                                                                                          regard constriction of control to be the underlying mechanism
+both theories do not assume rationality in decision-making. That
+is, both views modify the expected utility model and no longer                            that links stressors and voice. Further, both perspectives predict
+assume that people are rational decision-makers. Third, both                              that avoidance can result from threat appraisals (Staw et al.,
+theories apply to individual unit-level constructs, although threat-                      1981; Lazarus, 1993). On the contrary, prospect theory assumes
+rigidity perspective considers group-level and organizational-level                       a misalignment between cognition and emotion. For example,
+constructs as well.                                                                       prospect theory predicts that opportunity appraisal is associated
+     Nevertheless, at the surface level, threat-rigidity perspective                      with fear because individuals feel that they have more to lose
+and prospect theory seem to contradict each other (Chattopadhyay                          when they perceive stressors as an opportunity. The comparisons
+et al., 2001). On the one hand, threat-rigidity perspective                               of the theories are presented in Table 1. In the following
+(Staw et al., 1981) mainly suggests that individuals, when they                           sections, we discuss in detail how two different views can predict
+appraise situation as a threat, tend to behave rigidly (i.e.,                             voice, considering cognition and emotion. Figure 2 describes our
+tendency toward well-learned or dominant response). According                             conceptual model.
+
+
+Frontiers in Psychology                                                              04                                                         frontiersin.org
+Pahng and Kang                                                                                                        10.3389/fpsyg.2023.1079244
+
+
+
+
+   FIGURE 2
+   The proposed conceptual model.
+
+
+
+
+4. Theory development                                                        withdrawal response and maintain their habitual behaviors when
+                                                                             they feel fear.
+4.1. Emotion and voice
+                                                                                 Proposition 1. Employees are less likely to speak up following
+     An individuals’ reactions to job events often bypass cognitive              emotional response to a stressor as fearful, but they are more
+appraisal and directly impact emotional responses (Weiss et al.,                 likely to speak up following emotional response to a stressor as
+1999). Folkman and Lazarus (1985) categorized fear/anxiety/worry                 hopeful.
+as threat emotions and hope/confidence/eagerness as opportunity
+emotions. We argue that both prospect theory and threat-rigidity
+thesis may apply in predicting emotion-voice relationship. That
+is, both threat-rigidity thesis and prospect theory would predict            4.2. Cognition-emotion alignment
+a negative association between fear and voice, whereas both
+theories would predict a positive association between hope and                    As stated above, stressors can be appraised as a threat
+voice. Further, mechanisms relevant to both theories-constriction            or an opportunity. According to Folkman and Lazarus (1985)
+of control and loss aversion-may apply. One important study                  the cognitive appraisal of stressors includes two component
+regarding the association between affect and proactive behavior              processes, primary and secondary appraisal. Through primary
+is Lebel’s (2017) conceptual work, which provides a model that               appraisal, individuals decide whether the condition is relevant
+links negative emotions (i.e., fear and anger) to proactive behavior.        or irrelevant to one’s well-being. Once individuals evaluate the
+Regarding fear, the author argues that fear could be positively              condition (i.e., stressor) as being “relevant,” they then evaluate
+associated with proactive behavior when individuals perceive fear            whether the stressor would be an opportunity or a threat. Here,
+as manageable.                                                               an opportunity refers to the potential for growth, mastery, or
+     Taking the discrete emotions perspective (i.e., a perspective on        gain; whereas a threat refers to the potential for harm and
+emotions as discrete, not aggregate), this study focuses on fear             loss. Notably, subjective, not objective, appraisal of stressors
+and hope as emotional responses to stressors. This is because                is what matters. Appraisal theorists (Folkman and Lazarus,
+both sets of feelings of fear and hope are known to arise out of             1985; Lazarus, 1993) posit that opportunity appraisal and threat
+uncertainty but differ in their focus on positive (opportunity/gain)         appraisal are associated with opportunity emotions (i.e., hope,
+or negative (threat/loss) outcomes (Roseman, 2011; Lebel, 2017).             eagerness, and confidence) and threat emotions (i.e., fear, anxiety,
+Individuals hesitate to speak up and keep silent when they feel fear         and worry), respectively. As such, alignment between cognition
+since fear is a powerful emotion to increase withdrawal response             (i.e., appraisal) and emotion is an important assumption of
+and habituated schema-based behavior (e.g., not speaking up to               appraisal theory.
+managers) (Kish-Gephart et al., 2009). However, individuals who                   The underlying mechanism and outcome predicted by
+feel positive emotions are more likely to have more controllability,         appraisal theory are very similar to those of threat-rigidity
+and broader perspective of the context, and a sense of safety                perspective. First, both appraisal theory and threat-rigidity
+in the working environment (Watson, 2000). Indeed, empirical                 perspective consider controllability as an underlying mechanism
+evidence supports this proposition as fear was found to be                   that links appraisal/emotion and behavior. Second, the outcome
+positively related to withdrawal (Ashford et al., 1989; Rafferty             associated with threat appraisal and control is avoidance or
+and Griffin, 2006) and silence (Milliken et al., 2003). In addition,         rigidity that are similar to each other. That is, appraisal theory
+Madrid (2020) has found that positive emotions and feelings                  (Folkman and Lazarus, 1985; Lazarus, 1993) suggests that,
+encourage employees to speak up. Thus, this study argues that                after the primary appraisal discussed above, individuals move
+fear is negatively associated with voice, but hope is positively             on to the secondary appraisal (but two types of appraisals,
+associated with voice. Employee’s displeasure associated with loss           primary and secondary, frequently occur simultaneously; Lazarus
+attenuates when they feel hope, but employees may increase                   and Folkman, 1984), where they evaluate coping resources
+
+
+Frontiers in Psychology                                                 05                                                         frontiersin.org
+Pahng and Kang                                                                                                             10.3389/fpsyg.2023.1079244
+
+
+
+
+and options, addressing the question, “What can I do?”                           between cognition and emotion. In the previous section, this
+Such secondary appraisal is similar to the control mechanism                     study used the appraisal theory and threat-rigidity thesis to
+discussed by Staw et al. (1981). According to the authors,                       explain situations where emotions and appraisals align; this is
+rigid behavior entails constriction of control where individuals                 based on the interdependence approach. However, in this section,
+feel that they have little control over the situation. Second,                   we consider the possibility that cognition and emotion are
+both threat-rigidity perspective and appraisal theory predict that               independent of each other. Accordingly, this study assumes that
+when individuals appraise the stressors as a threat without                      cognitive appraisal and emotional response can occur separately
+possessing the necessary resource to deal with them, individuals’                and can interact with each other in making an impact on behavior.
+constriction of control occurs, which leads to rigid/avoidance                   In this case, we argue that prospect theory can be used to predict
+behavior (Staw et al., 1981). Thus, when cognition aligns with                   voice behavior under situations where cognition and emotion do
+emotions, threat-rigidity may explain the nature of the stressor-                not align.
+voice relationship.                                                                  Indeed, prospect theory (Tversky and Kahneman, 1992) helps
+     As stated above, the threat rigidity perspective posits that there          clarify the interaction effect of cognition and emotion on risk-
+is a general tendency for individuals, teams, and organizations to               taking behavior when there is a misalignment between appraisal
+behave rigidly (i.e., a tendency toward well-learned or dominant                 and emotion. In prospect theory, outcomes are expressed as
+response) in threatening conditions. Such predictions may be valid               positive or negative deviations (gains or losses) from a neutral
+as long as emotions align with the appraisals as discussed above.                reference outcome. Notably, one property of prospect theory is that
+Given that employee voice involves individuals initiating change                 the response to losses is more extreme than the response to gains.
+and taking a risk by behaving beyond one’s role, threat rigidity                 According to Tversky and Kahneman (1981) such differences in
+theory predicts that individuals are less likely to practice voice               responses to gain and loss are explained with displeasure associated
+when they appraise the situation as a loss and they experience fear              with losing money that is greater than the pleasure associated
+due to stressors. Conversely, individuals who appraise stressors as              with winning the money. Although Tversky and Kahneman put
+an opportunity and experience hope following stressors, he/she                   a lot of emphasis on cognitive appraisal of the situation in
+is more likely to speak up. This is because individuals are more                 predicting behavior, both cognition (appraisal of opportunity/gain
+likely to experience constriction of control (i.e., a feeling that he/she        and threat/loss) and emotion (pleasure/displeasure) are the driving
+has less control over the situation) under the threat conditions,                forces that distance outcomes from the neutral reference outcome.
+whereas they are likely to feel more control over the situation in               The importance of emotion in prospect theory is posited by Mercer
+the opportunity context.                                                         (2005) as well. Simply put, prospect theory (implicitly) posits
+     On the basis of the above arguments, we propose that.                       that when individuals appraise the condition as a loss, they feel
+                                                                                 that they have nothing to lose, and in turn their fear related
+    Proposition 2a. Employees are less likely to speak up in response            to loss goes away. As such, prospect theory assumes that fear
+    to the interaction between the cognitive appraisal of a stressor as          related to stressors may decrease or hope related to stressors may
+    a threat and the emotional response to a stressor as fearful. The            increase under threat conditions. Hence, we use prospect theory
+    more the employee perceives a stressor as a threat for loss, and the         in predicting voice behavior when cognition and emotions do
+    more the employee feels fear, the less the employee will speak up.           not match.
+                                                                                     The underlying mechanism of prospect theory is an individual’s
+                                                                                 tendency to loss aversion, meaning that they find displeasure
+    Proposition 2b. Employees are more likely to speak up in response            associated with loss to be greater than pleasure associated with
+    to the interaction between the cognitive appraisal of a stressor as          gain (Holmes et al., 2011). For this reason, the value function
+    an opportunity for gain and the emotional response to a stressor             is concave above the reference point and convex below it. Such
+    as hopeful. The more the employee perceives a stressor as an                 a pattern contributes to risk-seeking preferences for individuals
+    opportunity for gain, and the more the employee feels hope, the              involving only losses and risk-averse preferences for those involving
+    more the employee will speak up.                                             only gains. However, such an argument only applies to situations
+                                                                                 where cognition and emotions do not align (i.e., threat appraisal-
+                                                                                 opportunity emotions and opportunity appraisal-threat emotions).
+                                                                                     Notably, we are also categorizing appraisal and no-emotion
+4.3. Cognition-emotion misalignment                                              association as a misalignment between cognition and emotion,
+                                                                                 because individuals would generally experience emotions in
+    What if appraisals and emotions do not align? Some scholars                  accordance with cognition. Employees who appraise the situation
+have argued that cognition precedes emotion (e.g., Folkman                       as a threat are likely to feel fear. Yet, a no-emotion condition
+and Lazarus, 1985), whereas others have argued that emotion                      delineates a situation where employees do not feel fear even
+precedes cognition (e.g., Swinyard, 1993; Rolls, 2000). Further,                 when they appraise the situation as a threat. Hence, misalignment
+some scholars have argued that cognition and emotion are                         conditions constitute threat-hope, opportunity-fear, threat-no-
+interdependent with each other (e.g., Folkman and Lazarus, 1985;                 emotion, and opportunity-no-emotion conditions. In those cases,
+Storbeck and Clore, 2007), whereas others have argued that                       we use prospect theory to predict stressor-voice relationship. When
+cognition and emotion are independent of each other (Zajonc,                     cognitions and emotions are misaligned, prospect theory can
+2000). Instead of taking one perspective over the other, this                    predict voice. This is due to loss aversion.
+study takes a comprehensive approach regarding the relationship                      On the basis of the above arguments, this study proposes that.
+
+
+
+Frontiers in Psychology                                                     06                                                          frontiersin.org
+Pahng and Kang                                                                                                            10.3389/fpsyg.2023.1079244
+
+
+
+
+                                                                                   Third, this study has a theoretical contribution by integrating
+    Proposition 3a. Employees are less likely to speak up in response
+                                                                               threat-rigidity perspective and prospect theory, which are
+    to the interaction between the cognitive appraisal of a stressor as
+                                                                               contradictory at the surface level. Threat-rigidity perspective posits
+    an opportunity for gain and the emotional response to a stressor
+                                                                               that individuals become rigid (risk-averse) in threat conditions,
+    as fearful. The more the employee perceives a stressor as an
+                                                                               whereas prospect theory posits that individuals become risk-
+    opportunity for gain, and the more the employee feels fear, the
+                                                                               seekers in threat conditions. This study attempts to resolve
+    less the employee will speak up.
+                                                                               such contradiction by considering different dynamics played by
+                                                                               cognitions and emotions in response to stressors. Both threat-
+                                                                               rigidity thesis and prospect theory consider framing (i.e., appraisal)
+    Proposition 3b. Employees are more likely to speak up in response          of an emotional response to a situation in order to predict
+    to the interaction between the cognitive appraisal of a stressor           behaviors. However, the threat-rigidity perspective is more relevant
+    as a threat of loss and the emotional response to a stressor as            to examining the effect of cognition and emotion when they align
+    hopeful. The more the employee perceives a stressor as a threat of         with each other, whereas prospect theory is more concerned with
+    loss, and the more the employee feels hope, the more the employee          the interaction between cognition and emotion when they do not
+    will speak up.                                                             align. Hence, by separating cognition and emotion and examining
+                                                                               different combinations pertaining to those two, we integrate
+                                                                               threat-rigidity perspective and prospect theory.
+
+
+5. Discussion                                                                  5.2. Limitations and directions for future
+                                                                               research
+5.1. Theoretical contributions
+                                                                                    It is important to recognize several limitations pertaining to the
+    First, this study contributes to employee voice literature by
+                                                                               scope of this study. First, although many of our arguments are based
+examining cognitive and emotional processes that potentially
+                                                                               on previous empirical research, this study does not empirically test
+link stressors and voice. Especially, Crant (2000) called for the
+                                                                               our theoretical model. Most importantly, we encourage additional
+development of theories that tie together antecedents and proactive
+                                                                               empirical research on our propositions and the overall theory
+behavior using cognitive processes. By examining emotional                     and framework we have proposed. To help future research, we
+responses along with cognitive appraisals to predict voice, this               suggest two types of empirical research designs to test our proposed
+paper moves a step forward from Crant (2000)’s suggestion.                     model. First, future research could use scenario-based experiments
+Also, this paper attempts to resolve a previously unresolved issue             (a total of nine conditions) to manipulate experimental conditions
+regarding proactive behavior – the role of environmental change.               consisting of 3 appraisals (opportunity, threat, no appraisal)
+Specifically, this paper argues that it is not the change itself, but          and 3 emotions (hope, fear, no emotion). The scenario-based
+an employee’s cognitive and emotional responses to change, that                experimental designs would allow future research to test different
+predict an employee’s proactive behavior (i.e., employee voice).               paths of opportunity/threat appraisals, hope/hear emotion, and
+    Second, this study contributes to appraisal theory by                      voice behavior in terms of the three theories (i.e., threat-rigidity
+complementing the theory with threat rigidity thesis and prospect              thesis, prospect theory, appraisal theory) we suggested. It, then,
+theory. One of the main criticisms regarding appraisal theory                  helps us understand the causal relationships between cognitions,
+is that it lacks explicit theories about the expected cognition-               emotions, and voice behavior. Second, scholars could utilize an
+emotion-behavior relationship (Zhan, 2020). Drawing from                       experience sampling methodology (ESM) to collect daily survey
+threat-rigidity thesis and prospect theory, this paper addresses               data from employees to measure daily appraisals, emotions, and
+the concern and predicts how cognition as well as emotion can                  voice behaviors and test their relationships. The primary advantage
+separately or interactively impact proactive behavior. Although                of ESM studies is the ability to simultaneously test relationships
+traditional appraisal theory assumes that cognitive appraisal of an            between- and within-level for the same participants (Gabriel et al.,
+event is associated with emotional response to an event, appraisal             2019). Since employees appraise and respond to work-related
+theorists disagree on how and why cognitions and emotions                      events differently on a daily basis, many organizational studies have
+are related (Fernando et al., 2017). In this paper, we take the                already utilized ESM approach to study employee emotions and
+comprehensive approach to cognition and emotion, and posit                     voice behaviors (e.g., Dimotakis et al., 2011; Liu et al., 2022). This
+that certain appraisals and emotions arise in response to stressors.           approach would allow future research to investigate the dynamic
+That is, due to the uncertainty associated with stressors, threat-             relationships among cognitions, emotions, and voice behavior.
+opportunity appraisals as well as threat-opportunity emotions                       Second, this study focuses on, and thus, is limited to,
+occur. Prospect theory implies that such cognitions and emotions               cognitive and emotional responses to employee voice. Accordingly,
+may occur independently, while threat-rigidity thesis implies that             individual differences (e.g., personality, risk-taking propensity, self-
+such cognitions and emotions are interdependent. In this study,                efficacy, gender), social factors (e.g., social support), and cultural
+we try to complement traditional appraisal theory, and argue that              factors (e.g., cultural genes) that have been studied to affect
+particular associations and the effects of those patterns can predict          employee voice are not considered in this study. For example,
+voice behavior differently, using threat-rigidity and prospect                 individuals with high risk-taking propensity are more likely to
+theory.                                                                        speak up when they perceive stressors as a threat for loss and then
+
+
+Frontiers in Psychology                                                   07                                                             frontiersin.org
+Pahng and Kang                                                                                                                                          10.3389/fpsyg.2023.1079244
+
+
+
+
+feel fear, but individuals with low risk-taking propensity might                                  exploring the dynamics played between cognition and emotion, so
+show a different pattern of behaviors. In this case, risk-taking                                  as to link stressors and voice.
+propensity would moderate the relationship between stressors
+and voice. In addition, cultural differences delineate and impact
+how individuals perceive work environments and stressors, which                                   Author contributions
+determine their linguistic expressions such as speaking up and
+being silent (Pishghadam et al., 2020). Thus, future studies may                                     PP designed this study. Both authors built the study framework,
+investigate how individual, situational, and cultural factors interact                            wrote the manuscript, contributed to the article, and approved the
+with cognitive and emotional processes discussed in the current                                   submitted version.
+study.
+
+
+                                                                                                  Funding
+6. Conclusion
+                                                                                                      This study was partially supported by the “Cornell
+    “If we accept arguments that have been made in practitioner                                   College” in the United States.
+outlets that proactive behavior is more crucial than ever because
+of the changing nature of work as we enter the 21st century, it is
+important for researchers to further specify the process by which
+people decide whether or not to engage in proactive behaviors and                                 Conflict of interest
+ways to engage in proactive behaviors more effectively” (Crant,
+2000, p.459). In line with this argument, we examine when and                                         The authors declare that the research was conducted in the
+why some speak up in response to stressors, whereas others do                                     absence of any commercial or financial relationships that could be
+not. In so doing, we attempt to integrate potentially contradictory                               construed as a potential conflict of interest.
+perspectives: prospect theory and threat-rigidity perspective. On
+the one hand, when cognition and emotion are aligned (e.g.,
+threat-fear, opportunity-hope), we contend that we can use threat                                 Publisher’s note
+rigidity framework to predict voice behaviors. On the other hand,
+when cognition and demotion are misaligned (e.g., threat-hope,                                        All claims expressed in this article are solely those of the
+opportunity-fear), we argue that we should use prospect theory and                                authors and do not necessarily represent those of their affiliated
+predict voice behaviors. In sum, we propose that employees tend                                   organizations, or those of the publisher, the editors and the
+to speak up under opportunity-hope and threat-hope conditions,                                    reviewers. Any product that may be evaluated in this article, or
+whereas they tend to be silent under oopportunity-fear and threat-                                claim that may be made by its manufacturer, is not guaranteed or
+fear conditions. This study contributes to voice literature by                                    endorsed by the publisher.
+
+
+
+
+References
+  Ashford, S. J., Lee, C., and Bobko, P. (1989). Content, cause, and consequences of job            De Dreu, C. K., and West, M. A. (2001). Minority dissent and team innovation:
+insecurity: a theory-based measure and substantive test. Acad. Manag. J. 32, 803–829.             the importance of participation in decision making. J. Appl. Psychol. 86, 1191–1201.
+doi: 10.5465/256569                                                                               doi: 10.1037/0021-9010.86.6.1191
+  Ashford, S. J., Rothbard, N. P., Piderit, S. K., and Dutton, J. E. (1998). Out on a               De Jonge, J., and Dormann, C. (2006). Stressors, resources, and strain at work: a
+limb: the role of context and impression management in selling gender-equity issues.              longitudinal test of the triple-match principle. J. Appl. Psychol. 91, 1359–1374. doi:
+Admin. Sci. Q. 43, 23–57. doi: 10.2307/2393590                                                    10.1037/0021-9010.91.5.1359
+  Burris, E. R. (2012). The risks and rewards of speaking up: managerial responses to               Detert, J. R., and Burris, E. R. (2007). Leadership behavior and employee voice: is the
+employee voice. Acad. Manag. J. 55, 851–875. doi: 10.5465/amj.2010.0562                           door really open? Acad. Manag. J. 50, 869–884. doi: 10.5465/amj.2007.26279183
+  Campbell, E., and Jones, G. (2002). Cognitive appraisal of sources of stress                      Detert, J. R., and Treviño, L. K. (2010). Speaking up to higher-ups: how supervisors
+experienced by elite male wheelchair basketball players. Adapted Phys. Activ. Q. 19,              and skip-level leaders influence employee voice. Organ. Sci. 21, 249–270. doi: 10.1287/
+100–108. doi: 10.1123/apaq.19.1.100                                                               orsc.1080.0405
+  Cavanaugh, M. A., Boswell, W. R., Roehling, M. V., and Boudreau, J. W. (2000).                     Dimotakis, N., Scott, B. A., and Koopman, J. (2011). An experience sampling
+An empirical examination of self-reported work stress among US managers. J. Appl.                 investigation of workplace interactions, affective states, and employee well-being.
+Psychol. 85, 65–74. doi: 10.1037/0021-9010.85.1.65                                                J. Organ. Behav. 32, 572–588. doi: 10.1002/job.722
+  Chamberlin, M., Newton, D. W., and Lepine, J. A. (2017). A meta-analysis of                      Fast, N. J., Burris, E. R., and Bartel, C. A. (2014). Managing to stay in the dark:
+voice and its promotive and prohibitive forms: identification of key associations,                managerial self-efficacy, ego defensiveness, and the aversion to employee voice. Acad.
+distinctions, and future research directions. Pers. Psychol. 70, 11–71. doi: 10.1111/peps.        Manag. J. 57, 1013–1034. doi: 10.5465/amj.2012.0393
+12185
+                                                                                                    Fernando, J. W., Kashima, Y., and Laham, S. M. (2017). Alternatives to the fixed-
+  Chattopadhyay, P., Glick, W. H., and Huber, G. P. (2001). Organizational actions                set model: a review of appraisal models of emotion. Cogn. Emot. 31, 19–32. doi:
+in response to threats and opportunities. Acad. Manag. J. 44, 937–955. doi: 10.5465/              10.1080/02699931.2015.1074548
+3069439
+                                                                                                    Folkman, S., and Lazarus, R. S. (1985). If it changes it must be a process: study of
+  Crant, J. M. (2000). Proactive behavior in organizations. J. Manag. 26, 435–462.                emotion and coping during three stages of a college examination. J. Pers. Soc. Psychol.
+doi: 10.1177/014920630002600304                                                                   48, 150–170. doi: 10.1037/0022-3514.48.1.150
+
+
+
+
+Frontiers in Psychology                                                                      08                                                                          frontiersin.org
+Pahng and Kang                                                                                                                                           10.3389/fpsyg.2023.1079244
+
+
+
+
+  Frazier, M. L., and Fainshmidt, S. (2012). Voice climate, work outcomes, and                        Ng, T. W., and Feldman, D. C. (2012). Employee voice behavior: a meta-analytic
+the mediating role of psychological empowerment: a multilevel examination. Group                   test of the conservation of resources framework. J. Organ. Behav. 33, 216–234. doi:
+Organ. Manag. 37, 691–715. doi: 10.1177/1059601112463960                                           10.1002/job.754
+  Frese, M., and Fay, D. (2001). 4. Personal initiative: an active performance concept               Parker, S. K., Williams, H. M., and Turner, N. (2006). Modeling the antecedents of
+for work in the 21st century. Res. Organ. Behav. 23, 133–187. doi: 10.1016/S0191-                  proactive behavior at work. J. Appl. Psychol. 91, 636–652. doi: 10.1037/0021-9010.9
+3085(01)23005-6                                                                                    1.3.636
+   Gabriel, A. S., Podsakoff, N. P., Beal, D. J., Scott, B. A., Sonnentag, S., Trougakos,           Pishghadam, R., Ebrahimi, S., and Derakhshan, A. (2020). Cultuling analysis: a new
+J. P., et al. (2019). Experience sampling methods: a discussion of critical trends and             methodology for discovering cultural memes. Int. J. Soc. Cult. Lang. 8, 17–34.
+considerations for scholarly advancement. Organ. Res. Methods 22, 969–1006. doi:
+                                                                                                      Rafferty, A. E., and Griffin, M. A. (2006). Perceptions of organizational change: a
+10.1177/1094428118802626
+                                                                                                   stress and coping perspective. J. Appl. Psychol. 91, 1154–1162. doi: 10.1037/0021-9010.
+ Ganster, D. C., and Rosen, C. C. (2013). Work stress and employee health: a                       91.5.1154
+multidisciplinary review. J. Manag. 39, 1085–1122. doi: 10.1177/0149206313475815                     Rieger, M. O., and Wang, M. (2006). Cumulative prospect theory and the St.
+  Gomes, A. R., Faria, S., and Vilela, C. (2017). Anxiety and burnout in young athletes:           Petersburg paradox. Econ. Theory 28, 665–679. doi: 10.1007/s00199-005-0641-6
+the mediating role of cognitive appraisal. Scand. J. Med. Sci. Sports 27, 2116–2126.                  Rodell, J. B., and Judge, T. A. (2009). Can “good” stressors spark “bad” behaviors?
+doi: 10.1111/sms.12841                                                                             The mediating role of emotions in links of challenge and hindrance stressors with
+  Grant, A. M. (2013). Rocking the boat but keeping it steady: the role of emotion                 citizenship and counterproductive behaviors. J. Appl. Psychol. 94, 1438–1451. doi:
+regulation in employee voice. Acad. Manag. J. 56, 1703–1723. doi: 10.5465/amj.2011.                10.1037/a0016752
+0035                                                                                                 Rolls, E. T. (2000). Precis of the brain and emotion. Behav. Brain Sci. 23, 177–191.
+  Grant, A. M., and Ashford, S. J. (2008). The dynamics of proactivity at work. Res.               doi: 10.1017/S0140525X00002429
+Organ. Behav. 28, 3–34. doi: 10.1016/j.riob.2008.04.002                                               Roseman, I. J. (2011). Emotional behaviors, emotivational goals, emotion strategies:
+  Hirschman, A. O. (1970). Exit, voice, and loyalty: Responses to decline in firms,                multiple levels of organization integrate variable and consistent responses. Emot. Rev.
+organizations, and states. Cambridge, MA: Harvard University Press.                                3, 434–443. doi: 10.1177/1754073911410744
+   Hobfoll, S. E. (1989). Conservation of resources: a new attempt at conceptualizing                Rosen, C. S., Glassman, L. H., and Morland, L. A. (2020). Telepsychotherapy during
+stress. Am. Psychol. 44, 513–524. doi: 10.1037/0003-066X.44.3.513                                  a pandemic: a traumatic stress perspective. J. Psychother. Integr. 30, 174–187. doi:
+                                                                                                   10.1037/int0000221
+  Holmes, R. M. Jr., Bromiley, P., Devers, C. E., Holcomb, T. R., and
+McGuire, J. B. (2011). Management theory applications of prospect theory:                            Seo, M. G., Goldfarb, B., and Barrett, L. F. (2010). Affect and the framing effect
+accomplishments, challenges, and opportunities. J. Manag. 37, 1069–1107. doi: 10.                  within individuals over time: risk taking in a dynamic investment simulation. Acad.
+1177/014920631039486                                                                               Manag. J. 53, 411–431. doi: 10.5465/amj.2010.49389383
+  Kahneman, D. and Tversky, A. (1976). Prospect theory: An analysis of decision                      Spencer, D. G. (1986). Employee voice and employee retention. Acad. Manag. J. 29,
+under Risk. Econometrica 47, 263–291. doi: 10.2307/1914185                                         488–502. doi: 10.5465/256220
+   Kahneman, D., and Tversky, A. (1979). On the interpretation of intuitive probability:             Staw, B. M., Sandelands, L. E., and Dutton, J. E. (1981). Threat rigidity effects
+a reply to Jonathan Cohen. Cognition 7, 409–411. doi: 10.1016/0010-0277(79)90024-6                 in organizational behavior: a multilevel analysis. Admin. Sci. Q. 26, 501–524. doi:
+                                                                                                   10.2307/2392337
+   Kish-Gephart, J. J., Detert, J. R., Treviño, L. K., and Edmondson, A. C. (2009).
+Silenced by fear:: The nature, sources, and consequences of fear at work. Res. Organ.                Storbeck, J., and Clore, G. L. (2007). On the interdependence of cognition and
+Behav. 29, 163–193. doi: 10.1016/j.riob.2009.07.002                                                emotion. Cogn. Emot. 21, 1212–1237. doi: 10.1080/02699930701438020
+   Lazarus, R. S. (1993). “Coping theory and research: past, present, and future,” in Fifty          Swinyard, W. R. (1993). The effects of mood, involvement, and quality of store
+years of the research and theory of R. S. Lazarus: An analysis of historical and perennial         experience on shopping intentions. J. Consum. Res. 20, 271–280. doi: 10.1086/209348
+issues, ed. R. Lazarus (Mahwah, NJ: Psychology Press), 366–388.                                       Tversky, A., and Kahneman, D. (1981). The framing of decisions and the psychology
+  Lazarus, R. S., and Folkman, S. (1984). Stress, appraisal, and coping. Springer                  of choice. Science 211, 453–458. doi: 10.1126/science.745568
+publishing company.                                                                                  Tversky, A., and Kahneman, D. (1992). Advances in prospect theory: cumulative
+  Lebel, R. D. (2017). Moving beyond fight and flight: a contingent model of how                   representation of uncertainty. J. Risk Uncertainty 5, 297–323. doi: 10.1007/BF00122574
+the emotional regulation of anger and fear sparks proactivity. Acad. Manag. Rev. 42,                 Van Dyne, L., and LePine, J. A. (1998). Helping and voice extra-role behaviors:
+190–206. doi: 10.5465/amr.2014.0368                                                                evidence of construct and predictive validity. Acad. Manag. J. 41, 108–119. doi: 10.
+   Lepine, J. A., Podsakoff, N. P., and LePine, M. A. (2005). A meta-analytic test of              5465/256902
+the challenge stressor–hindrance stressor framework: an explanation for inconsistent                 Van Dyne, L., Ang, S., and Botero, I. G. (2003). Conceptualizing employee silence
+relationships among stressors and performance. Acad. Manag. J. 48, 764–775. doi:                   and employee voice as multidimensional constructs. J. Manag. Stud. 40, 1359–1392.
+10.5465/amj.2005.18803921                                                                          doi: 10.1111/1467-6486.00384
+   Lewin, K. (1936). “Concepts of topology fundamental for psychology,” in Principles                Wang, Y. D., and Hsieh, H. H. (2013). Organizational ethical climate, perceived
+of topological psychology, eds F. Heider and G. M. Heider (New York, NY: McGraw-                   organizational support, and employee silence: a cross-level investigation. Hum. Relat.
+Hill), doi: 10.1037/10019-010                                                                      66, 783–802. doi: 10.1177/0018726712460706
+  Liang, J., Farh, C. I., and Farh, J. L. (2012). Psychological antecedents of promotive             Watson, D. (2000). Mood and temperament. New York: Guilford Press.
+and prohibitive voice: a two-wave examination. Acad. Manag. J. 55, 71–92. doi: 10.
+5465/amj.2010.0176                                                                                    Weiss, H. M., Nicholas, J. P., and Daus, C. S. (1999). An examination of the joint
+                                                                                                   effects of affective experiences and job beliefs on job satisfaction and variations in
+  Liu, X., Zheng, X., Ni, D., and Harms, P. D. (2022). Employee voice and coworker                 affective experiences over time. Organ. Behav. Hum. Decis. Process. 78, 1–24. doi:
+support: the roles of employee job demands and coworker voice expectation. J. Organ.               10.1006/obhd.1999.2824
+Behav. 43, 1271–1286. doi: 10.1002/job.2621
+  Long, C., Li, Z., and Ning, Z. (2015). Exploring the nonlinear relationship between                Whiting, S. W., Podsakoff, P. M., and Pierce, J. R. (2008). Effects of task
+challenge stressors and employee voice: the effects of leader–member exchange and                  performance, helping, voice, and organizational loyalty on performance
+organisation-based self-esteem. Pers. Individ. Differ. 83, 24–30. doi: 10.1016/j.paid.             appraisal ratings. J. Appl. Psychol. 93, 125–139. doi: 10.1037/0021-9010.
+2015.03.043                                                                                        93.1.125
+
+  Madrid, H. P. (2020). Emotion regulation, positive affect, and promotive voice                     Xia, Y., Schyns, B., and Zhang, L. (2020). Why and when job stressors impact voice
+behavior at work. Front. Psychol. 11:1739. doi: 10.3389/fpsyg.2020.01739                           behaviour: an ego depletion perspective. J. Bus. Res. 109, 200–209. doi: 10.1016/j.
+                                                                                                   jbusres.2019.11.053
+  Mercer, J. (2005). Prospect theory and political science. Annu. Rev. Polit. Sci. 8, 1–21.
+doi: 10.1146/annurev.polisci.8.082103.104911                                                         Zajonc, R. B. (2000). “Feeling and thinking: closing the debate over the
+                                                                                                   independence of affect,” in Feeling and thinking: the role of affect in social cognition,
+   Milliken, F. J., Morrison, E. W., and Hewlin, P. F. (2003). An exploratory study                ed. J. P. Forgas (Cambridge: Cambridge University Press).
+of employee silence: issues that employees don’t communicate upward and why.
+                                                                                                      Zhan, M. (2020). When to speak up at work: a review of employee voice and
+J. Manag. Stud. 40, 1453–1476. doi: 10.1111/1467-6486.00387
+                                                                                                   silence behavior using a prospect approach. Atlantic J. Commun. 28, 273–288. doi:
+  Morrison, E. W. (2011). Employee voice behavior: integration and directions for                  10.1080/15456870.2020.1720682
+future research. Acad. Manag. Ann. 5, 373–412. doi: 10.5465/19416520.2011.574506
+                                                                                                      Zhang, Y., LePine, J. A., Buckman, B. R., and Wei, F. (2014). It’s not fair. . . or is
+  Morrison, E. W. (2014). Employee voice and silence. Annu. Rev. Organ. Psychol.                   it? The role of justice and leadership in explaining work stressor–job performance
+Organ. Behav. 1, 173–197. doi: 10.1146/annurev-orgpsych-031413-091328                              relationships. Acad. Manag. J. 57, 675–697. doi: 10.5465/amj.2011.1110
+
+
+
+
+Frontiers in Psychology                                                                       09                                                                          frontiersin.org
+

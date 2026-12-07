@@ -1,0 +1,584 @@
+                  ARTICLE
+                  https://doi.org/10.1057/s41599-024-03767-y               OPEN
+
+                  Cognitive load in remote simultaneous interpreting:
+                  place name translation in two Mandarin variants
+                  Andrew K. F. Cheung              1✉
+
+
+
+
+                  This study examined the accuracy of place name translation during remote simultaneous
+                  interpreting (RSI) when interpreters were required to use a different variant of their native
+
+1234567890():,;
+                  language. Participants, professional English/ Mandarin from mainland China, were divided
+                  into two groups: the Taiwan group, using the Taiwanese Mandarin variant, and the control
+                  group, using the mainland variant. The source speech consisted of three lists of place names,
+                  some of which had the same Chinese translation in both the mainland China Mandarin
+                  variant and the Taiwanese Mandarin variant, while others did not. The two groups of par-
+                  ticipants performed RSI from English into Chinese. The analysis focused on the third item in
+                  each list, chosen due to the differences in Chinese translations between the two Mandarin
+                  variants. Results showed no signiﬁcant difference in the number of incorrect translations for
+                  the ﬁrst test item between the two groups. However, signiﬁcant variations were observed for
+                  the second and third test items, potentially linked to progressive mental fatigue and increased
+                  cognitive demand faced by the Taiwan group participants. This suggests that using a non-
+                  habitual language variant can impact the accuracy of RSI.
+
+
+
+
+                  1 Hong Kong Polytechnic University, Hong Kong, China.   ✉email: andrew.cheung@polyu.edu.hk
+
+                  HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y   1
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y
+
+
+
+
+T
+Introduction
+       he purpose of simultaneous interpreting (SI) is to facilitate      constrained if additional tasks are also being performed (van
+       communication between speakers and listeners. To achieve           Merriënboer and Ayres, 2005). To overcome the increase of
+       this objective, it is essential that interpreters understand       cognitive load during SI (Mead, 2015; Cheung, 2023; Pöchhacker
+their speakers and be understood by their listeners (Wehrmeyer,           and Shlesinger, 2002), one of the strategies interpreters develop is
+2015; Albl-Mikasa, 2023). Languages such as Spanish or Man-               to have automatic lexical access for the quick and accurate
+darin Chinese have evolved into different varieties, each being           retrieval of words from memory (Gile, 2009). Interpreters become
+used by different speaker groups. In the case of Mandarin Chi-            adept at employing various tricks of the trade (Bartłomiejczyk,
+nese, the Taiwan variety and the mainland variety are mutually            2010), such as quickly retrieving stock phrases (Jin and Cheung,
+comprehensible most of the time. However, these two varieties do          2024) and formulaic sentence structures in their habitual variants
+differ in terms of phonology, syntax, and the lexicon (Yip and            (Wu et al., 2021). These techniques are internalized through
+Matthews, 2010).                                                          experience and practice (Shlesinger, 2000; Riccardi, 2005).
+   Because of the differences between the two varieties, Taiwanese           Accessing lexical units that they do not regularly use may
+interpreters working into Mandarin Chinese exclusively for a              burden interpreters’ working memory and reduce the quality of
+mainland audience may have to be extra conscious. This is to              their SI performance. During SI, different sub-tasks, such as lis-
+ensure that the use of the Taiwanese variant does not hinder              tening and speaking, compete for limited cognitive resources.
+listeners’ comprehension. The same case applies for mainland              Lexical accessibility is linked to SI performance (Christoffels et al.,
+interpreters working into Mandarin Chinese for an audience from           2006). Interpreters tend to access active lexical units to minimize
+Taiwan. The impact of this shift of using a different variant on the      their consumption of cognitive resources and avoid errors and
+performance of interpreters is an area worth exploring, especially        omissions in their renditions (Gile, 2009). Therefore, interpreters
+in light of the increasing accessibility of remote interpreting           tend to use simple and high-frequency words (Liu et al., 2023), as
+services.                                                                 such words are more readily accessible than low-frequency words.
+   In certain circumstances, market demands may compel inter-                The need for conﬂict resolution may further increase inter-
+preters to work with a variant they do not always use. This study         preters’ cognitive load. Bialystok et al. (2008) suggest that lexical
+deﬁnes an interpreter’s habitual variant as the regional variant of       access during speech production is more challenging for bilingual
+a language that the interpreter routinely uses in a professional          speakers than for monolingual speakers, because bilingual
+setting. Interpreters may also be recruited to interpret into a non-      speakers must manage two active languages, while monolingual
+habitual variant due to limited interpreter availability and/or           speakers only work with one. Resolving the conﬂict between two
+conference organizers’ budgetary limitations. In the private sector       active languages may require cognitive resources to produce the
+of the interpreting market, interpreters may unexpectedly ﬁnd             desired lexical units in one language while inhibiting their
+themselves asked to interpret into a non-habitual variant before          equivalents in the other. An additional inhibitory step may be
+the beginning of an event or in the middle of the event. For              required when an interpreter needs to produce lexical units in a
+instance, certain Mandarin interpreters, who habitually practice          non-habitual variant of their working language. Findings in Kirk
+in the mainland variant of Mandarin, have been asked to inter-            et al. (2018) suggest that people who speak two different language
+pret into the Taiwan variant due to an unexpected inﬂux of                variants encounter difﬁculties when switching between them.
+Taiwanese participants at an event where a large number of                Speciﬁcally, extra time was required when shifting from one
+mainland participants failed to show up. Sometimes, this situa-           variant to another. This delay could be because they need to
+tion arises because of organizers’ lack of awareness regarding the        consciously inhibit using one variant when their intention is to
+listeners’ language preferences. For example, some Mandarin               use different one. When performing SI, the need to inhibit one
+interpreters have been asked to switch to another variant after           variant to allow for the production of rendition in a different
+listeners demanded that the SI be delivered in their preferred            variant may compete for cognitive resources thereby potentially
+variant, even though organizers had initially speciﬁed a certain          leading to inaccuracies in the renditions.
+variant. This can be challenging for interpreters, as they may not
+have time to prepare.
+   How having to use non-habitual variants on interpreter per-            Language variants in SI
+formance remains an area with limited available research. SI is a         In order to facilitate communication, interpreters may need to
+demanding task that requires quick processing and communica-              adapt their output based on the actual communication context
+tion of messages in real time. Having to interpret into a non-            (McKee and Napier, 2002). Some of these adaptations include
+habitual variant may or may not pose difﬁculties. By identifying          modulating registers in the renditions (Martin and Herráez,
+and addressing factors that hinder interpreters’ ability to provide       2014), toning down speakers’ face-threatening utterances (Mag-
+accurate and effective interpretation, we can gain a better               niﬁco and Defrancq, 2016), and simplifying syntax in target
+understanding of the complexities of the SI process and improve           language (Aguirre Fernández Bravo, 2022; Ma and Cheung,
+the training and professionalization of interpreters.                     2020). Interpreters may also be required to conform to the lan-
+                                                                          guage norms of their target users to facilitate communication
+                                                                          (Dayter, 2021). Language is closely tied to identity (Kung, 2021;
+Lexical access in SI                                                      Mazak, 2012; Messing, 2007). It can reﬂect and shape an indi-
+The relationship between working memory and lexical access in             vidual’s cultural, social, and personal experiences and play a
+SI is complex and inﬂuenced by various internal and external              signiﬁcant role in how they perceive and interact with the world.
+factors. Working memory is the ability to temporarily hold and            This is also true for SI listeners, who may not be able to judge the
+manipulate information while engaging in other cognitive tasks            accuracy of SI and often rely on formal features, such as accents,
+(Liu et al., 2004; Mellinger and Hanson, 2019), while lexical access      to determine the quality of SI. Studies show that listeners tend to
+is the process of accessing and retrieving words or phrases from          react negatively when interpreters deviate from the norms of their
+long-term memory (Gile, 2009). Both processes play crucial roles          languages (Cheung, 2022).
+in the success of SI. Working memory resources are believed to               The discussion of regional variants in the interpreting literature
+have limitations in terms of the amount of information they can           tends to focus on how regional variants affect interpreters’
+store and process simultaneously. These resources may be further          comprehension of the source language. For instance, Hale (2004)
+
+2                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y                                        ARTICLE
+
+and Berk-Seligson (1990) suggest that Spanish speakers’ use of               among other problems that can arise. They suggest that the dif-
+words with multiple meanings in different variants may confuse               ﬁculties with names may be attributable to their non-
+interpreters. The use of English as a lingua franca in conferences           contextualized nature (Nicholson, 1990). Place names are sufﬁ-
+is becoming very common (Cheung, 2022); however, when                        ciently challenging that they are often included in interpreters’
+speakers use unfamiliar variants of English, interpreters’ cognitive         bilingual glossaries when preparing for assignments (Jiang, 2013).
+load may increase, potentially leading to sub-standard renditions            Speciﬁc training in the translation of names has also been
+(Ehrensberger-Dow et al. 2020). Therefore, Morell (2011) and                 developed to help trainee interpreters cope with the potential
+Setton and Darwant (2016) stress the need for interpreters to be             challenges associated with names (Kuwahata, 2005).
+aware of the variants of their working languages. Likewise,                     Research into accuracy in SI is crucial to the understanding of
+interpreters are advised to avoid abstruse language and idiomatic            the cognitive aspects of interpreting and has signiﬁcant implica-
+expressions and to be mindful of the varying language abilities of           tions for the teaching and practice of interpreting. However,
+their listeners when interpreting into English for relay                     assessing accuracy could be problematic because of personal
+(Shlesinger, 2010).                                                          opinions of assessors. Both numbers and place names offer the
+   The task of interpreting into a language variant that differs             particular beneﬁts of being “sufﬁciently speciﬁc and objective”
+from an interpreter’s usual variant is not widely studied to date.           (Chmiel and Spinolo, 2022: 265) when assessing accuracy. Gile
+This is likely due to the sensitivity of the topic. For instance,            (2009) identiﬁes both numbers and names in the source language
+consider the challenges faced by a European French interpreter               as “problem triggers” (p. 171) that may increase interpreters’
+attempting to establish themselves in the Quebec French inter-               cognitive load, leading to errors and omissions in their renditions
+preting market, or vice versa. Furthermore, the rise of online               (Braun and Claric, 1996; Cheung, 2008; 2009; 2014; Korpal and
+conferences and remote SI has increased the need for all stake-              Stachowiak-Szymczak, 2020; Song and Cheung, 2019) studied the
+holders to be aware of different language variants because con-              challenges of numbers in SI. While Meyer (2008) explored the
+ference attendees may come from very diverse language                        difﬁculties of interpreting place names in SI using corpus and
+backgrounds. Interpreters may be recruited from regions that                 survey methodologies, the literature currently lacks experimental
+differ from the audience’s location to interpret into a variant that         studies on this particular topic.
+is not their habitual one. This highlights the importance of further            Few studies address the issue of place names as a problem
+research in this area.                                                       trigger in SI, because most place names are translated into dif-
+   Studies of language variants and SI have both professional and            ferent languages phonetically (Petitta et al., 2008). Interpreters
+theoretical implications. Many languages, such as Arabic, Chi-               can usually cope with phonetically similar translated place names
+nese, English, French, German, Korean, Portuguese, Spanish, and              without difﬁculty, by transcoding or mimicking the sound of the
+Russian, have multiple variants. The International Association of            place name in the target language (Seleskovitch and Lederer,
+Conference Interpreters (AIIC) is a professional organization                1984; Pöchhacker, 2004). However, the transcoding approach
+whose membership comprises more than 3,000 conference                        may be unsuccessful when the name in the target language is
+interpreters from around the world. While the AIIC directory                 phonetically different from the source language. A case in point in
+(https://aiic.org/site/dir/interpreters) indicates its members’ lan-         the difference between the English exonym “Greece” and the
+guage combinations, information about language variants is                   Chinese endonym-based name “xi-la” may pose a challenge for
+lacking. For example, AIIC directory makes no distinction                    interpreters during SI from English to Chinese. This is because
+between Brazilian Portuguese and European Portuguese, even                   the English name does not phonetically resemble the Chinese one.
+though the two have lexical, lexical-syntactic and morpho-                   Likewise, Japanese place names written in kanji (Japanese writing
+syntactic differences (Móia and Alves, 2004). Without this                   system adapted from Chinese characters) are often pronounced
+information, interpreters might be recruited to interpret into               differently in Japanese and Chinese. The word “Hiroshima,”
+variants that differ from those expected by SI users.                        referring to the Japanese city destroyed by an atomic bomb at the
+   The theoretical signiﬁcance of this study lies in the observation         end of World War II, has four syllables in Japanese, whereas its
+that although the factors affecting the performance of SI are                Chinese equivalent, “Guang-dao”, has only two syllables and does
+considered in existing literature, few studies focus on how                  not reﬂect the Japanese pronunciation. Interpreters who rely
+interpreting into a different variant of the same language may               solely on oral input may ﬁnd it challenging to interpret these
+affect interpreters’ performance. Most studies addressing the                phonetically very different names into Chinese.
+factors affecting interpreters’ performance adhere to the dichot-               Tackling lists of foreign place names would be even more
+omy between native and non-native languages and tend to have                 challenging. Lists are a common feature in oral presentations and
+participants interpret into their native languages (e.g., Korpal and         could be challenging to conference interpreters (Yamada, 2019),
+Stachowiak-Szymczak, 2020; Defrancq and Fantinuoli, 2021;                    who must interpret these presentations into another language
+Cheung, 2023). Results of this study provide valuable insights into          under time pressure. Speakers use lists to “strengthen, underline,
+the complexities and challenges faced by interpreters when having            and amplify almost any kind of message” (Atkinson, 1984: 60).
+to interpret into a non-habitual variant.                                    For instance, in a business conference, a speaker may mention a
+                                                                             list of key markets in which their company is active. Alternatively,
+                                                                             at intergovernmental conferences, speakers might list countries
+Place names                                                                  that have achieved certain agreed-upon goals and urge a different
+Conference speakers use place names to refer to speciﬁc locations.           group of countries to strive towards the same objective.
+However, mistranslation or the use of a different translation that              The ways in which interpreters handle lists have not been
+is unfamiliar to listeners may lead to confusion or mis-                     extensively studied. Similar to numbers, lists can present difﬁ-
+understanding. Foreign place names are common at multilingual                culties due to their low redundancy and low predictability, which
+conferences that require SI (Cheung, 2019), therefore, special               may hinder interpreters’ allocation of cognitive resources.
+emphasis has been placed on the training of place names for                  Therefore, lists, along with names and numbers, can pose major
+Chinese interpreters (Yang, 2002). Kumar (2017) reports anec-                challenges for interpreters (Jones, 2002; Gile, 2009). Some inter-
+dotally on the difﬁculties that trainee interpreters experience with         preters handle lists strategically by omitting certain items, just as
+place names. Chmiel et al. (2020) present one of the few empirical           they may handle numbers by omission or approximation. Lists of
+studies that investigates the difﬁculties caused by place names,             place names may therefore be very challenging for interpreters
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y                                      3
+ARTICLE                                HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y
+
+
+during the SI process. Forte (2012) suggests that training mate-            Table 1 Number and genders of participants.
+rials for interpreters should include lists of place names. Lists of
+place names were incorporated into the design of the present
+                                                                                                            Taiwan                     Control
+experiment.
+                                                                            Male                            6                          4
+                                                                            Female                          19                         23
+Mandarin variants                                                           Total                           25                         27
+Mandarin is a spoken lingua franca among most Chinese speakers.
+China has six non-Mandarin Sinitic languages that are mutually
+incomprehensible; they are ofﬁcially labeled as dialects. However,
+speakers of Mandarin and non-Mandarin Sinitic languages share the           Table 2 Years of professional experience.
+written Chinese language. To overcome issues arising from incom-
+prehensibility among speakers of these dialects, Mandarin was                                                    Taiwan                Control
+designated as the spoken lingua franca more than 100 years ago.             Below 10 years                       22                    25
+    Mandarin has multiple variants, such as mainland Chinese                Above 10 years                       3                     2
+Mandarin (mainland Mandarin), Taiwanese Mandarin, Hong                      Total                                23                    27
+Kong Mandarin, and Singaporean Mandarin (Lin et al., 2019).
+Mainland Mandarin and Taiwanese Mandarin are the two most
+widely used variants of the Chinese language (Huang et al., 2014).        English interpreters based in mainland China. Potential partici-
+While speakers of either variant of Mandarin may understand               pants were told that the experiment would focus on the accuracy
+each other effortlessly, the two variants differ in some lexical          of RSI. A total of 67 professional English/Chinese conference
+expressions. Therefore, to facilitate communication, some mul-            interpreters were recruited and participated in the experiment.
+tilingual conferences offer SI by two Mandarin booths, one                However, due to technical issues or withdrawals after the
+mainland variant the other Taiwan.                                        experiment, only 52 recordings were analyzed. All participants
+    One of the lexical differences between mainland Mandarin and          satisﬁed the following inclusion criteria.
+Taiwanese Mandarin is the way in which some foreign names are             –    Native speakers of mainland Mandarin;
+translated into Chinese. Due to sociopolitical differences, the two       –    Born in mainland China;
+Mandarin variants differ in their translation of certain names of         –    Completed primary, secondary and undergraduate education
+foreign individuals, such as entertainers and politicians, and                 in mainland China and in Mandarin Chinese;
+places, such as countries and cities. Most interpreters are familiar      –    Experience with RSI; and
+with the Chinese translations of these names in either variant, but       –    Physically present in Mainland China at the time of the
+may not both.                                                                  experiment.
+    Some translated foreign place names may be less challenging
+for interpreters when interpreting into a non-habitual variant,              As shown in Table 1, the participants were divided into two
+while some can be very problematic. Most names of foreign                 groups: a Taiwan group and a control group. The Taiwan group
+places are represented in Mandarin Chinese by means of trans-             was instructed to use the Chinese translations of place names
+literation, using a string of Chinese characters to represent the         customary in Taiwanese Mandarin. The control group received
+sounds in the original names (Luo, 1992). Many foreign places             no speciﬁc instructions. Monetary remuneration was provided to
+have identical translations in Taiwanese and mainland Mandarin,           all participants, including those who withdrew their consent after
+using the same characters or homonyms. For instance, the Chi-             the end of the experiment.
+nese translations of place names such as “the United Kingdom”                Table 2 shows the experience of the participants, most of
+and “the United States” are the same in Taiwanese and mainland            whom had fewer than 10 years of professional experience.
+Mandarin. In some cases, however, the Taiwanese and mainland
+Mandarin variants use different characters with similar pro-
+                                                                          Experimental materials
+nunciation to represent the same place. Because homonyms are
+                                                                          The experimental materials were based on an authentic pre-
+very common in Mandarin, these lexically different translated
+                                                                          sentation on the role of the private sector in achieving the United
+names may sound very similar in the two variants. For instance,
+                                                                          Nations’ Sustainable Development Goals. The original presenta-
+Chinese translations of the country name “Italy” differ lexically
+                                                                          tion was part of an online event organized by a professional
+between the Taiwanese and mainland Mandarin variants but are
+                                                                          institute in Hong Kong for its members in November 2021. The
+very similar phonologically. In this case, it may not be difﬁcult for
+                                                                          organizer hired an English/Cantonese interpreter to perform RSI
+interpreters to interpret the place name “Italy” into a non-
+                                                                          for the event and did not provide them with any preparatory
+habitual variant because the two versions sound the same.
+                                                                          materials. The speaker’s slides showed maps accompanied by very
+    The approach to translating some place names may differ
+                                                                          little text. A similar PowerPoint ﬁle was created for the experi-
+between the mainland Mandarin and Taiwanese variants. For
+                                                                          ment. The researcher obtained and transcribed an audio
+instance, mainland Mandarin adopts the translation approach to
+                                                                          recording of the original presentation in English and based the
+represent “Montenegro” in Chinese, using two characters: the ﬁrst
+                                                                          experimental materials on its transcription. To create the
+means “black” and the second “mountain.” In contrast, Taiwa-
+                                                                          experimental material, an English-speaking Singaporean male
+nese Mandarin adopts the transliteration approach, using a set of
+                                                                          delivered a 30-minute presentation on camera with an external
+ﬁve Chinese characters to mimic the pronunciation of the word
+                                                                          microphone in a university studio. The average speaking speed of
+“Montenegro.” For an interpreter of one Mandarin variant to
+                                                                          the presentation was 108 words per minute.
+correctly translate place names such as these into a non-habitual
+                                                                              The experimental materials contained three lists of foreign
+variant, additional mental resources may be required.
+                                                                          place names. The original speech also contained similar lists of
+                                                                          place names, these lists were edited to be more or less distant in
+Participants                                                              the experimental materials. Table 3 shows the three lists of place
+All the participants were hired by a translation agency in main-          names used for analysis and the time point at which each list was
+land China. The experiment was open to professional Chinese/              introduced in the presentation.
+
+4                         HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y                                        ARTICLE
+
+   Each list contained three items as list constructions commonly               The MP3 ﬁles were transcribed using the services of iFlyTek, a
+found in oral speeches typically contain three items (Atkinson,              Chinese company that specializes in voice recognition software
+1984; Abdel-Haﬁz Hussein, 2020). The third item in each list was             and services. Two research assistants manually veriﬁed the
+the test item for that list. The ﬁrst two items of each list were            accuracy of the transcriptions against the audio recordings, with a
+place names that had the same translations in both Mandarin                  focus on the three test items.
+variants. Meanwhile, the translations of the three test items dif-
+fered lexically and phonologically between the two variants.
+Because of these differences, it was easy to determine audibly               Results
+whether the participants’ translations of the names corresponded             This study examined the accuracy of the participants’ translations
+to their designated target variants. Test items were not checked             of three speciﬁc place names into the variants that corresponded
+for frequency in a reference corpus, and such frequency can                  to their respective groups. All translations that differed from the
+inﬂuence interpreters’ familiarity with place names. However,                designated variants were considered incorrect. As a result,
+because participants in both groups received a bilingual glossary            translations by participants in the Taiwan group using the correct
+prior to the experiment, which contained the Chinese translation             translation in the mainland Chinese variant and those by parti-
+of all test items in their designated variants. The glossary would           cipants in the control group using the correct translation in the
+have helped familiarize the participants with the place names they           Taiwanese variant were marked as incorrect. Other instances of
+would be interpreting, potentially offsetting effects caused by not          incorrect translation included mispronunciations, the use of
+checking the frequency of these names in a reference corpus.                 source language names, omissions, and substitutions (e.g., sub-
+Table 4 shows the Chinese translations of the three test items in            stituting a test item with “and a neighboring country”). However,
+the two variants.                                                            incorrect translations that were subsequently altered by their
+                                                                             interpreters to the correct variant were considered correct. The
+                                                                             sequential order of the place names in the translated lists was not
+Procedure                                                                    considered in the analysis.
+The experiment took place in July 2022. The participants received               As shown in Table 5, there was a signiﬁcant difference in the
+an email conﬁrming their participation and group assignment a                number of incorrect renderings between the two groups for
+day before the experiment. The email included a bilingual glos-              “Montenegro” and “Laos,” but not for “Côte d’Ivoire.” An inde-
+sary of 20 place names, including the nine place names from the              pendent t-test was conducted to compare the incorrect renderings
+three lists in the experimental material. The email stated that the          of the three test items between the two groups. For “Côte
+speaker might mention places from the glossary during the                    d’Ivoire,” there was no signiﬁcant difference between the Taiwan
+experiment and that they should be interpreted as accurately and             group (M = 0.88, SD = 0.33) and the control group (M = 0.96,
+completely as possible. The Taiwan group received a glossary with            SD = 0.19) (t(50) = −1.11, p = 0.14). For “Montenegro,” there
+translated place names customary in Taiwan, while the control                was a signiﬁcant difference between the two groups (Taiwan
+group received a glossary with translations commonly used in                 group: M = 0.20, SD = 0.41; control group: M = 0.74, SD = 0.45;
+mainland China. In the glossary, the place names were arranged               t(50) = −4.55, p < 0.001). For “Laos,” there was again a signiﬁcant
+alphabetically for ease of use, and the Chinese translated place             difference between the two groups (Taiwan group: M = 0.08,
+names were written in simpliﬁed Chinese characters for both                  SD = 0.28; control group: M = 0.56, SD = 0.51; t(50) = −4.15,
+groups. No other preparatory materials were provided to the                  p < 0.001). Figure 1 is a graphical representation of the number of
+participants before the experiment.                                          incorrect translations of the three items between the two groups.
+   The experiment was conducted online using a professional RSI
+platform and the participants were required to log in to the RSI
+platform one hour before the scheduled start of the recording.               Discussion
+Two technicians were responsible for system and sound checks                 For both groups, there was an overall increase in the number of
+before the experiment, as well as collecting the RSI recordings.             errors in interpreting the place names over time, which was
+The participants accessed the RSI platform using their personal              attributable partly to fatigue or reduced interest (Dillinger, 1994;
+computers and Internet connections and performed a system test               Moser-Mercer et al., 1998). The experiment’s results showed that
+prior to the recording. During the RSI, the participants had both            while there was no signiﬁcant difference between the groups for
+visual and auditory access to the presentation. Upon completion              the ﬁrst test item, there were signiﬁcant differences for the second
+of the RSI, the technicians saved the Mandarin interpretations as            and third test items suggesting that the challenges of place names
+MP3 ﬁles and sent them to the researcher for analysis.                       in SI may not be straightforward.
+                                                                                Approximately 5 min after the beginning of the experiment,
+                                                                             the participants encountered the ﬁrst list of place names, with
+ Table 3 Three lists of place names.                                         “Côte d’Ivoire” as the test item. The lack of a signiﬁcant difference
+                                                                             for this test item between the two groups suggests that having to
+ List        Time points        Lists of place names
+                                                                             use a non-habitual variant at this point did not lead to sig-
+                                                                             niﬁcantly more or fewer errors in the Taiwan group than in the
+ 1           05’11”             “…South Africa, Sudan and Côte d’Ivoire…”
+                                                                             control group. The participants in the Taiwan group may have
+ 2           13’48”             “…Kosovo, Serbia and Montenegro …”
+ 3           23’33”             “…Cambodia, Myanmar and Laos…”
+                                                                             paid more attention to this particular test item as they were made
+                                                                             aware of the differences in translation from the glossary they
+
+ Table 4 Chinese translation of test items in two variants.
+
+ Test item            Place names          Taiwan variant (Romanization in Mandarin)            Mainland China variant (Romanization in Mandarin)
+ 1                    Côte d’Ivoire        象牙海岸 (xiang-ya hai-an)                               科特迪瓦 (ke-te-di-wa)
+ 2                    Montenegro           蒙特內哥羅(meng-te-nei-ge-luo)                            黑山 (hei-shan)
+ 3                    Laos                 寮國 (liao-guo)                                        老撾 (lao-wo)
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y                                      5
+ARTICLE                                  HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y
+
+
+received. However, the results for the other two test items yielded          attentional resources, this pragmatic choice could reduce an
+different insights.                                                          interpreter’s cognitive load and enhance the likelihood of pro-
+   The two groups differed signiﬁcantly for both the second and              ducing a ﬂuent rendition (Song and Cheung, 2019). Conducting a
+third test items. At the mid-point of the experiment, the parti-             post-task survey to explore how participants made decisions
+cipants were presented with the second list, containing “Mon-                regarding the translation of place names may provide valuable
+tenegro” as the test item. After working for over 20 min, they               insights into their motivation.
+encountered “Laos” as the third test item. The Taiwan group
+made signiﬁcantly more errors than the control group did for
+                                                                             Conclusion
+these two test items, suggesting that the translation of place
+                                                                             This study is among the few to investigate experimentally how the
+names into a non-habitual variant became more challenging over
+                                                                             use of a non-habitual language variant may impact interpreters’
+time. Fatigue can reduce the availability of the cognitive resources
+                                                                             performance. This study’s ﬁndings have both theoretical and
+required to maintain optimal performance in various cognitive
+                                                                             practical implications. Theoretically, it included the concept of
+tasks (Díaz-García et al., 2022). It is also possible that the use of a
+                                                                             non-habitual language variants in the discussions about accuracy
+non-habitual variant made the task more difﬁcult and increased
+                                                                             in RSI. By comparing performance in the translation of three
+the interpreters’ fatigue, resulting in a larger number of incorrect
+                                                                             place names at three different time points of a RSI task between
+translations. Moreover, the increased attention needed for the
+                                                                             two groups of participants, this study provides a more detailed
+Taiwan group to inhibit the use of place names in their habitual
+                                                                             understanding of how the use of a non-habitual variant and
+variant might have created a sudden surge in the demand for
+                                                                             fatigue can affect the accuracy of place name translation. Practi-
+cognitive resources, which had become depleted. To corroborate
+                                                                             cally, these ﬁndings can inform the professional development and
+this point, data measuring interpreters’ real-time cognitive loads
+                                                                             training of conference interpreters by considering language var-
+would be needed.
+                                                                             iants in recruitment and training.
+   The trade-off between ﬂuency and accuracy is a critical con-
+                                                                                There are a few limitations of this study. First, this study lacks
+sideration for some participants. While it is essential to render
+                                                                             physiological measures to correlate with cognitive load and fati-
+messages as completely and accurately as possible, professional
+                                                                             gue. Due to COVID-19 travel restrictions, the interpreters could
+interpreters often employ techniques such as compression,
+                                                                             not take part in the experiment in person. If the experiment had
+summarization, and omission to navigate the inherent challenges
+                                                                             been conducted in person, physiological data could have been
+of SI (Russo, 1989; Shlesinger, 1995; Bartłomiejczyk, 2006; Bar-
+                                                                             collected to provide insights into the cognitive processes involved
+ranco-Droege, 2015; Liu et al., 2023). These strategies help
+                                                                             in interpreting by identifying sources of cognitive load and
+maintain the continuity and integrity of the interpreting task,
+                                                                             exploring how the participants allocated their attention during
+especially when faced with difﬁculties. It is plausible that certain
+                                                                             the interpreting task. However, conducting the experiment
+Taiwan group participants opted for an approach of “anything
+                                                                             remotely allowed for the recruitment of a larger number of par-
+close enough to the target, without internally scrutinizing it too
+                                                                             ticipants from different parts of mainland China, saving time and
+critically” (de Bot, 2000: 77) when having to translate place names
+                                                                             resources. Additionally, the use of the RSI approach probably
+into a non-habitual variant. Given their potentially limited
+                                                                             allowed for a more ecologically valid setting, as RSI continues to
+                                                                             be used post-COVID-19 (Li and Cheung, 2023). Second, future
+                                                                             studies could check test items for frequency in a reference corpus.
+ Table 5 Experiment results.                                                 Because frequency can inﬂuence participants’ familiarity, which
+                                                                             could potentially impact the accuracy Third, this study lacks a
+                               Taiwan (n = 25)       Control (n = 27)        post-task survey, making it challenging to determine the reasons
+ Time points   Place names     Correct   Incorrect   Correct   Incorrect
+                                                                             behind how participants handled speciﬁc test items. Finally, the
+                                                                             study could have beneﬁted from a larger participant pool, which
+ 05’11”        Côte d’Ivoire   22        3           26        1
+                                                                             would have enhanced the statistical validity of the research and
+ 13’48”        Montenegro      5         20          20        7
+ 23’33”        Laos            2         23          15        12
+                                                                             potentially led to more deﬁnitive conclusions The number of
+                                                                             participants could also be increased in future studies.
+
+
+
+
+Fig. 1 Number of incorrect translations between Taiwan and Control groups.
+
+6                          HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y                                                                 ARTICLE
+
+   The generalizability of this study may be limited due to the                           Cheung AKF (2023) Remote Simultaneous Interpreting from Home or Hub:
+unique characteristics of the Chinese language, where different                                 Accuracy of Numbers from English into Mandarin Chinese. In: Liu K,
+variants exhibit variations in the translation of foreign place                                 Cheung AKF (eds.) Translation and Interpreting in the Age of COVID-19.
+                                                                                                Springer Nature Singapore, Singapore, p 113–132
+names. Future research should involve languages with similar                              Chmiel A, Spinolo N (2022) Testing the impact of remote interpreting settings on
+complexities to provide a more comprehensive understanding of                                   interpreter experience and performance: methodological challenges inside the
+the impact of having to use non-habitual variants on the per-                                   virtual booth. Transl Cognit Behav 5(2):250–274
+formance of SI. For instance, interpreters working with English, a                        Chmiel A, Janikowski P, Lijewska A (2020) Multimodal processing in simultaneous
+lingua franca in many international conferences, may therefore                                  interpreting with text: interpreters focus more on the visual than the auditory
+                                                                                                modality. Target Int J Transl Stud 32(1):37–58
+face a broader range of challenges related to language variants                           Christoffels IK, de Groot AMB, Kroll JF (2006) Memory and language skills in
+either as a source language feature or as a target language                                     simultaneous interpreters: the role of expertise and language proﬁciency. J
+requirement. To enhance generalizability, future research should                                Mem Lang 54(3):324–345
+examine the link between different English variants and inter-                            Dayter D (2021) Dealing with interactionally risky speech acts in simultaneous
+preters’ performance. Additionally, interpreters and professional                               interpreting: the case of self-praise. J Pragmat 174:28–42
+                                                                                          de Bot K (2000) Simultaneous interpreting as language production. In: Dimitrova
+organizations that represent them could consider specifying                                     BE, Hyltenstam K (Eds.) Language processing and simultaneous interpreting:
+language variants, especially for languages with multiple variants                              interdisciplinary perspectives. John Benjamins Publishing, Amsterdam/Phi-
+that differ lexically. This could help improve SI performance by                                ladelphia, p 65–88
+reducing the cognitive load associated with using non-habitual                            Defrancq B, Fantinuoli C (2021) Automatic speech recognition in the booth:
+variants and by allowing interpreters to specialize in a particular                             assessment of system performance, interpreters’ performances and interac-
+                                                                                                tions in the context of numbers. Target 33(1):73–102
+variant or multiple variants. Specifying an interpreter’s language                        Díaz-García J, González-Ponce I, Ponce-Bordón JC, López-Gajardo MÁ, Ramírez-
+variants may advance the professionalization of interpreter                                     Bravo I, Rubio-Morales A, García-Calvo T (2022) Mental load and fatigue
+training and the practice of interpreting by establishing clear                                 assessment instruments: a systematic review. Int J Environ Res Public Health
+standards for and expectations of language proﬁciency and                                       19(1):419. https://doi.org/10.3390/ijerph19010419
+interpreting skills.                                                                      Dillinger M (1994) Comprehension during interpreting: What do interpreters
+                                                                                                know that bilinguals don’t. In: Lambert S, Moser-Mercer B (eds.) Bridging the
+                                                                                                gap: Empirical research in simultaneous interpretation. John Benjimans,
+                                                                                                Amsterdam, p 155–189
+Data availability                                                                         Ehrensberger-Dow M, Albl-Mikasa M, Andermatt K, Heeb AH, Lehr C (2020)
+The datasets generated during and/or analyzed during the current                                Cognitive load in processing ELF: Translators, interpreters, and other mul-
+                                                                                                tilinguals. J Engl Ling Franca 9(2):217–238
+study are available from the corresponding author on reasonable                           Forte JZ (2012) Acquiring speciﬁc interpreting competence. Linguistica
+request.                                                                                        52(1):113–127
+                                                                                          Gile D (2009) Basic concepts and models for interpreter and translator training.
+Received: 21 September 2023; Accepted: 13 September 2024;                                       John Benjamins Publishing Company, Amsterdam
+                                                                                          Hale SB (2004) The discourse of court interpreting discourse practices of the law,
+                                                                                                the witness, and the interpreter. John Benjamins Publishing Company,
+                                                                                                Amsterdam
+                                                                                          Huang, CR, Lin, J, Jiang, M, Xu, H (2014) Corpus-based study and identiﬁcation of
+                                                                                                Mandarin Chinese light verb variations. In Proceedings of the 25th Interna-
+                                                                                                tional Conference on Computational Linguistics (COLING 2014), Workshop
+References                                                                                      on Applying NLP Tools to Similar Languages, Varieties and Dialects, 1–10
+Abdel-Haﬁz Hussein AS (2020) Rhetorical devices in political speeches: Nigel              Jiang H (2013) The interpreter’s glossary in simultaneous interpreting: a survey.
+      Farage’s Speeches at the European Parliament. Technium Soc Sci J 7:107–121                Interpreting 15(1):74–93
+Aguirre Fernández Bravo E (2022) Indirect interpreting: stumbling block or                Jin M, Cheung AKF (2024) The Use of Interpreting Textbooks: A survey study. In:
+      stepping stone? Spanish booth perceptions of relay. Target 34(3):512–536                  Moratto R, Lim HO (Eds.) The Routledge Handbook of Korean Interpreting.
+Albl-Mikasa M (2023) Relevance of ELF speakers’ source speeches: interpreters’                  NY Routledge, New York, p 164–176
+      interventions. Meta 68(2):384–405                                                   Jones R (2002) Conference interpreting explained (2nd ed.). St. Jerome Publishing,
+Atkinson JohnM (1984) Our master’s voices. Routledge, London                                    Manchester
+Barranco-Droege R (2015) Too fast to be true? Exploring time compression in               Kirk NW, Kempe V, Scott-Brown KC, Philipp A, Declerck M (2018) Can mono-
+      simultaneous interpreting. Speech Commun 75:84–96                                         linguals be like bilinguals? Evidence from dialect switching. Cognition
+Bartłomiejczyk M (2006) Strategies of simultaneous interpreting and directionality.             170:164–178
+      Interpreting 8(2):149–174                                                           Korpal P, Stachowiak-Szymczak K (2020) Combined problem triggers in simul-
+Bartłomiejczyk M (2010) Effects of short intensive practice on interpreter trainees’            taneous interpreting: exploring the effect of delivery rate on processing and
+      performance. In: Gile D, Hansen G, Pokorn N (Eds.) Why translation studies                rendering numbers. Perspectives 28(1):126–143
+      matters. John Benjamins, Amsterdam, p 183–194. 10.1075/btl.88.16bar                 Kumar Y (2017) Chinese interpreting programmes and pedagogy. In: Shei, C, &
+Berk-Seligson S (1990) The Bilingual Courtroom. Court Interpreters in the Judicial              Gao, ZM (eds.) The Routledge Handbook of Chinese Translation. Routledge.
+      Process. The University of Chicago Press, Chicago, IL                                     p 307–320
+Bialystok E, Craik F, Luk G (2008) Cognitive control and lexical access in younger        Kung FW (2021) The renegotiation and redeﬁnition of Taiwanese students’ lan-
+      and older bilinguals. J Exp Psychol Learn Mem Cognit 34(4):859–873                        guage and cultural identities in Mainland China. Int J Biling Educ Bilingual
+Braun S, Clarici A (1996) Inaccuracy for numerals in simultaneous interpretation:               24(3):309–323
+      neurolinguistic and neuropsychological perspectives. Interpreters’ Newsl 7:85–102   Kuwahata M (2005) Sink or swim: ﬁve basic strokes to EJ consecutive interpreting.
+Cheung AKF (2008) Simultaneous interpreting of numbers: an experimental study.                  Interpret Stud 5:173–181
+      FORUM 6(2):23–38                                                                    Li, D, Cheung, AK (2023) Simultaneous interpreting of online medical conferences:
+Cheung AKF (2009) Numbers in simultaneous interpreting: an experimental study.                  a corpus-based study. In: Liu K, Morrato R, Cheung, AKF (eds.) Corpora in
+      FORUM 7(2):61–88                                                                          Interpreting Studies. Routledge. p 115–132
+Cheung AKF (2014) Anglicized numerical denominations as a coping tactic for               Lin J, Shi D, Jiang M, Huang CR (2019) Variations in world Chineses. In: Huang,
+      simultaneous interpreting from English into Mandarin Chinese: an experi-                  CR, Jing-Schmidt, Z, & Meisterernst, B (eds.) The Routledge handbook of
+      mental study. FORUM 12(1):1–22                                                            Chinese applied linguistics. Routledge. p 196–211
+Cheung AKF (2019) The hidden curriculum revealed in study trip reﬂective es-              Liu M, Schallert DL, Carroll PJ (2004) Working memory and expertise in simul-
+      says. In: Sawyer DB, Austermühl F, Raído VE eds. The Evolving Curriculum                  taneous interpreting. Interpreting 6(1):19–42
+      in Interpreter and Translator Education: Stakeholder Perspectives and Voi-          Liu Y, Cheung AK, Liu K (2023) Syntactic complexity of interpreted, L2 and
+      ces. John Benjamins Publishing Company, Philadelphia, p 393–408                           L1 speech: a constrained language perspective. Lingua 286:103509
+Cheung AKF (2022) Listeners’ perception of the quality of simultaneous inter-             Luo C (1992) Transliterating non-Chinese proper nouns into Chinese: a com-
+      preting and perceived dependence on simultaneous interpreting. Interpreting               parative study of usage in mainland China, Taiwan, and Hong Kong. Int J
+      24(1):38–58                                                                               Sociol Lang 97:121–133
+
+
+HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y                                                                   7
+ARTICLE                                        HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | https://doi.org/10.1057/s41599-024-03767-y
+
+
+Ma X, Cheung AKF (2020) Language interference in English-Chinese simultaneous          Wu B, Cheung AK, Xing J (2021) Learning Chinese political formulaic phraseology
+      interpreting with and without text. Babel 66(3):434–456                               from a self-built bilingual United Nations security council corpus: a pilot
+Magniﬁco C, Defrancq B (2016) Impoliteness in interpreting: a question of gender?           study. Babel 67(4):500–521
+      Translation & Interpreting. Int J Transl Interpret Res 8(2), 26–45               Yamada H (2019) A direct application of simultaneous interpreting training
+Martin A, Herráez JMO (2014) Court interpreters’ self perception: a Spanish case            without prior consecutive interpreting work in a university course. Theory
+      study. In: R Ricoy, I Perez & CWL Wilson (eds.) Interpreting and Translating          Pract Lang Stud. 9(4):353–363
+      in Public Service Settings. Routledge. 141–155                                   Yang CS (2002) Interpreting training. In: Hung E (ed.) Teaching Translation and
+Mazak CM (2012) My cousin talks bad like you: relationships between language                Interpreting 4. John Benjimans, Amsterdam, p 177–187
+      and identity in a rural Puerto Rican community. J Lang Identity Educ             Yip V, Matthews S (2010) The acquisition of Chinese in bilingual and multilingual
+      11(1):35–51                                                                           contexts. Int J Bilingual 14(1):127–146
+McKee RL, Napier J (2002) Interpreting into international sign pidgin: An analysis.
+      Sign Lang. Linguist. 5(1):27–54
+Mead P (2015) Numbers. In: Pöchhacker F (ed.) Routledge Encyclopedia of                Competing interests
+      Interpreting Studies. Routledge, New York, p 286–288                             The author declares no competing interests.
+Mellinger CD, Hanson TA (2019) Meta-analyses of simultaneous interpreting and
+      working memory. Interpreting 21(2):165–195                                       Ethical approval
+Messing J (2007) Multiple ideologies and competing discourses: Language shift in       The data was collected by a third-party translation company that this data available to
+      Tlaxcala, Mexico. Lang Soc 36(4):555–577                                         other research projects that request access, following their own data sharing policies. All
+Meyer B (2008) Interpreting proper names: Different interventions in simultaneous      participants provided informed consent to participate in the study. The authors received
+      and consecutive interpreting. Trans kom 1(1):105–122                             the data directly from the translation company.
+Móia T, Alves A (2004) Differences between European and Brazilian Portuguese in
+      the use of temporal adverbials. J Portuguese Linguist 3(1):37–67
+Morell JLR (2011) Toward the development of a metacognitive intercultural              Informed consent
+      communicative competence in the education of students of interpreting:           All participants were adult professional interpreters who signed and returned a consent
+      general theoretical/pragmatic foundations. Transl Interpret 3(1):106–118         form to the recruiting translation agency. They were fully informed about their roles and
+Moser-Mercer B, Künzli A, Korac M (1998) Prolonged turns in interpreting: effects      understood that their simultaneous interpretations would be recorded and evaluated. The
+      on quality, physiological and psychological stress (Pilot study). Interpreting   form also permitted the use of their anonymized interpretations for non-commercial
+      3(1):47–64                                                                       purposes. Participants were given the right to withdraw their consent and prevent the use
+Nicholson NS (1990) Consecutive note-taking for community interpretation. In:          of their interpretations after the engagement.
+      Bowen D, Bowen M (eds.) Interpreting: Yesterday, today, and tomorrow.
+      John Benjimas, Amsterdam, p 136–145
+Petitta G, Dively V, Halley M, Holmes M, Nicodemus B (2018) “My name is A-on-
+                                                                                       Additional information
+                                                                                       Correspondence and requests for materials should be addressed to
+      the-cheek”: managing Names and Name Signs in American Sign Language-
+                                                                                       Andrew K. F. Cheung.
+      English Team Interpretation. Names 66(4):205–218
+Pöchhacker F (2004) Introducing Interpreting Studies. Routledge, London
+                                                                                       Reprints and permission information is available at http://www.nature.com/reprints
+Pöchhacker F, Shlesinger M (2002) The Interpreting Studies Reader. Routledge, London
+Riccardi A (2005) On the evolution of interpreting strategies in simultaneous
+                                                                                       Publisher’s note Springer Nature remains neutral with regard to jurisdictional claims in
+      interpreting. Meta 50(2):753–767
+                                                                                       published maps and institutional afﬁliations.
+Russo C (1989) Text processing strategies: a hypothesis to asses students’ aptitude
+      for simultaneous interpreting. Interpreters Newsl 2:57–64
+Seleskovitch D, Lederer M (1984) Interpreting for International Conferences:
+      Problems of Language and Communication. Pen and Booth, Washington
+Setton R, Dawrant A (2016) Conference Interpreting: A Complete Course. John                              Open Access This article is licensed under a Creative Commons
+      Benjamins Publishing, Amsterdam                                                                    Attribution-NonCommercial-NoDerivatives 4.0 International License,
+Shlesinger M (1995) Shifts in cohesion in simultaneous interpreting. Translator        which permits any non-commercial use, sharing, distribution and reproduction in any
+      1(2):193–214                                                                     medium or format, as long as you give appropriate credit to the original author(s) and
+Shlesinger M (2000) Interpreting as a cognitive process: How can we know what really   the source, provide a link to the Creative Commons licence, and indicate if you modiﬁed
+      happens? In: Tirkkonen-Condit S, Jääsleläinen R (eds.) Tapping and Mapping the   the licensed material. You do not have permission under this licence to share adapted
+      Processes of Translation and Interpreting. John Benjamins, Amsterdam, p 3–15     material derived from this article or parts of it. The images or other third party material
+Shlesinger M (2010) Relay interpreting. In: Gambier Y, Luc van Doorslaer (eds.)        in this article are included in the article’s Creative Commons licence, unless indicated
+      Handbook of Translation Studies, vol. 1. John Benjamins, Amsterdam, p            otherwise in a credit line to the material. If material is not included in the article’s
+      276–278                                                                          Creative Commons licence and your intended use is not permitted by statutory
+Song S, Cheung AKF (2019) Disﬂuency in relay and non-relay simultaneous                regulation or exceeds the permitted use, you will need to obtain permission directly from
+      interpreting: an initial exploration. Forum 17(1):1–19                           the copyright holder. To view a copy of this licence, visit http://creativecommons.org/
+van Merriënboer JG, Ayres P (2005) Research on cognitive load theory and its           licenses/by-nc-nd/4.0/.
+      design implications for e-learning. Educ Technol Res Dev 53(3):5–13. http://
+      jstor.org/stable/30220437
+Wehrmeyer E (2015) Comprehension of television news signed language inter-             © The Author(s) 2024
+      preters: a South African perspective. Interpreting 17(2):195–225
+
+
+
+
+8                               HUMANITIES AND SOCIAL SCIENCES COMMUNICATIONS | (2024)11:1238 | https://doi.org/10.1057/s41599-024-03767-y
+
